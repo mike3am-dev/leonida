@@ -238,7 +238,9 @@ function rewardsHtml(m) {
   const r = (m.rewards || []).map((t) => (typeof t === 'string' ? t : t?.label || t?.title || '')).filter(Boolean);
   if (!r.length) return '';
   const row = (t) => { const [, icon, tone] = REWARD_KIND.find(([re]) => re.test(t)) || [0, 'i-gift', 'magenta'];
-    return `<li class="reward" data-tone="${tone}"><span class="dnp__badge" aria-hidden="true"><svg><use href="#${icon}"/></svg></span><span class="reward__t">${esc(t)}</span></li>`; };
+    const hide = t.startsWith('[spoiler]') && progress.get().missions[m.id]?.state !== 'completata';
+    const txt = esc(t.replace(/^\[spoiler\]\s*/, ''));
+    return `<li class="reward" data-tone="${tone}"><span class="dnp__badge" aria-hidden="true"><svg><use href="#${icon}"/></svg></span><span class="reward__t">${hide ? spoiler.ink(txt, { inline: true }) : txt}</span></li>`; };
   return `<div class="notebook__part notebook__rewards"><span class="kicker">Cosa ottieni</span><ul class="rewards">${r.map(row).join('')}</ul></div>`;
 }
 
