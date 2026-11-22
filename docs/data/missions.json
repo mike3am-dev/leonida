@@ -971,9 +971,12 @@
       "summary": "Jason fa incidere una catenina d'oro per Lucia. Un regalo che non resta solo un regalo.",
       "prerequisites": [],
       "unlocks": [],
-      "rewards": [],
+      "rewards": [
+        "Relazione con Lucia più alta."
+      ],
       "extraObjectives": [],
       "tips": [
+        "Falla prima della missione che chiude il capitolo 1: lì finisce il giro libero a Key Lento e le facoltative del capitolo spariscono.",
         "[spoiler] Costa 475 $ ma vale la spesa: torna utile più avanti nella storia.",
         "La collana arriva a casa da sola dopo un paio di giorni: non c'è niente da ritirare.",
         "Se mancano soldi, svuota qualche registratore di cassa."
@@ -984,7 +987,7 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "sourceUrl": "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/",
       "optional": true,
       "contact": "chr-lucia",
@@ -997,7 +1000,8 @@
       ],
       "moreSources": [
         "https://www.gtaboom.com/gta-6-buy-lucia-a-necklace-walkthrough-1936"
-      ]
+      ],
+      "missable": true
     },
     {
       "id": "mis-get-the-chop",
