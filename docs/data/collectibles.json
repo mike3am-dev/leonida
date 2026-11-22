@@ -9,8 +9,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "description": "Ci sono 255 animali da studiare con il binocolo (zoom e tieni premuto): non serve cacciarli. Ogni razza di cane e di gatto conta a parte; valgono anche i pesci (basta nuotarci vicino) e gli uccelli. Si dividono in 61 prede di caccia, 35 pesci, 18 mammiferi, 34 cani e gatti, 6 rettili, 60 uccelli, 18 animali acquatici e 23 altri. Gli animali selvatici abbondano nelle paludi e nelle campagne del nord. Per il 100% ne bastano 100. Trofeo collegato: Bersagli leciti (la caccia a un animale unico per Bret). I 35 pesci compaiono in ordine alfabetico nella scheda Pesca dei Progressi. Per pescarli servono esche diverse per acqua dolce e salata, in tre misure: le compri negli Ammu-Nation che hanno l'icona del pesce (Medium Freshwater 40 $, Medium Saltwater 50 $, Large Saltwater 112 $). Quando prendi un pesce, il suo punto di pesca compare sulla mappa con un'icona viola.",
-      "updatedAt": "2026-11-19",
+      "description": "Ci sono 255 animali da studiare con il binocolo (zoom e tieni premuto): non serve cacciarli. Ogni razza di cane e di gatto conta a parte; valgono anche i pesci (basta nuotarci vicino) e gli uccelli. Si dividono in 61 prede di caccia, 35 pesci, 18 mammiferi, 34 cani e gatti, 6 rettili, 60 uccelli, 18 animali acquatici e 23 altri. Gli animali selvatici abbondano nelle paludi e nelle campagne del nord. Per il 100% ne bastano 100. Trofeo collegato: Bersagli leciti (la caccia a un animale unico per Bret). I 35 pesci compaiono in ordine alfabetico nella scheda Pesca dei Progressi. Per pescarli servono esche diverse per acqua dolce e salata, in tre misure: le compri negli Ammu-Nation che hanno l'icona del pesce (Medium Freshwater 40 $, Medium Saltwater 50 $, Large Saltwater 112 $). Quando prendi un pesce, il suo punto di pesca compare sulla mappa con un'icona viola. I 60 uccelli si trovano tutti subito, senza avanzare nella storia: contano anche quelli dello zoo e delle fattorie, e i rapaci notturni escono solo di notte. Cerca per ambiente: uccelli d'acqua e di riva al sud, uccelli dei boschi al nord.",
+      "updatedAt": "2026-11-22",
       "sourceUrl": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
       "total": 255
     },
@@ -188,10 +188,10 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "description": "Sono 18 meditazioni in 10 punti. Otto punti valgono 2, se ci mediti sia con Jason sia con Lucia (entrambi giocabili da metà capitolo 2). La prima, a casa di Jason, vale 1 e si fa solo nel capitolo 1; l'ultima, in vetta al Mount Kalaga, vale 1 e compare dopo tutte le altre. Sulla mappa hanno l'icona viola. Per il 100% ne servono 15; per il trofeo Mentalità positiva servono tutti i punti.",
-      "updatedAt": "2026-11-18",
+      "description": "Sono 10 punti di meditazione, che valgono 18 meditazioni. Otto punti valgono 2, se ci mediti sia con Jason sia con Lucia (entrambi giocabili da metà capitolo 2). La prima, a casa di Jason, vale 1 e si fa solo nel capitolo 1; l'ultima, in vetta al Mount Kalaga, vale 1 e compare dopo tutte le altre. Sulla mappa hanno l'icona viola. Per il 100% ne servono 15; per il trofeo Mentalità positiva servono tutti i punti.",
+      "updatedAt": "2026-11-22",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
-      "total": 18
+      "total": 10
     },
     {
       "id": "cat-fenicotteri",
@@ -479,7 +479,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/08/cougar.jpg",
       "group": "foresta",
       "emoji": "🐆",
@@ -513,7 +513,13 @@
       ],
       "protectedReal": "sì (in pericolo, caccia vietata)",
       "moreSources": [
-        "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/leonida-panther/"
+        "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/leonida-black-panther/"
+      ],
+      "varieties": [
+        {
+          "name": "Pantera nera (Leonida Black Panther)",
+          "note": "Variante rara col manto più scuro e maculato: si caccia da lontano"
+        }
       ]
     },
     {
@@ -846,22 +852,26 @@
       "categoryId": "cat-fauna",
       "name": "Opossum",
       "districtId": null,
-      "directions": "Fa parte della fauna di Leonida, ma non è ancora stato avvistato.",
+      "directions": "Notturno, col naso lungo e la coda nuda: vive in molti ambienti, anche in città. Si caccia con un fucile leggero per non rovinare la carcassa.",
       "reward": null,
       "image": null,
       "status": "da verificare",
-      "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
+      "source": "stampa",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/gloriana-opossum/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-07",
+      "updatedAt": "2026-11-22",
       "group": "foresta",
       "emoji": "🐀",
-      "short": "Non ancora avvistato.",
+      "short": "Nel gioco: Gloriana Opossum. Piccolo marsupiale notturno che si finge morto per confondere i predatori.",
       "scientificName": "Didelphis virginiana",
       "temperament": "innocuo",
-      "habitat": "Periferie e boschi: non ancora avvistato",
-      "protectedReal": "no"
+      "habitat": "Molti ambienti, anche in città, di notte",
+      "protectedReal": "no",
+      "actions": [
+        "Studiare",
+        "Cacciare"
+      ]
     },
     {
       "id": "col-fauna-moffetta",
@@ -965,7 +975,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-22",
       "group": "paludi",
       "emoji": "🐍",
       "short": "Il serpente di casa di Jason, Dolores, e i serpenti velenosi che si cacciano in natura.",
@@ -985,6 +995,10 @@
         {
           "name": "Pitone delle Everglades",
           "note": "Specie introdotta che ha colonizzato le Everglades; non ancora avvistato"
+        },
+        {
+          "name": "Serpente reale (Leonida Kingsnake)",
+          "note": "Costrittore di media taglia a bande gialle su squame marroni: boschi e pianure erbose; con armi troppo potenti rovini la carcassa"
         }
       ],
       "seen": [
@@ -1134,28 +1148,32 @@
       "categoryId": "cat-fauna",
       "name": "Mucca",
       "districtId": "dis-ambrosia",
-      "directions": "Non ancora avvistata. Il posto più probabile per trovarla sono i campi di Ambrosia.",
+      "directions": "La trovi nelle fattorie delle campagne: è la vacca pezzata bianca e nera delle aziende da latte di Leonida.",
       "reward": null,
       "image": null,
-      "status": "da verificare",
-      "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-07",
+      "updatedAt": "2026-11-22",
       "group": "domestici",
       "emoji": "🐄",
-      "short": "Non ancora avvistata.",
-      "trivia": [
-        "Il posto più probabile per trovarla sono i campi di Ambrosia."
-      ],
+      "short": "Nel gioco: Holstein Cattle, la vacca bianca e nera delle fattorie da latte.",
+      "trivia": [],
       "scientificName": "Bos taurus",
       "temperament": "innocuo",
-      "habitat": "Pascoli di Ambrosia: non ancora avvistata",
+      "habitat": "Fattorie e pascoli",
       "districtIds": [
         "dis-ambrosia"
       ],
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "actions": [
+        "Studiare"
+      ],
+      "moreSources": [
+        "https://www.dexerto.com/wikis/gta-6/animals/mammals/holstein-cattle/"
+      ]
     },
     {
       "id": "col-fauna-cani",
@@ -1170,7 +1188,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chihuahua.jpg",
       "group": "domestici",
       "emoji": "🐕",
@@ -1240,6 +1258,26 @@
         {
           "name": "Gloriana Dog",
           "note": "Cane da guardia simile al dingo: orecchie grandi, muso lungo"
+        },
+        {
+          "name": "Boxer",
+          "note": "Molosso a pelo corto, protettivo col padrone: cane da compagnia comune"
+        },
+        {
+          "name": "Catahoula Cur",
+          "note": "Grosso e muscoloso, nato per caccia e bestiame: spesso cane da guardia"
+        },
+        {
+          "name": "Malinois belga (Belgian Malinois)",
+          "note": "Pastore a pelo corto, usato anche dai militari"
+        },
+        {
+          "name": "American Foxhound",
+          "note": "Segugio da caccia atletico e instancabile"
+        },
+        {
+          "name": "Gloriana Dog",
+          "note": "Razza del mondo di gioco, simile al dingo: orecchie grandi e muso lungo, spesso da guardia"
         }
       ],
       "seen": [
@@ -1321,7 +1359,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-22",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chat.jpg",
       "group": "domestici",
       "emoji": "🐈",
@@ -1392,6 +1430,22 @@
         {
           "name": "Bengal",
           "note": "Gatto di razza da incroci esotici, col manto maculato come un leopardo"
+        },
+        {
+          "name": "Blotched Tabby",
+          "note": "Soriano a chiazze, in casa e randagio ovunque"
+        },
+        {
+          "name": "Ragdoll",
+          "note": "Grande e setoso, si affloscia quando lo prendi in braccio: dove c'è gente"
+        },
+        {
+          "name": "Red Tabby",
+          "note": "Soriano rosso dal carattere socievole"
+        },
+        {
+          "name": "Blu di Russia (Russian Blue)",
+          "note": "Una delle voci della scheda Cani e gatti"
         }
       ]
     },
@@ -1604,22 +1658,38 @@
       "categoryId": "cat-fauna",
       "name": "Picchio",
       "districtId": null,
-      "directions": "Fa parte della fauna di Leonida, ma non è ancora stato avvistato.",
+      "directions": "Il picchio ventre rosso picchietta gli alberi in tutta la Leonida, ma è più facile al nord; lo riconosci dalla macchia rossa sulla testa. Il picchio dal ciuffo rosso, raro nella realtà, nel gioco è comune in tutta la mappa.",
       "reward": null,
       "image": null,
       "status": "da verificare",
-      "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
+      "source": "stampa",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-07",
+      "updatedAt": "2026-11-22",
       "group": "uccelli",
       "emoji": "🐦",
-      "short": "Non ancora avvistato.",
-      "scientificName": "Dryocopus pileatus (picchio pileato) o Melanerpes carolinus",
+      "short": "Due specie nel gioco: Red-bellied Woodpecker e Red-cockaded Woodpecker, quest'ultimo comune in tutta la mappa.",
+      "scientificName": "Melanerpes carolinus e Dryobates borealis",
       "temperament": "innocuo",
-      "habitat": "Boschi: non ancora avvistato",
-      "protectedReal": "sì (uccello migratore protetto)"
+      "habitat": "Boschi, soprattutto al nord",
+      "protectedReal": "sì (uccello migratore protetto)",
+      "varieties": [
+        {
+          "name": "Picchio ventre rosso (Red-bellied Woodpecker)",
+          "note": "Macchia rossa sulla testa, nei boschi"
+        },
+        {
+          "name": "Picchio dal ciuffo rosso (Red-cockaded Woodpecker)",
+          "note": "Comune in tutta la mappa"
+        }
+      ],
+      "actions": [
+        "Studiare"
+      ],
+      "moreSources": [
+        "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
+      ]
     },
     {
       "id": "col-fauna-anatra",
@@ -1862,7 +1932,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/08/tigershark.jpg",
       "group": "marini",
       "emoji": "🦈",
@@ -1881,6 +1951,10 @@
         {
           "name": "Squalo pinna nera (Blacktip Shark)",
           "note": "Uno dei più piccoli, con le punte delle pinne nere: nell'oceano a ovest della Leonida"
+        },
+        {
+          "name": "Squalo leuca (Bull Shark)",
+          "note": "Tozzo e molto aggressivo con gli umani: in tutte le acque intorno alla Leonida"
         }
       ],
       "seen": [
@@ -2123,28 +2197,6 @@
       "protectedReal": "sì (mammifero marino protetto)",
       "trivia": [
         "Al Vice City Oceanarium c'è un'orca, Makenzi: compare sul camion pubblicitario dell'acquario."
-      ]
-    },
-    {
-      "image": null,
-      "status": "verificato",
-      "source": "trailer",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-18",
-      "id": "col-pesca-gambit-bay",
-      "categoryId": "cat-fauna",
-      "name": "Punto di pesca: Gambit Bay",
-      "districtId": null,
-      "directions": "Uno dei luoghi di pesca: si pesca con cattura e rilascio e ci sono delle sfide.",
-      "reward": null,
-      "sourceUrl": "https://gta6-life.com/en/guides/gta-6-fishing/",
-      "group": "pesci",
-      "emoji": "🎣",
-      "short": "Uno dei luoghi di pesca, con cattura e rilascio.",
-      "actions": [
-        "Pescare (cattura e rilascio)",
-        "Sfide di pesca"
       ]
     },
     {
@@ -7071,7 +7123,7 @@
       "sourceUrl": "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-22",
       "name": "Coyote",
       "group": "foresta",
       "emoji": "🐺",
@@ -7086,6 +7138,12 @@
       ],
       "trivia": [
         "Il gioco consiglia la Hawk & Little Mediator."
+      ],
+      "varieties": [
+        {
+          "name": "Coyote argentato (Northern Silver Coyote)",
+          "note": "Variante rara dal pelo argento, nei boschi e nelle zone umide: meglio da lontano"
+        }
       ]
     },
     {
@@ -18222,16 +18280,17 @@
       "categoryId": "cat-relitti",
       "name": "Urca de Cinco Torres",
       "districtId": "dis-keys",
-      "directions": "Al largo della costa sud-est di Key Lento, subito a est dell'isoletta a uncino nella catena di isole verdi. 6 tesori: Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace.",
+      "directions": "Al largo della costa sud-est di Key Lento, subito a est dell'isoletta a uncino nella catena di isole verdi. 6 tesori: Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace. È in acque basse: il relitto si vede già dalla superficie. Compare sulla mappa dopo le prime tre richieste di Kenton, quando torni a trovarlo.",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
-        "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures"
+        "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
+        "https://gta.wiki/w/Map:GTA_VI:_Treasures"
       ]
     },
     {
@@ -18239,16 +18298,17 @@
       "categoryId": "cat-relitti",
       "name": "Nuestra Señora Lujuriosa",
       "districtId": "dis-keys",
-      "directions": "Stessa catena di isole a sud-est di Key Lento: a sud-ovest dell'isoletta a uncino, tra questa e l'isola lunga a sud. 6 tesori: Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon.",
+      "directions": "Stessa catena di isole a sud-est di Key Lento: a sud-ovest dell'isoletta a uncino, tra questa e l'isola lunga a sud. 6 tesori: Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon. È in acque basse: il relitto si vede già dalla superficie. Compare sulla mappa dopo le prime tre richieste di Kenton, quando torni a trovarlo.",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
-        "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures"
+        "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
+        "https://gta.wiki/w/Map:GTA_VI:_Treasures"
       ]
     },
     {
@@ -18256,16 +18316,17 @@
       "categoryId": "cat-relitti",
       "name": "Urca de Santa Sierra",
       "districtId": "dis-keys",
-      "directions": "Più al largo, a est di Key Lento e dei due relitti vicino alla catena di isolette. 6 tesori: Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon.",
+      "directions": "Più al largo, a est di Key Lento e dei due relitti vicino alla catena di isolette. 6 tesori: Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon. Compare sulla mappa dopo le prime tre richieste di Kenton, quando torni a trovarlo.",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
-        "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures"
+        "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
+        "https://gta.wiki/w/Map:GTA_VI:_Treasures"
       ]
     },
     {
@@ -21619,7 +21680,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "id": "col-fauna-caimano",
       "name": "Caimano dagli occhiali",
       "group": "paludi",
@@ -21636,7 +21697,13 @@
       "trivia": [
         "Il gioco consiglia lo Shrewsbury SM-69 e di tenersi a distanza."
       ],
-      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/spectacled-caiman/"
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/spectacled-caiman/",
+      "varieties": [
+        {
+          "name": "Caimano albino (Albino Spectacled Caiman)",
+          "note": "Variante rara e bianca, nelle zone umide: un fucile leggero non rovina la carcassa"
+        }
+      ]
     },
     {
       "categoryId": "cat-fauna",
@@ -21944,6 +22011,838 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-21"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-strolaga",
+      "name": "Strolaga maggiore",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Common Loon. Uccello acquatico solitario, bianco e nero con gli occhi rossi: nuota e vola benissimo, a terra è goffo.",
+      "scientificName": "Gavia immer",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/common-loon/",
+      "habitat": "Zone umide, laghi e stagni d'acqua dolce",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-pollo-sultano",
+      "name": "Pollo sultano americano",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Purple Gallinule. Piccolo uccello di palude blu-verde con le dita lunghissime: più che volare, corre e nuota tra le canne.",
+      "scientificName": "Porphyrio martinicus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/purple-gallinule/",
+      "habitat": "Zone umide",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-cigno-trombettiere",
+      "name": "Cigno trombettiere",
+      "group": "uccelli",
+      "emoji": "🦢",
+      "short": "Nel gioco: Trumpeter Swan. Lo vedi soprattutto sui laghetti ornamentali e sui laghi; non ama i curiosi e li infastidisce.",
+      "scientificName": "Cygnus buccinator",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/trumpeter-swan/",
+      "habitat": "Laghetti ornamentali e laghi",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-avvoltoio-collorosso",
+      "name": "Avvoltoio collorosso",
+      "group": "uccelli",
+      "emoji": "🐦‍⬛",
+      "short": "Nel gioco: Turkey Vulture. Spazzino dalle piume brune e la testa rossa: c'è in tutta la Leonida, ma è più facile al nord.",
+      "scientificName": "Cathartes aura",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/turkey-vulture/",
+      "moreSources": [
+        "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
+      ],
+      "habitat": "Tutta la Leonida, più spesso al nord",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-fregata",
+      "name": "Fregata magnifica",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Magnificent Frigatebird, una delle 60 voci della scheda Uccelli. Grande uccello marino nero dalle ali lunghe: cercalo sopra la costa.",
+      "scientificName": "Fregata magnificens",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Coste e mare aperto",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": "dis-keys",
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-parrocchetto-monaco",
+      "name": "Parrocchetto monaco",
+      "group": "uccelli",
+      "emoji": "🦜",
+      "short": "Nel gioco: Monk Parakeet. Pappagallino verde arrivato dal Sud America: ce ne sono già nel giardino della prima casa di Jason, a Key Lento.",
+      "scientificName": "Myiopsitta monachus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "moreSources": [
+        "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
+      ],
+      "habitat": "Giardini e città del sud",
+      "protectedReal": "no (specie introdotta)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-cardinale-rosso",
+      "name": "Cardinale rosso",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Northern Cardinal. Piccolo uccello canoro rosso acceso con la cresta: nei boschi e, sempre più spesso, in città.",
+      "scientificName": "Cardinalis cardinalis",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Boschi e città",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-sula-bassana",
+      "name": "Sula bassana",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Northern Gannet, una delle 60 voci della scheda Uccelli. Uccello marino bianco che si tuffa in picchiata per pescare: cercalo al largo.",
+      "scientificName": "Morus bassanus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Mare aperto e coste",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-piovanello-tridattilo",
+      "name": "Piovanello tridattilo",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Sanderling. Piccolo uccello di riva che corre avanti e indietro con le onde: lo trovi nelle paludi e sulle spiagge del sud.",
+      "scientificName": "Calidris alba",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "moreSources": [
+        "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
+      ],
+      "habitat": "Spiagge, acque basse e paludi del sud",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-ghiandaia-florida",
+      "name": "Ghiandaia della Florida",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Scrub Jay. Somiglia alla ghiandaia azzurra ma senza cresta: sta in gruppo nelle zone umide e sulla costa.",
+      "scientificName": "Aphelocoma coerulescens",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Zone umide e coste",
+      "protectedReal": "sì (specie minacciata)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": "dis-vice-city",
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-ittero-pettomacchiato",
+      "name": "Ittero pettomacchiato",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Spot-breasted Oriole. Piccolo uccello arancione con macchie nere sul petto, specie esotica: lo trovi nei quartieri residenziali di Vice City.",
+      "scientificName": "Icterus pectoralis",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "moreSources": [
+        "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
+      ],
+      "habitat": "Quartieri residenziali di Vice City",
+      "protectedReal": "no (specie introdotta)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-piro-piro-macchiato",
+      "name": "Piro piro macchiato",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Spotted Sandpiper. Piccolo uccello di riva col petto a pois: lo trovi nelle paludi e lungo l'acqua.",
+      "scientificName": "Actitis macularius",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "moreSources": [
+        "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
+      ],
+      "habitat": "Paludi e rive",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": "dis-keys",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-passero",
+      "name": "Passero domestico",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: House Sparrow. Il passero di casa: ce n'è già uno nel giardino della prima casa di Jason, a Key Lento.",
+      "scientificName": "Passer domesticus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Case, giardini e città",
+      "protectedReal": "no (specie introdotta)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-mignattaio",
+      "name": "Mignattaio",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Glossy Ibis. Ibis scuro dai riflessi verdi e bronzo: lo trovi nelle paludi, insieme all'ibis bianco.",
+      "scientificName": "Plegadis falcinellus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Paludi e acque basse",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": "dis-mount-kalaga",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-aquila-reale",
+      "name": "Aquila reale",
+      "group": "uccelli",
+      "emoji": "🦅",
+      "short": "Nel gioco: Golden Eagle. Nella Florida vera è rarissima, nel gioco la vedi volteggiare sopra Mount Kalaga.",
+      "scientificName": "Aquila chrysaetos",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Montagne di Mount Kalaga",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-cincia-capinera",
+      "name": "Cincia capinera",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: Black-capped Chickadee (al posto della cincia della Carolina, che nel mondo di GTA non esiste). Piccolo uccello dei boschi del nord.",
+      "scientificName": "Poecile atricapillus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Boschi del nord",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-new-world-oriole",
+      "name": "New World Oriole",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Così il gioco chiama l'ittero di Baltimora (Baltimora nel mondo di GTA non esiste). Uccello canoro arancione e nero dei boschi del nord.",
+      "scientificName": "Icterus galbula",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Boschi e campagne del nord",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-pettirosso-americano",
+      "name": "Pettirosso americano",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: American Robin. Tordo dal petto arancione: lo trovi nella parte nord della mappa.",
+      "scientificName": "Turdus migratorius",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Boschi e paesi del nord",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-gallo-bankiva",
+      "name": "Gallo bankiva",
+      "group": "uccelli",
+      "emoji": "🐓",
+      "short": "Nel gioco: Red Junglefowl. Il pollo selvatico, specie esotica che nel sud della Florida vive libera: una delle voci della scheda Uccelli.",
+      "scientificName": "Gallus gallus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Sud di Leonida",
+      "protectedReal": "no (specie introdotta)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-barbagianni",
+      "name": "Barbagianni americano",
+      "group": "uccelli",
+      "emoji": "🦉",
+      "short": "Nel gioco: American Barn Owl. Esce solo di notte, come tutti i rapaci notturni: uno è stato trovato su un serbatoio dell'acqua in un paese del nord.",
+      "scientificName": "Tyto furcata",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
+      "habitat": "Paesi e campagne del nord, di notte",
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-pipistrello",
+      "name": "Serotino bruno",
+      "group": "foresta",
+      "emoji": "🦇",
+      "short": "Nel gioco: Big Brown Bat. Uno dei pipistrelli più grandi della Leonida: esce di notte e si orienta con gli ultrasuoni.",
+      "scientificName": "Eptesicus fuscus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Molti ambienti, di notte",
+      "protectedReal": "no"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-cavallo",
+      "name": "Cavallo Quarter Horse",
+      "group": "domestici",
+      "emoji": "🐎",
+      "short": "Nel gioco: American Quarter Horse. Il cavallo velocissimo sulle brevi distanze: pascola nei ranch delle campagne.",
+      "scientificName": "Equus caballus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/american-quarter-horse/",
+      "habitat": "Ranch delle campagne",
+      "protectedReal": "no (domestico)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-pecora",
+      "name": "Pecora Gulf Coast",
+      "group": "domestici",
+      "emoji": "🐑",
+      "short": "Nel gioco: Gulf Coast Sheep. Pecora piccola, senza lana su muso, zampe e pancia per via del caldo: la vedi nelle fattorie.",
+      "scientificName": "Ovis aries",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/gulf-coast-sheep/",
+      "habitat": "Fattorie",
+      "protectedReal": "no (domestica)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-scimpanze",
+      "name": "Scimpanzé",
+      "group": "altri",
+      "emoji": "🐒",
+      "short": "Nel gioco: Chimpanzee. Non vive libero: lo trovi in alcuni centri di ricerca e negli zoo di animali esotici.",
+      "scientificName": "Pan troglodytes",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/chimpanzee/",
+      "habitat": "Centri di ricerca e zoo",
+      "protectedReal": "sì (specie in pericolo)"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-cebo-cappuccino",
+      "name": "Cebo cappuccino dalla faccia bianca",
+      "group": "altri",
+      "emoji": "🐒",
+      "short": "Nel gioco: White-Headed Capuchin. Piccola scimmia portata dal Centro America, col muso circondato di pelo bianco: pochi esemplari, in cattività.",
+      "scientificName": "Cebus capucinus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/white-headed-capuchin/",
+      "habitat": "In cattività",
+      "protectedReal": "no"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-raganella",
+      "name": "Raganella verde americana",
+      "group": "paludi",
+      "emoji": "🐸",
+      "short": "Nel gioco: Green Tree Frog. Minuscola, notturna e ben mimetizzata: la riconosci dagli occhi sporgenti e dalle zampe sottili.",
+      "scientificName": "Hyla cinerea",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Zone umide, di notte",
+      "protectedReal": "no"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-rana-leopardo",
+      "name": "Rana leopardo meridionale",
+      "group": "paludi",
+      "emoji": "🐸",
+      "short": "Nel gioco: Southern Leopard Frog. Notturna, con la pelle a macchie: vive nelle zone umide.",
+      "scientificName": "Lithobates sphenocephalus",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Zone umide, di notte",
+      "protectedReal": "no"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-rospo-meridionale",
+      "name": "Rospo meridionale",
+      "group": "paludi",
+      "emoji": "🐸",
+      "short": "Nel gioco: Southern Toad. Di giorno sta in una tana scavata nella terra morbida, di notte esce: zone umide e campi.",
+      "scientificName": "Anaxyrus terrestris",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Zone umide e campi, di notte",
+      "protectedReal": "no"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare",
+        "Cacciare"
+      ],
+      "id": "col-fauna-tartaruga-guscio-molle",
+      "name": "Tartaruga dal guscio molle",
+      "group": "paludi",
+      "emoji": "🐢",
+      "short": "Nel gioco: Softshell Turtle. Comune nelle zone umide: la riconosci dal naso lungo che usa per respirare sott'acqua. Si caccia con un fucile leggero.",
+      "scientificName": "Apalone ferox",
+      "temperament": "innocuo",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/softshell-turtle/",
+      "habitat": "Zone umide",
+      "protectedReal": "no"
+    },
+    {
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "actions": [
+        "Studiare"
+      ],
+      "id": "col-fauna-granchio-terra",
+      "name": "Granchio di terra blu",
+      "group": "marini",
+      "emoji": "🦀",
+      "short": "Nel gioco: Blue Land Crab. Vive in tane vicino all'acqua lungo tutta la costa: lo riconosci dal guscio azzurrino.",
+      "scientificName": "Cardisoma guanhumi",
+      "temperament": "innocuo",
+      "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
+      "habitat": "Coste",
+      "protectedReal": "no"
+    },
+    {
+      "id": "col-salti-130",
+      "categoryId": "cat-salti",
+      "name": "The Hog House",
+      "districtId": "dis-grassrivers",
+      "directions": "Buckskin Swamp (contea di Kelly): vicino al bar The Hog House, poco a est del salto Gellhorn Pylons. Il punto preciso non è ancora descritto: sulla mappa, filtro Esplorazione › Acrobazie, ogni salto ha il suo nome.",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Stunt_Jumps"
+    },
+    {
+      "id": "col-murales-113",
+      "categoryId": "cat-murales",
+      "name": "1010 · Privatized Pains Socialized Gains",
+      "districtId": "dis-vice-beach",
+      "directions": "Vice Beach: segno su un tetto, il punto preciso non è ancora descritto. Stai sul segno e fotografa il murale con la fotocamera del telefono (non con WAiNK).",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_1010_Murals"
+    },
+    {
+      "id": "col-murales-114",
+      "categoryId": "cat-murales",
+      "name": "1010 · You Signed the Terms & Conditions",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City: segno su un tetto, il punto preciso non è ancora descritto. Stai sul segno e fotografa il murale con la fotocamera del telefono (non con WAiNK).",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_1010_Murals"
+    },
+    {
+      "id": "col-murales-115",
+      "categoryId": "cat-murales",
+      "name": "1010 · Loophole Architecture",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City: segno su un tetto, il punto preciso non è ancora descritto. Stai sul segno e fotografa il murale con la fotocamera del telefono (non con WAiNK).",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_1010_Murals"
+    },
+    {
+      "id": "col-murales-116",
+      "categoryId": "cat-murales",
+      "name": "1010 · Extraction Service",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City: segno su un tetto, il punto preciso non è ancora descritto. Stai sul segno e fotografa il murale con la fotocamera del telefono (non con WAiNK).",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_1010_Murals"
+    },
+    {
+      "id": "col-murales-117",
+      "categoryId": "cat-murales",
+      "name": "1010 · Compliance Theater",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City: segno su un tetto, il punto preciso non è ancora descritto. Stai sul segno e fotografa il murale con la fotocamera del telefono (non con WAiNK).",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_1010_Murals"
+    },
+    {
+      "id": "col-fenicotteri-23",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 23",
+      "districtId": "dis-port-gellhorn",
+      "directions": "Port Gellhorn: in cima alla montagna di rifiuti, sotto il frigorifero.",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Hidden_Packages"
+    },
+    {
+      "id": "col-fenicotteri-24",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 24",
+      "districtId": "dis-keys",
+      "directions": "Key Lento: a terra nell'angolo tra due alberi, a sinistra dell'idrante.",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Hidden_Packages"
+    },
+    {
+      "id": "col-stili-13",
+      "categoryId": "cat-stili",
+      "name": "Tatuaggi · Backyard Wrestling Belt e Luchadora",
+      "districtId": "dis-hamlet",
+      "directions": "Hamlet: sulla rivista di tatuaggi appoggiata sul divano accanto alla bandiera B.A.M.; scansionala con WAiNK.",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Magazines,_Books_and_Comics"
+    },
+    {
+      "id": "col-stili-14",
+      "categoryId": "cat-stili",
+      "name": "Tatuaggio · Tee'd Off Dino",
+      "districtId": "dis-ambrosia",
+      "directions": "Ambrosia: sulla rivista sul tavolo; sblocca il tatuaggio unico Tee'd Off Dino.",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Magazines,_Books_and_Comics"
+    },
+    {
+      "id": "col-stili-15",
+      "categoryId": "cat-stili",
+      "name": "Barba (Jason) · Square Goatee",
+      "districtId": "dis-keys",
+      "directions": "Key Lento: sulla rivista di stile sul letto dentro la roulotte.",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Magazines,_Books_and_Comics"
+    },
+    {
+      "id": "col-stili-16",
+      "categoryId": "cat-stili",
+      "name": "Capelli · acconciatura speciale",
+      "districtId": "dis-keys",
+      "directions": "Key Lento: sulla rivista in cima all'edificio circolare; scansionala con WAiNK.",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Magazines,_Books_and_Comics"
     }
   ],
   "cento": [
@@ -22142,7 +23041,7 @@
     {
       "name": "Modelli di veicolo scansionati",
       "requirement": "200 su 277",
-      "notes": "Con WAiNK; barche e aerei compresi. I 280 veicoli Standout non contano.",
+      "notes": "Con WAiNK; barche e aerei compresi. I 280 Veicoli di spicco non contano.",
       "sourceUrl": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
     },
     {

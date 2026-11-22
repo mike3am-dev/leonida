@@ -53,16 +53,18 @@
       "id": "brd-score-justice",
       "name": "Grand Theft Auto VI: Original Score",
       "category": "Colonna sonora",
-      "description": "La partitura originale firmata dai Justice, il duo francese di Gaspard Augé e Xavier de Rosnay: 30 tracce che seguono Vice City e Leonida, più alcune tracce bonus solo in digitale (circa tre ore di musica in tutto, secondo i Justice). Esce l'11 dicembre in streaming, CD doppio e triplo vinile trasparente. Singoli: «Flower in a Hurricane» con Tame Impala, SZA e King Gizzard & The Lizard Wizard, e «Pusher» con Gesaffelstein.",
+      "description": "La partitura originale firmata dai Justice, il duo francese di Gaspard Augé e Xavier de Rosnay: una musica «adattiva», che cambia con quello che fai nel gioco. L'album esce l'11 dicembre in streaming, CD doppio e triplo vinile trasparente: 30 tracce più alcune tracce bonus solo in digitale (circa tre ore di musica in tutto, secondo i Justice). Singoli già usciti: «Flower in a Hurricane» con Tame Impala, SZA e King Gizzard & The Lizard Wizard, e «Pusher» con Gesaffelstein. I titoli di coda di Rockstar svelano altri due brani cantati, ancora inediti: «The Night's Coming» con DJO (il musicista Joe Keery, lo Steve di «Stranger Things») e «My Only Vice» con The Weeknd. Tra gli ospiti della partitura ci sono anche Boys Noize e Phil Collen dei Def Leppard.",
       "image": "assets/img/the-score.jpg",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/music",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-22",
       "moreSources": [
-        "https://gta.wiki/w/Grand_Theft_Auto_VI:_Original_Score"
+        "https://gta.wiki/w/Grand_Theft_Auto_VI:_Original_Score",
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ctvnews.ca/entertainment/article/these-canadian-stars-are-featured-on-the-gta-vi-soundtrack/"
       ]
     },
     {
@@ -2471,14 +2473,18 @@
       "id": "brd-the-johnsons",
       "name": "The Johnsons",
       "category": "TV",
-      "description": "Un secondo cartone animato della TV di Leonida, che andrebbe in onda insieme a una telenovela. Non è ancora stato mostrato.",
-      "status": "da verificare",
-      "source": "rumor",
-      "sourceUrl": "https://www.pushsquare.com/news/2026/11/gta-6s-in-game-animated-tv-series-macca-and-friends-hints-at-the-games-absurd-scope",
+      "description": "Cartone animato che passa sulle TV di Leonida, Tra le voci, secondo i titoli di coda, c'è Kaiji Tang (la voce inglese di Gojo in Jujutsu Kaisen) in tre ruoli: Jax, un terapeuta e «Guy in Parking Lot».",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-14",
-      "image": null
+      "updatedAt": "2026-11-22",
+      "image": null,
+      "moreSources": [
+        "https://vice-central.com/gta-vi-kaiji-tang-gojo-the-johnsons-dessin-anime/",
+        "https://www.dexerto.com/gta/jujutsu-kaisens-gojo-voice-actor-had-no-idea-he-was-recording-for-gta-6-sit-on-my-lap-da"
+      ]
     },
     {
       "id": "brd-coastal-auto-care",
@@ -3720,6 +3726,129 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-21"
+    },
+    {
+      "id": "brd-al-dentes",
+      "name": "Al Dente's",
+      "category": "Fast food",
+      "description": "La catena di ristoranti italo-americani della serie, quella che vanta «il sapore italiano senza le porzioni italiane», apre anche a Leonida: un locale è nello Shoreline Market di Downtown e, nei video rubati di agosto, ce n'era uno nel Vice City Shopping Plaza.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Al_Dente's",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "brd-wiener-club",
+      "name": "Wiener Club",
+      "category": "Fast food",
+      "description": "Catena di hot dog con la mascotte del bassotto muscoloso, finora vista solo sulle livree di GTA Online: a Leonida ha più locali, tra cui uno nel centro commerciale Sixth & Harper di Vice Beach e uno nello Shoreline Market di Downtown.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Wiener_Club",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "image": "assets/img/mondo/brd-wiener-club.png",
+      "imageUrl": "https://gta.wiki/images/WeinerClub-GTAOe-Logo.png?9b32c",
+      "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+    },
+    {
+      "id": "brd-electrotoke",
+      "name": "Electrotoke",
+      "category": "Negozi",
+      "description": "La marca di pipe elettroniche «per ogni droga» già presa in giro in GTA V: a Leonida ha un negozio nel New Quay Plaza.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Electrotoke",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "brd-cutlass-construction",
+      "name": "Cutlass Construction",
+      "category": "Azienda",
+      "description": "Impresa edile: il logo è sul fianco di un camion ribaltabile nell'Extended Look, e nei video rubati di agosto lo stesso camion è davanti a un cantiere di Bayside.",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://gta.wiki/w/Cutlass_Construction",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "image": "assets/img/mondo/brd-cutlass-construction.png",
+      "imageUrl": "https://gta.wiki/images/UnnamedKenworthT800Truck-GTAVI-AnExtendedLook-4.png?7c671",
+      "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+    },
+    {
+      "id": "brd-tip-top",
+      "name": "Tip Top",
+      "category": "Azienda",
+      "description": "Detersivo per i piatti: le bottiglie stanno sul bancone accanto al lavello dell'appartamento di Bayside, nell'Extended Look. Ricorda l'Ajax.",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://gta.wiki/w/Tip_Top",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "brd-fast-pass-ems",
+      "name": "Fast Pass EMS",
+      "category": "Servizi",
+      "description": "Servizio privato di ambulanze: nei video rubati di agosto un'ambulanza e un elicottero Maverick hanno la sua livrea bianca e blu scuro, con strisce grigie e la stella della vita rossa.",
+      "status": "da verificare",
+      "source": "leak",
+      "sourceUrl": "https://gta.wiki/w/Fast_Pass_EMS",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "brd-vigili-del-fuoco",
+      "name": "Vice-Dale Fire Rescue e Mariana County Fire Rescue",
+      "category": "Servizi",
+      "description": "I vigili del fuoco delle contee. I camion del Vice-Dale Fire Rescue compaiono in uno screenshot ufficiale della colonna sonora e, nei video rubati, davanti alla caserma di Salton; quelli bianchi e rossi del Mariana County Fire Rescue davanti alla caserma di Key Lento. In città ci sono anche le caserme del City of Vice Fire Rescue.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Fire_Department_of_Vice-Dale_County",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "moreSources": [
+        "https://gta.wiki/w/Fire_Department_of_Mariana_County"
+      ]
+    },
+    {
+      "id": "brd-agenzie-federali",
+      "name": "Guardia Costiera nazionale, National Park Rangers, TSS e CBC",
+      "category": "Forze dell'ordine",
+      "description": "Le agenzie federali oltre al NOOSE. La Guardia Costiera (NCG) ha due stazioni, a Vice Beach lungo l'Admiral Causeway e nelle Leonida Keys, con le motovedette arancioni. I National Park Rangers pattugliano i parchi con pickup Montagne ed elicotteri Maverick bianchi e verdi. All'aeroporto di Vice City la TSS controlla i varchi di sicurezza del terminal (gli agenti non sono armati) e la CBC, dogana e frontiere, ha un ufficio vicino alle piste.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/National_Coast_Guard",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "moreSources": [
+        "https://gta.wiki/w/National_Park_Rangers",
+        "https://gta.wiki/w/Transportation_Security_Services",
+        "https://gta.wiki/w/Customs_and_Border_Control"
+      ]
+    },
+    {
+      "id": "brd-righteous-slaughter",
+      "name": "Righteous Slaughter",
+      "category": "Pubblicità",
+      "description": "La parodia di Call of Duty che torna dai vecchi GTA. Alla radio passa lo spot del nuovo capitolo, «Domestic Infection»: il nemico è una malattia che fa venire «pensieri antiamericani», come pensare a salari giusti e sindacati.",
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://kotaku.com/gta-6features-a-parody-of-call-of-dutythat-contains-a-joke-about-unionizing-2000759139",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22"
     }
   ]
 }

@@ -146,7 +146,8 @@
         "Sfida dei veicoli: vinci 3 gare con una muscle, una sportiva e una supercar."
       ],
       "steps": [
-        "Le gare compaiono in blu quando sei a meno di 100 metri: Mappa › Attività › Corse."
+        "Le gare compaiono in blu quando sei a meno di 100 metri: Mappa › Attività › Corse.",
+        "Al raduno parli con l'organizzatore: scegli la gara (all'inizio ne è aperta una sola, che al primo posto paga 3.000 $) e noleggi una delle tre auto proposte, ognuna con le sue doti, da 600 a 900 $ (IGN)."
       ],
       "image": null,
       "status": "verificato",
@@ -154,13 +155,16 @@
       "sourceUrl": "https://gamingbolt.com/grand-theft-auto-6-launch-screenshots-tease-new-characters-activities-and-crimes",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "group": "Corse",
       "extras": [
         {
           "source": "community",
           "text": "Oltre ai raduni di auto ci sono raduni di moto e di barche."
         }
+      ],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Yago_Yiminiz_-_Street_Racer"
       ]
     },
     {
@@ -440,24 +444,6 @@
       ]
     },
     {
-      "id": "act-trunk-stream",
-      "type": "sfida",
-      "name": "La sfida del bagagliaio",
-      "districtId": null,
-      "description": "Un blogger finisce in un bagagliaio, con tanto di diretta streaming in sovrimpressione. È Camillo, un livestreamer di Vice City.",
-      "requirements": [],
-      "rewards": [],
-      "steps": [],
-      "image": null,
-      "status": "verificato",
-      "source": "trailer",
-      "sourceUrl": "https://vgtimes.com/articles/165665-gta-6-an-extended-look-breakdown.html",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-07",
-      "group": "Lavoretti e crimini"
-    },
-    {
       "image": null,
       "status": "da verificare",
       "source": "stampa",
@@ -546,7 +532,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "id": "act-covi",
       "name": "Raid ai covi delle gang",
       "type": "attività",
@@ -554,7 +540,7 @@
       "description": "Le operazioni illegali delle gang sono 39, di 9 bande: Kingfishers, Kolt & Associates, M7, La Polilla Negra, Final Chapter, San4San, PTT Youngin$, Guardia Brothers e altri criminali. Compaiono in giallo sulla mappa quando entri nella zona; 19 le segna la storia.",
       "requirements": [
         "Per il 100% vanno completate tutte e 39: prendi ogni oggetto di valore (l'icona dice quanti sono).",
-        "Se dimentichi qualcosa, il covo si ripopola dopo parecchio tempo."
+        "Finito un covo, sulla mappa diventa grigio: la banda se n'è andata per un po' e lì intorno gira più polizia. Poi torna con uomini, contanti e droga nuovi, ma gli oggetti di valore che hai già preso non ricompaiono; quelli che avevi lasciato ti aspettano ancora (Insider Gaming)."
       ],
       "rewards": [
         "Dentro trovi varianti uniche di armi, orologi di lusso, una cassaforte e droga da vendere ai ricettatori.",
@@ -565,7 +551,9 @@
         "Porta bombe adesive: aprono le casseforti.",
         "Avvicinati dal lato coperto: per i covi sull'acqua arriva in barca, da dove non ti vedono. Con la concentrazione vedi in rosso guardie, esplosivi e animali pericolosi (in alcuni covi ci sono alligatori o una tigre).",
         "L'arma unica del covo raccoglila almeno una volta: da quel momento resta tua per sempre, nel veicolo personale (GTA BOOM). Prendila prima del resto.",
-        "Dopo i primi spari arrivano rinforzi della banda e poi la polizia: raccogli in fretta contanti e droga, carica le borse della refurtiva nel veicolo (comando per depositarle) e vendi la droga a un ricettatore."
+        "Dopo i primi spari arrivano rinforzi della banda e poi la polizia: raccogli in fretta contanti e droga, carica le borse della refurtiva nel veicolo (comando per depositarle) e vendi la droga a un ricettatore.",
+        "Prima di andare passa col cursore sull'icona: vedi la banda, quanto c'è da prendere e quanto è difeso. All'inizio sono poche centinaia di dollari con qualche teppista, presto 20.000-30.000 $ con una ventina di uomini armati (Insider Gaming).",
+        "Alcuni covi compaiono sulla mappa solo quando ci passi vicino, all'inizio come una generica opportunità di rapina; a volte un biglietto trovato in un covo te ne segna un altro (IGN)."
       ],
       "sourceUrl": "https://www.vice.com/en/article/gta-6-new-gameplay-features-details-revealed/",
       "group": "Lavoretti e crimini",
@@ -573,7 +561,10 @@
         "https://www.eurogamer.net/gta-6-fishing-shacks-walkthrough",
         "https://www.eurogamer.net/gta-6-exotic-animals-front-walkthrough",
         "https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c",
-        "https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820"
+        "https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820",
+        "https://insider-gaming.com/can-you-repeat-robberies-in-gta-6-make-more-money-fast/",
+        "https://www.ign.com/wikis/gta-6/June_Warehouse",
+        "https://www.ign.com/wikis/gta-6/Backroom_Weed_Front"
       ]
     },
     {
@@ -614,7 +605,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "id": "act-ricettazione",
       "name": "Furto d'auto su commissione",
       "type": "attività",
@@ -633,7 +624,12 @@
         "Dopo ogni vendita a Moses aspetta un paio di minuti."
       ],
       "sourceUrl": "https://www.vice.com/en/article/gta-6-new-gameplay-features-details-revealed/",
-      "group": "Lavoretti e crimini"
+      "group": "Lavoretti e crimini",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Chapter_3_Guide_and_Tips",
+        "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/",
+        "https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f"
+      ]
     },
     {
       "image": null,
@@ -771,7 +767,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-22",
       "id": "act-caccia-dettagli",
       "name": "Caccia: le missioni di Bret",
       "type": "attività",
@@ -789,12 +785,16 @@
       ],
       "steps": [
         "Un colpo pulito, alla testa o al cuore, lascia l'animale intatto e rende di più; troppi colpi lo rovinano.",
-        "Le cacce aperte sono in Mappa › Attività › Target Deck."
+        "Le cacce aperte sono in Mappa › Attività › Target Deck.",
+        "Animali Snapmatic (guida IGN): ogni tanto Bret scrive di un animale speciale e nell'indice delle Attività compare «Snapmatic Animals», con un indizio ma senza area di ricerca; l'animale compare solo dopo il messaggio.",
+        "I 9 animali Snapmatic e dove stanno: Buck sulla costa a nord-est di Grayson · Crocodile su un'isola a sud-est di Wetman Bay, a ovest del Cottonmouth Lake · Golf Course Alligator vicino alla buca 4 del Leaf Links · Wild Boar alla vecchia stazione radar di Wild Hog Point, a ovest di Port Gellhorn · Swamp Alligator nel cuore della Buckskin Swamp · Black Bear a sud di Hamlet · Coyote nelle fattorie a nord di Bellville · White Fox alla Howe Dairy, a nord di Emerald Springs · Panther su Belpoint Island, a ovest di Capri. Pagano tra circa 6.400 e 28.250 $, di più se intatti.",
+        "Senza indizio, ma Bret li paga lo stesso: il granchio gigante Karkinos (Wetman Bay, sull'isola a nord di Key Lento) e la Gang Panther (lato sud-est delle Frampton Islands, nell'estremo nord-est della mappa)."
       ],
       "sourceUrl": "https://gamerant.com/gta-6-side-activities-fishing-hunting/",
       "group": "Pesca e caccia",
       "moreSources": [
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+        "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)"
       ]
     },
     {
@@ -1616,7 +1616,7 @@
         "Pro Marksman: oro nel livello Master di 3 prove diverse del poligono di fila, senza fallire né ritirarti.",
         "Hunting Spree: uccidi un cinghiale, un serpente a sonagli e una pantera in meno di 15 minuti, senza farti ferire da nemici o animali.",
         "Pro Angler: pesca ogni specie di pesce.",
-        "Legendary Hunter: uccidi tutti e 8 gli animali unici.",
+        "Legendary Hunter: uccidi tutti e 8 gli animali unici. Quali siano non è ancora chiaro: la guida IGN elenca 9 animali «Snapmatic» che Bret segnala con un indizio, più il granchio gigante Karkinos e la Gang Panther (scheda «Caccia: le missioni di Bret»).",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1625,11 +1625,12 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
-        "https://www.powerpyx.com/gta-6-all-cheats/"
+        "https://www.powerpyx.com/gta-6-all-cheats/",
+        "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-22",
       "group": "Svago"
     },
     {
@@ -1698,7 +1699,13 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20"
+      "updatedAt": "2026-11-22",
+      "extras": [
+        {
+          "source": "trailer",
+          "text": "Nell'Extended Look Lucia ruba un'auto con dentro Camilo, un ragazzo che fa in diretta la «sfida del bagagliaio» e trasmette tutto l'inseguimento. Le guide uscite dopo il lancio non la elencano come attività: con ogni probabilità è un incontro casuale."
+        }
+      ]
     },
     {
       "id": "act-auto-wyman",
@@ -1728,6 +1735,42 @@
       "spoilerLevel": 2,
       "example": false,
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "act-caccia-snapmatic",
+      "type": "attività",
+      "name": "Caccia: gli animali Snapmatic di Bret",
+      "districtId": null,
+      "group": "Pesca e caccia",
+      "description": "Gli animali leggendari: dopo le prime cacce Bret ogni tanto scrive a Jason di un animale speciale visto in giro. Da quel messaggio compare la voce Animali Snapmatic tra le Attività: niente zona sulla mappa, solo un indizio. IGN ne conta 9, più 2 leggendari senza indizio.",
+      "requirements": [
+        "Solo Jason, dal capitolo 2, dopo la prima caccia con Bret.",
+        "L'animale compare solo dopo che Bret te ne ha parlato: prima non c'è."
+      ],
+      "rewards": [
+        "Soldi, di più se la carcassa è intatta (Pristine): da circa 6.400 $ a 28.250 $ secondo l'animale."
+      ],
+      "steps": [
+        "Cervo (Snapmatic Buck): sulla costa a nord-est di Grayson. 6.400–11.250 $.",
+        "Coccodrillo: su un'isola a sud-est di Wetman Bay, a ovest del Cottonmouth Lake. 16.250–28.250 $.",
+        "Alligatore del golf: vicino alla quarta buca del Leaf Links, a nord-est di Vice City. 14.250–25.000 $.",
+        "Cinghiale: a Wild Hog Point, vicino alla vecchia stazione radar, a ovest di Port Gellhorn. 10.500–18.250 $.",
+        "Alligatore della palude: nel cuore di Buckskin Swamp, a ovest di Vice City. 7.900–13.750 $.",
+        "Orso nero: a sud di Hamlet, al margine sud del paese. 6.800–12.000 $.",
+        "Coyote: nelle fattorie a nord di Belville. 9.500–16.750 $.",
+        "Volpe bianca: vicino alla Howe Dairy, a nord di Emerald Springs (a est di Port Gellhorn, a nord del fiume Emerald). 10.500–18.250 $.",
+        "Pantera: sull'isola di Belpoint, a ovest di Capri. 8.600–15.000 $.",
+        "Senza indizio – Karkinos, il granchio gigante: su un'isola di Wetman Bay, a nord di Key Lento e a ovest del Cottonmouth Lake. Fotografalo e mandalo a Bret. 11.500–20.250 $.",
+        "Senza indizio – pantera della gang: all'estremo nord-est della mappa, sul lato sud-est delle Frampton Islands. 7.400–13.000 $.",
+        "Arma consigliata: lo Shrewsbury SM-69 per quasi tutti; per coyote e volpe un'arma più leggera, la Hawk & Little Mediator."
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-22"
     }
   ]
 }

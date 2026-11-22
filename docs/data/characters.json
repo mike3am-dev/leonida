@@ -1264,27 +1264,32 @@
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-top-billing",
       "relations": [
-        "chr-real-dimez"
+        "chr-real-dimez",
+        "chr-bush"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dwnply.png",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/only-in-leonida",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.powerpyx.com/gta-6-dwnply-character/",
+        "https://gta.wiki/w/DWNPLY"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta il rapper di Miami Denzel Curry: titoli di coda pubblicati da Rockstar il 19/11, dove DWNPLY compare anche tra le voci dei podcast."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/DWNPLY.png/600px-DWNPLY.png",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "image": "assets/img/vice/personaggi/chr-mendez.jpg",
@@ -1406,18 +1411,19 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "id": "chr-andres",
       "name": "Andrés de León",
       "role": "Ospite d'onore di Megamundo",
       "isProtagonist": false,
       "tagline": "Il cliente che vale la scorta.",
-      "bio": "Ricco, festaiolo e amante della bella vita, legato a Valentina e ai dirigenti di Megamundo come Petra Navarro; sembra lavorare nello spettacolo (parla della sua «roadmap creativa» con due amici produttori di un certo Elonzo). Jason e Lucia lo prendono in aeroporto e lo scortano all'inaugurazione della torre Megamundo, che finisce con l'irruzione di uomini mascherati e armati.",
+      "bio": "Ricco, festaiolo e amante della bella vita, marito di Petra Navarro di Megamundo e conoscenza di Valentina; lavora nello spettacolo e parla della sua «roadmap creativa» con due amici produttori di un certo Elonzo. Jason e Lucia lo prendono in aeroporto e lo scortano all'inaugurazione della torre Megamundo, che finisce con l'irruzione di uomini mascherati e armati.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-el-megamundo",
       "relations": [
         "chr-petra",
-        "chr-valentina"
+        "chr-valentina",
+        "chr-cesar"
       ],
       "sourceUrl": "https://www.rockstargames.com/newswire/article/9k2kaa1o3297k9/grand-theft-auto-vi-an-extended-look",
       "imageUrl": "https://vice-central.com/wp-content/themes/vice-new/assets/images/personnages/andres-de-leon.jpg",
@@ -1494,12 +1500,17 @@
         "https://gta.wiki/w/Andr%C3%A9s_de_Le%C3%B3n",
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/"
+        "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
+        "https://www.powerpyx.com/gta-6-andres-de-leon-character/"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta J. Eddie Martinez: titoli di coda pubblicati da Rockstar il 19/11. Per PowerPyx Andrés è una star delle telenovelas."
+        },
+        {
+          "source": "stampa",
+          "text": "Ruolo in contrasto: gta.wiki lo descrive come attore, PowerPyx come l'uomo a capo di Megamundo, «la più grande rete tv in lingua spagnola». La guida lo lascia «nello spettacolo» finché Mike non lo vede nel gioco."
         }
       ]
     },
@@ -1509,18 +1520,19 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "id": "chr-petra",
       "name": "Petra Navarro",
       "role": "Direttrice operativa di Megamundo",
       "isProtagonist": false,
       "tagline": "La dirigente.",
-      "bio": "Direttrice operativa di Megamundo; conosce Andrés de León. Valentina la presenta a Jason e Lucia all'inaugurazione della torre Megamundo.",
+      "bio": "Direttrice operativa di Megamundo e moglie di Andrés de León. Valentina la presenta a Jason e Lucia all'inaugurazione della torre Megamundo, la serata che organizza lei.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-el-megamundo",
       "relations": [
         "chr-andres",
-        "chr-valentina"
+        "chr-valentina",
+        "chr-cesar"
       ],
       "sourceUrl": "https://gta.wiki/w/Petra_Navarro",
       "imageUrl": "https://vice-central.com/wp-content/themes/vice-new/assets/images/personnages/petra-navarro.jpg",
@@ -1602,7 +1614,8 @@
         "https://vice-central.com/personnages/petra-navarro/",
         "https://www.rockstargames.com/newswire/article/9k2kaa1o3297k9/grand-theft-auto-vi-an-extended-look",
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.powerpyx.com/gta-6-petra-character/"
       ],
       "extras": [
         {
@@ -2367,7 +2380,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "id": "chr-cesar",
       "name": "César Navarro",
       "role": "Amministratore delegato di Megamundo",
@@ -2378,9 +2391,10 @@
       "firstMissionId": "mis-el-megamundo",
       "relations": [
         "chr-andres",
-        "chr-petra"
+        "chr-petra",
+        "chr-gustavo-herrera"
       ],
-      "sourceUrl": "https://gta.wiki/w/Megamundo_CEO",
+      "sourceUrl": "https://gta.wiki/w/C%C3%A9sar_Navarro",
       "imageUrl": "https://gta.wiki/images/MegamundoCEO-GTAVI-AnExtendedLook.png",
       "imageCredit": "gta.wiki (CC BY-SA), sostituisce il vecchio link a gta.fandom.com",
       "insight": "",
@@ -2389,12 +2403,13 @@
         "https://www.rockstargames.com/VI/credits",
         "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://gta.wiki/w/Megamundo_CEO"
+        "https://gta.wiki/w/Megamundo_CEO",
+        "https://www.powerpyx.com/gta-6-cesar-character/"
       ],
       "extras": [
         {
           "source": "stampa",
-          "text": "Lo interpreta Anthony Ruiz: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio si chiama César Navarro. Che sia il CEO di Megamundo lo scrive PowerPyx nella guida della serata all'inaugurazione. Il nome «Cesar» circolava già dal leak del 2022; gta.wiki per ora lo chiama ancora «Megamundo CEO»."
+          "text": "Lo interpreta Anthony Ruiz: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio si chiama César Navarro. Dal 22/11 anche gta.wiki ha la pagina «César Navarro» (prima «Megamundo CEO»): amministratore delegato di Megamundo. Per PowerPyx è il presidente del consiglio di amministrazione, il più alto in grado dell'azienda, e il padre di Petra."
         }
       ]
     },
@@ -4035,7 +4050,7 @@
       "relations": [
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-mia.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/",
@@ -4054,7 +4069,9 @@
           "source": "stampa",
           "text": "La interpreta l'attrice portoricana Roselyn Sanchez (Rush Hour 2, Devious Maids): titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/MiaCaminos-GTAVI-Portrait.png/600px-MiaCaminos-GTAVI-Portrait.png",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-tyrone",
@@ -4109,18 +4126,21 @@
         "chr-jason"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
         "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Boobie_Time_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/Yasmani%27s_Jewelry_Jobs_Walkthrough",
+        "https://www.powerpyx.com/gta-6-yasmani-cabrera-character/"
       ],
       "extras": [
         {
@@ -4144,18 +4164,21 @@
         "chr-lucia"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
         "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/",
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Crosstown_Traffic_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/Hidden_Charges_Walkthrough",
+        "https://www.powerpyx.com/gta-6-karim-character/"
       ],
       "extras": [
         {
@@ -4178,17 +4201,20 @@
         "chr-lucia"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Credit_Check_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/The_Missing_Link_Walkthrough",
+        "https://www.powerpyx.com/gta-6-andrea-character/"
       ],
       "extras": [
         {
@@ -4210,12 +4236,12 @@
         "chr-raul"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -4225,7 +4251,10 @@
       ],
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Credit_Check_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
+        "https://www.powerpyx.com/gta-6-felipe-character/"
       ]
     },
     {
@@ -4243,17 +4272,20 @@
         "chr-jason"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Security_Expert_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
+        "https://www.powerpyx.com/gta-6-nicole-park-character/"
       ],
       "extras": [
         {
@@ -4275,13 +4307,13 @@
         "chr-jason",
         "chr-lucia"
       ],
-      "image": null,
-      "status": "da verificare",
+      "image": "assets/img/vice/personaggi/chr-evelyn-andrews.png",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -4291,8 +4323,12 @@
       ],
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
-      ]
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Dubious_Provenance_Walkthrough",
+        "https://www.powerpyx.com/gta-6-evelyn-character/"
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/EvelynAndrews-GTAVI-Portrait.png/600px-EvelynAndrews-GTAVI-Portrait.png",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-halifax",
@@ -4309,15 +4345,15 @@
         "chr-lucia"
       ],
       "image": "assets/img/vice/personaggi/chr-halifax.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
-      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-dubious-provenance-10-768x432.jpg",
-      "imageCredit": "PowerPyx (screenshot)",
+      "imageUrl": "https://gta.wiki/images/thumb/BenedictHalifax-GTAVI-Portrait.png/600px-BenedictHalifax-GTAVI-Portrait.png",
+      "imageCredit": "gta.wiki (CC BY-SA), al posto della schermata di PowerPyx",
       "extras": [
         {
           "source": "stampa",
@@ -4326,7 +4362,9 @@
       ],
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Dubious_Provenance_Walkthrough",
+        "https://www.powerpyx.com/gta-6-benedict-halifax-character/"
       ]
     },
     {
@@ -4343,13 +4381,18 @@
         "chr-lucia"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-18",
-      "insight": ""
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/The_Missing_Link_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/The_Cartel_Heist_Walkthrough",
+        "https://www.powerpyx.com/gta-6-monty-monterossa-character/"
+      ]
     },
     {
       "id": "chr-gil",
@@ -4365,12 +4408,12 @@
         "chr-rodney"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -4380,7 +4423,9 @@
       ],
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
+        "https://www.powerpyx.com/gta-6-gil-reynolds-character/"
       ]
     },
     {
@@ -4408,12 +4453,13 @@
       "role": "Avvocato",
       "isProtagonist": false,
       "tagline": "L'avvocato a cui si rivolgono Jason e Lucia.",
-      "bio": "Avvocato di Vice City: quando a Jason e Lucia serve un legale, il nome è il suo. Torna più volte e ogni volta c'è una parcella da pagare.",
+      "bio": "Avvocato di Vice City, allo studio Lucretia Law Group: quando a Jason e Lucia serve un legale, è Valentina a fare il suo nome. Torna più volte e ogni volta c'è una parcella da pagare.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-lawyer-up",
       "relations": [
         "chr-jason",
-        "chr-lucia"
+        "chr-lucia",
+        "chr-valentina"
       ],
       "image": null,
       "status": "da verificare",
@@ -4421,7 +4467,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -4431,7 +4477,8 @@
       ],
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.powerpyx.com/gta-6-abraham-gonzalez-abe-gonzalez-character/"
       ]
     },
     {
@@ -4440,7 +4487,7 @@
       "role": "Chiama Lucia dal carcere",
       "isProtagonist": false,
       "tagline": "Una telefonata a carico.",
-      "bio": "Chiama Lucia dal carcere con una telefonata a carico e le chiede di andarla a prendere. È una missione facoltativa solo per Lucia, a tempo: se aspetti troppo la perdi.",
+      "bio": "Ex compagna di cella di Lucia. Nel capitolo 4 la chiama dal carcere con una telefonata a carico e le chiede di andarla a prendere, perché il fidanzato non risponde. È una missione facoltativa solo per Lucia, a tempo: se aspetti troppo la perdi.",
       "districtId": null,
       "firstMissionId": "mis-this-is-a-free-call-from",
       "relations": [
@@ -4452,7 +4499,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -4462,7 +4509,9 @@
       ],
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.powerpyx.com/gta-6-shayna-character/",
+        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
       ]
     },
     {
@@ -4796,23 +4845,27 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "status": "da verificare",
       "source": "stampa",
       "relations": [
+        "chr-kordell",
+        "chr-nate",
+        "chr-raina",
         "chr-lucia"
       ],
       "districtId": "dis-vice-city",
-      "firstMissionId": "mis-amateur-hour",
+      "firstMissionId": "mis-heavy-lifting",
       "name": "Francisco «Cisco» Delgado",
-      "role": "Contatto di Lucia",
-      "tagline": "Si comincia con un allenamento.",
-      "bio": "Contatto di Lucia nel capitolo 4: la sua missione è solo per lei e comincia con una sessione di allenamento.",
+      "role": "Della banda di Kordell",
+      "tagline": "Ha fatto la scuola per clown.",
+      "bio": "Culturista della banda di Kordell Grant, che si allena all'Ajax Gym: lo vedi lì la prima volta nel capitolo 4. Più avanti fa coppia con Lucia, che in auto scopre che da ragazzo ha frequentato una scuola per clown.",
       "spoilerLevel": 4,
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.powerpyx.com/gta-6-francisco-delgado-character/"
       ],
       "extras": [
         {
@@ -4827,24 +4880,27 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-22",
       "status": "da verificare",
       "source": "stampa",
       "relations": [
-        "chr-raul",
-        "chr-karim"
+        "chr-mattia",
+        "chr-dardan",
+        "chr-raul"
       ],
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-starting-from-zero",
       "name": "Giorgio Gallo",
       "role": "Erede della Bilgeco",
       "tagline": "Un cognome che pesa quanto una flotta.",
-      "bio": "Erede della Bilgeco, la compagnia di trasporti marittimi. Il suo nome salta fuori nel capitolo 4, mentre lavori per Raul.",
+      "bio": "Imprenditore italiano dei trasporti marittimi: la Bilgeco, la compagnia di navi, è sua. Il suo nome salta fuori nel capitolo 4 mentre lavori per Raul; più avanti lo conosci di persona nel suo attico di lusso a Tequesta, pieno di opere d'arte strane. È il capo di Mattia Tauro e si fa chiamare Gigi.",
       "spoilerLevel": 4,
       "sourceUrl": "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.powerpyx.com/gta-6-giorgio-gallo-character/",
+        "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
       ],
       "extras": [
         {
@@ -4921,8 +4977,8 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
-      "status": "da verificare",
+      "updatedAt": "2026-11-22",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-lucia",
@@ -4938,7 +4994,9 @@
       "sourceUrl": "https://gta.wiki/w/Tom%C3%A1s_Caminos",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Chapter_3_Optional_Missions",
+        "https://www.powerpyx.com/gta-6-lorena-caminos-character/"
       ],
       "extras": [
         {
@@ -5228,13 +5286,14 @@
     {
       "id": "chr-vinny",
       "name": "Vinny Capsik",
-      "role": "Contatto del capitolo 5",
+      "role": "Della squadra di Giorgio",
       "isProtagonist": false,
       "tagline": "Sa dove passa il carico.",
-      "bio": "Lo incontri nel capitolo 5: con lui Jason e Lucia si mettono sulle tracce di un carico di contrabbando.",
+      "bio": "Uno degli uomini di Giorgio Gallo: lo conosci all'inizio del capitolo 5 nella palestra dell'attico di Giorgio. Ti affida alcuni lavori di quel capitolo e guida la squadra sul campo, anche sott'acqua.",
       "districtId": null,
-      "firstMissionId": "mis-doggie-bag",
+      "firstMissionId": "mis-bird-in-the-hand",
       "relations": [
+        "chr-giorgio-gallo",
         "chr-jason",
         "chr-lucia"
       ],
@@ -5243,11 +5302,14 @@
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-vinny-character/",
+        "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+        "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/"
       ],
       "spoilerLevel": 5,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -5262,7 +5324,7 @@
       "role": "Socio di Tyrone",
       "isProtagonist": false,
       "tagline": "L'uomo di Tyrone in auto.",
-      "bio": "Lavora con Tyrone Russo a La Perle: ti accompagna in auto con lui nei lavori contro i laboratori della droga sintetica, e da allora è nella rubrica del telefono.",
+      "bio": "La guardia del corpo di Tyrone Russo a La Perle: lo incontri davanti alla sua porta la prima volta che Dre'Quan ti porta da Tyrone. Ti accompagna in auto nei lavori contro i laboratori della droga sintetica, e da allora è nella rubrica del telefono.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-spin-on-this",
       "relations": [
@@ -5270,16 +5332,18 @@
         "chr-jason"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-contacts/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Here,_Kitty_Kitty_Walkthrough",
+        "https://www.powerpyx.com/gta-6-dook-character/"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -5435,15 +5499,16 @@
         "chr-gil"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "insight": "",
       "extras": [
         {
@@ -5656,7 +5721,7 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-22",
       "id": "chr-mario",
       "name": "Mario",
       "role": "Spogliarellista del Delights",
@@ -5680,7 +5745,7 @@
       "extras": [
         {
           "source": "stampa",
-          "text": "Il collega Lucky, nei titoli di coda pubblicati da Rockstar il 19/11, lo interpreta Jacque Laon Horton II."
+          "text": "Il collega Lucky, nei titoli di coda pubblicati da Rockstar il 19/11, lo interpreta Jake Ryan Lozano."
         }
       ]
     },
@@ -5771,6 +5836,861 @@
       ],
       "imageUrl": "https://gta.wiki/images/thumb/RayDeAngeloHarris-GTAVI-Portrait.png/600px-RayDeAngeloHarris-GTAVI-Portrait.png",
       "imageCredit": "gta.wiki (CC BY-SA)"
+    },
+    {
+      "id": "chr-gustavo-herrera",
+      "name": "Gustavo Herrera",
+      "role": "Capo della sicurezza dei Navarro",
+      "isProtagonist": false,
+      "tagline": "La scorta di César.",
+      "bio": "Guida la sicurezza della famiglia Navarro, a capo di Megamundo. Lo intravedi nell'atrio della nuova sede la sera dell'inaugurazione e lo ritrovi a fine serata, quando César gli rinfaccia che a proteggerlo sono stati Jason e Lucia.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-el-megamundo",
+      "relations": [
+        "chr-cesar",
+        "chr-petra"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-gustavo-herrera-character/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Josue Gutierrez: titoli di coda pubblicati da Rockstar il 19/11, dove compare tra i personaggi principali."
+        }
+      ]
+    },
+    {
+      "id": "chr-dardan",
+      "name": "Dardan",
+      "role": "Uomo della mafia albanese",
+      "isProtagonist": false,
+      "tagline": "Non perde di vista Giorgio.",
+      "bio": "Fa parte della mafia albanese e vive di fatto nell'attico di Giorgio Gallo a Tequesta, dove lo tiene d'occhio per conto dei suoi capi. È lui a farti strada tra le stanze dell'attico.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-starting-from-zero",
+      "relations": [
+        "chr-giorgio-gallo"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-dardan-character/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Jake Ventimiglia: titoli di coda pubblicati da Rockstar il 19/11, tra i personaggi principali."
+        },
+        {
+          "source": "stampa",
+          "text": "Dardan e Bledar si chiamavano anche due albanesi di GTA IV (Dardan Petrela e Bledar Morina): nessuna guida dice se siano gli stessi."
+        }
+      ]
+    },
+    {
+      "id": "chr-liz-jackson",
+      "name": "Liz Jackson",
+      "role": "Allenatrice di MMA di Giorgio",
+      "isProtagonist": false,
+      "tagline": "Si allena nella palestra dell'attico.",
+      "bio": "Allena Giorgio Gallo alle arti marziali miste: la conosci all'inizio del capitolo 5 nella palestra del suo attico, insieme agli altri uomini di Giorgio, e lavora con la squadra nei colpi di quel capitolo.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-bird-in-the-hand",
+      "relations": [
+        "chr-giorgio-gallo",
+        "chr-vinny",
+        "chr-kevin-kueh"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-liz-character/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 5,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Tifané Williams: titoli di coda pubblicati da Rockstar il 19/11, tra i personaggi principali."
+        }
+      ]
+    },
+    {
+      "id": "chr-kevin-kueh",
+      "name": "Kevin Kueh",
+      "role": "Pilota della squadra di Giorgio",
+      "isProtagonist": false,
+      "tagline": "Giorgio lo chiama «Crazy Kevin».",
+      "bio": "Uno degli uomini di Giorgio Gallo: lo conosci all'inizio del capitolo 5 nella palestra dell'attico, e Giorgio lo chiama «Crazy Kevin». Nei colpi di quel capitolo sta sull'elicottero: illumina i nemici col faro e ti avvisa quando li vede.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-bird-in-the-hand",
+      "relations": [
+        "chr-giorgio-gallo",
+        "chr-vinny",
+        "chr-liz-jackson"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-kevin-crumbles-character/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+        "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 5,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Abraham Lim: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio si chiama Kevin Kueh. PowerPyx lo chiama «Kevin Crumbles»: forse un soprannome sentito nei dialoghi, da controllare nel gioco."
+        }
+      ]
+    },
+    {
+      "id": "chr-bledar",
+      "name": "Bledar",
+      "role": "Uomo di Giorgio",
+      "isProtagonist": false,
+      "tagline": "Ti prende i bagagli.",
+      "bio": "Omone con la barba nera, tra gli uomini che girano per l'attico di Giorgio Gallo nel capitolo 5. È lui a prenderti i bagagli quando stai per andartene dall'attico.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-protective-custody",
+      "relations": [
+        "chr-giorgio-gallo",
+        "chr-dardan"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-bledar-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 5,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Gabriel Furman: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-viper",
+      "name": "Viper",
+      "role": "Della gang M7 di Hamlet",
+      "isProtagonist": false,
+      "tagline": "Niente nuovi vicini.",
+      "bio": "Una delle teste calde della gang M7 di Hamlet. Abita accanto alla casa che Mia deve vendere e non vuole nuovi vicini: la trovi in giardino a minacciare Mia, e Lucia finisce per metterle sottosopra il prato e le auto con la ruspa.",
+      "districtId": "dis-hamlet",
+      "firstMissionId": "mis-mami-knows-best",
+      "relations": [
+        "chr-mia",
+        "chr-lucia",
+        "chr-terro"
+      ],
+      "image": "assets/img/vice/personaggi/chr-viper.png",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-viper-character/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/South_Leonida_Real_Estate_Walkthrough",
+        "https://www.rockstargames.com/VI/credits",
+        "https://gta.wiki/w/File:Viper-GTAVI-Portrait.png"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Maria Del Mar Gonzalez: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Viper-GTAVI-Portrait.png/600px-Viper-GTAVI-Portrait.png",
+      "imageCredit": "gta.wiki (CC BY-SA)"
+    },
+    {
+      "id": "chr-terro",
+      "name": "Terro",
+      "role": "Capo della gang M7",
+      "isProtagonist": false,
+      "tagline": "Impasta il pane da sé.",
+      "bio": "Il capo della gang M7 di Hamlet. Mia prova a vendergli una casa e Lucia fa da autista durante il giro delle proprietà; lui fa il pane in casa e si innamora di quella con il forno in giardino.",
+      "districtId": "dis-hamlet",
+      "firstMissionId": "mis-south-leonida-real-estate",
+      "relations": [
+        "chr-mia",
+        "chr-lucia",
+        "chr-viper",
+        "chr-bones"
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-terro-character/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/South_Leonida_Real_Estate_Walkthrough",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta G.K. Umeh: titoli di coda pubblicati da Rockstar il 19/11."
+        },
+        {
+          "source": "stampa",
+          "text": "IGN lo chiama solo «il capo della M7»; il nome Terro viene dai titoli di coda e da PowerPyx."
+        }
+      ]
+    },
+    {
+      "id": "chr-bones",
+      "name": "Bones",
+      "role": "Braccio destro di Terro",
+      "isProtagonist": false,
+      "tagline": "Siede dietro, in auto.",
+      "bio": "La guardia del corpo di Terro, capo della gang M7: lo segue dappertutto, anche nel giro delle case con Mia, seduto dietro Lucia in macchina.",
+      "districtId": "dis-hamlet",
+      "firstMissionId": "mis-south-leonida-real-estate",
+      "relations": [
+        "chr-terro"
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-bones-character/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/South_Leonida_Real_Estate_Walkthrough",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Sebastián Arroyo: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-big-mike",
+      "name": "Big Mike",
+      "role": "Socio di Boobie",
+      "isProtagonist": false,
+      "tagline": "Un nuovo strip club, quasi pronto.",
+      "bio": "Vuole aprire un nuovo strip club con Boobie e gli fa vedere il locale, ancora in lavori. Lo incontri solo in quell'occasione, nel capitolo 3.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-boobie-time",
+      "relations": [
+        "chr-boobie"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-big-mike-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 «Big Mike» interpreta sé stesso e compare anche tra i consulenti del gioco."
+        }
+      ]
+    },
+    {
+      "id": "chr-roscoe",
+      "name": "Roscoe",
+      "role": "Uomo di Tyrone",
+      "isProtagonist": false,
+      "tagline": "Seduto sulle scale.",
+      "bio": "Lavora per Tyrone Russo: lo trovi seduto sulle scale del palazzo dove Dre'Quan ti porta a conoscere Tyrone.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-dealers-choice",
+      "relations": [
+        "chr-tyrone",
+        "chr-dook"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-roscoe-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Quaz Degraft: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-bush",
+      "name": "Bush",
+      "role": "Manager di DWNPLY",
+      "isProtagonist": false,
+      "tagline": "«Il mio artista».",
+      "bio": "Fa da manager e da guardia del corpo al rapper DWNPLY, che chiama «il mio artista». Lo incontri nel camerino delle Real Dimez, con cui il suo protetto è in rivalità.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-top-billing",
+      "relations": [
+        "chr-dwnply",
+        "chr-drequan"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-bush-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta David «the OH» Oliver: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-santiago",
+      "name": "Santiago",
+      "role": "Organizzatore di corse",
+      "isProtagonist": false,
+      "tagline": "Prima si noleggia, poi si corre.",
+      "bio": "Organizza le corse clandestine di Vice City: lo trovi davanti alle auto da corsa, ti spiega le gare disponibili e ti noleggia l'auto per partecipare. Dopo la prima gara ti invita alle successive con un messaggio.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-join-a-street-race",
+      "relations": [
+        "chr-yago",
+        "chr-manuel"
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-santiago-character/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Chapter_3_Optional_Missions"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": []
+    },
+    {
+      "id": "chr-charles",
+      "name": "Charles",
+      "role": "Sa da dove arriva la droga sintetica",
+      "isProtagonist": false,
+      "tagline": "Cereali, ricevute e una tendopoli.",
+      "bio": "Un uomo di Rockridge che forse sa da dove viene la nuova droga sintetica su cui Tyrone vuole mettere le mani. Dook ti manda il suo indirizzo e una foto: in casa sua trovi gli indizi per rintracciarlo.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-here-kitty-kitty",
+      "relations": [
+        "chr-tyrone",
+        "chr-dook"
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-charles-character/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Here,_Kitty_Kitty_Walkthrough"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": []
+    },
+    {
+      "id": "chr-bailey",
+      "name": "Bailey",
+      "role": "«Pilastro» della Cellerica",
+      "isProtagonist": false,
+      "tagline": "La mentore di Andy.",
+      "bio": "Nella Cellerica è il «pilastro», cioè la mentore, di Andy: l'ha formata e l'ha spinta a portare Lucia nel gruppo. Compare più volte nelle missioni con Andy, ma non te ne affida.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": null,
+      "relations": [
+        "chr-andy",
+        "chr-cecilia"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-bailey-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Tess Marshall: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio è «Bailey the Pillar»."
+        }
+      ]
+    },
+    {
+      "id": "chr-pete-galeki",
+      "name": "Pete Galeki",
+      "role": "Sergente della polizia di Vice City",
+      "isProtagonist": false,
+      "tagline": "Le domande le fa lui.",
+      "bio": "Sergente della polizia di Vice City che indaga su Mattia e Kat. Al centro visitatori di Grassrivers interroga Jason e Lucia, presi per loro, insieme agli agenti Jackson e Gutierrez.",
+      "districtId": "dis-grassrivers",
+      "firstMissionId": "mis-tourist-trap",
+      "relations": [
+        "chr-mendez",
+        "chr-jason",
+        "chr-lucia"
+      ],
+      "image": "assets/img/vice/personaggi/chr-pete-galeki.png",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://gta.wiki/w/Pete_Galeki",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-galecki-character/",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Corey Sorenson: titoli di coda pubblicati da Rockstar il 19/11, dove è il sergente Pete Galeki. PowerPyx scrive «Galecki»."
+        }
+      ],
+      "imageUrl": "https://gta.wiki/images/UnnamedVCPDOfficer-GTAVI-AnExtendedLook-Portrait.png",
+      "imageCredit": "gta.wiki (CC BY-SA), da «An Extended Look» di Rockstar"
+    },
+    {
+      "id": "chr-cameron",
+      "name": "Cameron",
+      "role": "Braccio destro di Sir Todd Bancroft",
+      "isProtagonist": false,
+      "tagline": "Sulla barca del capo.",
+      "bio": "L'uomo di fiducia di Sir Todd Bancroft, il rivale di Kenton Rees: è con lui sulla barca quando Bancroft affronta Kenton per un'immersione sui relitti di cui ha i permessi.",
+      "districtId": "dis-keys",
+      "firstMissionId": "mis-island-dreams",
+      "relations": [
+        "chr-sir-todd-bancroft",
+        "chr-kenton-rees"
+      ],
+      "image": "assets/img/vice/personaggi/chr-cameron.png",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gta.wiki/w/Cameron",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Anthony Dasilva: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "imageUrl": "https://gta.wiki/images/Cameron-GTAVI-Portrait.png",
+      "imageCredit": "gta.wiki (CC BY-SA)"
+    },
+    {
+      "id": "chr-burim",
+      "name": "Burim",
+      "role": "Amico di Mattia",
+      "isProtagonist": false,
+      "tagline": "Ti libera la caviglia per una notte.",
+      "bio": "Un amico di Mattia: è lui che toglie a Lucia il braccialetto elettronico alla caviglia, così può uscire a fare festa a Vice City con Mattia e Kat.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-day-release",
+      "relations": [
+        "chr-mattia",
+        "chr-kat",
+        "chr-lucia"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-burim-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Nickola Shreli: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-lucky",
+      "name": "Lucky",
+      "role": "Spogliarellista del Delights",
+      "isProtagonist": false,
+      "tagline": "La spalla di Mario.",
+      "bio": "Ballerino del Delights, lo strip club di Frankie Delight a Port Gellhorn, collega di Mario. Se Jason accetta di salire sul palco nella serata delle signore, fa la spalla con lui mentre Mario è la star.",
+      "districtId": "dis-port-gellhorn",
+      "firstMissionId": "mis-afternoon-delight",
+      "relations": [
+        "chr-mario",
+        "chr-frankie-delight"
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-lucky-character/",
+      "moreSources": [
+        "https://www.videogameschronicle.com/guide/gta-6-afternoon-delight-walkthrough-safe-code-jasons-dance-choice-and-rewards/",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 2,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Jake Ryan Lozano: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-royce-jones",
+      "name": "Royce Jones",
+      "role": "Promoter di locali",
+      "isProtagonist": false,
+      "tagline": "Le Real Dimez? Per aprire la serata.",
+      "bio": "Promoter dei locali notturni che Dre'Quan vuole convincere a mettere le Real Dimez in cima al cartellone; lui le vede più come gruppo d'apertura. Lo conosci a bordo piscina di un hotel, insieme a KD, con accanto la sua assistente Briana.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-watch-it",
+      "relations": [
+        "chr-drequan",
+        "chr-kd",
+        "chr-briana"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-royce-jones-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Charles S. Holt: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-briana",
+      "name": "Briana",
+      "role": "Assistente di Royce Jones",
+      "isProtagonist": false,
+      "tagline": "Sempre accanto a Royce.",
+      "bio": "L'assistente del promoter Royce Jones, sempre seduta accanto a lui. La rivedi più avanti nel capitolo 4, quando le consegni qualcosa da parte di Dre'Quan.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-watch-it",
+      "relations": [
+        "chr-royce-jones"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-briana-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Shannon Condon: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-sexyy-red",
+      "name": "Sexyy Red",
+      "role": "Ospite VIP",
+      "isProtagonist": false,
+      "tagline": "Capelli rossi, posto in pista.",
+      "bio": "La rapper Sexyy Red interpreta sé stessa: è tra gli ospiti VIP della serata in discoteca delle Real Dimez. Jason e Dre'Quan la accolgono all'ingresso e lei vuole un posto in pista, non nel privé.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-headliners",
+      "relations": [
+        "chr-drequan",
+        "chr-jason"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-sexyy-red-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 Sexyy Red compare come «Herself», cioè nel ruolo di sé stessa."
+        }
+      ]
+    },
+    {
+      "id": "chr-stevie-j",
+      "name": "Stevie J",
+      "role": "DJ delle Real Dimez",
+      "isProtagonist": false,
+      "tagline": "In consolle per le Dimez.",
+      "bio": "Il DJ che accompagna le Real Dimez nella loro serata da protagoniste, amico di Dre'Quan: passa dal backstage e viene trattato da VIP.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-headliners",
+      "relations": [
+        "chr-drequan",
+        "chr-bae-luxe",
+        "chr-roxy"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-stevie-j-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta il produttore DJ Stevie J: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-donatello",
+      "name": "Donatello Lambrini",
+      "role": "Attore rivale di Andrés",
+      "isProtagonist": false,
+      "tagline": "Gli ha preso il tavolo.",
+      "bio": "Attore che in discoteca si prende il tavolo e le ragazze di Andrés de León e non vuole saperne di parlargli. Lo incontri mentre fai da guardia del corpo ad Andrés.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-adventures-in-babysitting",
+      "relations": [
+        "chr-andres"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-donatello-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Alex Boniello: titoli di coda pubblicati da Rockstar il 19/11, dove compare anche «l'assistente di Donatello»."
+        }
+      ]
+    },
+    {
+      "id": "chr-jalen-wang",
+      "name": "Jalen «J-Wang» Wang",
+      "role": "Gestore dell'Ajax Gym",
+      "isProtagonist": false,
+      "tagline": "Ti fa fare il giro della palestra.",
+      "bio": "Il gestore dell'Ajax Gym, la palestra dei culturisti di Kordell Grant: è lui a far fare a Jason il giro della sala la prima volta.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-heavy-lifting",
+      "relations": [
+        "chr-kordell"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-j-wang-jalen-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta John-Henry Hirozawa: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-judd-beaven",
+      "name": "Judd Beaven",
+      "role": "Finto talent scout",
+      "isProtagonist": false,
+      "tagline": "Cerca attrici, dice lui.",
+      "bio": "Si presenta come uno che cerca attrici: chiama Lucia dopo un suo post e le propone un film a Washington Beach. Il «set» è il retro di un camper, e Lucia e Cisco gli corrono dietro.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-amateur-hour",
+      "relations": [
+        "chr-lucia",
+        "chr-cisco"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-judd-beavan-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Brian Hansbury: titoli di coda pubblicati da Rockstar il 19/11, dove il cognome è scritto «Beaven» (PowerPyx: «Beavan»)."
+        }
+      ]
+    },
+    {
+      "id": "chr-janice",
+      "name": "Janice",
+      "role": "Esperta di vini all'aeroporto",
+      "isProtagonist": false,
+      "tagline": "Certifica i vini nel caveau.",
+      "bio": "Gira da un aeroporto all'altro per certificare le spedizioni di vini pregiati custodite nei caveau. All'aeroporto di Vice City la banda di Kordell ha bisogno delle sue credenziali.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-vcia-takedown",
+      "relations": [
+        "chr-kordell",
+        "chr-nate",
+        "chr-lucia"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-janice-character/",
+      "moreSources": [
+        "https://gta.wiki/w/Janice",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Gemma Dawson: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-camila-fuentes",
+      "name": "Camila Fuentes",
+      "role": "Senatrice di Leonida",
+      "isProtagonist": false,
+      "tagline": "Una politica potente, solo in video.",
+      "bio": "Potente politica di Leonida. Non la incontri mai di persona: la vedi solo in filmati e videochiamate, a partire dalla fine del capitolo 4.",
+      "districtId": null,
+      "firstMissionId": "mis-close-surveillance",
+      "relations": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-camila-fuentes-character/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-22",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Annie Henk: titoli di coda pubblicati da Rockstar il 19/11, dove è «la senatrice Camila Fuentes». La scheda personaggio di PowerPyx la chiama governatrice, ma la soluzione della missione di PowerPyx e i titoli di coda dicono senatrice."
+        }
+      ]
     }
   ],
   "schemaVersion": 1

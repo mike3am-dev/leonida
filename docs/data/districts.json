@@ -3520,16 +3520,17 @@
           "id": "poi-cloth-drip-drops",
           "name": "Drip Drops",
           "kind": "Abbigliamento",
-          "description": "Vice City (quartiere da precisare). Vestiti casual e street: i negozi della stessa marca vendono gli stessi capi, quindi ne basta uno. C'è il camerino, dove puoi anche preparare completi e metterli nel bagagliaio. Sulla mappa: maglietta arancione.",
+          "description": "La Perle, nel nord di Vice City. Vestiti casual e street: i negozi della stessa marca vendono gli stessi capi, quindi ne basta uno. C'è il camerino, dove puoi anche preparare completi e metterli nel bagagliaio. Dentro c'è uno dei quattro poster da scansionare per la playlist The Sniper of La Perle. Sulla mappa: maglietta arancione.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-11-22",
           "moreSources": [
-            "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+            "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
+            "https://gta.wiki/w/Unique_Playlists"
           ]
         },
         {
@@ -4095,6 +4096,87 @@
           "moreSources": [
             "https://www.gtasixmap.com/guides/gang-hideouts"
           ]
+        },
+        {
+          "id": "poi-vice-city-hall",
+          "name": "Vice City Hall",
+          "kind": "Politica",
+          "description": "Peacock Bay, su Marina Vista Circle, a due passi dalla Banquet Bay Marina: il municipio di Vice City. Ricalca il Miami City Hall di Coconut Grove.",
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Vice_City_Hall",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "image": "assets/img/poi/poi-vice-city-hall.png",
+          "imageUrl": "https://gta.wiki/images/thumb/ViceCityHall-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png/600px-ViceCityHall-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png?a16d5",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-vice-dale-courthouse",
+          "name": "Vice-Dale County Courthouse",
+          "kind": "Politica",
+          "description": "Downtown, nel centro civico, con l'ingresso su NW 2nd Street: il tribunale civile della contea di Vice-Dale. Ricalca il Miami-Dade County Courthouse.",
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Vice-Dale_County_Courthouse",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "image": "assets/img/poi/poi-vice-dale-courthouse.png",
+          "imageUrl": "https://gta.wiki/images/thumb/ViceDaleCountyCourthouse-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png/600px-ViceDaleCountyCourthouse-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png?290b3",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-banquet-bay-marina",
+          "name": "Banquet Bay Marina",
+          "kind": "Marina",
+          "description": "Peacock Bay, sulla costa sud-est lungo SW 3rd Avenue, vicino al municipio: un porticciolo già visto nella galleria di lancio. Su un muretto in cima alla scaletta della porta laterale c'è uno dei murales AHOL. Ricalca la Dinner Key Marina di Coconut Grove.",
+          "status": "verificato",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Ahol_Street_Art",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "moreSources": [
+            "https://gta.wiki/w/Banquet_Bay_Marina"
+          ],
+          "image": "assets/img/poi/poi-banquet-bay-marina.jpg",
+          "imageUrl": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.jpg/600px-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.jpg?360d6",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-kensinger-tower",
+          "name": "Kensinger Tower",
+          "kind": "Grattacielo",
+          "description": "Downtown ovest, su NW 5th Street, in mezzo a una grande piazza. Si entra dalle porte scorrevoli del lato nord: dall'atrio sali a piedi fino a una saletta, poi l'ascensore ti porta sul tetto, dove c'è un eliporto con gli elicotteri. Ricalca il tribunale federale Wilkie D. Ferguson Jr. di Miami.",
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Kensinger_Tower",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "image": "assets/img/poi/poi-kensinger-tower.jpg",
+          "imageUrl": "https://gta.wiki/images/thumb/KensingerTower-GTAVI.jpg/600px-KensingerTower-GTAVI.jpg?d5969",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-tequesta-on-the-water",
+          "name": "Tequesta on the Water",
+          "kind": "Torri residenziali",
+          "description": "Tequesta, su South Vice Avenue: due torri residenziali sopra una piazza di tre piani con la terrazza sul tetto (ombrelloni gialli e palme), già nel primo trailer. Tra le due torri passa uno dei Voli tra i palazzi.",
+          "status": "verificato",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Knife_Flights",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "moreSources": [
+            "https://gta.wiki/w/Tequesta_on_the_Water"
+          ],
+          "image": "assets/img/poi/poi-tequesta-on-the-water.png",
+          "imageUrl": "https://gta.wiki/images/thumb/GTAVITrailer-GTAVI-SS8.png/600px-GTAVITrailer-GTAVI-SS8.png?3a3dc",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
         }
       ],
       "activityIds": [],
@@ -4763,6 +4845,25 @@
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/",
             "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/"
           ]
+        },
+        {
+          "id": "poi-st-lucia-lighthouse",
+          "name": "St. Lucia Lighthouse",
+          "kind": "Faro",
+          "description": "Little Hardin Island, la punta nord dell'isola barriera davanti alla contea di Leonard: un faro sottile a strisce bianche e nere, il punto più alto dell'isola. Non si entra, ma ci si arrampica dalla scala e dalla scaletta sul fianco. È uno dei Luoghi WAiNK da scansionare.",
+          "status": "verificato",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "moreSources": [
+            "https://gta.wiki/w/St._Lucia_Lighthouse",
+            "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+          ],
+          "image": "assets/img/poi/poi-st-lucia-lighthouse.jpg",
+          "imageUrl": "https://gta.wiki/images/thumb/StLuciaLighthouse-GTAVI.jpg/600px-StLuciaLighthouse-GTAVI.jpg?e5e83",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
         }
       ],
       "activityIds": [],
@@ -4932,7 +5033,7 @@
           "id": "poi-gsm-key-lento-store",
           "name": "Key Lento Store",
           "kind": "Minimarket",
-          "description": "Posizione nota, dettagli da scoprire in gioco.",
+          "description": "Key Lento, vicino al Marbles e alla casa di Jason. Nell'elenco dei minimarket della mappa un «Key Lento Store» non c'è: a Key Lento ci sono il Leonida Key Lento Mini Mart e il 247 (scheda «Minimarket – Leonida Keys»), quindi è quasi certamente uno dei due. Il nome viene dalle mappe fatte prima dell'uscita.",
           "xy": [
             2502,
             -3735
@@ -4942,7 +5043,10 @@
           "sourceUrl": "https://www.gtasixmap.com/",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-07"
+          "updatedAt": "2026-11-22",
+          "moreSources": [
+            "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+          ]
         },
         {
           "id": "poi-key-lento-marina-club",
@@ -6134,16 +6238,17 @@
           "id": "poi-gellhorn-raceway",
           "name": "Gellhorn International Raceway",
           "kind": "Circuito",
-          "description": "Posizione nota, dettagli da scoprire in gioco.",
+          "description": "Port Gellhorn, contea di Kelly: il grande autodromo, con un circuito stradale e una pista di accelerazione con le tribune. Qui si corre la serie amatoriale «Keep it PG» (si parte dalla gara di presentazione) ed è una delle tre piste della sfida Rally Winner. Ricalca il Sebring International Raceway; la pista di accelerazione viene dal Gainesville Raceway e alcune curve copiano piste famose (Nürburgring, Laguna Seca, Monza).",
           "status": "da verificare",
           "source": "community",
-          "sourceUrl": "https://gtabase.com/gta-6/map/?feature=landmark",
+          "sourceUrl": "https://gta.wiki/w/Gellhorn_International_Raceway",
           "image": "assets/img/poi/poi-gellhorn-raceway.webp",
           "xy": [
             -156,
             761
           ],
-          "imageUrl": "https://gta.wiki/images/GellhornInternationalRaceway-GTAVI-AnExtendedLook-1.png"
+          "imageUrl": "https://gta.wiki/images/GellhornInternationalRaceway-GTAVI-AnExtendedLook-1.png",
+          "updatedAt": "2026-11-22"
         },
         {
           "id": "poi-starlet-motel",
@@ -7036,7 +7141,7 @@
       "name": "Ambrosia",
       "region": "Contea di Kelly, sulla sponda sud-ovest del Lake Leonida",
       "tagline": "Zucchero, campi e una banda di motociclisti.",
-      "description": "Regione agricola e industriale attorno alla raffineria di zucchero Allied Crystal, che dà lavoro a mezza contea. Una banda di motociclisti locale completa il quadro.",
+      "description": "Il paese dello zucchero sulla sponda sud-ovest del Lake Leonida, nella contea di Kelly: la raffineria Allied Crystal dà lavoro a mezza zona, il Final Chapter MC comanda il resto, con quattro operazioni da rapinare tra Ambrosia e la sponda ovest del lago. Ci sono l'Ambrosia Raceway Park (demolition derby), il Thrillbilly Mud Club, il rodeo, la stazione dei treni, la banca Shorefront, un Pay 'n' Spray, l'Ammu-Nation Biff's Gun Supply e due garage in vendita; a sud c'è Emerald Springs.",
       "map": {
         "x": 560,
         "y": 380,
@@ -7505,16 +7610,40 @@
           "moreSources": [
             "https://www.gtasixmap.com/guides/gang-hideouts"
           ]
+        },
+        {
+          "id": "poi-emerald-springs",
+          "name": "Emerald Springs",
+          "kind": "Cittadina",
+          "description": "Contea di Kelly, a nord-est di Capri e a sud di Ambrosia: la cittadina dei fiumi limpidi, con una seggiovia che si vede dal Black Bear Cafe. Nell'Extended Look Jason ci passa in idroscivolante.",
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Emerald_Springs",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22"
+        },
+        {
+          "id": "poi-crystal-field",
+          "name": "Crystal Field",
+          "kind": "Stadio",
+          "description": "Ambrosia: il piccolo campo da baseball di quartiere, in erba, con il tabellone segnapunti.",
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Crystal_Field",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22"
         }
       ],
       "activityIds": [],
       "image": "assets/img/ambrosia.jpg",
-      "status": "da verificare",
-      "source": "trailer",
-      "sourceUrl": "https://www.rockstargames.com/VI/only-in-leonida",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-22",
       "gallery": [
         "assets/img/ss-ambrosia-06.jpg"
       ],
@@ -9372,6 +9501,44 @@
           "moreSources": [
             "https://www.gtasixmap.com/guides/gang-hideouts"
           ]
+        },
+        {
+          "id": "poi-hummingbird-park",
+          "name": "Hummingbird Park",
+          "kind": "Parco",
+          "description": "Nel cuore di Vice Beach, tra Harborside Avenue, Cabeça Street e Shorefront Avenue: il grande parco pubblico con lo stadio di baseball (biglietteria all'angolo nord-ovest, parcheggio a nord), i campi da tennis, la piscina, i viali e due chioschi di cibo. Dentro ci sono un canestro, una carta collezionabile e, lungo lo stadio, un murales AHOL. Ricalca il Flamingo Park di Miami Beach.",
+          "status": "verificato",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Basketball_Hoop_Locations",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "moreSources": [
+            "https://gta.wiki/w/Hummingbird_Park",
+            "https://www.ign.com/wikis/gta-6/Ahol_Street_Art"
+          ],
+          "image": "assets/img/poi/poi-hummingbird-park.png",
+          "imageUrl": "https://gta.wiki/images/thumb/UnnamedFlamingoParkInspiredPublicPark-GTAVI-AnExtendedLook.png/600px-UnnamedFlamingoParkInspiredPublicPark-GTAVI-AnExtendedLook.png?6072a",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-luxx-heights",
+          "name": "Luxx Apollo Heights e Luxx Artemis Heights",
+          "kind": "Torri residenziali",
+          "description": "Vice Beach sud-ovest, su Koko Boulevard, accanto al porto turistico: due grattacieli residenziali vicini. Dall'atrio gli ascensori salgono in alto: l'Apollo ha una piscina su un balcone, l'Artemis un attico all'aperto e una grande terrazza con piscina. Fuori dall'Artemis, all'angolo con Admiral Causeway, c'è uno dei tag No Flusher. Ricalcano il Murano Grande e l'ICON South Beach.",
+          "status": "verificato",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-22",
+          "moreSources": [
+            "https://gta.wiki/w/Luxx_Apollo_Heights",
+            "https://gta.wiki/w/Luxx_Artemis_Heights"
+          ],
+          "image": "assets/img/poi/poi-luxx-heights.png",
+          "imageUrl": "https://gta.wiki/images/thumb/UnnamedMuranoGrandeBuilding-GTAVI-WebsiteBackground.png/600px-UnnamedMuranoGrandeBuilding-GTAVI-WebsiteBackground.png?2ae15",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
         }
       ],
       "activityIds": [],
