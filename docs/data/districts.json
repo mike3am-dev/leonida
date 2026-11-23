@@ -1882,9 +1882,9 @@
         },
         {
           "id": "poi-anfiteatro",
-          "name": "Anfiteatro",
+          "name": "Shoreline Park Amphitheater",
           "kind": "Anfiteatro",
-          "description": "Il grande anfiteatro all'aperto nel parco di Shoreline, sul lungomare di Downtown.",
+          "description": "Il grande anfiteatro all'aperto nel parco di Shoreline, su Catalan Boulevard, sul lungomare di Downtown.",
           "status": "da verificare",
           "source": "community",
           "sourceUrl": "https://gtadb.org/map/?v=6&l=L207",
@@ -1894,7 +1894,10 @@
             3568,
             -704
           ],
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-23",
+          "moreSources": [
+            "https://gta.wiki/w/Shoreline_Park_Amphitheater"
+          ]
         },
         {
           "id": "poi-ptt-compound",
@@ -4177,6 +4180,39 @@
           "image": "assets/img/poi/poi-tequesta-on-the-water.png",
           "imageUrl": "https://gta.wiki/images/thumb/GTAVITrailer-GTAVI-SS8.png/600px-GTAVITrailer-GTAVI-SS8.png?3a3dc",
           "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-courtland-park-stadium",
+          "name": "Courtland Park Stadium",
+          "kind": "Stadio",
+          "description": "Catalan Key, al centro dell'isola principale, su Barentine Drive: stadio del tennis a forma di ottagono da 14.000 posti, con campi più piccoli e parcheggi intorno. È uno dei 31 punti di riferimento (landmark) da scansionare con WAiNK: si inquadra il cartello davanti allo stadio. Su gta.wiki si chiama Courtland Park Tennis Complex; ricalca il Crandon Park Tennis Center di Key Biscayne.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Courtland_Park_Stadium",
+          "image": "assets/img/poi/poi-courtland-park-stadium.png",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23",
+          "moreSources": [
+            "https://gta.wiki/w/Courtland_Park_Tennis_Complex"
+          ],
+          "imageUrl": "https://gta.wiki/images/thumb/UnnamedCrandonParkInspiredTennisStadium-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.png/600px-UnnamedCrandonParkInspiredTennisStadium-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.png?c929a",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-aqua-stadium",
+          "name": "Aqua Stadium",
+          "kind": "Stadio",
+          "description": "Gloriana Key, nella parte sud, sulla riva della Catalan Bay: il lungo edificio dello stadio sull'acqua. È uno dei 31 landmark da scansionare con WAiNK.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Aqua_Stadium",
+          "image": null,
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23"
         }
       ],
       "activityIds": [],
@@ -4446,29 +4482,32 @@
           "id": "poi-frontier-adventure-golf",
           "name": "Frontier Adventure Golf",
           "kind": "Minigolf",
-          "description": "Minigolf a Waning Sands. Per il 100% bastano 2 minigolf su 3.",
+          "description": "Minigolf a pagamento da 18 buche a tema Far West a Waning Sands; ci puoi portare anche il partner come appuntamento. Per il 100% bastano 2 minigolf su 3.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-23",
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/Frontier_Adventure_Golf"
+          ]
         },
         {
           "id": "poi-mount-hailes-club",
           "name": "Mount Hailes Club",
           "kind": "Golf",
-          "description": "Campo da golf della contea di Leonard: si gioca la «Mount Hailes Golf Challenge». Sulla mappa ufficiale si chiama Mount Hailes Country Club ed è a nord di Waning Sands, tra il Lake Leonida e il Richard Barebone State Park (riquadro D7).",
+          "description": "Campo da golf da 18 buche della contea di Leonard, uno dei due di Leonida: si gioca la «Mount Hailes Golf Challenge». Sulla mappa ufficiale si chiama Mount Hailes Country Club ed è a nord di Waning Sands, tra il Lake Leonida e il Richard Barebone State Park (riquadro D7). Ogni buca ha tre tee (rosso, giallo, nero) e, nelle prime nove, un numero di colpi per l'oro, l'argento e il bronzo (per l'oro bisogna stare al par).",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-19",
+          "updatedAt": "2026-11-23",
           "moreSources": [
-            "https://www.rockstargames.com/VI/media"
+            "https://www.ign.com/wikis/gta-6/Mount_Hailes_Country_Club"
           ]
         },
         {
@@ -5501,6 +5540,36 @@
           "spoilerLevel": 0,
           "example": false,
           "updatedAt": "2026-11-18"
+        },
+        {
+          "id": "poi-corsair-key-stilt-houses",
+          "name": "Palafitte di Corsair Key",
+          "kind": "Palafitta",
+          "description": "Corsair Key, nelle acque basse al largo dell'isola: sei case su palafitte isolate in mezzo al mare, ci arrivi solo in barca. Ricalcano Stiltsville, al largo di Key Biscayne.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Corsair_Key_Stilt_Houses",
+          "image": "assets/img/poi/poi-corsair-key-stilt-houses.jpg",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23",
+          "imageUrl": "https://gta.wiki/images/thumb/CorsairKeyStiltHouses-GTAVI.jpg/600px-CorsairKeyStiltHouses-GTAVI.jpg?d7e13",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-rays-watersports",
+          "name": "Ray's Watersports",
+          "kind": "Noleggio",
+          "description": "Key Lento: su Calypso Avenue, la strada che parte da Peach Palm Drive, vicino a casa di Jason, e scende fino alla I-97. Negozio di sport acquatici.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Calypso_Avenue",
+          "image": null,
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23"
         }
       ],
       "activityIds": [
@@ -5730,14 +5799,17 @@
           "id": "poi-king-gator-adventure-golf",
           "name": "King Gator Adventure Golf",
           "kind": "Minigolf",
-          "description": "Minigolf a Buckskin Swamp. Per il 100% bastano 2 minigolf su 3.",
+          "description": "Minigolf a pagamento da 18 buche a tema alligatori a Buckskin Swamp, nella contea di Kelly; ci puoi portare anche il partner come appuntamento. Per il 100% bastano 2 minigolf su 3.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-23",
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/King_Gator_Adventure_Golf"
+          ]
         },
         {
           "id": "poi-ammu-guns-aplenty",
@@ -6689,14 +6761,17 @@
           "id": "poi-dino-golf-challenge",
           "name": "Dino Golf Challenge",
           "kind": "Minigolf",
-          "description": "Minigolf a Frogswater, nel nord della contea di Kelly. Per il 100% bastano 2 minigolf su 3.",
+          "description": "Minigolf abbandonato da 18 buche a tema dinosauri a Frogswater, nel nord della contea di Kelly: si gioca gratis (gli altri due minigolf si pagano) e ogni buca ha un numero di colpi per l'oro, l'argento e il bronzo. È anche un luogo da scansionare con WAiNK. Per il 100% bastano 2 minigolf su 3.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-23",
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/Dino_Golf_Challenge"
+          ]
         },
         {
           "id": "poi-ammu-gellhorn-outfitters",
@@ -7089,6 +7164,23 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.gtasixmap.com/guides/gang-hideouts"
+          ]
+        },
+        {
+          "id": "poi-gellhorn-fun-fair",
+          "name": "Gellhorn Fun Fair",
+          "kind": "Attrazione",
+          "description": "Port Gellhorn, nella parte sud: il luna park abbandonato con la ruota panoramica. È uno dei 31 landmark da scansionare con WAiNK: si inquadra il centro della ruota.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Gellhorn_Fun_Fair",
+          "image": null,
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23",
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/Landmarks"
           ]
         }
       ],
@@ -8107,6 +8199,20 @@
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
           ]
+        },
+        {
+          "id": "poi-tallaloko-amphitheater",
+          "name": "Tallaloko Amphitheater",
+          "kind": "Anfiteatro",
+          "description": "Mount Kalaga National Park, parte est: le rovine di un anfiteatro con un edificio centrale con la campana. È uno dei 31 landmark da scansionare con WAiNK: si inquadra l'edificio con la campana.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Tallaloko_Amphitheater",
+          "image": null,
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23"
         }
       ],
       "activityIds": [
@@ -8183,16 +8289,6 @@
           "source": "community",
           "sourceUrl": "https://gtabase.com/gta-6/characters/",
           "image": "assets/img/luoghi/ambrosia/landmark-l1494.webp"
-        },
-        {
-          "id": "poi-love-magazine",
-          "name": "Love Magazine Diner",
-          "kind": "Diner",
-          "description": "Tavola calda.",
-          "status": "da verificare",
-          "source": "community",
-          "sourceUrl": "https://gtabase.com/gta-6/map/",
-          "image": null
         }
       ],
       "activityIds": [],
@@ -8511,21 +8607,24 @@
         },
         {
           "id": "poi-vice-beach-marina",
-          "name": "Vice Beach Marina",
+          "name": "Ocean Beach Marina",
           "kind": "Marina",
-          "description": "Il porto turistico all'estremità sud-occidentale di Ocean Beach, affacciato sulla Catalan Bay, pieno di yacht e con un noleggio di moto d'acqua. Ricalca il Miami Beach Marina.",
+          "description": "Ocean Beach, sul lato ovest, appena fuori Koko Boulevard e accanto al grattacielo Luxx Apollo Heights, affacciato sulla Catalan Bay: porto turistico pieno di yacht, con l'ufficio del capitano di porto e un noleggio di moto d'acqua. Prima dell'uscita lo si chiamava Vice Beach Marina; nel gioco è Ocean Beach Marina (anche il salto acrobatico lì accanto si chiama così). Ricalca il Miami Beach Marina.",
           "xy": [
             4486,
             -635
           ],
           "status": "verificato",
-          "source": "trailer",
-          "sourceUrl": "https://gta.wiki/w/Vice_Beach_Marina",
+          "source": "stampa",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Ocean_Beach_Marina_Stunt_Jump",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-07",
+          "updatedAt": "2026-11-23",
           "image": "assets/img/poi/poi-vice-beach-marina.jpg",
-          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L120,ig.jpg"
+          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L120,ig.jpg",
+          "moreSources": [
+            "https://gta.wiki/w/Ocean_Beach_Marina"
+          ]
         },
         {
           "id": "poi-shore-court",
@@ -9382,7 +9481,7 @@
           "id": "poi-leaf-links",
           "name": "Leaf Links",
           "kind": "Golf",
-          "description": "Il campo da golf di Vice Beach: si gioca la «Leaf Links Golf Challenge» e c'è una delle gare di droni Top Fun.",
+          "description": "Il campo da golf da 9 buche di Vice Beach, l'altro campo di Leonida con Mount Hailes: si gioca la «Leaf Links Golf Challenge», con un numero di colpi per l'oro, l'argento e il bronzo a ogni buca. C'è anche una delle gare di droni Top Fun.",
           "status": "da verificare",
           "source": "community",
           "sourceUrl": "https://gtabase.com/gta-6/map/",
@@ -9391,7 +9490,10 @@
             4048,
             895
           ],
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-23",
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/Leaf_Links_Golf_Club"
+          ]
         },
         {
           "id": "poi-submerged-tank",
@@ -10125,6 +10227,22 @@
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
           ]
+        },
+        {
+          "id": "poi-deep-roots-memorial",
+          "name": "Deep Roots Memorial Sanctuary",
+          "kind": "Attrazione",
+          "description": "Bluegrass, dentro il Deep Roots Cemetery (sud della contea di Vice-Dale). Un memoriale con i nomi di dipendenti Rockstar scomparsi e di amici e parenti di chi ci ha lavorato: cinque cenotafi, uno per i dipendenti e quattro divisi per sede (America, Inghilterra, Scozia, India). Si visita a piedi.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Deep_Roots_Memorial_Sanctuary",
+          "image": "assets/img/poi/poi-deep-roots-memorial.png",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23",
+          "imageUrl": "https://gta.wiki/images/thumb/DeepRootsMemorialSanctuary-GTAVI-Main.png/600px-DeepRootsMemorialSanctuary-GTAVI-Main.png?c16ce",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
         }
       ],
       "activityIds": [],
@@ -10143,7 +10261,7 @@
       "name": "Capri",
       "region": "Contea di Mariana, costa ovest",
       "tagline": "Grattacieli e un molo sul Golfo.",
-      "description": "Città della costa occidentale, ispirata a un mix di Naples, Sebring e Marco Island, con grattacieli, un molo sulla spiaggia, un lago e lo stadio dei Capri City Jackals. È indicata sui cartelli della I-404. Nel gioco è nella contea di Mariana: ci sono la Gibson Brothers Bank (rapinabile), i negozi eleganti Nola e Ferruccio Tucci, l'Ammu-Nation Woodhatch, l'officina Capri Classic per le muscle car, la stazione dei treni e un garage in vendita.",
+      "description": "Città della costa occidentale, ispirata a un mix di Naples, Sebring e Marco Island, con grattacieli, un molo sulla spiaggia, il Tortoise Lake con la sua passeggiata e lo stadio dei Capri City Jackals. È indicata sui cartelli della I-404. Nel gioco è nella contea di Mariana: ci sono la Gibson Brothers Bank (rapinabile), i negozi eleganti Nola e Ferruccio Tucci, l'Ammu-Nation Woodhatch, l'officina Capri Classic per le muscle car, la stazione dei treni, un garage in vendita, l'hotel Still Waters sul lago, la base di idrovolanti Flying Whale sul Capri Sound e la statua del Grand Turkey of Capri.",
       "map": {
         "x": 250,
         "y": 580,
@@ -10393,6 +10511,54 @@
           "spoilerLevel": 3,
           "example": false,
           "updatedAt": "2026-11-19"
+        },
+        {
+          "id": "poi-still-waters",
+          "name": "Still Waters",
+          "kind": "Hotel",
+          "description": "Capri: su Bayview Avenue, all'angolo con Vela Rota Drive, affacciato sul Tortoise Lake. Albergo di otto piani in stile coloniale spagnolo, uno dei pochi grattacieli della città (slogan «Lake Side Stay»); dalla scala su Bayview Avenue si sale fino al tetto.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Still_Waters",
+          "image": "assets/img/poi/poi-still-waters.png",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23",
+          "imageUrl": "https://gta.wiki/images/thumb/StillWaters-GTAVI-Logo.png/600px-StillWaters-GTAVI-Logo.png?df181",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-flying-whale-seaplane",
+          "name": "Flying Whale Seaplane Adventures",
+          "kind": "Aviazione privata",
+          "description": "Capri: sul Capri Sound, nella parte sud della città, vicino a Ravella Drive. Base di idrovolanti per gite turistiche, con pontili, scivolo in acqua, eliporto e un hangar in cui si entra. Qui si trovano spesso idrovolanti Dodo con la livrea della compagnia e barche Seacab.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Flying_Whale_Seaplane_Adventures",
+          "image": "assets/img/poi/poi-flying-whale-seaplane.jpg",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23",
+          "imageUrl": "https://gta.wiki/images/thumb/FlyingWhaleSeaplaneAdventures-GTAVI.jpg/600px-FlyingWhaleSeaplaneAdventures-GTAVI.jpg?2bf6f",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+        },
+        {
+          "id": "poi-grand-turkey-capri",
+          "name": "The Grand Turkey of Capri",
+          "kind": "Attrazione",
+          "description": "Capri: statua di bronzo di un tacchino col cilindro in piedi su una conchiglia, simbolo della città dei ricchi. È una delle sculture da scansionare con WAiNK: la scheda prende in giro le origini aristocratiche di Capri e il suo pranzo del Ringraziamento.",
+          "characterIds": [],
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/Grand_Turkey_of_Capri",
+          "image": "assets/img/poi/poi-grand-turkey-capri.jpg",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-23",
+          "imageUrl": "https://gta.wiki/images/thumb/GrandTurkeyofCapri-GTAVI.jpg/600px-GrandTurkeyofCapri-GTAVI.jpg?492ba",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
         }
       ],
       "activityIds": [],
@@ -10402,7 +10568,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20"
+      "updatedAt": "2026-11-23"
     }
   ]
 }
