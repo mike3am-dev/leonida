@@ -769,7 +769,7 @@
       "group": "Crimine",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-23",
       "id": "mec-furto-auto",
       "title": "Furto d'auto",
       "emoji": "🚗",
@@ -841,6 +841,22 @@
         {
           "source": "stampa",
           "text": "Controlla sempre il bagagliaio delle auto che rubi: a volte ci sono armi o soldi. I furgoni con il logo e i mezzi aziendali valgono di più dal ricettatore se hanno ancora un carico di valore (IGN)."
+        },
+        {
+          "source": "gioco-mike",
+          "text": "WAiNK mostra tre controlli separati, non tre stati: «Bloccato», «Allarmato» e il localizzatore. Un veicolo può averne zero, uno o tutti."
+        },
+        {
+          "source": "gioco-mike",
+          "text": "Moto parcheggiata (scansione: bloccato, allarmato, senza localizzatore): sali, fai il minigioco con le due levette e parte. L'allarme non è scattato."
+        },
+        {
+          "source": "gioco-mike",
+          "text": "Yacht di lusso ormeggiato (scansione: bloccato, allarmato): sali e parti, senza nessun minigioco. Un pescatore lì vicino non ha reagito e non è successo niente."
+        },
+        {
+          "source": "gioco-mike",
+          "text": "Moto e barche non hanno finestrini: l'allarme sembra legato a quando rompi un finestrino, non al solo fatto che l'etichetta c'è. Da confermare con altri veicoli."
         }
       ],
       "relatedIds": [

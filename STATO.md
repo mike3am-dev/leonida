@@ -339,6 +339,14 @@ Mike: «questa sezione è molto triste graficamente». Schermate mandate (regola
 - **La banda, Scatti**: si tocca la foto per aprirla grande (come «Apri la foto»).
 - **La banda, lista** (anteprima bug-2): chi ha fatto tutte le missioni principali ha accanto al nome il bollino giallo «🏁 Storia finita» (al posto di «Capitolo N»), così si vede subito anche se la percentuale è più bassa. Non provato con la banda vera (serve l'accesso a Supabase): da guardare nell'anteprima.
 
+## 5j. Dal gioco: pappagallo, furto di veicoli, No Flushers (chat Domande dal gioco, 23/11)
+- Mike al capitolo 1 (profilo Supabase letto con il suo OK). Dati nuovi da lui, tutti `gioco-mike`, trascritti in `scripts/caccia/gioco-mike.md` («Dal gioco, 23/11»).
+- **`tips.json` → `tip-segreto-pappagallo`**: ora `verificato`; aggiunto che l'operazione si azzera dopo ~2 giorni se scappi prima di finire.
+- **`meccaniche.json` → `mec-furto-auto`**: 4 extras `gioco-mike` (WAiNK = tre controlli, moto con minigioco e nessun allarme, yacht senza minigioco, ipotesi allarme=finestrino).
+- **`activities.json` → `act-no-flushers`** (nuova, `Svago`, spoilerLevel 1, `verificato`): missione segreta con poster «Stop! Don't Flush», QR, risposta «Truth», ricompensa resistenza permanente. Niente trama nella scheda.
+- Da fare / da chiedere a Mike: nome del ristorante delle Keys col poster; significato di «sicurezza / media» sulla mappa; verificare se vale per tutte le moto «allarmate» che l'allarme non scatta; legame tra i segni a terra «No Flusher» (Collezionabili) e la missione.
+- Per il changelog della prossima versione: pappagallo confermato, furto di moto e barche, missione segreta No Flushers.
+
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.
 **Fine di ogni aggiornamento (richiesta di Mike, 18/11):** `node scripts/completezza.mjs --salva "vX.Y.Z"` e poi `node scripts/grafico-completezza.mjs <scratchpad>/completezza.png`, e mandare il PNG a Mike (SendUserFile): barre per sezione, in rosa chiaro la crescita rispetto all'aggiornamento prima. I totali delle categorie dei collezionabili stanno in `collectibles.categories[].total`.

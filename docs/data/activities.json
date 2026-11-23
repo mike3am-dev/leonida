@@ -1771,6 +1771,32 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-22"
+    },
+    {
+      "id": "act-no-flushers",
+      "type": "side-quest",
+      "name": "No Flushers (missione segreta)",
+      "districtId": null,
+      "description": "Missione segreta che parte da un poster «Stop! Don't Flush» in un bagno pubblico: scansioni il codice QR col telefono e rispondi «Truth» al messaggio che arriva. Si fa già nel capitolo 1.",
+      "requirements": [
+        "Cerca i poster «Stop! Don't Flush» nei bagni pubblici: Mike ne ha trovato uno nelle Keys, vicino a un ristorante grande sul mare con animali impagliati all'interno; la stampa ne segnala un altro nello strip club Nine1Nine, a Vice City.",
+        "Sul telefono scansiona il codice QR e rispondi «Truth» al messaggio automatico: è lì che la missione parte."
+      ],
+      "rewards": [
+        "Aumento permanente della resistenza (confermato da Mike a fine missione)."
+      ],
+      "steps": [
+        "Scansiona il QR del poster e rispondi «Truth».",
+        "Segui le indicazioni del nuovo contatto fino alla fine: Mike l'ha completata tutta e l'aumento di resistenza è arrivato alla fine."
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "gioco-mike",
+      "sourceUrl": "https://www.sportskeeda.com/gta/gta-6-walkthrough-how-complete-no-flushers-side-mission",
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-23",
+      "group": "Svago"
     }
   ]
 }
