@@ -83,6 +83,7 @@ function index() {
   return `${sectionHead(section, `${totalDone} fatte`)}
     ${recap(missions, st)}
     ${chapterCard(cur, cs, chapterPct, curMission, nx, missions, st)}
+    ${beforeChapterEnds(cur, st, shield, curMission, nx)}
     ${shield ? '' : '<p class="callout callout--warn small">Scudo spoiler spento: vedi tutti i nomi. Riaccendilo in Impostazioni.</p>'}
     <div class="chapters">${acts.map((a) => {
       const c = chapterState(a, missions);
@@ -370,6 +371,64 @@ function chapterMissables(a, st, shield, cur = false, { title = 'Da non perdere'
   </details>`;
 }
 
+/** «Prima che finisca il capitolo» (chat Grafica, 24/11; rivista lo stesso giorno dopo la prova di Mike).
+ *  Un riquadro chiuso in cima alla pagina Missioni: un tocco e si vede TUTTO, già leggibile, senza aprire riga per riga.
+ *  Dentro solo quello che scade col capitolo: 1) le facoltative che poi spariscono (`missable` sulle missioni, es. quelle di Shirley),
+ *  2) bonus, soldi, trofei e collezionabili del capitolo, 3) gli avvisi della missione in corso e della prossima (questa sotto la polvere).
+ *  Niente elenco di tutte le missioni del capitolo: era un muro. Tutto si spunta da qui. */
+const pcfIsOpen = () => { try { return sessionStorage.getItem('leonida:pcf:open') === '1'; } catch { return false; } };
+function beforeChapterEnds(a, st, shield, cur, nx) {
+  if (!a) return '';
+  const n = a.number, gone = [], due = [];
+  const all = [...vis(db.missions || []), ...vis(db.sideMissions || [])].filter((x) => x.actId === a.id);
+  for (const m of all.filter((x) => x.missable && x.optional)) {
+    const named = spoiler.missionNamed(m) || !!st.missions[m.id]?.state, who = m.contact ? byId(m.contact) : null;
+    gone.push({ kind: 'missione', title: named ? titleHtml(m) : 'Una facoltativa da scoprire', sub: [named && who ? `Per ${esc(who.name.split(' ')[0])}` : '', esc(m.missableNote || 'Si fa solo in questo capitolo.')].filter(Boolean).join(' · '),
+      done: st.missions[m.id]?.state === 'completata', tick: `data-pcf-mission="${esc(m.id)}"`, link: named ? `#/missioni/${esc(m.id)}` : '' });
+  }
+  (a.missables || []).forEach((x, i) => {
+    const key = `dnp:${a.id}:${x.id || x.kind + i}`;
+    due.push({ kind: DNP_KIND[x.kind] ? x.kind : 'bonus', title: esc(x.title || ''), sub: esc(x.text), done: progress.isChecked(key), tick: `data-dnp-check="${esc(key)}"` });
+  });
+  for (const t of vis(db.trophies || []).filter((x) => x.timing?.until === n)) {
+    const hid = spoiler.isHidden(t) && !st.trophies?.[t.id];
+    due.push({ kind: 'trofeo', title: hid ? 'Un trofeo nascosto' : esc(t.name), sub: esc(t.timing.note || 'Va ottenuto entro la fine di questo capitolo.'), done: !!st.trophies?.[t.id], tick: `data-pcf-trophy="${esc(t.id)}"` });
+  }
+  const groups = new Map();
+  for (const c of vis(db.collectibles || []).filter((x) => x.missable && Number(x.chapter) === n)) { const k = c.categoryId + '|' + c.missable; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); }
+  for (const list of groups.values()) {
+    const cat = (db.collectibleCategories || []).find((x) => x.id === list[0].categoryId); const got = list.filter((c) => st.collectibles?.[c.id]).length;
+    due.push({ kind: 'collezionabile', title: esc(cat?.name || 'Collezionabili'), count: `${got}/${list.length}`, sub: esc(list[0].missable), done: got === list.length,
+      chips: list.map((c) => `<button type="button" class="dnp__chip ${st.collectibles?.[c.id] ? 'is-done' : ''}" data-pcf-coll="${esc(c.id)}" aria-pressed="${!!st.collectibles?.[c.id]}">${esc(c.name)}</button>`).join('') });
+  }
+  const WHEN = { 'prima di iniziare': 'Prima di iniziarla', durante: 'Durante la missione', 'fine capitolo': 'Prima di chiudere il capitolo' };
+  const warn = (m, covered) => (m && m.actId === a.id ? (m.missables || []).map((w, i) => { const key = `dnp:${m.id}:w${i}`;
+    return { kind: w.ponr ? 'ponr' : 'missione', title: esc(WHEN[w.when] || 'Da sapere'), sub: covered ? spoiler.ink(`<span>${esc(w.text)}</span>`, { inline: true }) : esc(w.text), done: progress.isChecked(key), tick: `data-dnp-check="${esc(key)}"` }; }) : []);
+  const now = warn(cur, false), next = cur ? [] : warn(nx, shield);
+  const counted = [...gone, ...due]; if (!counted.length && !now.length && !next.length) return '';
+  const done = counted.filter((x) => x.done).length, total = counted.length, full = total > 0 && done === total;
+  const row = (o) => { const [icon, , tone] = DNP_KIND[o.kind];
+    return `<li class="pcf__row ${o.done ? 'is-done' : ''}" data-tone="${tone}">
+        ${o.count ? `<span class="pcf__count ${o.done ? 'is-done' : ''}">${esc(o.count)}</span>` : `<button type="button" class="pcf__tick" role="checkbox" aria-checked="${o.done}" aria-label="Segna come fatto" ${o.tick}><svg aria-hidden="true"><use href="#i-check"/></svg></button>`}
+        <div class="pcf__main"><span class="pcf__title"><svg class="pcf__ico" aria-hidden="true"><use href="#${icon}"/></svg>${o.title}</span>${o.sub ? `<span class="pcf__sub">${o.sub}</span>` : ''}${o.chips ? `<div class="dnp__chips">${o.chips}</div>` : ''}</div>
+        ${o.link ? `<a class="pcf__go" href="${o.link}" aria-label="Apri la missione"><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>` : ''}</li>`; };
+  const sec = (title, sub, list) => (list.length ? `<section class="pcf__sec"><h3 class="pcf__sech">${esc(title)}${sub ? `<span>${esc(sub)}</span>` : ''}</h3><ul>${list.slice().sort((x, y) => x.done - y.done).map(row).join('')}</ul></section>` : '');
+  const others = all.filter((m) => m !== cur && m !== nx && (m.missables || []).length && st.missions[m.id]?.state !== 'completata').length;
+  return `<details class="pcf ${full ? 'pcf--done' : ''}" id="prima-del-capitolo" data-pcf-box ${pcfIsOpen() ? 'open' : ''}>
+    <summary class="pcf__head"><span class="pcf__mark" aria-hidden="true"><svg><use href="#i-alert"/></svg></span>
+      <span class="pcf__headtext"><span class="pcf__h">Prima che finisca il capitolo</span><span class="pcf__lede">${full ? 'Tutto fatto: puoi chiudere il capitolo.' : `${esc(actName(a))} · ${total - done === 1 ? 'ti manca 1 cosa' : `ti mancano ${total - done} cose`}`}</span></span>
+      <span class="pcf__num" aria-label="${done} fatte su ${total}"><b>${done}</b><span>/ ${total}</span></span><svg class="pcf__chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <span class="pcf__meter" aria-hidden="true"><i style="width:${total ? (done / total) * 100 : 0}%"></i></span></summary>
+    <div class="pcf__body">
+      ${sec('Missioni che poi spariscono', 'Facoltative: si fanno solo in questo capitolo', gone)}
+      ${sec('Da prendere o fare adesso', 'Dopo il capitolo non si può più', due)}
+      ${sec(cur ? `Nella missione in corso: ${spoiler.missionName(cur, 'quella che stai giocando')}` : '', 'Promemoria, non contano nel totale', now)}
+      ${sec(next.length ? `Prima della prossima: ${spoiler.missionName(nx, 'la prossima missione')}` : '', shield ? 'Coperto dalla polvere: lo leggi con un tocco' : '', next)}
+      ${others ? `<p class="pcf__foot">${others === 1 ? "Un'altra missione di questo capitolo ha" : `Altre ${others} missioni di questo capitolo hanno`} un avviso: lo trovi qui quando ci arrivi, e in cima alla pagina della missione.</p>` : ''}
+    </div>
+  </details>`;
+}
+
 export function render(params) {
   const m = params.id ? byId(params.id) : null;
   const shown = m && isRevealed(m);
@@ -400,9 +459,20 @@ export function bind(root, rerender) {
     if (x) { progress.toggleExtra(x.dataset.mission, x.dataset.extra); rerender(); }
   });
   root.addEventListener('click', (e) => {
-    const t = e.target.closest('[data-dnp-check]'); if (!t) return;
-    e.preventDefault(); progress.toggleCheck(t.dataset.dnpCheck); rerender();
+    const t = e.target.closest('[data-dnp-check]');
+    if (t) { e.preventDefault(); progress.toggleCheck(t.dataset.dnpCheck); rerender(); return; }
+    const tr = e.target.closest('[data-pcf-trophy]');
+    if (tr) { e.preventDefault(); progress.toggleTrophy(tr.dataset.pcfTrophy); rerender(); return; }
+    const co = e.target.closest('[data-pcf-coll]');
+    if (co) { e.preventDefault(); progress.toggleCollected(co.dataset.pcfColl); rerender(); return; }
+    const mi = e.target.closest('[data-pcf-mission]');
+    if (mi) { e.preventDefault(); const id = mi.dataset.pcfMission; progress.setMissionState(id, progress.missionState(id) === 'completata' ? null : 'completata'); rerender(); }
   });
+  // «Prima che finisca il capitolo» resta aperto o chiuso come l'hai lasciato (parte chiuso)
+  root.addEventListener('toggle', (e) => {
+    const d = e.target; if (!d?.matches?.('details[data-pcf-box]')) return;
+    try { sessionStorage.setItem('leonida:pcf:open', d.open ? '1' : '0'); } catch {}
+  }, true);
   // il riquadro «Da non perdere» resta aperto o chiuso come l'hai lasciato
   root.addEventListener('toggle', (e) => {
     const d = e.target; if (!d?.matches?.('details.dnp[data-dnp]')) return;
