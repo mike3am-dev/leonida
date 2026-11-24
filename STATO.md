@@ -53,6 +53,9 @@ Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Editio
 ## 4. Cose da fare (taccuino, aggiornato al 19/11 sera, dopo la v1.0.0)
 Elenco unico: quando una voce è fatta, si toglie da qui e si racconta nella sezione della versione. **Regola di Mike (19/11 sera): queste voci si segnano e basta; si lavora solo quando lui dice di partire.**
 
+### Per la chat Grafica (24/11, approvato da Mike: «Sì, passa alla grafica»)
+- **Quinto profilo criminale nel riquadro della Home**: aggiungere «Oltre ogni redenzione» ai 4 pulsanti di `docs/js/views/criminale.js` (oggi Professionale, Senza scrupoli, Violento, Folle). Nome e colore dal menu Aiuto del gioco di Mike (`scripts/caccia/gioco-mike.md`, «Menu Aiuto del gioco»): diavoletto blu scuro; va aggiunto in `meccaniche.json → mec-profilo-criminale.profileTypes` (id `oltre-ogni-redenzione`, short da scrivere, es. «Resti Folle troppo a lungo: non si torna indietro»). È permanente nel gioco: valutare un segno che lo distingua (es. icona incrinata). Anche il colore di «Folle» è cambiato in azzurro-grigio (`#8f9be0`). Regola degli schizzi: schermate Duo e Pro Max a Mike prima di `sviluppo`; l'etichetta in classifica della banda (`tag()`) deve reggere un nome lungo.
+
 ### Dopo la 1.0.1: risposte di Mike (19/11 sera)
 1. **Mappa su iPhone**: Dada (17 Pro Max, iOS 27.2) il 20/11 sera ha ancora il crash di Safari sulla mappa sbloccata e in Veicoli: corretto dalla chat Bug (STATO 5f). Se torna ancora: nascondere le Polaroid a zoom alto e aggiornare `--s` dei segnaposto solo a fine gesto.
 2. **Titoli italiani del capitolo 1**: «Armi in spalla» resta, per ora (Mike). 6 titoli hanno una fonte sola (`titleNote`). Facoltative del capitolo 1 e capitoli 2-5 ancora quasi tutti in inglese: cercarli nei feed RSS dei canali italiani (IosonoOtakuman, PANZA MARANZA GAMING, Jugin Gamer, ATLAS, Gameataly, Playstream Chronicles).
