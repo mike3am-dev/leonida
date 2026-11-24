@@ -1,5 +1,5 @@
 /**
- * Profilo criminale: il giocatore dichiara qual è il suo nel gioco (uno dei tipi di `mec-profilo-criminale.profileTypes`).
+ * Profilo criminale: il giocatore dichiara qual è il suo nel gioco (uno dei cinque tipi di `mec-profilo-criminale.profileTypes`).
  * Si sceglie in Home, si salva nei progressi (`state.crime`) e la banda lo vede accanto al nick.
  * Non si calcola da niente: è quello che il gioco mostra a lui.
  */
@@ -26,7 +26,7 @@ export function devil(t, size = 22) {
 /** Etichetta piccola (classifica della banda, confronto): diavoletto + nome */
 export function tag(id) {
   const t = typeOf(id); if (!t) return '';
-  return `<span class="crimtag" style="--c:${esc(t.color)}">${devil(t, 16)}${esc(t.name)}</span>`;
+  return `<span class="crimtag" style="--c:${esc(t.color)}">${devil(t, 16)}<span class="crimtag__t">${esc(t.name)}</span></span>`;
 }
 
 /** Riquadro della Home */

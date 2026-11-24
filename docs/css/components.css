@@ -2562,3 +2562,11 @@ html[data-posture="closed"] .vclass .vclass__note { font-size: .74rem; }
 
 /* Pubblicazione 21/11: parole lunghe nei titoli delle notizie («dell'intrattenimento») vanno a capo col trattino invece di uscire dalla card */
 .cardx__title, .hero__text h1 { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
+/* Cinque profili (24/11: «Oltre ogni redenzione»): il quinto sta su una riga sua, e l'etichetta lunga si accorcia invece di uscire */
+.crim__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.crim__opt:nth-child(5) { grid-column: 1 / -1; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 10px; padding-block: 10px; }
+html[data-posture="closed"] .crim__opt:nth-child(5) { justify-content: start; }
+.crimtag { flex: 0 1 auto; min-width: 0; max-width: 100%; overflow: hidden; }
+.crimtag .devil { flex: none; }
+.brow__name b { flex: 0 0 auto; max-width: 60%; }
+.crimtag__t { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
