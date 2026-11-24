@@ -559,7 +559,7 @@
       "category": "Servizi",
       "description": "L'azienda elettrica, la lotteria, l'ente del turismo e il centro nautico.",
       "sourceUrl": "https://gta6locations.com/locations/",
-      "imageUrl": "https://gta.wiki/images/LeonidaLottery-GTAVI-Trailer2.png?defd0",
+      "imageUrl": "https://gta.wiki/images/LPL-GTAVI-AnExtendedLook.png?e6cb3",
       "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
     },
     {
@@ -3852,17 +3852,18 @@
       "id": "brd-agenzie-federali",
       "name": "Guardia Costiera nazionale, National Park Rangers, TSS e CBC",
       "category": "Forze dell'ordine",
-      "description": "Le agenzie federali oltre al NOOSE. La Guardia Costiera (NCG) ha due stazioni, a Vice Beach lungo l'Admiral Causeway e nelle Leonida Keys, con le motovedette arancioni. I National Park Rangers pattugliano i parchi con pickup Montagne ed elicotteri Maverick bianchi e verdi. All'aeroporto di Vice City la TSS controlla i varchi di sicurezza del terminal (gli agenti non sono armati) e la CBC, dogana e frontiere, ha un ufficio vicino alle piste.",
+      "description": "Le agenzie federali oltre al NOOSE. La Guardia Costiera (NCG) ha due stazioni, a Vice Beach lungo l'Admiral Causeway e nelle Leonida Keys, con le motovedette arancioni. I National Park Rangers pattugliano i parchi con pickup Montagne ed elicotteri Maverick bianchi e verdi. All'aeroporto di Vice City la TSS controlla i varchi di sicurezza del terminal (gli agenti non sono armati) e la CBC, dogana e frontiere, ha un ufficio vicino alle piste. C'è anche la LTF (Liquor, Tobacco and Firearms), l'agenzia su armi, esplosivi, alcol e tabacco, con i SUV Montagne neri: in un servizio di Weazel News gli agenti festeggiano dopo aver sequestrato un carico di droga a PortViceCity.",
       "status": "da verificare",
       "source": "community",
       "sourceUrl": "https://gta.wiki/w/National_Coast_Guard",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-24",
       "moreSources": [
         "https://gta.wiki/w/National_Park_Rangers",
         "https://gta.wiki/w/Transportation_Security_Services",
-        "https://gta.wiki/w/Customs_and_Border_Control"
+        "https://gta.wiki/w/Customs_and_Border_Control",
+        "https://gta.wiki/w/Bureau_of_Liquor,_Tobacco,_and_Firearms"
       ]
     },
     {
@@ -3949,6 +3950,108 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "brd-pharaoh-cosmetics",
+      "name": "Pharaoh Cosmetics",
+      "category": "Negozi",
+      "description": "Marca di trucchi già vista a Liberty City e Los Santos, con i negozi in stile Sephora. A Leonida ha un negozio nella Sandeep Plaza di Vice Beach, e i suoi prodotti si vedono nel covo di Bayside e nel negozio di liquori di Uncle Jack.",
+      "image": null,
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Pharaoh_Cosmetics",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "brd-jsr",
+      "name": "JSR",
+      "category": "TV",
+      "description": "Film politico della Canyon Entertainment, prodotto da Solomon Richards: racconta la vita del presidente Joe S. Russo e il suo assassinio. Se ne vede il manifesto in giro; è la parodia di «JFK» di Oliver Stone.",
+      "image": "assets/img/mondo/brd-jsr.png",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/JSR_(film)",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "imageUrl": "https://gta.wiki/images/JSR-GTAVI-Poster.png?b15cf",
+      "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+    },
+    {
+      "id": "brd-police-balls",
+      "name": "Police Balls",
+      "category": "TV",
+      "description": "Il film d'azione con cui Jimmy De Santa (il figlio di Michael, da GTA V) ha esordito come produttore insieme al padre, rifacimento di un vecchio film anni '80. Una notizia del VC Horn racconta che Jimmy è arrivato a Vice City a cercare soldi per il seguito, «Police Balls 2: Back in the Sack», fermo da circa cinque anni.",
+      "image": null,
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Police_Balls",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://gta.wiki/w/Police_Balls_2:_Back_in_the_Sack"
+      ]
+    },
+    {
+      "id": "brd-daiquiri-republic",
+      "name": "Daiquiri Republic",
+      "category": "Ente",
+      "description": "Una micronazione non riconosciuta che si proclama padrona delle Leonida Keys (ricorda la Conch Republic di Key West). La bandiera ha un bicchiere di daiquiri dentro un sole circondato da stelle: un adesivo è su un pilastro del Rusty Anchor, un altro sul paraurti di un'auto, e una bandiera sventola alla casa sulle palafitte di Jason.",
+      "image": "assets/img/mondo/brd-daiquiri-republic.png",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Daiquiri_Republic",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "imageUrl": "https://gta.wiki/images/DaiquiriRepublic-GTAVI-Trailer2.png?a85c6",
+      "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+    },
+    {
+      "id": "brd-killtelligence",
+      "name": "Killtelligence Provisions",
+      "category": "Servizi",
+      "description": "L'azienda di caccia e lavorazione della carne di Bret Vogel, in una baita vicino al Mount Kalaga National Park (contea di Lummox): taglio della selvaggina, pulizia sul campo e consegna degli animali a qualsiasi ora. Fuori c'è il cartello della «Kill Salt». Dopo la prima caccia con Bret, Jason può portargli le carcasse e vendergliele: più l'animale è stato ucciso in modo pulito, più ti paga.",
+      "image": "assets/img/mondo/brd-killtelligence.png",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Killtelligence_Provisions",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "imageUrl": "https://gta.wiki/images/Killtelligence_Provisions_Logo.png?74abf",
+      "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+    },
+    {
+      "id": "brd-motor-market",
+      "name": "Motor Market",
+      "category": "Pubblicità",
+      "description": "Il sito di aste di auto già visto in GTA Online: a Leonida i suoi manifesti con i veicoli all'asta sono appesi alla Leonida Auto World.",
+      "image": null,
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Motor_Market",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "brd-stronzo",
+      "name": "Stronzo",
+      "category": "Bevande",
+      "description": "Birra italiana della serie («Birra forte d'Italia»), parodia della Peroni Nastro Azzurro: la scritta «Foschia Rossa» la fa sembrare una rossa. In GTA VI le bottiglie si vedono già nel primo trailer.",
+      "image": "assets/img/mondo/brd-stronzo.png",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Stronzo",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "imageUrl": "https://gta.wiki/images/StronzoBeer-GTAO-NewLogo.png?1c073",
+      "imageCredit": "gta.wiki (CC BY-SA): logo della birra Stronzo (versione GTA Online, uguale a quella vista in GTA VI)"
     }
   ]
 }

@@ -162,8 +162,30 @@ function reveal(el, x, y) {
 }
 
 /** Monta l'inchiostro su tutto ciò che compare nella pagina (pagine, fascicoli, fogli) */
+/** Polvere dentro il testo (Mike, 24/11): nei dati ⟦…⟧ copre solo quel pezzo (codici, soluzioni degli enigmi).
+ *  Funziona in ogni pagina: ogni nodo di testo con ⟦…⟧ diventa testo + inchiostro in linea. */
+const MARK = /⟦([^⟦⟧]*)⟧/;
+function inkMarks(root) {
+  if (!root || !root.textContent || root.textContent.indexOf('⟦') < 0) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.nodeValue.indexOf('⟦') >= 0 && !n.parentElement?.closest('script,style,textarea') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT) });
+  const nodes = []; for (let n = w.nextNode(); n; n = w.nextNode()) nodes.push(n);
+  for (const n of nodes) {
+    const frag = document.createDocumentFragment(); let s = n.nodeValue, m;
+    while ((m = MARK.exec(s))) {
+      if (m.index) frag.append(s.slice(0, m.index));
+      const t = document.createElement('template'); t.innerHTML = ink('', { inline: true });
+      const el = t.content.firstElementChild; el.querySelector('.ink__body').textContent = m[1]; frag.append(el);
+      s = s.slice(m.index + m[0].length);
+    }
+    if (s) frag.append(s);
+    n.replaceWith(frag);
+  }
+}
+/** Testo senza i segni ⟦⟧ (per titoli, attributi, ricerca) */
+export const plain = (s) => String(s ?? '').replace(/[⟦⟧]/g, '');
+
 export function mountInk() {
-  const scan = () => { document.querySelectorAll('[data-ink]:not(.is-open)').forEach(setup); kick(); };
+  const scan = () => { inkMarks(document.body); document.querySelectorAll('[data-ink]:not(.is-open)').forEach(setup); kick(); };
   scan();
   new MutationObserver(() => { clearTimeout(mountInk.t); mountInk.t = setTimeout(scan, 30); }).observe(document.body, { childList: true, subtree: true });
   document.addEventListener('click', (e) => { const el = e.target.closest('[data-ink]:not(.is-open)'); if (!el) return; e.preventDefault(); e.stopPropagation(); reveal(el, e.clientX, e.clientY); }, true);

@@ -23,6 +23,8 @@ Il proprietario ha trovato da solo una canzone della radio («Feels», Calvin Ha
 - Niente doppioni: prima di aggiungere, cerca per nome e per posto tra le voci esistenti. Non cambiare id esistenti; id nuovi con lo schema già in uso nella collezione.
 - Una sola versione per ogni fatto: se correggi un dato, correggilo in tutte le voci del tuo ambito che lo citano (grep).
 
+- CODICI E SOLUZIONI (Mike, 24/11): codici di casseforti, porte e garage, password e soluzioni degli enigmi vanno sempre tra ⟦…⟧ (es. «codice ⟦1234⟧»): l'app li copre con la polvere magica. Nella risposta finale NON scrivere mai codici o soluzioni: il coordinatore la riassume al proprietario. Nei testi visibili scrivi cosa fare, non cosa succede nella storia.
+
 ## Formato di uscita
 Array JSON in <CARTELLA>/<TUO-NOME>.json (la cartella di lavoro te la dice il coordinatore: di solito lo scratchpad della sessione):
 - `{"file": "brands.json", "id": "<id nuovo>", "action": "add", "fields": { …tutti i campi, id compreso… }}`

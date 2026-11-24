@@ -284,8 +284,8 @@
         {
           "id": "poi-vc-arts-center",
           "name": "Vice City Arts Center (stazione)",
-          "kind": "Stazione · Metro e Metro Mule",
-          "description": "Fermata della metropolitana: la città ha un sistema di trasporto su rotaia funzionante.",
+          "kind": "Stazione · Metro Mule – City Mule Line",
+          "description": "Fermata della City Mule Line, la monorotaia del centro: nell'elenco della mappa (Mappa > Veicoli > Stazioni dei treni) si chiama «Vice City Arts Center».",
           "status": "da verificare",
           "source": "community",
           "sourceUrl": "https://gtabase.com/gta-6/map/",
@@ -294,7 +294,11 @@
             3395,
             -132
           ],
-          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L441,ig.jpg"
+          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L441,ig.jpg",
+          "moreSources": [
+            "https://www.powerpyx.com/gta-6-all-train-stations-locations/"
+          ],
+          "updatedAt": "2026-11-24"
         },
         {
           "id": "poi-zoo",
@@ -1557,9 +1561,9 @@
         },
         {
           "id": "poi-st-fleeca-field-metro-station",
-          "name": "Fleeca Field Station",
+          "name": "Manatees Stadium",
           "kind": "Stazione · Vice City Metro",
-          "description": "Stazione sopraelevata accanto allo stadio Fleeca Field.",
+          "description": "Stazione sopraelevata della Central Line accanto al Fleeca Field, lo stadio dei Vice City Manatees: nell'elenco della mappa (Mappa > Veicoli > Stazioni dei treni) si chiama «Manatees Stadium».",
           "xy": [
             2838,
             103
@@ -1569,15 +1573,18 @@
           "sourceUrl": "https://gta.wiki/w/Vice_City_Metro",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-07",
+          "updatedAt": "2026-11-24",
           "image": "assets/img/poi/poi-st-fleeca-field-metro-station.jpg",
-          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L197,ig.jpg"
+          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L197,ig.jpg",
+          "moreSources": [
+            "https://www.powerpyx.com/gta-6-all-train-stations-locations/"
+          ]
         },
         {
           "id": "poi-st-downtown-interchange-station",
           "name": "NW 3rd Street Station",
           "kind": "Stazione · Vice City Metro + City Mule Line (interscambio)",
-          "description": "Nel grattacielo governativo del centro (ricalca il Government Center di Miami): è la stazione di interscambio tra la metro e il Metro Mule.",
+          "description": "Nel grattacielo governativo del centro (ricalca il Government Center di Miami): è la stazione di interscambio tra la metro (Central Line) e il Metro Mule (City Mule Line). Nell'elenco della mappa (Mappa > Veicoli > Stazioni dei treni) conta due volte, una per linea, come la Vice City Airport Central: per questo le stazioni sono 25 anche se i punti sulla mappa sono 24.",
           "xy": [
             3238,
             -533
@@ -1587,9 +1594,13 @@
           "sourceUrl": "https://gta.wiki/w/Vice_City_Metro",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-07",
+          "updatedAt": "2026-11-24",
           "image": "assets/img/poi/poi-st-downtown-interchange-station.jpg",
-          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L1279,ig.jpg"
+          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L1279,ig.jpg",
+          "moreSources": [
+            "https://gta.wiki/w/Vice_City_Metro",
+            "https://www.powerpyx.com/gta-6-all-train-stations-locations/"
+          ]
         },
         {
           "id": "poi-st-tequesta-station",
@@ -2428,7 +2439,7 @@
           "id": "poi-gang-leonida-carrier-warehouse",
           "name": "Leonida Carrier Warehouse",
           "kind": "Operazione di gang",
-          "description": "Magazzino nell'ovest di Vice City da cui ex militari esportano armi. Codice della cassaforte: 9256. Bottino 12.000–13.000 $. Banda: Altri criminali.",
+          "description": "Magazzino nell'ovest di Vice City da cui ex militari esportano armi. Codice della cassaforte: ⟦9256⟧. Bottino 12.000–13.000 $. Banda: Altri criminali.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
@@ -2752,14 +2763,14 @@
           "id": "poi-wash-park-n-glow",
           "name": "Park N Glow",
           "kind": "Autolavaggio",
-          "description": "Vice City (quartiere da precisare). Lavaggio dell'auto, solo estetico: quando ripari l'auto si pulisce comunque. Gli autolavaggi sono tutti e sei a Vice City. Sulla mappa: auto blu.",
+          "description": "Vice City, sul lato est dell'aeroporto (VCIA), vicino alla stazione Vice City Central. Autolavaggio drive-thru, solo estetico: quando ripari l'auto si pulisce comunque. Gli autolavaggi sono tutti e sei a Vice City. Sulla mappa: auto blu.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-car-washes-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-24"
         },
         {
           "id": "poi-wash-ron-car-wash-balsero",
@@ -3124,14 +3135,17 @@
           "id": "poi-ff-frank-s-waffles",
           "name": "Frank's Waffles",
           "kind": "Fast food",
-          "description": "Vice City (quartiere da precisare). Compri da mangiare: il cibo dà un aiuto temporaneo alle statistiche. Sulla mappa: hamburger blu.",
+          "description": "Tequesta, a Vice City. Catena di waffle con colazioni tutto il giorno: compri da mangiare e il cibo dà un aiuto temporaneo alle statistiche. Si può anche rapinare (sicurezza bassa, bottino 1.000-3.000 $). È qui l'appuntamento con Dr. Merle dopo il poster «Stop! Don't Flush». Sulla mappa: hamburger blu.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-24",
+          "moreSources": [
+            "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
+          ]
         },
         {
           "id": "poi-ff-marbles-salton",
@@ -3588,14 +3602,14 @@
           "id": "poi-cloth-eris",
           "name": "Eris",
           "kind": "Abbigliamento",
-          "description": "Contea di Vice-Dale (quartiere da precisare). Vestiti sportivi: i negozi della stessa marca vendono gli stessi capi, quindi ne basta uno. C'è il camerino, dove puoi anche preparare completi e metterli nel bagagliaio. Sulla mappa: maglietta arancione.",
+          "description": "Downtown, dentro la Sahara Arena: è un negozio su più piani di abbigliamento sportivo di marca. I negozi della stessa marca vendono gli stessi capi, quindi ne basta uno. C'è il camerino, dove puoi anche preparare completi e metterli nel bagagliaio. Sulla mappa: maglietta arancione.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-11-24",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
           ]
@@ -4213,6 +4227,21 @@
           "spoilerLevel": 0,
           "example": false,
           "updatedAt": "2026-11-23"
+        },
+        {
+          "id": "poi-jc-anglin-courthouse",
+          "name": "J.C. Anglin United States Courthouse",
+          "kind": "Politica",
+          "description": "Crosstown, nella parte ovest della città, accanto alla centrale del Vice-Dale Police Department: è il tribunale federale di Leonida, diverso dal tribunale della contea in centro. L'ingresso si vedeva già nel primo trailer.",
+          "status": "da verificare",
+          "source": "community",
+          "sourceUrl": "https://gta.wiki/w/J.C._Anglin_United_States_Courthouse",
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-11-24",
+          "image": "assets/img/poi/poi-jc-anglin-courthouse.png",
+          "imageUrl": "https://gta.wiki/images/thumb/LeonidaDepartmentofCorrection-GTAVI-Trailer1.png/600px-LeonidaDepartmentofCorrection-GTAVI-Trailer1.png?32dbd",
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
         }
       ],
       "activityIds": [],
@@ -5461,14 +5490,14 @@
           "id": "poi-shoes-flip-flop-house",
           "name": "Flip Flop House",
           "kind": "Calzature",
-          "description": "Contea di Mariana (posizione da precisare). Scarpe; passando sull'icona la mappa dice la marca. Molti negozi di vestiti vendono anche scarpe. Sulla mappa: scarpa arancione.",
+          "description": "Leonida Keys, su un isolotto lungo la strada che attraversa le isole, accanto a una spiaggia. Negozio economico di sandali, scarpe da ginnastica e accessori. Molti negozi di vestiti vendono anche scarpe. Sulla mappa: scarpa arancione.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-footwear-stores-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-24"
         },
         {
           "id": "poi-gas-keys",
@@ -5857,7 +5886,7 @@
           "id": "poi-gang-sunrise-rv-park",
           "name": "Sunrise RV Park",
           "kind": "Operazione di gang",
-          "description": "Campeggio per camper sulla Cottonmouth Bay, a nord-ovest di Key Lento: smistamento di cocaina e allevamento di animali esotici. Bottino 23.800–42.200 $. Banda: Kingfishers.\n\nIGN: sicurezza alta, tre oggetti chiave; occhio ai cani. Ci arrivi anche in auto, con la strada che scende a sud-ovest da Hamlet fino al cancello. Nell'ufficio, a sinistra entrando, una cassaforte senza codice; sul tavolo accanto il blocco note col codice 6769, che apre la cassaforte grande nel capannone sul molo, vicino all'insegna «LIVE BAIT & TACKLE» (lì anche cocaina da vendere). Nel camper arancione e bianco il revolver unico Kingfishers Akulus e, in bagno, una cassetta con altri 1.000 $. In contanti tra 6.500 e 9.300 $; nel capitolo 2 la cocaina che trovi vale circa 2.400 $ dal ricettatore.",
+          "description": "Campeggio per camper sulla Cottonmouth Bay, a nord-ovest di Key Lento: smistamento di cocaina e allevamento di animali esotici. Bottino 23.800–42.200 $. Banda: Kingfishers.\n\nIGN: sicurezza alta, tre oggetti chiave; occhio ai cani. Ci arrivi anche in auto, con la strada che scende a sud-ovest da Hamlet fino al cancello. Nell'ufficio, a sinistra entrando, una cassaforte senza codice; sul tavolo accanto il blocco note col codice ⟦6769⟧, che apre la cassaforte grande nel capannone sul molo, vicino all'insegna «LIVE BAIT & TACKLE» (lì anche cocaina da vendere). Nel camper arancione e bianco il revolver unico Kingfishers Akulus e, in bagno, una cassetta con altri 1.000 $. In contanti tra 6.500 e 9.300 $; nel capitolo 2 la cocaina che trovi vale circa 2.400 $ dal ricettatore.",
           "status": "verificato",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
@@ -6829,7 +6858,7 @@
           "id": "poi-gang-kingpin-bowling",
           "name": "Kingpin Bowling",
           "kind": "Operazione di gang",
-          "description": "Bowling abbandonato di Port Gellhorn con dentro un giro di pillole. Bottino 15.100–25.600 $. Banda: Kolt & Associates.\n\nIGN: tre oggetti chiave, appena a sud dell'Ammu-Nation Pawn & Gun. Nel capitolo 2 diventa anche un colpo da fare in coppia: quello che non prendi allora resta lì per dopo. Nell'ufficio sul retro la cassaforte, codice 0300 (sulla mappa di Brooks Boatworks) o bomba adesiva; sul tavolo da biliardo a est il fucile a pompa unico Gutterball Moreland 850; nella sala sul lato sud l'orologio di lusso Crowex Octane «Orca». In contanti tra 21.100 e 29.500 $.",
+          "description": "Bowling abbandonato di Port Gellhorn con dentro un giro di pillole. Bottino 15.100–25.600 $. Banda: Kolt & Associates.\n\nIGN: tre oggetti chiave, appena a sud dell'Ammu-Nation Pawn & Gun. Nel capitolo 2 diventa anche un colpo da fare in coppia: quello che non prendi allora resta lì per dopo. Nell'ufficio sul retro la cassaforte, codice ⟦0300⟧ (sulla mappa di Brooks Boatworks) o bomba adesiva; sul tavolo da biliardo a est il fucile a pompa unico Gutterball Moreland 850; nella sala sul lato sud l'orologio di lusso Crowex Octane «Orca». In contanti tra 21.100 e 29.500 $.",
           "status": "verificato",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
@@ -6861,7 +6890,7 @@
           "id": "poi-gang-la-cascara-motel",
           "name": "La Cascara Motel",
           "kind": "Operazione di gang",
-          "description": "Motel abbandonato di Port Gellhorn: pillole e coltivazione di erba. Bottino 21.600–47.200 $. Banda: Kolt & Associates.\n\nIGN: sicurezza alta, tre oggetti chiave. Compare sulla mappa quando trovi il codice a Brooks Boatworks o leggi un blocco note al June Warehouse. Davanti, sul lato est, la Vapid Firebug Dominator rossa (chiusa: rompi il finestrino o usa lo Slim Jim). All'ultimo piano la cassaforte grande, codice 6969 (sta sulla mappa di Brooks Boatworks), e subito dopo il mitra unico Scrapper VF5C; accanto giubbotto antiproiettile e una cassa con bombe adesive e granate. Nelle stanze, pillole ed erba da vendere. In contanti tra 27.600 e 46.100 $.",
+          "description": "Motel abbandonato di Port Gellhorn: pillole e coltivazione di erba. Bottino 21.600–47.200 $. Banda: Kolt & Associates.\n\nIGN: sicurezza alta, tre oggetti chiave. Compare sulla mappa quando trovi il codice a Brooks Boatworks o leggi un blocco note al June Warehouse. Davanti, sul lato est, la Vapid Firebug Dominator rossa (chiusa: rompi il finestrino o usa lo Slim Jim). All'ultimo piano la cassaforte grande, codice ⟦6969⟧ (sta sulla mappa di Brooks Boatworks), e subito dopo il mitra unico Scrapper VF5C; accanto giubbotto antiproiettile e una cassa con bombe adesive e granate. Nelle stanze, pillole ed erba da vendere. In contanti tra 27.600 e 46.100 $.",
           "status": "verificato",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
@@ -6877,7 +6906,7 @@
           "id": "poi-gang-brooks-boatworks",
           "name": "Brooks Boatworks",
           "kind": "Operazione di gang",
-          "description": "Cantiere sul porto di Port Gellhorn da cui passano i farmaci da prescrizione. Bottino 30.100–42.600 $. Banda: Kolt & Associates.\n\nIGN: sicurezza alta, quattro oggetti chiave. Si entra da un varco nella recinzione tra i due cancelli (sono chiusi), vicino alle barche capovolte: lì c'è anche un fucile d'assalto KZ-59. Nel magazzino principale fermi la barca che scappa (nel baule sul ponte: pillole, un mitra e un po' di soldi); al piano di sopra la cassaforte grande, codice 6823. Il codice sta nell'edificio a est, su una mappa appesa sopra la vetrina delle armi: la stessa mappa dà anche i codici del La Cascara Motel e del Kingpin Bowling. Nell'edificio verde di legno a ovest una cassaforte piccola senza codice; davanti è parcheggiato il pick-up arancione Vapid Smuggler Caracara (veicolo di spicco, aperto: conta solo se ci sali). Nell'edificio a est il fucile d'assalto unico Clunker 556. In contanti tra 5.300 e 7.900 $, più la droga da vendere.",
+          "description": "Cantiere sul porto di Port Gellhorn da cui passano i farmaci da prescrizione. Bottino 30.100–42.600 $. Banda: Kolt & Associates.\n\nIGN: sicurezza alta, quattro oggetti chiave. Si entra da un varco nella recinzione tra i due cancelli (sono chiusi), vicino alle barche capovolte: lì c'è anche un fucile d'assalto KZ-59. Nel magazzino principale fermi la barca che scappa (nel baule sul ponte: pillole, un mitra e un po' di soldi); al piano di sopra la cassaforte grande, codice ⟦6823⟧. Il codice sta nell'edificio a est, su una mappa appesa sopra la vetrina delle armi: la stessa mappa dà anche i codici del La Cascara Motel e del Kingpin Bowling. Nell'edificio verde di legno a ovest una cassaforte piccola senza codice; davanti è parcheggiato il pick-up arancione Vapid Smuggler Caracara (veicolo di spicco, aperto: conta solo se ci sali). Nell'edificio a est il fucile d'assalto unico Clunker 556. In contanti tra 5.300 e 7.900 $, più la droga da vendere.",
           "status": "verificato",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
