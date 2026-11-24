@@ -3,7 +3,7 @@ import { db, byId } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc, statusChip, srcBadge } from '../ui/dom.js';
 import { showSheet } from '../ui/sheet.js';
-import { sectionHead, backLink, hero, row, acc, galleryHtml, insightHtml, vis, sectionOf, districtStats, discoverBtn, isFound, landmarkIds, extrasHtml } from './shared.js';
+import { sectionHead, backLink, hero, row, acc, galleryHtml, insightHtml, vis, sectionOf, districtStats, discoverBtn, isFound, landmarkIds, extrasHtml, mini } from './shared.js';
 import * as mapboard from './mapboard.js';
 import * as spoiler from '../spoiler.js';
 
@@ -13,10 +13,15 @@ const GSM = 'https://www.gtasixmap.com/';
 let scrolledZona = null;
 
 /** Immagine locale con ripiego sull'originale online (finché lo script non l'ha scaricata) */
-export function img(src, remote, cls = '', alt = '') {
-  if (!src && !remote) return '';
-  return `<img class="${cls}" src="${esc(src || remote)}" ${src && remote ? `data-fallback="${esc(remote)}"` : ''} alt="${esc(alt)}" loading="lazy">`;
+/** size ('mini' 160 px, 'mini-m' 480 px): dove la foto si vede piccola si prova prima la miniatura.
+ *  Con le foto intere la pagina Mappa caricava ~256 MB all'apertura e Safari su iPhone si chiudeva (Dada, 24/11). */
+export function img(src, remote, cls = '', alt = '', size = '') {
+  const chain = [size ? mini(src, size) : null, src, remote].filter((u, i, a) => u && a.indexOf(u) === i);
+  if (!chain.length) return '';
+  return `<img class="${cls}" src="${esc(chain[0])}" ${chain.length > 1 ? `data-fallback="${esc(chain.slice(1).join('|'))}"` : ''} alt="${esc(alt)}" loading="lazy" decoding="async">`;
 }
+/** Volto piccolo nelle etichette (22 px): sempre la miniatura */
+const chipFace = (c) => (c.image ? img(c.image, c.imageUrl, '', '', 'mini') : '');
 
 /** Cosa c'è in una zona: numeri da spiegare, non «mancano 3» e basta */
 function zoneBreakdown(d) {
@@ -60,7 +65,7 @@ export function popover(id) {
 /* ---------- Luoghi (schede di gtasixmap, tradotte) ---------- */
 const luoghi = () => db.luoghi || [];
 const luogoCard = (l) => `<a class="placecard" href="#/mappa/luogo/${esc(l.slug)}">
-    <span class="placecard__img">${img(l.hero?.local, l.hero?.src)}</span>
+    <span class="placecard__img">${img(l.hero?.local, l.hero?.src, '', '', 'mini-m')}</span>
     <span class="placecard__body"><span class="placecard__name">${esc(l.name)}</span><span class="placecard__meta">${esc(l.facts?.Regione || l.facts?.Region || '')}</span></span></a>`;
 
 function landmarkRows(l) {
@@ -68,7 +73,7 @@ function landmarkRows(l) {
   return (l.landmarks || []).map((k, i) => { const id = `lmk-${l.slug}-${i + 1}`; const done = !!st.collectibles[id]; return `
     <div class="check check--lmk" data-done="${done}">
       <button class="check__box" role="checkbox" aria-checked="${done}" data-collect="${esc(id)}" aria-label="${esc(k.name)}"><i><svg aria-hidden="true"><use href="#i-check"/></svg></i></button>
-      <span class="lmk__photo">${img(k.local, k.image)}</span>
+      <span class="lmk__photo">${img(k.local, k.image, '', '', 'mini')}</span>
       <div class="check__body"><div class="check__title"><span class="lmk__num">${String(i + 1).padStart(2, '0')}</span> ${esc(k.name)}</div>
         ${k.real ? `<div class="small"><span class="muted">Nel mondo reale:</span> ${esc(k.real)}</div>` : ''}
         <div class="small" style="margin-top:4px">${esc(k.text)}</div>
@@ -81,7 +86,7 @@ function luogoDetail(l) {
   const st = progress.get();
   const found = (l.landmarks || []).filter((k, i) => st.collectibles[`lmk-${l.slug}-${i + 1}`]).length;
   const facts = l.facts || {};
-  const near = (l.nearby || []).map((n) => { const t = luoghi().find((x) => x.slug === n.slug); return `<a class="nearcard" href="#/mappa/luogo/${esc(n.slug)}"><span class="nearcard__img">${img(t?.hero?.local, n.image)}</span><span class="nearcard__name">${esc(n.name)}</span><span class="nearcard__dist">${esc(n.distance)}</span></a>`; }).join('');
+  const near = (l.nearby || []).map((n) => { const t = luoghi().find((x) => x.slug === n.slug); return `<a class="nearcard" href="#/mappa/luogo/${esc(n.slug)}"><span class="nearcard__img">${img(t?.hero?.local, n.image, '', '', 'mini-m')}</span><span class="nearcard__name">${esc(n.name)}</span><span class="nearcard__dist">${esc(n.distance)}</span></a>`; }).join('');
   const heroImg = l.hero?.local || l.hero?.src;
   return `
     ${backLink('/mappa', 'Mappa')}
@@ -141,7 +146,7 @@ function poiGroups(pois) {
   const groups = POI_FAMILIES.map(([t]) => ({ t, list: [] }));
   for (const p of pois) groups[POI_FAMILIES.findIndex(([, re]) => re.test(p.kind || ''))].list.push(p);
   const btn = (p) => `<button class="poi" type="button" data-pop="${esc(p.id)}">
-          <span class="poi__thumb">${p.image ? img(p.image, p.imageUrl) : '<svg aria-hidden="true"><use href="#i-pin"/></svg>'}</span>
+          <span class="poi__thumb">${p.image ? img(p.image, p.imageUrl, '', '', 'mini') : '<svg aria-hidden="true"><use href="#i-pin"/></svg>'}</span>
           <span class="poi__name">${esc(p.name)}</span><span class="poi__kind">${esc(p.kind || '')}${srcBadge(p)}</span>
           <span class="whats whats--mini">${whatThere(p)}</span></button>`;
   const used = groups.filter((g) => g.list.length);
@@ -165,23 +170,23 @@ function zoneCard(d, expanded, num = 0) {
   const body = `<div class="zone__body">
       ${subs.length || chars.length ? `<div class="zone__who">
         ${subs.length ? `<div><span class="kicker">Quartieri e zone</span><div class="chips">${subs.map((n) => chipLink(n, luoghi().filter((l) => l.districtId === d.id))).join('')}</div></div>` : ''}
-        ${chars.length ? `<div><span class="kicker">Chi ci vive</span><div class="chips">${chars.map((c) => `<button class="chip chip--btn" type="button" data-pop="${esc(c.id)}">${c.image ? `<img src="${esc(c.image)}" alt="">` : ''}${esc(c.name)}</button>`).join('')}</div></div>` : ''}
+        ${chars.length ? `<div><span class="kicker">Chi ci vive</span><div class="chips">${chars.map((c) => `<button class="chip chip--btn" type="button" data-pop="${esc(c.id)}">${chipFace(c)}${esc(c.name)}</button>`).join('')}</div></div>` : ''}
       </div>` : ''}
       ${d.tagline ? `<p class="lede">${esc(d.tagline)}</p>` : ''}
       <div class="prose">${spoiler.wrap(d, `<p>${esc(d.description || 'Descrizione in arrivo.')}</p>`)}</div>
       ${extrasHtml(d)}
       ${b.total ? zoneStats(b, d) : ''}
-      ${main ? `<a class="guidelink" href="#/mappa/luogo/${esc(main.slug)}"><span class="guidelink__img">${img(main.hero?.local, main.hero?.src)}</span><span><span class="kicker">Guida alla regione</span><b>${esc(main.name)}</b><span class="small muted">Tocca per aprirla${main.landmarks?.length ? ` · ${main.landmarks.length} punti da trovare` : ''}</span></span><svg class="guidelink__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>` : ''}
+      ${main ? `<a class="guidelink" href="#/mappa/luogo/${esc(main.slug)}"><span class="guidelink__img">${img(main.hero?.local, main.hero?.src, '', '', 'mini-m')}</span><span><span class="kicker">Guida alla regione</span><b>${esc(main.name)}</b><span class="small muted">Tocca per aprirla${main.landmarks?.length ? ` · ${main.landmarks.length} punti da trovare` : ''}</span></span><svg class="guidelink__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>` : ''}
       ${pois.length ? `<span class="kicker">Punti d'interesse (${pois.length})</span>${poiGroups(pois)}` : ''}
       ${(() => { const fauna = vis(db.collectibles).filter((c) => c.categoryId === 'cat-fauna' && (c.districtId === d.id || (c.districtIds || []).includes(d.id))); return fauna.length ? `<span class="kicker">Animali della zona</span><div class="chips">${fauna.map((c) => `<a class="chip chip--btn" href="#/collezionabili?cat=cat-fauna">${esc(c.emoji || '🐾')} ${esc(c.name)}</a>`).join('')}</div>` : ''; })()}
       ${places.length ? `<span class="kicker">Luoghi con la loro guida</span><div class="placegrid placegrid--mini">${places.map(luogoCard).join('')}</div>` : ''}
-      ${photos.length ? `<span class="kicker">Foto</span><div class="zone__photos">${photos.map((g) => `<figure><img src="${esc(g.src)}" ${g.url ? `data-fallback="${esc(g.url)}"` : ''} alt="" loading="lazy">${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : ''}
+      ${photos.length ? `<span class="kicker">Foto</span><div class="zone__photos">${photos.map((g) => `<figure>${img(g.src, g.url, '', '', 'mini-m')}${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : ''}
       ${d.insight ? acc('Approfondimento', `<div class="prose prose--guide">${d.inspiration ? `<p><b>Ispirato a:</b> ${esc(d.inspiration)}</p>` : ''}${insightHtml(d.insight)}${d.keyFacts?.length ? `<h3>Cosa ricordare</h3><div class="table-wrap"><table><tr><th>Informazione</th><th>Dettaglio</th><th>Affidabilità</th></tr>${d.keyFacts.map((f) => `<tr><td>${esc(f.label)}</td><td>${esc(f.value)}</td><td>${esc(f.reliability || '')}</td></tr>`).join('')}</table></div>` : ''}</div>`) : ''}
       <div class="actions">${discoverBtn(d, { label: 'Scoperta', doneLabel: 'Scoperta ✓', auto: isFound(d) && !progress.get().discovered?.[d.id] })}<button class="btn btn--ghost" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto</button></div>
     </div>`;
   return `<article class="zone ${expanded ? 'is-open' : ''}" id="zona-${esc(d.id)}">${num ? `<span class="bignum-over zone__num" aria-hidden="true">${String(num).padStart(2, '0')}</span>` : ''}
     <button class="zone__head" type="button" data-zone-toggle="${esc(d.id)}" aria-expanded="${expanded}">
-      <span class="zone__img">${d.image ? `<img src="${esc(d.image)}" alt="" loading="lazy">` : '<svg aria-hidden="true"><use href="#i-map"/></svg>'}</span>
+      <span class="zone__img">${d.image ? img(d.image, null, '', '', 'mini-m') : '<svg aria-hidden="true"><use href="#i-map"/></svg>'}</span>
       <span class="zone__text"><span class="zone__name">${esc(d.name)}</span><span class="zone__meta">${esc(d.region || '')}${b.total ? ` · ${b.missing ? 'da fare: ' + b.missing : 'completa'}` : ''}</span><span class="chips">${statusChip(d)}</span></span>
       <svg class="zone__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
     </button>${body}</article>`;
@@ -219,7 +224,7 @@ function poiDetail(d, p) {
     <div class="whats" style="margin-bottom:var(--s-4)">${whatThere(p)}</div>
     <div class="prose">${spoiler.wrap(p, `<p class="dropcap">${esc(p.description || 'Descrizione in arrivo.')}</p>`)}</div>
     ${p.insight ? `<div class="block">${acc('Approfondimento', `<div class="prose prose--guide">${p.inspiration ? `<p><b>Ispirato a:</b> ${esc(p.inspiration)}</p>` : ''}${insightHtml(p.insight)}${p.toSee ? `<h3>Da vedere</h3><p>${esc(Array.isArray(p.toSee) ? p.toSee.join(' · ') : p.toSee)}</p>` : ''}${p.whoYouMeet ? `<h3>Chi incontri</h3><p>${esc(Array.isArray(p.whoYouMeet) ? p.whoYouMeet.join(', ') : p.whoYouMeet)}</p>` : ''}${p.keyFacts?.length ? `<h3>Cosa ricordare</h3><div class="table-wrap"><table><tr><th>Informazione</th><th>Dettaglio</th><th>Affidabilità</th></tr>${p.keyFacts.map((f) => `<tr><td>${esc(f.label)}</td><td>${esc(f.value)}</td><td>${esc(f.reliability || '')}</td></tr>`).join('')}</table></div>` : ''}<p class="source-line">Tradotto da <a href="${esc(p.insightUrl || 'https://vice-central.com/lieux/')}" target="_blank" rel="noopener">vice-central.com</a>.</p></div>`)}</div>` : ''}
-    ${chars.length ? `<div class="block"><span class="kicker">Chi lo frequenta</span><div class="chips" style="margin-top:var(--s-2)">${chars.map((c) => `<a class="chip" href="#/personaggi/${esc(c.id)}">${c.image ? `<img src="${esc(c.image)}" alt="">` : ''}${esc(c.name)}</a>`).join('')}</div></div>` : ''}
+    ${chars.length ? `<div class="block"><span class="kicker">Chi lo frequenta</span><div class="chips" style="margin-top:var(--s-2)">${chars.map((c) => `<a class="chip" href="#/personaggi/${esc(c.id)}">${chipFace(c)}${esc(c.name)}</a>`).join('')}</div></div>` : ''}
     <div class="actions"><button class="btn btn--ghost" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto su questo luogo</button></div>
 `;
 }
