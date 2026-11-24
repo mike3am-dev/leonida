@@ -55,7 +55,7 @@ Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Editio
 Elenco unico: quando una voce è fatta, si toglie da qui e si racconta nella sezione della versione. **Regola di Mike (19/11 sera): queste voci si segnano e basta; si lavora solo quando lui dice di partire.**
 
 ### Dopo la 1.0.1: risposte di Mike (19/11 sera)
-1. **Mappa su iPhone**: Dada (17 Pro Max, iOS 27.2) il 20/11 sera ha ancora il crash di Safari sulla mappa sbloccata e in Veicoli: corretto dalla chat Bug (STATO 5f). Se torna ancora: nascondere le Polaroid a zoom alto e aggiornare `--s` dei segnaposto solo a fine gesto.
+1. **Mappa su iPhone**: Dada (17 Pro Max, iOS 27.2) il 20/11 sera ha ancora il crash di Safari sulla mappa sbloccata e in Veicoli: corretto dalla chat Bug (STATO 5f); il 24/11 crash di nuovo all'apertura della pagina, corretto in 5j. Se torna ancora: nascondere le Polaroid a zoom alto e aggiornare `--s` dei segnaposto solo a fine gesto.
 2. **Titoli italiani del capitolo 1**: «Armi in spalla» resta, per ora (Mike). 6 titoli hanno una fonte sola (`titleNote`). Facoltative del capitolo 1 e capitoli 2-5 ancora quasi tutti in inglese: cercarli nei feed RSS dei canali italiani (IosonoOtakuman, PANZA MARANZA GAMING, Jugin Gamer, ATLAS, Gameataly, Playstream Chronicles).
 3. **Foto degli Scatti**: per Mike va bene così. La cancellazione del file dal bucket non è stata provata sul Supabase vero: se una foto cancellata resta raggiungibile dal suo indirizzo, guardare le due policy di `scatti-admin.sql`.
 4. **Consigli e spoiler**: i passi («Cosa devi fare») sono in chiaro per scelta.
@@ -351,6 +351,14 @@ Mike: «questa sezione è molto triste graficamente». Schermate mandate (regola
 - **`activities.json` → `act-no-flushers`** (nuova, `Svago`, spoilerLevel 1, `verificato`): missione segreta con poster «Stop! Don't Flush», QR, risposta «Truth», ricompensa resistenza permanente. Niente trama nella scheda.
 - Da fare / da chiedere a Mike: nome del ristorante delle Keys col poster; significato di «sicurezza / media» sulla mappa; verificare se vale per tutte le moto «allarmate» che l'allarme non scatta; legame tra i segni a terra «No Flusher» (Collezionabili) e la missione.
 - Per il changelog della prossima versione: pappagallo confermato, furto di moto e barche, missione segreta No Flushers.
+
+## 5j. Bug: Safari si chiude appena si apre la Mappa (chat Bug, 24/11, anteprima bug-3)
+Segnalazione di Mike (screenshot di un amico, v1.3.0): «Si è verificato ripetutamente un errore su …/#/mappa» appena aperta la pagina, senza toccare la mappa. Le correzioni della 5f (mappa in 2D su iOS) erano già online: il problema era il resto della pagina.
+- Misura con Playwright (iPhone): all'apertura la pagina Mappa caricava **~256 MB** di foto decodificate: 164 MB di volti dei personaggi nelle etichette «Chi ci vive» delle 10 regioni (foto intere, fino a 3,7 megapixel, per un cerchio di 22 px, presenti anche a regione chiusa e senza `loading="lazy"`) e 74 MB di foto delle regioni a piena risoluzione.
+- Ora **24 MB** (anche scorrendo tutta la pagina): `img(src, remote, cls, alt, size)` in `atlante.js` prova prima la miniatura (`mini` 160 px o `mini-m` 480 px), poi la foto locale e la copia online. La usano schede dei luoghi, regioni, foto delle regioni, guida della regione, luoghi vicini, punti d'interesse, punti di riferimento e i volti nelle etichette (`chipFace`). Le pagine di dettaglio (hero, gallerie) restano a piena risoluzione.
+- `scripts/miniature.py` fa anche le miniature di luoghi, gallerie delle regioni e punti d'interesse (146 nuove).
+- Mappa ufficiale su iPhone: `leonida-ufficiale-media.webp` (metà risoluzione, 43 → 11 MB in memoria), come la base del gioco (`srcIos` in `BASES`).
+- Regola per tutte le chat: **dove una foto si vede piccola si usa la miniatura** (`mini()` in `shared.js`), mai la foto intera.
 
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.

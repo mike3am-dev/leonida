@@ -20,6 +20,19 @@ for x in L('districts.json'):
     if x.get('image'): medium.add(x['image'])
 for x in L('characters.json'):
     if x.get('image'): small.add(x['image'])
+# Pagina Mappa: schede dei luoghi, foto delle regioni, guida della regione (mini-m) e punti d'interesse (mini).
+# Con le foto intere la pagina caricava ~256 MB all'apertura e Safari su iPhone si chiudeva (24/11).
+for x in L('luoghi.json'):
+    if (x.get('hero') or {}).get('local'): medium.add(x['hero']['local'])
+    for k in x.get('landmarks') or []:
+        if k.get('local'): small.add(k['local'])
+for x in L('districts.json'):
+    for g in x.get('gallery') or []:
+        if isinstance(g, str): medium.add(g)
+    for g in x.get('galleryX') or []:
+        if g.get('src'): medium.add(g['src'])
+    for q in x.get('pois') or []:
+        if q.get('image'): small.add(q['image'])
 # Veicoli: schede (mini-m) e righe della ricerca (mini). Con le foto intere Safari su iPhone si chiudeva (20/11).
 for x in L('vehicles.json'):
     if x.get('image'): small.add(x['image']); medium.add(x['image'])

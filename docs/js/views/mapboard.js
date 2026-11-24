@@ -11,11 +11,14 @@ import { panzoom } from '../ui/panzoom.js';
 import { img, TERRITORY_SLUGS } from './atlante.js';
 import { currentMission, isFound, mini } from './shared.js';
 
+const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+/** Su iPhone la mappa ufficiale a metà risoluzione (43 MB → 11 MB in memoria), come la base del gioco */
+const baseSrc = (b) => (IOS && b.srcIos) || b.src;
 const BASES = {
   giorno: { src: 'assets/img/mappa/leonida-giorno-media.jpg', w: 2896, h: 3700, geo: true, tiles: 'standard' },
   poster: { src: 'assets/img/mappa-leonida.jpg', w: 1640, h: 2048, geo: false },
   // Mappa ufficiale di Rockstar («The Great State of Leonida», 19/11), riallineata sulla base del gioco: i punti cadono negli stessi pixel
-  ufficiale: { src: 'assets/img/mappa/leonida-ufficiale.webp', w: 2896, h: 3700, geo: true, tiles: null },
+  ufficiale: { src: 'assets/img/mappa/leonida-ufficiale.webp', srcIos: 'assets/img/mappa/leonida-ufficiale-media.webp', w: 2896, h: 3700, geo: true, tiles: null },
 };
 const WORLD = 4096, X0 = 1200, Y0 = 260;        // ritaglio fatto sulla mappa intera a zoom 3 (@2x)
 const TILE_HOST = 'https://tiles.gtasixmap.com/tiles';
@@ -136,7 +139,7 @@ export function boardHtml(districts) {
   return `<div class="mapboard ${base.geo ? '' : 'is-poster'} is-locked" data-mode="${mode}" data-z="lo" data-style="${style}" data-layers="${Object.entries(layers).filter(([, v]) => v).map(([k]) => k).join(' ')}">
     <div class="mapboard__viewport">
       <div class="mapboard__content" style="width:${base.w}px;height:${base.h}px">
-        <img class="mapboard__base" src="${base.src}" alt="Mappa di Leonida" draggable="false" width="${base.w}" height="${base.h}">
+        <img class="mapboard__base" src="${baseSrc(base)}" alt="Mappa di Leonida" draggable="false" width="${base.w}" height="${base.h}">
         <div class="mapboard__tiles" aria-hidden="true"></div>
         <div class="mapboard__layer mapboard__layer--foto"><svg class="mb-threads" width="${base.w}" height="${base.h}" viewBox="0 0 ${base.w} ${base.h}" aria-hidden="true">${threads}</svg>${photoHtml}</div>
         <div class="mapboard__layer mapboard__layer--lmk">${lmkPins}</div>
@@ -160,7 +163,6 @@ export function boardHtml(districts) {
 }
 
 let pz = null, board = null;
-const IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 let tilesT = null;
 const tilesSoon = () => { clearTimeout(tilesT); tilesT = setTimeout(updateTiles, IOS ? 220 : 60); };
 function lock(on) { if (!board) return; board.classList.toggle('is-locked', on); const b = board.querySelector('.mb-explore'); if (b) { b.querySelector('span').textContent = on ? 'Tocca per esplorare la mappa' : 'Blocca la mappa'; b.querySelector('use').setAttribute('href', on ? '#i-lock' : '#i-check'); } }
@@ -255,7 +257,7 @@ export function mount(root) {
 function setStyle(style) {
   const base = BASES[style]; const content = board.querySelector('.mapboard__content'), im = board.querySelector('.mapboard__base');
   board.dataset.style = style; board.classList.toggle('is-poster', !base.geo);
-  content.style.width = base.w + 'px'; content.style.height = base.h + 'px'; im.src = base.src; im.width = base.w; im.height = base.h;
+  content.style.width = base.w + 'px'; content.style.height = base.h + 'px'; im.src = baseSrc(base); im.width = base.w; im.height = base.h;
   pz.setContentSize(base.w, base.h); pz.fit({ animate: true }); updateTiles();
   board.querySelectorAll('[data-mb-base]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.mbBase === style));
   savePref('style', style);
