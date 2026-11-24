@@ -54,6 +54,15 @@ Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Editio
 ## 4. Cose da fare (taccuino, aggiornato al 19/11 sera, dopo la v1.0.0)
 Elenco unico: quando una voce è fatta, si toglie da qui e si racconta nella sezione della versione. **Regola di Mike (19/11 sera): queste voci si segnano e basta; si lavora solo quando lui dice di partire.**
 
+### Per la chat Grafica (24/11, richiesta di Mike e Lollo): «Cose da fare prima della fine del capitolo» in un posto solo
+Problema di Mike: gioca 3-4 missioni di fila senza aprire la guida, poi la apre e vuole spuntare in un colpo solo quello che ha fatto, senza aprire missione per missione (e senza leggere i passi delle missioni, per non spoilerarsi). Oggi i dati ci sono tutti (`chapterMissables` in `docs/js/views/missioni.js`: scadenze `acts[].missables`, trofei con `timing.until`, collezionabili `missable`, avvisi delle missioni), ma il riquadro «Da non perdere nel capitolo N» non basta: va reso il centro.
+Idee da mostrare a Mike con gli schizzi (Duo e Pro Max) prima di farle:
+1. **Lista «Prima che finisca il capitolo»** fissa in cima alla tab Missioni del capitolo in corso: contatore (es. 7 / 21), voci brevi da spuntare, il dettaglio si apre col tocco; gli avvisi delle missioni non ancora iniziate restano sotto la polvere.
+2. **Spunta veloce di più missioni**: «Ho fatto queste» con le missioni del capitolo in elenco (solo titoli di quelle già rivelate), si spuntano insieme e la lista sopra si aggiorna.
+3. **Promemoria automatico**: quando Mike segna «Inizia» sulla missione che chiude il capitolo (`pointOfNoReturn`), un foglio con le voci non ancora spuntate («Ti mancano 3 cose: sicuro?»).
+4. In Home, sotto «Dove sei nella storia», una riga «Prima di chiudere il capitolo: N cose da fare» che porta alla lista.
+Regola: niente spoiler (solo cosa fare), codici sotto `⟦…⟧`.
+
 ### Dopo la 1.0.1: risposte di Mike (19/11 sera)
 1. **Mappa su iPhone**: Dada (17 Pro Max, iOS 27.2) il 20/11 sera ha ancora il crash di Safari sulla mappa sbloccata e in Veicoli: corretto dalla chat Bug (STATO 5f); il 24/11 crash di nuovo all'apertura della pagina, corretto in 5j. Se torna ancora: nascondere le Polaroid a zoom alto e aggiornare `--s` dei segnaposto solo a fine gesto.
 2. **Titoli italiani del capitolo 1**: «Armi in spalla» resta, per ora (Mike). 6 titoli hanno una fonte sola (`titleNote`). Facoltative del capitolo 1 e capitoli 2-5 ancora quasi tutti in inglese: cercarli nei feed RSS dei canali italiani (IosonoOtakuman, PANZA MARANZA GAMING, Jugin Gamer, ATLAS, Gameataly, Playstream Chronicles).
