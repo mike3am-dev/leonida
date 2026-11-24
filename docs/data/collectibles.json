@@ -9,10 +9,14 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "description": "Ci sono 255 animali da studiare con il binocolo (zoom e tieni premuto): non serve cacciarli. Ogni razza di cane e di gatto conta a parte; valgono anche i pesci (basta nuotarci vicino) e gli uccelli. Si dividono in 61 prede di caccia, 35 pesci, 18 mammiferi, 34 cani e gatti, 6 rettili, 60 uccelli, 18 animali acquatici e 23 altri. Gli animali selvatici abbondano nelle paludi e nelle campagne del nord. Per il 100% ne bastano 100. Trofeo collegato: Bersagli leciti (la caccia a un animale unico per Bret). I 35 pesci compaiono in ordine alfabetico nella scheda Pesca dei Progressi. Per pescarli servono esche diverse per acqua dolce e salata, in tre misure: le compri negli Ammu-Nation che hanno l'icona del pesce (Medium Freshwater 40 $, Medium Saltwater 50 $, Large Saltwater 112 $). Quando prendi un pesce, il suo punto di pesca compare sulla mappa con un'icona viola. I 60 uccelli si trovano tutti subito, senza avanzare nella storia: contano anche quelli dello zoo e delle fattorie, e i rapaci notturni escono solo di notte. Cerca per ambiente: uccelli d'acqua e di riva al sud, uccelli dei boschi al nord.",
-      "updatedAt": "2026-11-22",
+      "description": "Ci sono 255 animali da studiare con il binocolo (zoom e tieni premuto): non serve cacciarli. Ogni razza di cane e di gatto conta a parte; valgono anche i pesci (basta nuotarci vicino) e gli uccelli. Si dividono in 61 prede di caccia, 35 pesci, 18 mammiferi, 34 cani e gatti, 6 rettili, 60 uccelli, 18 animali acquatici e 23 altri. Gli animali selvatici abbondano nelle paludi e nelle campagne del nord. Per il 100% ne bastano 100. Tra le prede ci sono 8 esemplari unici che Bret ti segnala con un indizio dal capitolo 2; tra gli «altri» 23 esemplari unici (animali vestiti, tinti o mutanti, e il granchio gigante Karkinos). Trofeo collegato: Bersagli leciti (la caccia a un animale unico per Bret). I 35 pesci compaiono in ordine alfabetico nella scheda Pesca dei Progressi. Per pescarli servono esche diverse per acqua dolce e salata, in tre misure: le compri negli Ammu-Nation che hanno l'icona del pesce (Medium Freshwater 40 $, Medium Saltwater 50 $, Large Saltwater 112 $). Quando prendi un pesce, il suo punto di pesca compare sulla mappa con un'icona viola. I 60 uccelli si trovano tutti subito, senza avanzare nella storia: contano anche quelli dello zoo e delle fattorie, e i rapaci notturni escono solo di notte. Cerca per ambiente: uccelli d'acqua e di riva al sud, uccelli dei boschi al nord.",
+      "updatedAt": "2026-11-24",
       "sourceUrl": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-      "total": 255
+      "total": 255,
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals",
+        "https://www.ign.com/wikis/gta-6/Hunting_Animals"
+      ]
     },
     {
       "id": "cat-relitti",
@@ -785,28 +789,6 @@
       ]
     },
     {
-      "id": "col-fauna-castoro",
-      "categoryId": "cat-fauna",
-      "name": "Castoro",
-      "districtId": null,
-      "directions": "Fa parte della fauna di Leonida, ma non è ancora stato avvistato.",
-      "reward": null,
-      "image": null,
-      "status": "da verificare",
-      "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-07",
-      "group": "foresta",
-      "emoji": "🦫",
-      "short": "Non ancora avvistato.",
-      "scientificName": "Castor canadensis",
-      "temperament": "innocuo",
-      "habitat": "Fiumi del nord (Mount Kalaga): non ancora avvistato",
-      "protectedReal": "no"
-    },
-    {
       "id": "col-fauna-lontra",
       "categoryId": "cat-fauna",
       "name": "Lontra",
@@ -970,17 +952,20 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-07",
+      "updatedAt": "2026-11-24",
       "group": "foresta",
       "emoji": "🐒",
-      "short": "Specie invasiva, non ancora avvistata.",
+      "short": "Nel gioco: Rhesus Macaque, tra i mammiferi. Scimmietta asiatica che vive in gruppo, col muso rosa acceso: qualcuna si trova in cattività.",
       "trivia": [
         "In Florida le colonie di macachi reso esistono davvero."
       ],
       "scientificName": "Macaca mulatta",
       "temperament": "territoriale",
-      "habitat": "Non ancora avvistato; nella realtà vive lungo il Silver River, nella Florida centrale",
-      "protectedReal": "no (invasivo)"
+      "habitat": "In cattività",
+      "protectedReal": "no (invasivo)",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
     },
     {
       "id": "col-fauna-rospo",
@@ -1027,7 +1012,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-24",
       "group": "paludi",
       "emoji": "🐍",
       "short": "Il serpente di casa di Jason, Dolores, e i serpenti velenosi che si cacciano in natura.",
@@ -1051,6 +1036,10 @@
         {
           "name": "Serpente reale (Leonida Kingsnake)",
           "note": "Costrittore di media taglia a bande gialle su squame marroni: boschi e pianure erbose; con armi troppo potenti rovini la carcassa"
+        },
+        {
+          "name": "Serpente corallo orientale (Eastern Coral Snake)",
+          "note": "Parente dei cobra, velenosissimo: coste e boschi. Si caccia con un fucile leggero"
         }
       ],
       "seen": [
@@ -1108,23 +1097,23 @@
     {
       "id": "col-fauna-tartaruga",
       "categoryId": "cat-fauna",
-      "name": "Tartaruga di terra",
+      "name": "Tartaruga gopher",
       "districtId": null,
       "directions": "Fa parte della fauna di Leonida, ma non è ancora stata avvistata.",
       "reward": null,
       "image": null,
       "status": "da verificare",
       "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-07",
+      "updatedAt": "2026-11-24",
       "group": "paludi",
       "emoji": "🐢",
-      "short": "Non ancora avvistata.",
+      "short": "Nel gioco: Gopher Tortoise, tra rettili e anfibi. Scava tane profonde su colline sabbiose e coste; timida, si chiude subito nel guscio.",
       "scientificName": "Gopherus polyphemus",
       "temperament": "innocuo",
-      "habitat": "Boschi sabbiosi e pinete: non ancora avvistata",
+      "habitat": "Colline sabbiose e coste",
       "protectedReal": "sì (minacciata in Florida, non si tocca)"
     },
     {
@@ -1244,7 +1233,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-24",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chihuahua.jpg",
       "group": "domestici",
       "emoji": "🐕",
@@ -1338,6 +1327,10 @@
         {
           "name": "Bulldog francese (French Bulldog)",
           "note": "Nella scheda Cani e gatti (gta.wiki)"
+        },
+        {
+          "name": "Maltese (Maltese Dog)",
+          "note": "Pelo setoso, amichevole: molto diffuso tra i padroni di Leonida"
         }
       ],
       "seen": [
@@ -1421,7 +1414,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-24",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chat.jpg",
       "group": "domestici",
       "emoji": "🐈",
@@ -1525,6 +1518,18 @@
         {
           "name": "Mackerel Tabby",
           "note": "Soriano a righe sottili, nella scheda Cani e gatti (gta.wiki)"
+        },
+        {
+          "name": "American Shorthair",
+          "note": "Il gatto di casa preferito d'America: lo vedi ovunque in Leonida"
+        },
+        {
+          "name": "Cream Longhair",
+          "note": "Gatto a pelo lungo color crema che gira per strade e vicoli"
+        },
+        {
+          "name": "Persiano (Persian)",
+          "note": "Pelo lungo e folto, carattere tranquillo: il gatto dei padroni con gusti di lusso"
         }
       ]
     },
@@ -2031,7 +2036,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-24",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/08/tigershark.jpg",
       "group": "marini",
       "emoji": "🦈",
@@ -2054,6 +2059,10 @@
         {
           "name": "Squalo leuca (Bull Shark)",
           "note": "Tozzo e molto aggressivo con gli umani: in tutte le acque intorno alla Leonida"
+        },
+        {
+          "name": "Squalo nutrice (Nurse Shark)",
+          "note": "Timido e tranquillo: sta sulle barriere coralline e di notte si raduna in gruppo vicino alla costa"
         }
       ],
       "seen": [
@@ -2187,7 +2196,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-24",
       "group": "marini",
       "emoji": "🪼",
       "short": "Traslucida e bioluminescente.",
@@ -2199,6 +2208,10 @@
         {
           "name": "Medusa quercia (Moon Jellyfish)",
           "note": "Traslucida e senza lunghi tentacoli: acque profonde, a volte lungo la costa"
+        },
+        {
+          "name": "Caravella portoghese (Portuguese Man O' War)",
+          "note": "Galleggia in superficie da sud-est a nord-ovest: la sua puntura può essere mortale, stai lontano"
         }
       ],
       "moreSources": [
@@ -2250,28 +2263,6 @@
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing"
       ]
-    },
-    {
-      "id": "col-fauna-gambero",
-      "categoryId": "cat-fauna",
-      "name": "Gambero di fiume",
-      "districtId": null,
-      "directions": "Fa parte della fauna di Leonida, ma non è ancora stato avvistato.",
-      "reward": null,
-      "image": null,
-      "status": "da verificare",
-      "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-07",
-      "group": "paludi",
-      "emoji": "🦞",
-      "short": "Non ancora avvistato.",
-      "scientificName": "Procambarus alleni",
-      "temperament": "innocuo",
-      "habitat": "Paludi: non ancora avvistato",
-      "protectedReal": "no"
     },
     {
       "id": "col-fauna-balena",
@@ -2580,35 +2571,6 @@
       ]
     },
     {
-      "id": "col-fauna-canarino",
-      "categoryId": "cat-fauna",
-      "name": "Canarino",
-      "districtId": "dis-grassrivers",
-      "directions": "Compare in primo piano in uno spot TV.",
-      "reward": null,
-      "status": "da verificare",
-      "source": "stampa",
-      "sourceUrl": "https://vice-central.com/tous-les-animaux-de-gta-vi-la-faune-de-leonida-recensee/#habitat-oiseaux",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-07",
-      "imageUrl": "https://vice-central.com/wp-content/uploads/2026/08/sanglier-lapin-canari-gta-6-1024x573-1.jpg",
-      "uncertain": true,
-      "group": "uccelli",
-      "emoji": "🐤",
-      "short": "Compare solo in una pubblicità TV, non ancora nel mondo aperto.",
-      "seen": [
-        {
-          "where": "Spot TV dell'Extended Look",
-          "what": "In primo piano"
-        }
-      ],
-      "scientificName": "Serinus canaria",
-      "temperament": "innocuo",
-      "habitat": "Solo in uno spot TV",
-      "protectedReal": "no"
-    },
-    {
       "id": "col-fauna-pesci-esotici",
       "categoryId": "cat-fauna",
       "name": "Pesci esotici",
@@ -2644,38 +2606,6 @@
         "dis-keys"
       ],
       "protectedReal": "no"
-    },
-    {
-      "id": "col-fauna-bisonti",
-      "categoryId": "cat-fauna",
-      "name": "Bisonti",
-      "districtId": null,
-      "directions": "Compaiono solo in una pubblicità televisiva, non nel mondo aperto. Rockstar ha già usato questo espediente: in GTA V i cavalli comparivano negli spot senza essere mai presenti a Los Santos.",
-      "reward": null,
-      "image": "assets/img/vice/fauna/col-fauna-bisonti.jpg",
-      "status": "da verificare",
-      "source": "stampa",
-      "sourceUrl": "https://vice-central.com/tous-les-animaux-de-gta-vi-la-faune-de-leonida-recensee/",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-07",
-      "group": "foresta",
-      "emoji": "🦬",
-      "short": "Compaiono solo in una pubblicità TV, non ancora nel mondo aperto.",
-      "seen": [
-        {
-          "where": "Spot TV dell'Extended Look",
-          "what": "Unica apparizione"
-        }
-      ],
-      "trivia": [
-        "In GTA V i cavalli comparivano negli spot ma non a Los Santos."
-      ],
-      "imageUrl": "https://vice-central.com/wp-content/uploads/2026/08/canard-bison-gta-6-1024x574-1.jpg",
-      "scientificName": "Bison bison",
-      "temperament": "territoriale",
-      "habitat": "Solo in uno spot TV, non nel mondo aperto",
-      "protectedReal": "—"
     },
     {
       "id": "col-fauna-conigli",
@@ -5571,14 +5501,17 @@
       "name": "Casa di Jason",
       "districtId": "dis-keys",
       "directions": "Key Lento, casa di Jason: una mattina Lucia in cucina dice che va a meditare ed esce sul balcone dei pesi. Seguila, guardala e scegli «Accetta». Vale 1 meditazione.",
-      "missable": "Si fa solo nel capitolo 1, prima delle ultime tre missioni principali. Non è certo che serva per il trofeo «Mentalità positiva»: nel dubbio falla.",
+      "missable": "Si fa solo nel capitolo 1, prima delle ultime tre missioni principali. Non serve per il trofeo «Mentalità positiva» (contano solo i punti viola sulla mappa) né per il 100% (bastano 15 meditazioni su 18): falla se ti va.",
       "chapter": 1,
       "status": "da verificare",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      ]
     },
     {
       "id": "col-meditazione-2",
@@ -22060,7 +21993,7 @@
     },
     {
       "categoryId": "cat-stili",
-      "name": "Orologio di lusso · Mamey Cir",
+      "name": "Orologio di lusso · B&G Ark Royal Ashore (Mamey Cir)",
       "districtId": "dis-waning-sands",
       "directions": "Waning Sands, Mamey Cir: nella camera da letto della casa bianca con i bancali di compost e la Monagne XL rossa nel vialetto (la stessa della rivista Endowed). Gli orologi hanno l'icona dorata e si raccolgono, non si scansionano.",
       "sourceUrl": "https://www.screenhype.co.uk/all-magazines-books-comics-locations-in-gta-6/",
@@ -22069,7 +22002,13 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-11-21",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "image": "assets/img/vice/collezionabili/col-stili-12.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-003.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
     },
     {
       "categoryId": "cat-relitti",
@@ -23796,6 +23735,1297 @@
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "status": "da verificare",
       "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-51",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 51",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, lungomare di Downtown vicino alla ruota panoramica (chioschi Blazed Burgers e Lizzy's Glizzies): sulla passerella, proprio davanti alla cabina.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-52",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 52",
+      "districtId": "dis-ambrosia",
+      "directions": "Belville, vicino al canestro e al negozio Empowered Electronics: davanti alla casa.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-53",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 53",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Lummox County, Redhill: disteso su una roccia accanto al fiume, vicino al treno deragliato e alla stazione di Redhill.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-54",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 54",
+      "districtId": "dis-ambrosia",
+      "directions": "Ambrosia, vicino alla caserma dei pompieri e alla stazione: accanto alla venditrice ambulante.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-55",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 55",
+      "districtId": null,
+      "directions": "Rialto Islands, vicino al cantiere: proprio sotto il cartello «For Sale / For Lease».",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-fenicotteri-55.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-hidden-package-163.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-fenicotteri-56",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 56",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Lummox County, Grayson: davanti alla casa vicino all'officina Ledford Motorcycle Workshop.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-57",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 57",
+      "districtId": null,
+      "directions": "Leonard County, a nord di Waning Sands, dalle parti dei salti del Richard Barebone Overpass: il primo dei due fenicotteri vicini.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-58",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 58",
+      "districtId": null,
+      "directions": "Leonard County, a nord di Waning Sands, dalle parti dei salti del Richard Barebone Overpass: il secondo dei due fenicotteri vicini.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fenicotteri-59",
+      "categoryId": "cat-fenicotteri",
+      "name": "Fenicottero 59",
+      "districtId": null,
+      "directions": "Lummox County, isoletta a nord-ovest di Okchiloha Bay: in cima all'isola, accanto alla cassetta gialla. Lì c'è solo questo.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-fenicotteri-59.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-hidden-package-135.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-29",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Catalan Key",
+      "districtId": "dis-vice-city",
+      "directions": "Catalan Key, vicino al faro: al secondo piano, sul lato della piscina (sud-ovest). Entra saltando giù dal tetto. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-30",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Capri, secondo piano",
+      "districtId": "dis-capri",
+      "directions": "Capri, nel centro: nella camera al secondo piano, sul comodino di destra. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-31",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Crowex Ambassador (Lake Tallaloko)",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Lummox County, Lake Tallaloko: nella cassaforte della baita (vicino c'è anche il Tallaloko Knife). Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-32",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Saber Shipping (Rockridge)",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Rockridge, Saber Shipping Facility (l'operazione dei Guardia Brothers): all'ultimo piano, nella stanza con la cassaforte. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-33",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Crowex Octane 'Orca' (Kingpin Bowling)",
+      "districtId": "dis-port-gellhorn",
+      "directions": "Port Gellhorn, Kingpin Bowling: in una delle stanze sul retro del bowling. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-stili-33.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-006.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-34",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · casa del VR gamer (Key Lento)",
+      "districtId": "dis-keys",
+      "directions": "Key Lento, vicino al Manatee's Rest: nella cassaforte della casa del giocatore di realtà virtuale. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-35",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Crosstown",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Crosstown, accanto al Marbelle Hotel: dentro una cassaforte; il codice lo trovi al secondo piano. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-stili-35.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-008.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-36",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Novak Laurent Argonaut (Capri)",
+      "districtId": "dis-capri",
+      "directions": "Capri, vicino al Volcano Coffee Co.: sul letto della camera padronale. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-stili-36.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-009.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-37",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Kaleidoscope (Rialto Islands)",
+      "districtId": null,
+      "directions": "Rialto Islands: su un tavolo in una camera al piano di sopra. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-38",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · appartamento di Key Lento",
+      "districtId": "dis-keys",
+      "directions": "Key Lento, vicino al Manatee's Rest e al supermercato 24/7: nella camera da letto dell'appartamento. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-39",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Ashure Chrono (Rialto Islands)",
+      "districtId": null,
+      "directions": "Rialto Islands, vicino al cantiere: sul tavolo al piano di sopra. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-40",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Crowex Ambassador (Rialto Islands)",
+      "districtId": null,
+      "directions": "Rialto Islands: sul tavolo della camera da letto, accanto alla cassaforte. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-41",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · B&G Ark Royal Quantum (Capri)",
+      "districtId": "dis-capri",
+      "directions": "Capri, vicino al Vela Rota Drive Garage: nella cassaforte della casa del giocatore di realtà virtuale. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-stili-41.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-014.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-42",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · B&G Ark Royal Ashore (relitto di Belpoint)",
+      "districtId": "dis-capri",
+      "directions": "Belpoint, nel relitto della nave: dentro la cassaforte (la combinazione è dietro il quadro). Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-43",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · B&G Ark Royal Ashore (Capri nord)",
+      "districtId": "dis-capri",
+      "directions": "Capri nord, vicino al Capri Classic e al distributore Xero: nella camera al piano di sopra. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-44",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Crowex Submerge 'Ratface' (Vice Beach)",
+      "districtId": "dis-vice-beach",
+      "directions": "Vice Beach, vicino all'Harrison Harbor Rooftop Bar: all'ultimo piano (attico), a destra appena passi la porta. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-stili-44.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-017.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-45",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Little Cuba, cassaforte",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Little Cuba, vicino alla Farmacia: dentro una cassaforte. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-46",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · B&G Ark Royal Ashore (Balsero)",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Balsero, Leonida Carrier Warehouse: è uno degli oggetti di valore del covo della banda. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-47",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Novak (Little Cuba)",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Little Cuba, nello stesso palazzo della Farmacia: nella stanza accanto al bagno con il carrello. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-48",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · Crowex Octane Elite (Palmer Fishing)",
+      "districtId": "dis-grassrivers",
+      "directions": "Watson Bay, Palmer Fishing Warehouse: nella cassaforte al piano di sopra (codice ⟦1886⟧). Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-stili-49",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · ripostiglio di Vice City",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, verso il Port VC Tunnel: nel ripostiglio, accanto alla cassa SCOOP. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-stili-49.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-022.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-50",
+      "categoryId": "cat-stili",
+      "name": "Orologio di lusso · B&G Ark Royal Quantum (Watson Bay)",
+      "districtId": "dis-grassrivers",
+      "directions": "Watson Bay, covo de La Polilla Negra: sulla scrivania dentro la casa, durante l'operazione. Gli orologi hanno l'icona dorata e si raccolgono.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "image": "assets/img/vice/collezionabili/col-stili-50.webp",
+      "imageUrl": "https://fbritoferreira.github.io/gta6/screenshots/gta6-luxury-watch-023.webp",
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-stili-51",
+      "categoryId": "cat-stili",
+      "name": "Barba (Jason) · Van Dyke",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Decor District, vicino al negozio Nola: sulla rivista di stile in mezzo al centro commerciale, accanto alla grande struttura rotonda con le scale; scansionala con WAiNK.",
+      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-unico-alligatore",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-grassrivers",
+      "name": "Alligatore unico (Unique Swamp Alligator)",
+      "group": "paludi",
+      "emoji": "🐊",
+      "short": "Esemplare unico: un alligatore pieno di cicatrici, dal corpo sporco di palude, molto resistente.",
+      "temperament": "predatore",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. Buckskin Swamp, nel cuore della palude a ovest di Vice City. Premio da 7.900 a 13.750 $; per un'uccisione perfetta lo Shrewsbury SM-69.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-unico-orso",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-hamlet",
+      "name": "Orso nero unico (Unique Black Bear)",
+      "group": "foresta",
+      "emoji": "🐻",
+      "short": "Esemplare unico: un grosso orso che sfugge da anni ai guardiacaccia. Pericoloso se lo provochi.",
+      "temperament": "predatore",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. A sud di Hamlet, al margine meridionale della città. Premio da 6.800 a 12.000 $; per un'uccisione perfetta lo Shrewsbury SM-69.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-unico-cinghiale",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-port-gellhorn",
+      "name": "Cinghiale unico (Unique Wild Boar)",
+      "group": "foresta",
+      "emoji": "🐗",
+      "short": "Esemplare unico: un cinghiale strano e aggressivo, con il pelo particolare e una criniera lunghissima; le zanne rotte feriscono ancora.",
+      "temperament": "aggressivo",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. Wild Hog Point, a ovest di Port Gellhorn, vicino alla vecchia stazione radar. Premio da 10.500 a 18.250 $; per un'uccisione perfetta lo Shrewsbury SM-69.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-unico-coyote",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-ambrosia",
+      "name": "Coyote unico (Unique Coyote)",
+      "group": "foresta",
+      "emoji": "🐺",
+      "short": "Esemplare unico: un coyote arruffato color oro-arancio che attacca le persone appena le vede.",
+      "temperament": "aggressivo",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. Nelle fattorie a nord di Belville. Premio da 9.500 a 16.750 $; per un'uccisione perfetta l'Hawk & Little Mediator.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-unico-coccodrillo",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-grassrivers",
+      "name": "Coccodrillo unico (Unique Crocodile)",
+      "group": "paludi",
+      "emoji": "🐊",
+      "short": "Esemplare unico: un coccodrillo nerissimo con le zanne che gli bucano il muso, sembra preistorico. Molto pericoloso.",
+      "temperament": "predatore",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. Su un'isola a sud-est di Wetman Bay, a ovest del Cottonmouth Lake. Premio da 16.250 a 28.250 $; per un'uccisione perfetta lo Shrewsbury SM-69.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-unico-cervo",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Cervo unico (Unique Buck)",
+      "group": "foresta",
+      "emoji": "🦌",
+      "short": "Esemplare unico: un maschio di cervo dalla coda bianca con corna enormi. Ti carica se ti avvicini.",
+      "temperament": "aggressivo",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. Sulla costa a nord-est di Grayson. Premio da 6.400 a 11.250 $; per un'uccisione perfetta lo Shrewsbury SM-69.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-unico-volpe-bianca",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Volpe bianca unica (Unique White Fox)",
+      "group": "foresta",
+      "emoji": "🦊",
+      "short": "Esemplare unico: una volpe dal pelo candido e dalle orecchie lunghe, dall'aria quasi magica.",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. Vicino alla Howe Dairy, nel nord di Emerald Springs (a est di Port Gellhorn, a nord dell'Emerald River). Premio da 10.500 a 18.250 $; per un'uccisione perfetta l'Hawk & Little Mediator.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-unica-pantera",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-capri",
+      "name": "Pantera unica (Unique Panther)",
+      "group": "foresta",
+      "emoji": "🐆",
+      "short": "Esemplare unico: una pantera dal pelo viola che ricorda una tigre dai denti a sciabola. Pericolosissima.",
+      "temperament": "predatore",
+      "directions": "Si caccia per Bret: compare solo dopo che lui ti manda l'indizio (dal capitolo 2) e non ha una zona segnata sulla mappa. Sull'isola di Belpoint, a ovest di Capri. Premio da 8.600 a 15.000 $; per un'uccisione perfetta lo Shrewsbury SM-69.",
+      "actions": [
+        "Cacciare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-capra-alpina",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Capra alpina",
+      "group": "domestici",
+      "emoji": "🐐",
+      "short": "Nel gioco: Alpine Goat. La riconosci da corna e barbetta; nelle fattorie carica chi si avvicina troppo.",
+      "scientificName": "Capra hircus",
+      "temperament": "aggressivo",
+      "habitat": "Fattorie",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-megattera",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Megattera",
+      "group": "marini",
+      "emoji": "🐋",
+      "short": "Nel gioco: Humpback Whale. La balena che salta fuori dall'acqua: pinne lunghissime e bozzi sulla testa.",
+      "scientificName": "Megaptera novaeangliae",
+      "temperament": "innocuo",
+      "habitat": "Oceano aperto, al largo",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-capodoglio",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Capodoglio",
+      "group": "marini",
+      "emoji": "🐋",
+      "short": "Nel gioco: Sperm Whale. Testa grande e squadrata; si vede ogni tanto al largo, nelle acque profonde.",
+      "scientificName": "Physeter macrocephalus",
+      "temperament": "innocuo",
+      "habitat": "Oceano profondo intorno alla Leonida",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-anatra-pechino",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Anatra di Pechino",
+      "group": "uccelli",
+      "emoji": "🦆",
+      "short": "Nel gioco: American Pekin Duck. Anatra domestica grossa e tutta bianca, col becco lungo.",
+      "temperament": "innocuo",
+      "habitat": "Fattorie",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-gufo-virginia",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Gufo della Virginia",
+      "group": "uccelli",
+      "emoji": "🦉",
+      "short": "Nel gioco: Eastern Great Horned Owl. Il gufo con i ciuffi a forma di corna: caccia di notte, anche in città.",
+      "scientificName": "Bubo virginianus",
+      "temperament": "innocuo",
+      "habitat": "Ovunque, anche in città; esce di notte",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-ciuffolotto-messicano",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Ciuffolotto messicano",
+      "group": "uccelli",
+      "emoji": "🐦",
+      "short": "Nel gioco: House Finch. Uccellino invasivo con la testa rossa, tra boschi del nord e città.",
+      "scientificName": "Haemorhous mexicanus",
+      "temperament": "innocuo",
+      "habitat": "Boschi del nord e città",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-falco-pellegrino",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Falco pellegrino",
+      "group": "uccelli",
+      "emoji": "🦅",
+      "short": "Nel gioco: Peregrine Falcon. L'animale più veloce del mondo: in città caccia gli altri uccelli in picchiata.",
+      "scientificName": "Falco peregrinus",
+      "temperament": "innocuo",
+      "habitat": "Città",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-poiana-spallerosse",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Poiana spallerosse",
+      "group": "uccelli",
+      "emoji": "🦅",
+      "short": "Nel gioco: Red-Shouldered Hawk. Rapace rossiccio con la coda lunga, comune tra paludi e boschi.",
+      "scientificName": "Buteo lineatus",
+      "temperament": "innocuo",
+      "habitat": "Paludi e boschi",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-ara-macao",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Ara macao",
+      "group": "uccelli",
+      "emoji": "🦜",
+      "short": "Nel gioco: Scarlet Macaw. Il pappagallo rosso, giallo e blu che imita le voci: si trova solo in cattività.",
+      "scientificName": "Ara macao",
+      "temperament": "innocuo",
+      "habitat": "Solo in cattività",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-cacatua",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Cacatua ciuffogiallo",
+      "group": "uccelli",
+      "emoji": "🦜",
+      "short": "Nel gioco: Yellow-Crested Cockatoo. Il pappagallo bianco con la cresta gialla: si trova solo in cattività.",
+      "scientificName": "Cacatua sulphurea",
+      "temperament": "innocuo",
+      "habitat": "Solo in cattività",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-tonno-rosso",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Tonno rosso",
+      "group": "marini",
+      "emoji": "🐟",
+      "short": "Nel gioco: Atlantic Bluefin Tuna. Il tonno più grande: nuota nelle acque profonde ed è uno dei pochi pesci a sangue caldo.",
+      "scientificName": "Thunnus thynnus",
+      "temperament": "innocuo",
+      "habitat": "Oceano profondo",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-pesce-vela",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pesce vela",
+      "group": "marini",
+      "emoji": "🐟",
+      "short": "Nel gioco: Atlantic Sailfish. Pinna dorsale enorme e muso ad ago: sta nelle acque fredde e profonde a est.",
+      "scientificName": "Istiophorus albicans",
+      "temperament": "innocuo",
+      "habitat": "Acque profonde a est della Leonida",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-manta-gigante",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Manta gigante",
+      "group": "marini",
+      "emoji": "🐟",
+      "short": "Nel gioco: Giant Oceanic Manta Ray. Plana nelle acque profonde con le sue grandi pinne a forma di ali.",
+      "scientificName": "Mobula birostris",
+      "temperament": "innocuo",
+      "habitat": "Oceano profondo",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-koi",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Carpa koi",
+      "group": "marini",
+      "emoji": "🐟",
+      "short": "Nel gioco: Koi. La carpa colorata degli stagni artificiali, nei giardini dei ricchi.",
+      "scientificName": "Cyprinus rubrofuscus",
+      "temperament": "innocuo",
+      "habitat": "Laghetti artificiali d'acqua dolce",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-granchio-pietra",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Granchio di pietra",
+      "group": "marini",
+      "emoji": "🦀",
+      "short": "Nel gioco: Leonida Stone Crab. Granchio grigio-bruno delle spiagge occidentali: le sue chele sono una prelibatezza.",
+      "temperament": "innocuo",
+      "habitat": "Spiagge della costa ovest",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-pesce-spada",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pesce spada",
+      "group": "marini",
+      "emoji": "🐟",
+      "short": "Nel gioco: North Atlantic Swordfish. Lo riconosci dal rostro: predatore delle acque profonde, tutto intorno alla Leonida.",
+      "scientificName": "Xiphias gladius",
+      "temperament": "innocuo",
+      "habitat": "Oceano profondo",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-damigella-codagialla",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Damigella codagialla",
+      "group": "marini",
+      "emoji": "🐠",
+      "short": "Nel gioco: Yellowtail Damselfish. Pesciolino blu acceso con la coda gialla, nelle acque calde a sud e a ovest.",
+      "scientificName": "Microspathodon chrysurus",
+      "temperament": "innocuo",
+      "habitat": "Acque calde a sud e a ovest",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-patriot-cat",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Patriot Cat",
+      "group": "altri",
+      "emoji": "🐈",
+      "short": "Esemplare unico: un gatto tinto dalla testa alla coda con la bandiera americana.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-pitone-birmano",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pitone birmano",
+      "group": "altri",
+      "emoji": "🐍",
+      "short": "Nel gioco: Burmese Python. Si trova solo in cattività; uccide stritolando.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-alien-frenchie",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Alien Frenchie",
+      "group": "altri",
+      "emoji": "🐕",
+      "short": "Esemplare unico: un bulldog francese travestito da alieno.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-rainbow-poodle",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Rainbow Poodle",
+      "group": "altri",
+      "emoji": "🐩",
+      "short": "Esemplare unico: un barboncino tinto di tutti i colori, con la cresta.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-gertrude",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Gertrude",
+      "group": "altri",
+      "emoji": "🐩",
+      "short": "Esemplare unico: un barboncino tinto di rosa e verde, impossibile non notarlo.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-karkinos",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Karkinos",
+      "group": "altri",
+      "emoji": "🦀",
+      "short": "Esemplare unico: un granchio di terra diventato gigante in un laboratorio, da cui è scappato.",
+      "actions": [
+        "Cacciare"
+      ],
+      "directions": "Wetman Bay, sull'isola a nord di Key Lento e a ovest del Cottonmouth Lake. Bret non te lo segnala: se gli mandi la foto dopo averlo abbattuto ti paga da 11.500 a 20.250 $ (per un'uccisione perfetta lo Shrewsbury SM-69).",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ]
+    },
+    {
+      "id": "col-fauna-snowbird-raccoon",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Snowbird Raccoon",
+      "group": "altri",
+      "emoji": "🦝",
+      "short": "Esemplare unico: un procione vestito da turista in vacanza in Leonida.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-pretty-pig",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pretty Pig",
+      "group": "altri",
+      "emoji": "🐖",
+      "short": "Esemplare unico: un grosso maiale con un vestitino a balze.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-gomez",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Gomez",
+      "group": "altri",
+      "emoji": "🐈‍⬛",
+      "short": "Esemplare unico: un gatto nero tornato in vita con uno strano rito.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-baby-bonnet-cat",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Baby Bonnet Cat",
+      "group": "altri",
+      "emoji": "🐈",
+      "short": "Esemplare unico: un gatto con una cuffietta da neonato all'antica e un fiocco.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-coccodrillo-mutante",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Coccodrillo mutante (Mutated American Crocodile)",
+      "group": "altri",
+      "emoji": "🐊",
+      "short": "Esemplare unico: un coccodrillo deformato, con un'appendice in più.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-pellicano-mutante",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pellicano mutante (Mutated Eastern Brown Pelican)",
+      "group": "altri",
+      "emoji": "🐦",
+      "short": "Esemplare unico: un pellicano bruno deformato dai rifiuti industriali, con troppi occhi.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-gabbiano-mutante",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Gabbiano mutante (Mutated American Herring Gull)",
+      "group": "altri",
+      "emoji": "🐦",
+      "short": "Esemplare unico: un gabbiano reale con mutazioni innaturali.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-anatra-mutante",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Anatra mutante (Mutated Mottled Duck)",
+      "group": "altri",
+      "emoji": "🦆",
+      "short": "Esemplare unico: un'anatra marmorizzata deformata dai rifiuti industriali.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-police-poodle",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Police Poodle",
+      "group": "altri",
+      "emoji": "🐩",
+      "short": "Esemplare unico: un barboncino vestito da poliziotto.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-bob-cut-maltese",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Bob-Cut Maltese",
+      "group": "altri",
+      "emoji": "🐕",
+      "short": "Esemplare unico: un maltese con un taglio a caschetto discutibile.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "col-fauna-star-spangled-raccoon",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Star-Spangled Raccoon",
+      "group": "altri",
+      "emoji": "🦝",
+      "short": "Esemplare unico: un procione con maglietta e cappello a stelle e strisce.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Animals",
+      "status": "da verificare",
+      "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-24"

@@ -1997,14 +1997,18 @@
           "id": "poi-ricettatore-randy",
           "name": "Ricettatore: Randy",
           "kind": "Ricettatore",
-          "description": "A Balsero. Compra le auto di lusso con localizzatore avanzato che sono nella sua lista di 16. Resta disponibile anche dopo la storia. Sulla mappa ha l'icona verde con le iniziali «RK».",
+          "description": "A Balsero, al Leonida Auto World: il piazzale delle aste d'auto proprio di fronte al mercato delle pulci di Tisha-Wocka (sui manifesti l'indirizzo è ancora «Tisha-Wocka», il vecchio nome della zona). Compra le auto di lusso con localizzatore avanzato che sono nella sua lista di 16. Resta disponibile anche dopo la storia. Sulla mappa ha l'icona verde con le iniziali «RK».",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-24",
+          "moreSources": [
+            "https://gta.wiki/w/Tisha-Wocka",
+            "https://gta.wiki/w/Car_Service"
+          ]
         },
         {
           "id": "poi-top-fun-balsero",
@@ -3650,16 +3654,17 @@
           "id": "poi-cloth-aline-s-thrift-store",
           "name": "Aline's Thrift Store",
           "kind": "Abbigliamento economico",
-          "description": "Contea di Vice-Dale (quartiere da precisare). Vestiti usati: i negozi della stessa marca vendono gli stessi capi, quindi ne basta uno. C'è il camerino, dove puoi anche preparare completi e metterli nel bagagliaio. Sulla mappa: maglietta arancione.",
+          "description": "Vice City, La Perle. Vestiti usati: i negozi della stessa marca vendono gli stessi capi, quindi ne basta uno. C'è il camerino, dove puoi anche preparare completi e metterli nel bagagliaio. Sulla mappa: maglietta arancione.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-11-24",
           "moreSources": [
-            "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+            "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
+            "https://gta.wiki/w/Here,_Kitty_Kitty"
           ]
         },
         {
@@ -5098,25 +5103,6 @@
           "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3b/GTAVITrailer-GTAVI-SS20.png"
         },
         {
-          "id": "poi-gsm-key-lento-store",
-          "name": "Key Lento Store",
-          "kind": "Minimarket",
-          "description": "Key Lento, vicino al Marbles e alla casa di Jason. Nell'elenco dei minimarket della mappa un «Key Lento Store» non c'è: a Key Lento ci sono il Leonida Key Lento Mini Mart e il 247 (scheda «Minimarket – Leonida Keys»), quindi è quasi certamente uno dei due. Il nome viene dalle mappe fatte prima dell'uscita.",
-          "xy": [
-            2502,
-            -3735
-          ],
-          "status": "da verificare",
-          "source": "community",
-          "sourceUrl": "https://www.gtasixmap.com/",
-          "spoilerLevel": 0,
-          "example": false,
-          "updatedAt": "2026-11-22",
-          "moreSources": [
-            "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-          ]
-        },
-        {
           "id": "poi-key-lento-marina-club",
           "name": "Key Lento Marina Club",
           "kind": "Marina / club nautico",
@@ -5435,14 +5421,17 @@
           "id": "poi-smash-the-siren-s-chest",
           "name": "The Siren's Chest",
           "kind": "Gioielleria (rapina)",
-          "description": "Nelle Keys, nella parte sud. Gioielleria rapinabile dalla metà del capitolo 3: spaventa il personale, spegni l'allarme nel retro, poi rompi le vetrine; bottino 1.000–10.000 $. Sicurezza bassa.",
+          "description": "Key Lento, parte sud-ovest. Nel capitolo 1, mentre prepari la casa per il ritorno di Lucia, qui compri la collana Tomas fatta su misura per lei (475 $): dopo il capitolo non si può più. Dalla metà del capitolo 3 diventa una gioielleria da rapinare: spaventa il personale, spegni l'allarme nel retro, poi rompi le vetrine; bottino 1.000–10.000 $. Sicurezza bassa.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
           "image": null,
-          "spoilerLevel": 3,
+          "spoilerLevel": 1,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-24",
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/All_Chapter_1_Missables"
+          ]
         },
         {
           "id": "poi-smash-timeless-peculiars",

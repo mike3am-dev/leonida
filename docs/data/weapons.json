@@ -1832,7 +1832,8 @@
         "https://www.ign.com/wikis/gta-6/Weapons",
         "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
         "https://game8.co/games/GTA-6/archives/638927",
-        "https://game8.co/games/GTA-6/archives/638868"
+        "https://game8.co/games/GTA-6/archives/638868",
+        "https://gta.wiki/w/The_Furverts"
       ],
       "caliber": "9 mm",
       "magazine": "30 colpi",
@@ -1853,7 +1854,8 @@
             "accuracy": 4.2,
             "handling": 7.1,
             "range": 4.0
-          }
+          },
+          "howToGet": "Incontro casuale di notte: un ragazzo in costume da volpe circondato dalla polizia. Se lo aiuti e lo porti in salvo (prendi tre stelle di sospetto) fino al covo dei suoi amici a Starfish Island, alla fine scegli tra 15.000 $ e questa arma (gta.wiki)."
         },
         {
           "name": "Dazzler DW-9",
@@ -3878,7 +3880,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-how-to-get-sniper-rifle/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-24",
       "caliber": ".50 BFG",
       "magazine": "5 colpi",
       "fireMode": "Otturatore girevole",
@@ -3893,7 +3895,8 @@
       "moreSources": [
         "https://playday.one/2026/11/18/all-weapons-in-gta-6/",
         "https://www.ign.com/wikis/gta-6/Weapons",
-        "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+        "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+        "https://www.videogameschronicle.com/guide/gta-6-serial-killer-missing-persons-locations/"
       ],
       "variants": [
         {
@@ -3903,7 +3906,8 @@
             "accuracy": 9.0,
             "handling": 1.4,
             "range": 8.5
-          }
+          },
+          "howToGet": "Nella miniera abbandonata di Kalaga Reservoir (Lummox County), quella di una serie facoltativa del capitolo 2 che si gioca da soli: si può tornare a prenderla anche dopo (VGC)."
         }
       ],
       "variantsSource": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
@@ -4243,11 +4247,19 @@
         "Nome inglese del gioco; il nome italiano non è ancora noto"
       ],
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-24",
       "price": "275 $",
       "moreSources": [
-        "https://www.rockpapershotgun.com/gta-6-all-weapons"
-      ]
+        "https://www.rockpapershotgun.com/gta-6-all-weapons",
+        "https://game8.co/games/GTA-6/archives/639930"
+      ],
+      "variants": [
+        {
+          "name": "Cursed Knife",
+          "howToGet": "Little Hardin Island, il faro sulla punta nord, di notte (va finito entro le 4): ⟦sali in cima al faro, scendi e guarda la foto in fondo alle scale; nell'edificio abbandonato a nord-ovest sfonda la porta e leggi il libro che cade dal camino; poi vai in barca verso est finché sale la nebbia e tuffati: il coltello è sul fondo, sotto la barca⟧. La muta aiuta ma non serve."
+        }
+      ],
+      "variantsSource": "https://game8.co/games/GTA-6/archives/639930"
     },
     {
       "id": "wpn-survival-knife",
@@ -4270,20 +4282,6 @@
       "moreSources": [
         "https://www.rockpapershotgun.com/gta-6-all-weapons"
       ]
-    },
-    {
-      "id": "wpn-cursed-knife",
-      "name": "Cursed Knife",
-      "manufacturer": null,
-      "class": "corpo-a-corpo",
-      "description": "Coltello da mischia che IGN mette tra le armi bianche normali del gioco; dove si trova non è ancora indicato.",
-      "status": "da verificare",
-      "source": "stampa",
-      "sourceUrl": "https://www.ign.com/wikis/gta-6/Melee_Weapons",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-21",
-      "image": null
     },
     {
       "id": "wpn-donnies-knife",

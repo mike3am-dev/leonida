@@ -3896,7 +3896,8 @@
         "https://www.thebiglead.com/gta-6-cast-list/",
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.powerpyx.com/gta-6-linda-character/"
+        "https://www.powerpyx.com/gta-6-linda-character/",
+        "https://gta.wiki/w/Linda_(GTA_VI)"
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-walkthrough-overnight-charges-3-768x432.jpg",
       "imageCredit": "PowerPyx (screenshot)",
@@ -4272,7 +4273,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-24",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
@@ -4280,7 +4281,8 @@
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.ign.com/wikis/gta-6/Credit_Check_Walkthrough",
         "https://www.ign.com/wikis/gta-6/The_Missing_Link_Walkthrough",
-        "https://www.powerpyx.com/gta-6-andrea-character/"
+        "https://www.powerpyx.com/gta-6-andrea-character/",
+        "https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough-how-to-scope-out-the-bank/"
       ],
       "extras": [
         {
@@ -4343,7 +4345,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-24",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
@@ -4351,7 +4353,8 @@
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.ign.com/wikis/gta-6/Security_Expert_Walkthrough",
         "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
-        "https://www.powerpyx.com/gta-6-nicole-park-character/"
+        "https://www.powerpyx.com/gta-6-nicole-park-character/",
+        "https://www.videogameschronicle.com/guide/gta-6-security-expert-mission-walkthrough-how-to-find-and-rescue-nicole/"
       ],
       "extras": [
         {
@@ -5181,24 +5184,26 @@
       "role": "Il figlio di Michael, da GTA V",
       "isProtagonist": false,
       "tagline": "«Soffre di successo».",
-      "bio": "Il figlio di Michael De Santa, il protagonista di GTA V, oggi trentenne, coi baffi e i capelli lunghi. Lo trovi al Jack of Hearts, dove fa l'influencer delle criptovalute e il «figlio di papà». Sembra conoscere Jason da tempo.",
-      "districtId": null,
-      "firstMissionId": null,
+      "bio": "Il figlio di Michael De Santa, il protagonista di GTA V, oggi trentenne, coi baffi e i capelli lunghi. Fa il produttore di film a Vinewood e gira per Vice City in cerca di soldi per il prossimo, anche tra i giri delle criptovalute. Lo incontri al Jack of Hearts: Jason decide se dargli un tavolo VIP, e se lo lasci entrare chiede un favore anche a Lucia.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-headliners",
       "relations": [
-        "chr-jason"
+        "chr-jason",
+        "chr-lucia",
+        "chr-briana"
       ],
       "image": "assets/img/vice/personaggi/chr-jimmy-de-santa.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
-      "sourceUrl": "https://www.gtaboom.com/gta-6-brings-back-niko-bellic-jimmy-de-santa-and-valentina-7c7e",
+      "sourceUrl": "https://gta.wiki/w/Jimmy_De_Santa",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://gta.wiki/w/Jimmy_De_Santa",
+        "https://www.gtaboom.com/gta-6-brings-back-niko-bellic-jimmy-de-santa-and-valentina-7c7e",
         "https://www.hindustantimes.com/trending/jimmy-de-santa-returns-in-gta-vi-michaels-son-from-gta-v-seems-to-know-jason-from-way-back-niko-bellic-valentina-return-too-101795167097097.html"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-24",
       "insight": "",
       "extras": [
         {
@@ -5751,22 +5756,27 @@
       "name": "Papa Audacity",
       "role": "Dirigente di AudaCity",
       "isProtagonist": false,
-      "tagline": "Un lancio col paracadute per vendere una criptovaluta.",
-      "bio": "Un pezzo grosso di AudaCity, padre di uno degli ingegneri dell'azienda. Chiama Lucia per una trovata pubblicitaria: lanciarsi col paracadute dal Piker Financial Center fino a Fenestra Plaza, a Tequesta, per attirare gli investitori del tech sulla criptovaluta Dacity.",
+      "tagline": "Acrobazie a rischio della vita, per vendere una criptovaluta.",
+      "bio": "Lo stuntman in tuta bianca che fa da testimonial ad AudaCity e alla sua criptovaluta Dacity; uno degli ingegneri dell'azienda è suo figlio. Nel capitolo 3 un volantino nell'atrio del Bayside Apartment ti manda a un parco nella punta sud di Vice Beach, dove lo trovi a uno spettacolo promozionale. Da lì parte una serie di cinque missioni facoltative di acrobazie, in moto, col paracadute e in aereo, con Jason o con Lucia: tra una missione e l'altra passano alcuni giorni di gioco prima che ti richiami.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-the-unknown-stuntman",
       "relations": [
-        "chr-lucia"
+        "chr-lucia",
+        "chr-jason"
       ],
       "image": "assets/img/vice/personaggi/chr-papa-audacity.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
-      "sourceUrl": "https://gta.wiki/w/Papa_Audacity",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://gta.wiki/w/Strangers_%26_Freaks",
         "https://gta.wiki/w/Papa_Audacity",
-        "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/"
+        "https://gta.wiki/w/Strangers_%26_Freaks",
+        "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/",
+        "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/",
+        "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
+        "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
       ],
       "spoilerLevel": 3,
       "example": false,
@@ -5775,7 +5785,7 @@
       "extras": [
         {
           "source": "stampa",
-          "text": "Lo interpreta Brian Furey: titoli di coda pubblicati da Rockstar il 19/11, tra i ruoli principali. Per gta.wiki ha una serie di 4 missioni facoltative dal capitolo 3; la descrizione della prima viene ancora da un video trapelato a ottobre 2026."
+          "text": "Lo interpreta Brian Furey: titoli di coda pubblicati da Rockstar il 19/11, tra i ruoli principali. PowerPyx (24/11) conta cinque missioni nella sua serie, tutte del capitolo 3; gta.wiki ne dava quattro e descriveva la prima da un video trapelato a ottobre."
         }
       ],
       "imageUrl": "https://gta.wiki/images/thumb/PapaAudacity-GTAVI-PreloadTrailer.png/600px-PapaAudacity-GTAVI-PreloadTrailer.png?ae908",
@@ -6397,19 +6407,19 @@
       "image": "assets/img/vice/personaggi/chr-pete-galeki.png",
       "status": "verificato",
       "source": "stampa",
-      "sourceUrl": "https://gta.wiki/w/Pete_Galeki",
+      "sourceUrl": "https://gta.wiki/w/Pete_Galecki",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-galecki-character/",
         "https://www.rockstargames.com/VI/credits"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-24",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
-          "text": "Lo interpreta Corey Sorenson: titoli di coda pubblicati da Rockstar il 19/11, dove è il sergente Pete Galeki. PowerPyx scrive «Galecki»."
+          "text": "Lo interpreta Corey Sorenson: nei titoli di coda di Rockstar (19/11) è il sergente Pete Galeki; PowerPyx e gta.wiki (dal 24/11) scrivono «Galecki». Teniamo il nome dei titoli di coda."
         }
       ],
       "imageUrl": "https://gta.wiki/images/UnnamedVCPDOfficer-GTAVI-AnExtendedLook-Portrait.png",
@@ -8197,6 +8207,85 @@
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dumpster-man-dumpster-lawyer-character/",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "insight": "",
+      "extras": []
+    },
+    {
+      "id": "chr-d-man",
+      "name": "D-Man",
+      "role": "Aviatore della marina",
+      "isProtagonist": false,
+      "tagline": "Il tavolo da biliardo è suo, dice lui.",
+      "bio": "Uno degli aviatori della base aerea di Mile Zero, a Goose Key, che passano le serate al Rusty Anchor di Key Lento. La sera in cui Lucia esce di prigione lui e i suoi amici si mettono contro Jason per il biliardo, e la cosa si chiude a pugni fuori dal bar.",
+      "districtId": "dis-keys",
+      "firstMissionId": "mis-coming-home",
+      "relations": [
+        "chr-jason",
+        "chr-lucia",
+        "chr-donnie"
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://gta.wiki/w/D-Man",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Coming_Home_Walkthrough"
+      ],
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "insight": "",
+      "extras": []
+    },
+    {
+      "id": "chr-elonzo",
+      "name": "Elonzo",
+      "role": "Amico di Andrés de León",
+      "isProtagonist": false,
+      "tagline": "Completo rosa e occhiali scuri, anche di notte.",
+      "bio": "Un amico di Andrés de León: scende con lui dal jet privato quando Jason lo va a prendere, nel capitolo 4. Capelli neri, completo rosa e occhiali da sole anche dopo il tramonto; frequenta gente dello spettacolo.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-el-megamundo",
+      "relations": [
+        "chr-andres",
+        "chr-jason"
+      ],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-elonzo-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-24",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Rodrigo Lopresti: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-jackson-poligono",
+      "name": "Jackson",
+      "role": "Incontro casuale al poligono",
+      "isProtagonist": false,
+      "tagline": "Mutande antiproiettile, garantite.",
+      "bio": "Un tipo che si fa vivo al Griffin Shooting Range dopo che hai preso tutte e tre le medaglie d'oro di una sfida. Ti chiede una mano per una presentazione agli investitori: lo accompagni all'incontro e lì gli spari dove fa più male, per dimostrare che le sue mutande antiproiettile funzionano. Ti manda 10.000 $. Non è una missione: non conta per «Sconosciuti e folli» né per il 100%.",
+      "districtId": "dis-vice-city",
+      "firstMissionId": null,
+      "relations": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-jackson-character/",
       "moreSources": [],
       "spoilerLevel": 0,
       "example": false,
