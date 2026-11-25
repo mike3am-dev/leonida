@@ -19,7 +19,11 @@ const heart = (on) => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 
 const COVER = 9;
 const hidden = (s) => !s.mio && !revealed.has(s.id) && (Number(s.spoiler) === COVER || (s.spoiler > 0 && s.spoiler > currentAct()));
 const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler · capitolo ${s.spoiler}`);
-const spOptions = (cur = 0) => `<option value="0">Nessuno spoiler</option><option value="${COVER}" ${Number(cur) === COVER ? 'selected' : ''}>Sì: coprila per tutti</option>${[1, 2, 3, 4, 5].map((n) => `<option value="${n}" ${Number(cur) === n ? 'selected' : ''}>Sì, fino al capitolo ${n}</option>`).join('')}`;
+/** Scelta a pastiglie al posto delle tendine di sistema (Mike non le vuole): un campo nascosto più i pulsanti */
+const picks = (name, label, opts, cur) => `<div class="field"><span>${label}</span><input type="hidden" name="${name}" value="${esc(cur)}"><div class="picks" data-picks="${name}">${opts.map(([v, l]) => `<button type="button" class="pick" data-pick="${esc(v)}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join('')}</div></div>`;
+const wirePicks = (body) => body.addEventListener('click', (e) => { const b = e.target.closest('[data-pick]'); if (!b) return; const box = b.closest('[data-picks]'); box.previousElementSibling.value = b.dataset.pick; box.querySelectorAll('[data-pick]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
+const spPicks = (cur = 0) => picks('sp', 'Spoiler?', [[0, 'No'], [COVER, 'Sì, coprila per tutti'], ...[1, 2, 3, 4, 5].map((n) => [n, `Fino al capitolo ${n}`])], Number(cur) || 0);
+const zonaPicks = (zones, cur = '') => picks('zona', 'Zona', [['', 'Non lo dico'], ...zones.map((d) => [d.name, d.name])], cur || '');
 // la polvere si scopre con un tocco (spoiler.js ferma il tocco): qui si ricorda quale foto è stata scoperta, così resta scoperta
 document.addEventListener('click', (e) => { const el = e.target.closest?.('[data-shot-ink]'); if (el) revealed.add(el.dataset.shotInk); }, true);
 const revealed = new Set();
@@ -72,8 +76,8 @@ function uploadSheet(prep) {
   body.innerHTML = `<img class="shot-prev" src="${prep.preview}" alt="">
     <form data-shot-form>
       <label class="field"><span>Didascalia</span><input class="input" name="did" maxlength="280" placeholder="Tramonto su Ocean Drive…" autocomplete="off"></label>
-      <label class="field"><span>Zona</span><select class="select" name="zona"><option value="">Non lo dico</option>${zones.map((d) => `<option>${esc(d.name)}</option>`).join('')}</select></label>
-      <label class="field"><span>Spoiler?</span><select class="select" name="sp">${spOptions()}</select></label>
+      ${zonaPicks(zones)}
+      ${spPicks()}
       <button class="btn btn--accent btn--block" type="submit">Pubblica</button>
       <p class="small muted">La vedono tutti quelli della banda. Le foto con spoiler restano sotto la polvere magica: un tocco e si scoprono.</p>
     </form>`;
@@ -86,7 +90,7 @@ function uploadSheet(prep) {
       closeSheet(); toast('Scatto pubblicato'); cache = null; load();
     } catch (err) { btn.disabled = false; btn.textContent = 'Pubblica'; toast(errMsg(err), { ms: 5000 }); }
   });
-  showSheet({ title: 'Nuovo scatto', body });
+  wirePicks(body); showSheet({ title: 'Nuovo scatto', body });
 }
 
 /** Il server risponde 404 se una funzione nuova non è ancora stata creata in Supabase */
@@ -99,8 +103,8 @@ function editSheet(s) {
   body.innerHTML = `<img class="shot-prev" src="${esc(cloud.photoUrl(s.percorso))}" alt="">
     <form data-shot-edit-form>
       <label class="field"><span>Didascalia</span><input class="input" name="did" maxlength="280" value="${esc(s.didascalia || '')}" autocomplete="off"></label>
-      <label class="field"><span>Zona</span><select class="select" name="zona"><option value="">Non lo dico</option>${zones.map((d) => `<option ${d.name === s.zona ? 'selected' : ''}>${esc(d.name)}</option>`).join('')}</select></label>
-      <label class="field"><span>Spoiler?</span><select class="select" name="sp">${spOptions(s.spoiler)}</select></label>
+      ${zonaPicks(zones, s.zona)}
+      ${spPicks(s.spoiler)}
       <button class="btn btn--accent btn--block" type="submit">Salva le modifiche</button>
     </form>`;
   body.querySelector('form').addEventListener('submit', async (e) => {
@@ -110,7 +114,7 @@ function editSheet(s) {
       closeSheet(); toast('Foto aggiornata'); cache = null; load();
     } catch (err) { btn.disabled = false; toast(OLD_SERVER.test(String(err?.message)) ? 'La modifica non è ancora attiva: manca un passaggio in Supabase.' : errMsg(err), { ms: 5000 }); }
   });
-  showSheet({ title: 'Modifica la foto', body });
+  wirePicks(body); showSheet({ title: 'Modifica la foto', body });
 }
 
 async function shotSheet(s) {
