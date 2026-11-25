@@ -49,7 +49,7 @@ const bar = (r) => `<span class="pbar"><i style="width:${r && r.total ? Math.min
 function index() {
   const st = progress.get();
   // stessi tasselli della pagina Game (classi .ggrid/.gtile): un'icona, il nome, il numero. Niente descrizioni.
-  const tile = (n) => { const r = count(n, st); const tracked = !!r; const to = n.href || (n.groups ? `#/progressi/${esc(n.id)}` : '');
+  const tile = (n) => { const r = count(n, st); const tracked = !!r; const to = n.href || (n.groups || n.catsFrom ? `#/progressi/${esc(n.id)}` : '');
     return `<${to ? `a href="${to}"` : 'div'} class="gtile ptile ${tracked ? '' : 'ptile--off'} ${tracked && r.total && r.done >= r.total ? 'is-full' : ''}" style="--h:${n.hue ?? 172}">
         <span class="gtile__icon" aria-hidden="true"><svg><use href="#n-${esc(n.icon || 'progressi')}"/></svg></span>
         <span class="gtile__text"><span class="gtile__name">${esc(n.name)}</span><span class="gtile__num">${tracked ? `<b>${r.done}</b> / ${r.total}` : (n.total || r?.total || '')}</span>${tracked ? bar(r) : ''}</span></${to ? 'a' : 'div'}>`; };
@@ -57,25 +57,69 @@ function index() {
     <div class="ggrid ggrid--prog">${(db.progressi || []).map(tile).join('')}</div>`;
 }
 
-function group(n) {
-  const st = progress.get(), tot = count(n, st), reached = spoiler.reachedAct();
-  const cell = (i) => {
-    const l = leaf(i, st);
-    if (l && i.counter) return `<div class="pcat pcat--count ${l.on ? 'is-full' : ''}"><span class="pcat__name">${esc(i.name)}</span>
-        <span class="pstep"><button type="button" data-prog-step="${esc(i.counter)}" data-d="-1" data-max="${i.total || ''}" aria-label="Uno in meno">−</button><b class="pcat__n">${l.n}${i.total ? `<span> / ${i.total}</span>` : ''}</b><button type="button" data-prog-step="${esc(i.counter)}" data-d="1" data-max="${i.total || ''}" aria-label="Uno in più">+</button></span></div>`;
-    if (l) { const covered = i.met && !l.on && i.chapter > reached; const [k, v] = i.check ? ['check', i.check] : i.owned ? ['owned', i.owned] : i.collected ? ['coll', i.collected] : ['met', i.met];
-      return `<button type="button" class="pcat pcat--tick ${l.on ? 'is-on' : ''}" role="checkbox" aria-checked="${l.on}" data-prog-${k}="${esc(v)}"><span class="pcat__name">${covered ? 'Da scoprire' : esc(i.name)}</span><span class="pcat__dot" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button>`; }
-    const r = count(i, st), to = i.href || '';
-    return `<${to ? `a href="${esc(to)}"` : 'div'} class="pcat ${r && r.total && r.done >= r.total ? 'is-full' : ''}"><span class="pcat__name">${esc(i.name)}</span><b class="pcat__n">${r ? `${r.done}<span> / ${r.total}</span>` : `<span>${i.total || ''}</span>`}</b>${bar(r)}</${to ? 'a' : 'div'}>`; };
-  return `<a class="vback" href="#/progressi">‹ Progressi</a>
-    <header class="ghead phead2"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>
-    ${n.groups.map((g) => { const d = g.items.filter((i) => full(i, st)).length;
-      return `<section class="pgroup">${g.name ? `<h2 class="pgroup__h">${esc(g.name)}<span>${d} / ${g.items.length}</span></h2>` : ''}<div class="pcats">${g.items.map(cell).join('')}</div></section>`; }).join('')}`;
+const slug = (t) => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const lower = (t) => String(t).charAt(0).toUpperCase() + String(t).slice(1);
+
+/** Secondo livello: le categorie di una voce, come tasselli (uguale alla pagina Sfide). Ogni categoria ha `items` (foglie)
+ *  oppure `count` (una categoria di collezionabili). Regole: una voce con un solo gruppo senza nome → ogni riga è una categoria
+ *  (Attrezzatura, Contatti, Rapine); un gruppo di sole foglie → una categoria (Sport, una banda, i tesori di Kenton);
+ *  un gruppo di categorie di collezionabili → un titolo con una categoria per riga (Carte, WAiNK, Esplorazione, Acrobazie). */
+function sections(n) {
+  if (n.catsFrom) { const f = n.catsFrom, keys = Object.keys(f.labels);
+    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
+  const gs = n.groups || [];
+  if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, single: i })) }];
+  return gs.map((g) => (g.items.every((i) => !i.count)
+    ? { name: '', cats: [{ id: slug(g.name), name: g.name, items: g.items }] }
+    : { name: g.name, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, total: i.total, list: i.count })) }))
+    .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
+}
+/** I collezionabili di una categoria-elenco */
+const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value));
+/** { done, total, on, n } di una categoria */
+function catCount(c, st) {
+  if (c.single) { const l = leaf(c.single, st); return i18n(l, c.single); }
+  if (c.items) return { done: c.items.filter((i) => full(i, st)).length, total: c.items.length };
+  const l = listOf(c.list), done = l.filter((x) => st.collectibles?.[x.id]).length, total = c.total || l.length;
+  return { done: Math.min(done, total), total };
+}
+const i18n = (l, i) => (i.counter ? { done: l.n, total: i.total || 0, counter: true, on: l.on } : { done: l.on ? 1 : 0, total: 1, single: true, on: l.on });
+
+function page(n) {
+  const st = progress.get(), tot = count(n, st) || (() => { const all = sections(n).flatMap((s) => s.cats).map((c) => catCount(c, st)); return { done: all.reduce((a, r) => a + r.done, 0), total: all.reduce((a, r) => a + r.total, 0) }; })();
+  const reached = spoiler.reachedAct();
+  const tile = (c) => { const r = catCount(c, st); const covered = c.single?.met && !r.on && c.single.chapter > reached;
+    const num = r.single ? '' : `<b class="ptl__n">${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}</b>`;
+    return `<a class="ptl ${r.on || (!r.single && !r.counter && r.total && r.done >= r.total) ? 'is-full' : ''}" href="#/progressi/${esc(n.id)}/${esc(c.id)}"><span class="ptl__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
+        ${r.single ? `<span class="ptl__dot ${r.on ? 'is-on' : ''}" aria-hidden="true"><svg><use href="#i-check"/></svg></span>` : `${num}${r.total ? bar(r) : ''}`}</a>`; };
+  return `<a class="vback pback" href="#/progressi">‹ Progressi</a>
+    <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>
+    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>` : ''}<div class="ptls" style="--h:${n.hue ?? 172}">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
+}
+
+/** Terzo livello: la scheda che entra da destra, con le cose da spuntare. Solo nomi: niente muri di parole. */
+function sheet(n, c) {
+  const st = progress.get(), r = catCount(c, st);
+  const tick = (on, attr, name, extra = '') => `<li><button type="button" class="srow ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}</li>`;
+  let body;
+  if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
+    body = `<div class="pbig"><button type="button" data-prog-step="${k}" data-d="-1" data-max="${max}" aria-label="Uno in meno">−</button><b>${l.n}${max ? `<span> / ${max}</span>` : ''}</b><button type="button" data-prog-step="${k}" data-d="1" data-max="${max}" aria-label="Uno in più">+</button></div>`; }
+  else if (c.single) { const i = c.single, l = leaf(i, st); const [k, v] = i.owned ? ['owned', i.owned] : i.collected ? ['coll', i.collected] : i.met ? ['met', i.met] : ['check', i.check];
+    const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto'; const to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
+    body = `<ul class="slist">${tick(l.on, `data-prog-${k}="${esc(v)}"`, label)}</ul>${to ? `<a class="pcf__link" href="${to}">Apri la scheda ›</a>` : ''}`; }
+  else if (c.items) body = `<ul class="slist">${c.items.map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met]; return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name)); }).join('')}</ul>`;
+  else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
+    body = `<ul class="slist">${listOf(c.list).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), x.directions ? `<details class="pwhere"><summary>Dove</summary><p>${esc(x.directions)}</p></details>` : '')).join('')}</ul>`; }
+  return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a>
+    <header class="ghead phead2"><h1>${esc(c.name)}</h1>${r.single ? '' : `<span class="phead2__n"><b>${r.done}</b>${r.total ? ` / ${r.total}` : ''}</span>`}</header>
+    ${body}`;
 }
 
 export function render(params) {
-  const n = params.id ? (db.progressi || []).find((x) => x.id === params.id && x.groups) : null;
-  return { left: n ? '' : index(), right: n ? group(n) : '', show: n ? 'right' : 'left', accent: 'teal', title: n ? n.name : 'Progressi' };
+  const n = params.id ? (db.progressi || []).find((x) => x.id === params.id && (x.groups || x.catsFrom)) : null;
+  const c = n && params.cat ? sections(n).flatMap((s) => s.cats).find((x) => x.id === params.cat) : null;
+  if (c) return { left: '', right: sheet(n, c), show: 'right', accent: 'teal', title: c.name };
+  return { left: n ? page(n) : index(), right: '', show: 'left', accent: 'teal', title: n ? n.name : 'Progressi' };
 }
 
 export function bind(root, rerender) {

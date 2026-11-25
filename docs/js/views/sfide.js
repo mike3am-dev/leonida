@@ -32,7 +32,7 @@ function goalsHtml(done, total) {
 function index() {
   const cs = categories(), { done, total } = counts();
   if (!cs.length) return `${sectionHead(section)}<div class="placeholder"><strong>Nessuna sfida ancora</strong>L'elenco non si è caricato. Chiudi e riapri la guida.</div>`;
-  return `${sectionHead(section, `${done} / ${total} fatte`)}
+  return `<a class="vback pback" href="#/progressi">‹ Progressi</a>${sectionHead(section, `${done} / ${total} fatte`)}
     ${goalsHtml(done, total)}
     <div class="scats">${cs.map((c) => { const n = doneIn(c), t = c.challenges.length; return `<a class="scat ${n >= t ? 'is-full' : ''}" href="#/sfide/${esc(c.id)}" style="--h:${Number(c.hue) || 0}">
         <span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '🎯')}</span>
