@@ -51,10 +51,12 @@ function applyTheme() {
 function navHtml(activePath, forRail) {
   const items = SECTIONS.filter((s) => !s.hidden);
   const tabs = items.map((s) => {
-    const active = s.id === 'progressi' ? progressi.isProgressPath(activePath) : activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
-    const label = s.title;
+    // Fila del Duo: «Come si gioca» è la voce «Guida», che apre la pagina a tasselli e resta accesa nelle sezioni senza una voce loro
+    const guida = s.id === 'meccaniche';
+    const active = guida ? ['/game', '/meccaniche', '/mondo', '/diario', '/trucchi', '/altro'].some((x) => activePath === x || activePath.startsWith(x + '/')) : s.id === 'progressi' ? progressi.isProgressPath(activePath) : activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
+    const label = guida ? 'Guida' : s.title;
     const home = s.path === '/';
-    return `<a class="tab ${home ? 'tab--home' : ''} ${s.disabled ? 'is-disabled' : ''}" href="#${s.path}" ${active ? 'aria-current="page"' : ''} ${s.disabled ? 'aria-disabled="true"' : ''}>
+    return `<a class="tab ${home ? 'tab--home' : ''} ${s.disabled ? 'is-disabled' : ''}" href="#${guida ? '/game' : s.path}" ${active ? 'aria-current="page"' : ''} ${s.disabled ? 'aria-disabled="true"' : ''}>
       <svg aria-hidden="true"><use href="#n-${s.id}"/></svg><span>${esc(label)}</span></a>`;
   });
   if (!forRail) {
