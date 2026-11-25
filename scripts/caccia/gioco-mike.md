@@ -46,3 +46,20 @@ Progressi letti dal profilo Supabase il 22-23/11 (con l'OK di Mike): prologo + c
 - **Livelli della relazione:** Passione infuocata (4/4) · Innamoratissimi (3/4) · Potrebbe andare meglio (2/4) · Agli sgoccioli (1/4) (in inglese Hot Together, Crazy in Love, Partners in Crime, Running on Empty). Cambia «in base alle tue scelte, alle tue azioni e al tempo trascorso insieme».
 - **Livelli di sospetto:** Polizia in arrivo · Sospettato ignoto · All'inseguimento · Visuale persa · Allerta (stella rossa) · Allerta e sospettato ignoto. Sezione **Riconoscimento**: Icone di allerta.
 - **Schede del menu Aiuto** (17 pagine): Le basi · Jason e Lucia · Inventario · Veicoli · Livelli di sospetto e allerta · Combattimento · …
+
+## Menu Progressi del gioco (Mike, 25/11, dettato davanti al gioco, capitolo 1-2) — LO SCHEMA DA COPIARE
+Regola di Mike: **tracciamento identico tra gioco, guida e banda**: stesso schema, stessi nomi, stessa suddivisione, stesse categorie e numeri. Quello che segue è dettato a voce (non ancora fotografato): i numeri tra parentesi sono i totali che il gioco mostra. Dove c'è «?» va chiesto o fotografato.
+- **Veicoli**, **Armi**, **Animali**: nella guida restano sezioni a parte (grafica speciale), ma fanno parte di Progressi.
+- **Attrezzatura (12)**.
+- **Collezioni**, in quattro gruppi:
+  - **I tesori di Kenton (6)**
+  - **Carte collezionabili**: 18 categorie, ognuna col suo totale (es. Los Santos Panic 24, Pounders 24, Nine1Nine 36…): nella guida vanno distinte per categoria.
+  - **Luoghi di WAiNK**: 5 categorie: Punti di interesse (31), Curiosità (35), Sculture (23) + 2 non ancora scoperte. Da dividere per categoria e numero, non solo per regione.
+  - **Esplorazione**: Scoperte subacquee (33), Riviste, libri e fumetti (27), Meditazioni (18) + altre 5 categorie (?).
+- **Attività**: Sport (9), Gare (6), Sfide in gara (13), Poligoni di tiro (14), Giochi (4), Acrobazie (4), Droni Top Fun (14).
+  - Sport (9): Pesca, King Gator Adventure Golf, Frontier Adventure Golf, Sfida Dino Golf, Sfida golfistica Leaf Links, Sfida golfistica Mount Hailes, Basket, Biliardo + 1 non ancora trovata. Dentro ognuna ci sono cose da completare (es. la sfida di Eris nel basket, le specie catturate, i tavoli a cui hai giocato).
+- **Contatti (10)**: ognuno dà cose da fare con un suo completamento (es. relitti ripuliti 2/7). Visti finora: Brian, Donnie, Keaton (da confermare: Keaton o Kenton?).
+- **Bande (9)**: ognuna con operazioni scoperte e smantellate. Viste: Kingfisher, Final Chapter, Criminali; 6 non scoperte.
+- **Rapine (11)**.
+- **Sfide**: 8 categorie da 10 (nella guida: sezione Sfide, STATO 5m).
+Differenze già note con la guida: Meditazioni 18 (guida: 10); «Collezionabili» nel gioco si chiamano Progressi/Collezioni; la riga «Attività» della guida (44 schede nostre) non corrisponde alle 7 categorie del gioco; «Facoltative e compiti» è un nome nostro: da capire come il gioco chiama e conta le missioni opzionali.
