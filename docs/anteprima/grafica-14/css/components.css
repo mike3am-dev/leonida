@@ -2848,3 +2848,13 @@ span.cpill { cursor: default; }
 .ptile3__cup { position: absolute; top: 12px; right: 48px; font-size: 1.15rem; line-height: 1; }
 .pinfo--cup { font-family: inherit; font-style: normal; font-size: .95rem; padding-top: var(--s-3); border-top: var(--hair) solid var(--rule); }
 .pinfo--cup .pinfo__e { font-size: 1.6rem; }
+/* Trofei collegati dentro Progressi (27/11): coppa spenta finché non l'hai preso, una riga sola di testo */
+.ptile3__cup { filter: grayscale(1); opacity: .55; }
+.ptile3__cup.is-on { filter: none; opacity: 1; }
+.ptile3__cup--l { right: auto; left: 62px; top: 14px; }
+.pcup { display: flex; gap: 8px; align-items: baseline; margin: 0 0 var(--s-3); padding: 8px 12px; border-radius: 12px; background: color-mix(in srgb, var(--gold) 12%, var(--paper)); border: var(--hair) solid color-mix(in srgb, var(--gold) 45%, var(--rule)); font-size: .9rem; line-height: 1.35; color: var(--ink-2); }
+.pcup > span:first-child { filter: grayscale(1); opacity: .6; }
+.pcup b { color: var(--ink); }
+.pcup.is-on > span:first-child { filter: none; opacity: 1; }
+.pcup.is-on b::after { content: " ✓"; color: var(--teal); }
+.phead2 + .pcup { margin-top: calc(-1 * var(--s-2)); }

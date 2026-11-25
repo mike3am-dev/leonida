@@ -32,7 +32,10 @@
       "count": {
         "type": "vehicles"
       },
-      "hue": 205
+      "hue": 205,
+      "trophies": [
+        "tro-whip-it-good"
+      ]
     },
     {
       "id": "armi",
@@ -409,6 +412,9 @@
               "emoji": "💥",
               "desc": "Fumetto: l'universo di Ed Comics, tutto esplosioni e copertine urlate."
             }
+          ],
+          "trophies": [
+            "tro-don-t-touch-my-deck"
           ]
         },
         {
@@ -469,6 +475,9 @@
               "emoji": "🚽",
               "desc": "Le firme di No Flusher, lasciate nei bagni più improbabili di Leonida."
             }
+          ],
+          "trophies": [
+            "tro-you-wainker"
           ]
         },
         {
@@ -512,7 +521,10 @@
                 "cat": "cat-meditazione"
               },
               "emoji": "🧘",
-              "desc": "I posti dove fermarsi e respirare, da soli o in due: dalla sabbia delle Keys alla cima del Mount Kalaga."
+              "desc": "I posti dove fermarsi e respirare, da soli o in due: dalla sabbia delle Keys alla cima del Mount Kalaga.",
+              "trophies": [
+                "tro-positive-mental-attitude"
+              ]
             },
             {
               "name": "Fenicotteri della cocaina",
@@ -606,7 +618,10 @@
             }
           ],
           "emoji": "🏅",
-          "desc": "Pesca, caccia, golf, minigolf, basket e biliardo: il tempo libero a Leonida, tra una rapina e l'altra."
+          "desc": "Pesca, caccia, golf, minigolf, basket e biliardo: il tempo libero a Leonida, tra una rapina e l'altra.",
+          "trophies": [
+            "tro-baited-my-tackle"
+          ]
         },
         {
           "name": "Gare",
@@ -637,7 +652,10 @@
             }
           ],
           "emoji": "🏁",
-          "desc": "Le corse di Leonida: in strada a Vice City, sugli ovali di terra, in pista e nel fango del Mud Club."
+          "desc": "Le corse di Leonida: in strada a Vice City, sugli ovali di terra, in pista e nel fango del Mud Club.",
+          "trophies": [
+            "tro-earn-cash-not-kudos"
+          ]
         },
         {
           "name": "Sfide in gara",
@@ -759,7 +777,10 @@
             }
           ],
           "emoji": "🎯",
-          "desc": "Due poligoni, sei sfide ciascuno: percorsi a tempo al Griffin, prove a punteggio al Ranch Rodgers."
+          "desc": "Due poligoni, sei sfide ciascuno: percorsi a tempo al Griffin, prove a punteggio al Ranch Rodgers.",
+          "trophies": [
+            "tro-the-shootist"
+          ]
         },
         {
           "name": "Giochi",
@@ -782,7 +803,10 @@
             }
           ],
           "emoji": "🕹️",
-          "desc": "I videogiochi dentro il videogioco: tre sulla console di casa, uno nei cabinati in giro per Leonida."
+          "desc": "I videogiochi dentro il videogioco: tre sulla console di casa, uno nei cabinati in giro per Leonida.",
+          "trophies": [
+            "tro-stick-fiddler"
+          ]
         },
         {
           "name": "Acrobazie",
@@ -827,6 +851,9 @@
               "emoji": "🪂",
               "desc": "Dai tetti dei grattacieli, dalle antenne e dalle rupi del Mount Kalaga, attraverso gli anelli."
             }
+          ],
+          "trophies": [
+            "tro-cunning-stunts"
           ]
         },
         {
@@ -890,7 +917,10 @@
             }
           ],
           "emoji": "🛸",
-          "desc": "Gare di droni in quattordici posti dello Stato, tre prove per posto."
+          "desc": "Gare di droni in quattordici posti dello Stato, tre prove per posto.",
+          "trophies": [
+            "tro-top-fun"
+          ]
         }
       ],
       "hue": 24
@@ -915,6 +945,9 @@
                   "key": "prog:contatti:chr-bret-vogel:0",
                   "total": 15
                 }
+              ],
+              "trophies": [
+                "tro-fair-game"
               ]
             },
             {
@@ -957,6 +990,9 @@
                   "key": "prog:contatti:chr-kenton-rees:1",
                   "total": 99
                 }
+              ],
+              "trophies": [
+                "tro-this-was-no-boat-accident"
               ]
             },
             {
@@ -989,7 +1025,10 @@
               "name": "Randy Kozlov",
               "met": "chr-randy",
               "chapter": 3,
-              "desc": "Ricettatore d'auto di lusso. Ha una lista dei desideri, e se trovi l'auto giusta la vuole."
+              "desc": "Ricettatore d'auto di lusso. Ha una lista dei desideri, e se trovi l'auto giusta la vuole.",
+              "trophies": [
+                "tro-supply-demand"
+              ]
             },
             {
               "name": "Tyrone Russo",
@@ -1002,6 +1041,9 @@
                   "key": "prog:contatti:chr-tyrone:0",
                   "total": 14
                 }
+              ],
+              "trophies": [
+                "tro-spin-on-this"
               ]
             },
             {
@@ -1064,7 +1106,10 @@
             }
           ],
           "emoji": "🎳",
-          "desc": "L'organizzazione che a Port Gellhorn muove pillole e farmaci da prescrizione. La loro sala da bowling è più di una sala da bowling."
+          "desc": "L'organizzazione che a Port Gellhorn muove pillole e farmaci da prescrizione. La loro sala da bowling è più di una sala da bowling.",
+          "trophies": [
+            "tro-let-s-go-bowling"
+          ]
         },
         {
           "name": "M7",
@@ -1240,7 +1285,10 @@
           "desc": "Chi non porta i colori di nessuno: laboratori, magazzini e traffici di gente che lavora in proprio."
         }
       ],
-      "unit": "groups"
+      "unit": "groups",
+      "trophies": [
+        "tro-pest-control"
+      ]
     },
     {
       "id": "rapine",
@@ -1363,7 +1411,10 @@
       "count": {
         "type": "sfide"
       },
-      "hue": 14
+      "hue": 14,
+      "trophies": [
+        "tro-one-last-thing"
+      ]
     }
   ]
 }
