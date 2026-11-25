@@ -63,3 +63,11 @@ Regola di Mike: **tracciamento identico tra gioco, guida e banda**: stesso schem
 - **Rapine (11)**.
 - **Sfide**: 8 categorie da 10 (nella guida: sezione Sfide, STATO 5m).
 Differenze già note con la guida: Meditazioni 18 (guida: 10); «Collezionabili» nel gioco si chiamano Progressi/Collezioni; la riga «Attività» della guida (44 schede nostre) non corrisponde alle 7 categorie del gioco; «Facoltative e compiti» è un nome nostro: da capire come il gioco chiama e conta le missioni opzionali.
+
+### Aggiunte di Mike, 25/11 pomeriggio (risposte alle domande della chat Grafica)
+- **Ordine delle voci di Progressi**: Veicoli · Armi · Animali · Attrezzatura · Collezioni · Attività · Contatti · Bande · Rapine · Sfide.
+- **Missioni**: in Progressi c'è il **riassunto della storia**, capitolo per capitolo, con i nomi delle missioni principali (le stesse della nostra pagina Missioni: 21 nel capitolo 1). Le altre il gioco le chiama **«Opzionali»** (nella guida: non più «Facoltative e compiti»). Nel gioco Mike non trova un posto dove le opzionali risultano spuntate.
+- **Statistiche**: «Completamento della storia» (a Mike 19,8%) e «Tempo di gioco» (23h16m). Mike: il tempo di gioco sarebbe carino nella banda.
+- **Esplorazione**: 8 categorie in tutto. Viste: Scoperte subacquee (33), Riviste, libri e fumetti (27), Meditazioni («Luoghi di meditazione trovati 1/18»). Le altre 5 non le ha ancora scoperte: nomi e totali da trovare.
+- **Carte collezionabili**: delle categorie non scoperte il gioco non mostra il totale: nomi e numeri delle 18 categorie da trovare (la lista delle carte c'è già, manca la divisione).
+- **Contatti**: dentro Brian «Lavori completati 9», «Contanti ricavati 2.440 $»; dentro **Kenton Rees** «Relitti ripuliti 2/7», «Dobloni venduti 0/99». A Mike interessano gli incarichi di ogni contatto (quanti sono, a che punto è); si scoprono man mano che si aprono i contatti.
