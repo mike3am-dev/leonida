@@ -2921,3 +2921,5 @@ html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absol
 .picks { display: flex; flex-wrap: wrap; gap: 8px; }
 .pick { min-height: 40px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--rule-strong); background: var(--paper); color: var(--ink-2); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
 .pick[aria-pressed="true"] { background: var(--magenta); border-color: var(--magenta); color: #fff; }
+.picks__or { flex: 0 0 100%; margin-top: 4px; font-size: var(--fs-sm); color: var(--ink-3); }
+.picks__or ~ .pick { min-width: 44px; padding-inline: 0; }

@@ -18,11 +18,13 @@ const heart = (on) => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 
  *  Coperta vuol dire sotto la polvere magica: un tocco la scopre, il secondo la apre. La propria foto si vede sempre. */
 const COVER = 9;
 const hidden = (s) => !s.mio && !revealed.has(s.id) && (Number(s.spoiler) === COVER || (s.spoiler > 0 && s.spoiler > currentAct()));
-const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler · capitolo ${s.spoiler}`);
+const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler del capitolo ${s.spoiler}`);
 /** Scelta a pastiglie al posto delle tendine di sistema (Mike non le vuole): un campo nascosto più i pulsanti */
 const picks = (name, label, opts, cur) => `<div class="field"><span>${label}</span><input type="hidden" name="${name}" value="${esc(cur)}"><div class="picks" data-picks="${name}">${opts.map(([v, l]) => `<button type="button" class="pick" data-pick="${esc(v)}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join('')}</div></div>`;
 const wirePicks = (body) => body.addEventListener('click', (e) => { const b = e.target.closest('[data-pick]'); if (!b) return; const box = b.closest('[data-picks]'); box.previousElementSibling.value = b.dataset.pick; box.querySelectorAll('[data-pick]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
-const spPicks = (cur = 0) => picks('sp', 'Spoiler?', [[0, 'No'], [COVER, 'Sì, coprila per tutti'], ...[1, 2, 3, 4, 5].map((n) => [n, `Fino al capitolo ${n}`])], Number(cur) || 0);
+const spPicks = (cur = 0) => { const c = Number(cur) || 0; const b = (v, l) => `<button type="button" class="pick" data-pick="${v}" aria-pressed="${v === c}">${l}</button>`;
+  return `<div class="field"><span>È uno spoiler?</span><input type="hidden" name="sp" value="${c}"><div class="picks" data-picks="sp">${b(0, 'No')}${b(COVER, 'Sì, coprila per tutti')}
+    <span class="picks__or">Oppure coprila solo per chi non è ancora arrivato al capitolo</span>${[1, 2, 3, 4, 5].map((n) => b(n, String(n))).join('')}</div></div>`; };
 const zonaPicks = (zones, cur = '') => picks('zona', 'Zona', [['', 'Non lo dico'], ...zones.map((d) => [d.name, d.name])], cur || '');
 // la polvere si scopre con un tocco (spoiler.js ferma il tocco): qui si ricorda quale foto è stata scoperta, così resta scoperta
 document.addEventListener('click', (e) => { const el = e.target.closest?.('[data-shot-ink]'); if (el) revealed.add(el.dataset.shotInk); }, true);
