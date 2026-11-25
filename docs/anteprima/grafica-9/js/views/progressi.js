@@ -66,12 +66,12 @@ const lower = (t) => String(t).charAt(0).toUpperCase() + String(t).slice(1);
  *  un gruppo di categorie di collezionabili → un titolo con una categoria per riga (Carte, WAiNK, Esplorazione, Acrobazie). */
 function sections(n) {
   if (n.catsFrom) { const f = n.catsFrom, keys = Object.keys(f.labels);
-    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
+    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], desc: f.descs?.[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
   const gs = n.groups || [];
-  if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, single: i })) }];
+  if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
-    ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, items: g.items }] }
-    : { name: g.name, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, total: i.total, list: i.count })) }))
+    ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, desc: g.desc, items: g.items }] }
+    : { name: g.name, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, total: i.total, list: i.count })) }))
     .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
 }
 /** L'immagine di copertina di una categoria: una foto vera quando la guida ce l'ha (il personaggio, il primo animale del gruppo, l'oggetto), altrimenti null (sfondo della voce) */
@@ -131,7 +131,7 @@ function sheet(n, c) {
   const face = c.single?.met ? byId(c.single.met) : null;
   return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a>
     <header class="shead" style="--h:${hue}">${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="">` : `<span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '⭐')}</span>`}
-      <div class="shead__text"><h1>${esc(c.name)}</h1></div>
+      <div class="shead__text"><h1>${esc(c.name)}</h1></div>${c.desc && !(c.single?.met && !leaf(c.single, st).on && c.single.chapter > spoiler.reachedAct()) ? `<p class="shead__lore">${esc(c.desc)}</p>` : ''}
       ${r.single ? '' : `<b class="scat__n">${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}</b>${r.total ? `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>` : ''}`}</header>
     ${body}`;
 }

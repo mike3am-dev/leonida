@@ -75,6 +75,15 @@
           "pesci": "🐟",
           "marini": "🐬",
           "altri": "🦎"
+        },
+        "descs": {
+          "domestici": "Cani e gatti di ogni razza, e gli animali di casa e di fattoria: ognuno conta per conto suo. Li studi col binocolo, e i cani si possono anche accarezzare.",
+          "foresta": "Cervi, orsi, cinghiali e tutto quello che si muove nei boschi e nelle campagne del nord, tra il Mount Kalaga e Ambrosia.",
+          "paludi": "Alligatori, serpenti e tartarughe: la fauna delle Grassrivers, dove l'acqua è bassa e niente è mai fermo davvero.",
+          "uccelli": "Fenicotteri, pellicani, aironi e rapaci. Si trovano tutti da subito; i notturni escono solo col buio.",
+          "pesci": "Quelli che abboccano all'amo, in acqua dolce e salata. Ogni specie presa lascia sulla mappa il suo punto di pesca.",
+          "marini": "Delfini, squali, lamantini e tartarughe marine: la vita al largo delle Keys e lungo la costa.",
+          "altri": "Gli esemplari che non stanno in nessun'altra pagina: animali unici, vestiti, tinti o decisamente fuori posto."
         }
       }
     },
@@ -90,62 +99,74 @@
             {
               "name": "Binocolo",
               "owned": "wpn-binoculars",
-              "emoji": "🔭"
+              "emoji": "🔭",
+              "desc": "Per guardare lontano e studiare gli animali senza sparare un colpo."
             },
             {
               "name": "Torcia",
               "owned": "wpn-flashlight",
-              "emoji": "🔦"
+              "emoji": "🔦",
+              "desc": "Fa luce dove serve. Non è un'arma, ma al buio vale quanto una."
             },
             {
               "name": "Borsa della refurtiva",
               "owned": "wpn-duffel",
-              "emoji": "👜"
+              "emoji": "👜",
+              "desc": "Dove finiscono banconote segnate, gioielli e roba che scotta, fino alla consegna."
             },
             {
               "name": "Auricolari",
               "owned": "wpn-headphones",
-              "emoji": "🎧"
+              "emoji": "🎧",
+              "desc": "Radio, playlist e podcast anche a piedi: Leonida ha sempre una colonna sonora."
             },
             {
               "name": "Piede di porco",
               "owned": "wpn-crowbar",
-              "emoji": "🛠️"
+              "emoji": "🛠️",
+              "desc": "Apre le casse sigillate. Nei colpi vuol dire tornare a casa con di più."
             },
             {
               "name": "Maschera",
               "owned": "wpn-mask",
-              "emoji": "🎭"
+              "emoji": "🎭",
+              "desc": "La metti prima del colpo e la togli appena sei fuori vista: le telecamere non perdonano."
             },
             {
               "name": "Metal detector",
               "owned": "wpn-metal-detector",
-              "emoji": "📡"
+              "emoji": "📡",
+              "desc": "Trova il metallo sotto la sabbia e sui fondali. Senza, i tesori di Kenton restano dove sono."
             },
             {
               "name": "Slim Jim",
               "owned": "wpn-slim-jim",
-              "emoji": "🗝️"
+              "emoji": "🗝️",
+              "desc": "Apre portiere e bagagliai senza rompere vetri e senza far suonare niente."
             },
             {
               "name": "Snap Gun",
               "owned": "wpn-snap-gun",
-              "emoji": "🔓"
+              "emoji": "🔓",
+              "desc": "Apre in silenzio le porte chiuse, come il retro delle gioiellerie."
             },
             {
               "name": "Attrezzo da taglio",
               "owned": "wpn-cutoff-tool",
-              "emoji": "✂️"
+              "emoji": "✂️",
+              "desc": "Taglia i lucchetti dei container. Rumoroso, ma funziona."
             },
             {
               "name": "Key Cloner",
               "owned": "wpn-key-cloner",
-              "emoji": "🔑"
+              "emoji": "🔑",
+              "desc": "Un'app per le auto senza chiave: la cloni e l'auto è tua."
             },
             {
               "name": "Disturbatore delle cartucce di inchiostro",
               "owned": "wpn-dye-pack-jammer",
-              "emoji": "📟"
+              "emoji": "📟",
+              "desc": "Ferma l'inchiostro che macchia i contanti delle banche. Senza, quelle banconote non valgono niente."
             }
           ]
         }
@@ -184,7 +205,8 @@
               "collected": "col-relitti-6"
             }
           ],
-          "emoji": "💎"
+          "emoji": "💎",
+          "desc": "I galeoni affondati al largo di Leonida, che Kenton Rees insegue da una vita. Ogni relitto ha i suoi pezzi unici da riportare a galla."
         },
         {
           "name": "Carte collezionabili",
@@ -197,7 +219,8 @@
                 "cat": "cat-carte",
                 "prefix": "Vice City Flamingos"
               },
-              "emoji": "⚾"
+              "emoji": "⚾",
+              "desc": "Baseball, Vice City. La squadra di casa, rosa come il suo simbolo."
             },
             {
               "name": "Vice City Narcos",
@@ -207,7 +230,8 @@
                 "cat": "cat-carte",
                 "prefix": "Vice City Narcos"
               },
-              "emoji": "🏀"
+              "emoji": "🏀",
+              "desc": "Basket, Vice City. Un nome che in città non ha bisogno di spiegazioni."
             },
             {
               "name": "Vice City Manatees",
@@ -217,7 +241,8 @@
                 "cat": "cat-carte",
                 "prefix": "Vice City Manatees"
               },
-              "emoji": "🏈"
+              "emoji": "🏈",
+              "desc": "Football, Vice City. Lenti a partire, impossibili da spostare."
             },
             {
               "name": "Vice City Club De Fútbol",
@@ -227,7 +252,8 @@
                 "cat": "cat-carte",
                 "prefix": "Vice City Club De Fútbol"
               },
-              "emoji": "⚽"
+              "emoji": "⚽",
+              "desc": "Calcio, Vice City. Il tifo più rumoroso di Little Cuba."
             },
             {
               "name": "Liberty City Swingers",
@@ -237,7 +263,8 @@
                 "cat": "cat-carte",
                 "prefix": "Liberty City Swingers"
               },
-              "emoji": "⚾"
+              "emoji": "⚾",
+              "desc": "Baseball, Liberty City. Una vecchia conoscenza per chi segue la serie."
             },
             {
               "name": "Liberty City Penetrators",
@@ -247,7 +274,8 @@
                 "cat": "cat-carte",
                 "prefix": "Liberty City Penetrators"
               },
-              "emoji": "🏀"
+              "emoji": "🏀",
+              "desc": "Basket, Liberty City. Il nome lo ha scelto qualcuno che rideva."
             },
             {
               "name": "Liberty City Wrath",
@@ -257,7 +285,8 @@
                 "cat": "cat-carte",
                 "prefix": "Liberty City Wrath"
               },
-              "emoji": "🏈"
+              "emoji": "🏈",
+              "desc": "Football, Liberty City. Rabbia da costa est."
             },
             {
               "name": "Los Santos Corkers",
@@ -267,7 +296,8 @@
                 "cat": "cat-carte",
                 "prefix": "Los Santos Corkers"
               },
-              "emoji": "⚾"
+              "emoji": "⚾",
+              "desc": "Baseball, Los Santos. Dalla costa ovest con tanto sole."
             },
             {
               "name": "Los Santos Panic",
@@ -277,7 +307,8 @@
                 "cat": "cat-carte",
                 "prefix": "Los Santos Panic"
               },
-              "emoji": "🏀"
+              "emoji": "🏀",
+              "desc": "Basket, Los Santos. Il panico, di solito, è quello dei tifosi."
             },
             {
               "name": "Los Santos Pounders",
@@ -287,7 +318,8 @@
                 "cat": "cat-carte",
                 "prefix": "Los Santos Pounders"
               },
-              "emoji": "🏈"
+              "emoji": "🏈",
+              "desc": "Football, Los Santos. Colpiscono duro, vincono poco."
             },
             {
               "name": "Backyard Wrestling",
@@ -297,7 +329,8 @@
                 "cat": "cat-carte",
                 "prefix": "Backyard Wrestling"
               },
-              "emoji": "🤼"
+              "emoji": "🤼",
+              "desc": "I lottatori da cortile di Leonida: ring improvvisati, sedie pieghevoli e nessuna assicurazione."
             },
             {
               "name": "America's Next Top Hooker",
@@ -307,7 +340,8 @@
                 "cat": "cat-carte",
                 "prefix": "America's Next Top Hooker"
               },
-              "emoji": "👠"
+              "emoji": "👠",
+              "desc": "Il reality più discusso della TV di Leonida, in versione figurine."
             },
             {
               "name": "Delights Dancers",
@@ -317,7 +351,8 @@
                 "cat": "cat-carte",
                 "prefix": "Delights Dancers"
               },
-              "emoji": "💃"
+              "emoji": "💃",
+              "desc": "Le ballerine del Delights, uno dei locali notturni di Vice City."
             },
             {
               "name": "Jack of Hearts Dancers",
@@ -327,7 +362,8 @@
                 "cat": "cat-carte",
                 "prefix": "Jack of Hearts Dancers"
               },
-              "emoji": "♥️"
+              "emoji": "♥️",
+              "desc": "Le ballerine del Jack of Hearts, lo strip club della città."
             },
             {
               "name": "Nine1Nine Dancers",
@@ -337,7 +373,8 @@
                 "cat": "cat-carte",
                 "prefix": "Nine1Nine Dancers"
               },
-              "emoji": "🪩"
+              "emoji": "🪩",
+              "desc": "Le ballerine del Nine1Nine, il club dove la notte di Vice City va a finire."
             },
             {
               "name": "The Legends of Ratface",
@@ -347,7 +384,8 @@
                 "cat": "cat-carte",
                 "prefix": "The Legends of Ratface"
               },
-              "emoji": "🐀"
+              "emoji": "🐀",
+              "desc": "Fumetto: le avventure di Ratface, l'eroe che nessuno ha chiesto."
             },
             {
               "name": "Right Wing: America's Hero",
@@ -357,7 +395,8 @@
                 "cat": "cat-carte",
                 "prefix": "Right Wing: America's Hero"
               },
-              "emoji": "🦅"
+              "emoji": "🦅",
+              "desc": "Fumetto: il supereroe più patriottico e meno sottile d'America."
             },
             {
               "name": "Ed Comics Universe",
@@ -367,7 +406,8 @@
                 "cat": "cat-carte",
                 "prefix": "Ed Comics Universe"
               },
-              "emoji": "💥"
+              "emoji": "💥",
+              "desc": "Fumetto: l'universo di Ed Comics, tutto esplosioni e copertine urlate."
             }
           ]
         },
@@ -382,7 +422,8 @@
                 "cat": "cat-waink",
                 "prefix": "Punto di interesse"
               },
-              "emoji": "📍"
+              "emoji": "📍",
+              "desc": "I posti che WAiNK considera da vedere: monumenti, edifici e angoli di Leonida con una storia."
             },
             {
               "name": "Curiosità",
@@ -392,7 +433,8 @@
                 "cat": "cat-waink",
                 "prefix": "Curiosità"
               },
-              "emoji": "🧐"
+              "emoji": "🧐",
+              "desc": "Le stranezze di Leonida: cose che non dovrebbero esserci, e invece sono lì."
             },
             {
               "name": "Sculture",
@@ -402,7 +444,8 @@
                 "cat": "cat-waink",
                 "prefix": "Scultura"
               },
-              "emoji": "🗿"
+              "emoji": "🗿",
+              "desc": "Statue e installazioni sparse per lo Stato, dalle piazze ai giardini privati."
             },
             {
               "name": "Cartelloni PeeWee",
@@ -412,7 +455,8 @@
                 "cat": "cat-waink",
                 "prefix": "Cartellone PeeWee"
               },
-              "emoji": "🪧"
+              "emoji": "🪧",
+              "desc": "I cartelloni pubblicitari di PeeWee: pochi, e ben nascosti in piena vista."
             },
             {
               "name": "No Flusher",
@@ -422,7 +466,8 @@
                 "cat": "cat-waink",
                 "prefix": "No Flusher"
               },
-              "emoji": "🚽"
+              "emoji": "🚽",
+              "desc": "Le firme di No Flusher, lasciate nei bagni più improbabili di Leonida."
             }
           ]
         },
@@ -436,7 +481,8 @@
                 "type": "collectibles",
                 "cat": "cat-relitti"
               },
-              "emoji": "🤿"
+              "emoji": "🤿",
+              "desc": "Relitti, veicoli e luoghi finiti sott'acqua: il fondale di Leonida nasconde più cose della superficie."
             },
             {
               "name": "Riviste, libri e fumetti",
@@ -445,7 +491,8 @@
                 "type": "collectibles",
                 "cat": "cat-riviste"
               },
-              "emoji": "📚"
+              "emoji": "📚",
+              "desc": "Tutto quello che si può sfogliare a Leonida: ogni titolo conta una volta, e quasi tutti hanno più copie in giro."
             },
             {
               "name": "Scambi di libri",
@@ -454,7 +501,8 @@
                 "type": "collectibles",
                 "cat": "cat-scambio-libri"
               },
-              "emoji": "📖"
+              "emoji": "📖",
+              "desc": "Le casette dove la gente lascia un libro e ne prende un altro. Basta leggere quello che c'è dentro."
             },
             {
               "name": "Meditazioni",
@@ -463,7 +511,8 @@
                 "type": "collectibles",
                 "cat": "cat-meditazione"
               },
-              "emoji": "🧘"
+              "emoji": "🧘",
+              "desc": "I posti dove fermarsi e respirare, da soli o in due: dalla sabbia delle Keys alla cima del Mount Kalaga."
             },
             {
               "name": "Fenicotteri della cocaina",
@@ -472,7 +521,8 @@
                 "type": "collectibles",
                 "cat": "cat-fenicotteri"
               },
-              "emoji": "🦩"
+              "emoji": "🦩",
+              "desc": "Fenicotteri rosa da giardino, con qualcosa dentro. Si riconoscono dal becco bianco e nero."
             },
             {
               "name": "Playlist uniche",
@@ -481,7 +531,8 @@
                 "type": "collectibles",
                 "cat": "cat-playlist"
               },
-              "emoji": "📻"
+              "emoji": "📻",
+              "desc": "Locandine da scansionare che sbloccano cose da ascoltare: un podcast e una radio nascosta."
             },
             {
               "name": "Stili",
@@ -490,7 +541,8 @@
                 "type": "collectibles",
                 "cat": "cat-stili"
               },
-              "emoji": "🕶️"
+              "emoji": "🕶️",
+              "desc": "Riviste di moda e di tatuaggi, e orologi di lusso: tutto quello che cambia l'aspetto di Jason e Lucia."
             },
             {
               "name": "Le auto di Wyman",
@@ -499,7 +551,8 @@
                 "type": "collectibles",
                 "cat": "cat-wyman"
               },
-              "emoji": "🚗"
+              "emoji": "🚗",
+              "desc": "Le auto d'epoca che Wyman vuole ritrovare. Solo con l'Ultimate Edition."
             }
           ]
         }
@@ -552,7 +605,8 @@
               "check": "prog:sport:biliardo"
             }
           ],
-          "emoji": "🏅"
+          "emoji": "🏅",
+          "desc": "Pesca, caccia, golf, minigolf, basket e biliardo: il tempo libero a Leonida, tra una rapina e l'altra."
         },
         {
           "name": "Gare",
@@ -582,7 +636,8 @@
               "check": "prog:gare:thrillbilly-mud-club"
             }
           ],
-          "emoji": "🏁"
+          "emoji": "🏁",
+          "desc": "Le corse di Leonida: in strada a Vice City, sugli ovali di terra, in pista e nel fango del Mud Club."
         },
         {
           "name": "Sfide in gara",
@@ -640,7 +695,8 @@
               "check": "prog:sfide-gara:waning-sands-motocross-stunt-run"
             }
           ],
-          "emoji": "⏱️"
+          "emoji": "⏱️",
+          "desc": "Prove a tempo o a punti, con bronzo, argento e oro: da soli contro il cronometro."
         },
         {
           "name": "Poligoni di tiro",
@@ -702,7 +758,8 @@
               "check": "prog:poligoni:villaggio"
             }
           ],
-          "emoji": "🎯"
+          "emoji": "🎯",
+          "desc": "Due poligoni, sei sfide ciascuno: percorsi a tempo al Griffin, prove a punteggio al Ranch Rodgers."
         },
         {
           "name": "Giochi",
@@ -724,7 +781,8 @@
               "check": "prog:giochi:bang-for-your-buck"
             }
           ],
-          "emoji": "🕹️"
+          "emoji": "🕹️",
+          "desc": "I videogiochi dentro il videogioco: tre sulla console di casa, uno nei cabinati in giro per Leonida."
         },
         {
           "name": "Acrobazie",
@@ -736,7 +794,8 @@
                 "type": "collectibles",
                 "cat": "cat-salti"
               },
-              "emoji": "🏍️"
+              "emoji": "🏍️",
+              "desc": "Rampe con un nome proprio, sparse per tutte le contee: basta staccare le ruote da terra una volta."
             },
             {
               "name": "Sotto i ponti",
@@ -745,7 +804,8 @@
                 "type": "collectibles",
                 "cat": "cat-sotto-ponti"
               },
-              "emoji": "🌉"
+              "emoji": "🌉",
+              "desc": "In volo sotto i ponti di Leonida. Serve un aereo o un elicottero, e un po' di incoscienza."
             },
             {
               "name": "Voli tra i palazzi",
@@ -754,7 +814,8 @@
                 "type": "collectibles",
                 "cat": "cat-voli-coltello"
               },
-              "emoji": "🛩️"
+              "emoji": "🛩️",
+              "desc": "Di taglio, nello spazio stretto tra due grattacieli di Vice City."
             },
             {
               "name": "Lanci col paracadute",
@@ -763,7 +824,8 @@
                 "type": "collectibles",
                 "cat": "cat-base-jump"
               },
-              "emoji": "🪂"
+              "emoji": "🪂",
+              "desc": "Dai tetti dei grattacieli, dalle antenne e dalle rupi del Mount Kalaga, attraverso gli anelli."
             }
           ]
         },
@@ -827,7 +889,8 @@
               "check": "prog:droni:millport"
             }
           ],
-          "emoji": "🛸"
+          "emoji": "🛸",
+          "desc": "Gare di droni in quattordici posti dello Stato, tre prove per posto."
         }
       ],
       "hue": 24
@@ -844,52 +907,62 @@
             {
               "name": "Bret Vogel",
               "met": "chr-bret-vogel",
-              "chapter": 2
+              "chapter": 2,
+              "desc": "Veterano e cacciatore. Ti manda sulle tracce degli animali più rari, e compra quello che riporti."
             },
             {
               "name": "Brian Heder",
               "met": "chr-brian",
-              "chapter": 1
+              "chapter": 1,
+              "desc": "Contrabbandiere della vecchia scuola: per lui i bei tempi delle Keys non sono mai finiti."
             },
             {
               "name": "Donnie Carter",
               "met": "chr-donnie",
-              "chapter": 1
+              "chapter": 1,
+              "desc": "Il pilota di Brian. Berretto rosso, idrovolante, e una certa tendenza a perdere il carico."
             },
             {
               "name": "Dunk Porter",
               "met": "chr-dunk",
-              "chapter": 2
+              "chapter": 2,
+              "desc": "Ricettatore di Port Gellhorn. Vive in roulotte e conosce tutti."
             },
             {
               "name": "Kenton Rees",
               "met": "chr-kenton-rees",
-              "chapter": 1
+              "chapter": 1,
+              "desc": "Cacciatore di tesori: conosce i relitti di Leonida come le sue tasche, e paga bene i dobloni."
             },
             {
               "name": "Moses Watkins",
               "met": "chr-moses",
-              "chapter": 2
+              "chapter": 2,
+              "desc": "Meccanico e ricettatore di Port Gellhorn. Auto senza localizzatore, nessuna domanda."
             },
             {
               "name": "Pete Wozniak",
               "met": "chr-pilot-pete",
-              "chapter": 3
+              "chapter": 3,
+              "desc": "Pilot Pete: un vecchio contatto di Brian che lavora dall'alto."
             },
             {
               "name": "Randy Kozlov",
               "met": "chr-randy",
-              "chapter": 3
+              "chapter": 3,
+              "desc": "Ricettatore d'auto di lusso. Ha una lista dei desideri, e se trovi l'auto giusta la vuole."
             },
             {
               "name": "Tyrone Russo",
               "met": "chr-tyrone",
-              "chapter": 3
+              "chapter": 3,
+              "desc": "Spacciatore di La Perle. Prima di tutto chiede se sei un federale."
             },
             {
               "name": "Yasmani Cabrera",
               "met": "chr-yasmani",
-              "chapter": 3
+              "chapter": 3,
+              "desc": "Ricettatore di Little Cuba: per gioielli e banconote segnate è quello che paga meglio."
             }
           ]
         }
@@ -902,7 +975,7 @@
       "hue": 320,
       "groups": [
         {
-          "name": "Kingfishers",
+          "name": "Kingfisher",
           "items": [
             {
               "name": "Fishing Shacks",
@@ -917,7 +990,8 @@
               "check": "prog:op:poi-gang-manatee-motel"
             }
           ],
-          "emoji": "🐦"
+          "emoji": "🐦",
+          "desc": "Nati e cresciuti nei Grassrivers, i Kingfisher se ne allontanano malvolentieri. Il nome viene dal martin pescatore: conoscono le paludi come nessuno e le usano per contrabbandare droga e altre merci dalla costa al cuore della Leonida del sud."
         },
         {
           "name": "Kolt & Associates",
@@ -943,7 +1017,8 @@
               "check": "prog:op:poi-gang-covo-di-port-gellhorn"
             }
           ],
-          "emoji": "🎳"
+          "emoji": "🎳",
+          "desc": "L'organizzazione che a Port Gellhorn muove pillole e farmaci da prescrizione. La loro sala da bowling è più di una sala da bowling."
         },
         {
           "name": "M7",
@@ -957,7 +1032,8 @@
               "check": "prog:op:poi-gang-covo-m7-nel-nord"
             }
           ],
-          "emoji": "🔧"
+          "emoji": "🔧",
+          "desc": "Gang salvadoregna con base a Hamlet: tatuaggi sul volto, estorsioni, metanfetamina e un posto fisso nei titoli di Weazel News."
         },
         {
           "name": "La Polilla Negra",
@@ -971,7 +1047,8 @@
               "check": "prog:op:poi-gang-watson-bay-safehouse"
             }
           ],
-          "emoji": "🦋"
+          "emoji": "🦋",
+          "desc": "«La falena nera»: il più grande cartello colombiano, fatto di ex paramilitari. Per loro Leonida è una porta d'ingresso, e la merce arriva dal mare."
         },
         {
           "name": "Final Chapter",
@@ -993,7 +1070,8 @@
               "check": "prog:op:poi-gang-irons-building-supply"
             }
           ],
-          "emoji": "💀"
+          "emoji": "💀",
+          "desc": "Il club motociclistico di Ambrosia, nato nel 1982: gilet neri, revolver e un teschio incappucciato come emblema."
         },
         {
           "name": "San4San",
@@ -1019,7 +1097,8 @@
               "check": "prog:op:poi-gang-palazzo-dei-san4san"
             }
           ],
-          "emoji": "🎤"
+          "emoji": "🎤",
+          "desc": "Una delle gang più radicate di Vice City, a La Perle da decenni: dentro la vita del quartiere, la musica e lo spaccio."
         },
         {
           "name": "PTT Youngin$",
@@ -1033,7 +1112,8 @@
               "check": "prog:op:poi-gang-centro-sociale-dei-ptt"
             }
           ],
-          "emoji": "💸"
+          "emoji": "💸",
+          "desc": "La nuova generazione di Southside: famosi per i video virali quanto per la strada. Giovani e imprevedibili."
         },
         {
           "name": "The Guardia Brothers",
@@ -1051,7 +1131,8 @@
               "check": "prog:op:poi-gang-deposito-spedizioni-dei-guardia"
             }
           ],
-          "emoji": "⚓"
+          "emoji": "⚓",
+          "desc": "Fratellanza cubana di Little Cuba, da più generazioni: hanno le mani in tutto, e il fiume è cosa loro."
         },
         {
           "name": "Criminali",
@@ -1109,7 +1190,8 @@
               "check": "prog:op:poi-gang-carter-mining-boathouse"
             }
           ],
-          "emoji": "🥷"
+          "emoji": "🥷",
+          "desc": "Chi non porta i colori di nessuno: laboratori, magazzini e traffici di gente che lavora in proprio."
         }
       ],
       "unit": "groups"
@@ -1127,66 +1209,77 @@
               "name": "Minimarket",
               "counter": "prog:rapine:minimarket",
               "total": 72,
-              "emoji": "🏪"
+              "emoji": "🏪",
+              "desc": "Pistola al cassiere e via con l'incasso. Il colpo più semplice che c'è, in ogni angolo di Leonida."
             },
             {
               "name": "Negozi di liquori",
               "counter": "prog:rapine:negozi-di-liquori",
               "total": 14,
-              "emoji": "🍾"
+              "emoji": "🍾",
+              "desc": "Stesso copione dei minimarket, con più bottiglie dietro il bancone."
             },
             {
               "name": "Fast food",
               "counter": "prog:rapine:fast-food",
               "total": 23,
-              "emoji": "🍔"
+              "emoji": "🍔",
+              "desc": "Cluckin' Bell e compagnia: la cassa è piccola, la fuga è corta."
             },
             {
               "name": "Gioiellerie",
               "counter": "prog:rapine:gioiellerie",
               "total": 20,
-              "emoji": "💍"
+              "emoji": "💍",
+              "desc": "Si rompono le vetrine e si svuota il retro. Con la Snap Gun si entra in silenzio."
             },
             {
               "name": "Banchi dei pegni",
               "counter": "prog:rapine:banchi-dei-pegni",
               "total": 15,
-              "emoji": "🎸"
+              "emoji": "🎸",
+              "desc": "Come le gioiellerie, ma con merce più varia e meno domande."
             },
             {
               "name": "Bancomat",
               "counter": "prog:rapine:bancomat",
-              "emoji": "🏧"
+              "emoji": "🏧",
+              "desc": "Arrivano con le soffiate giuste: contanti pronti, basta saperli tirare fuori."
             },
             {
               "name": "Payday Loans",
               "counter": "prog:rapine:payday-loans",
               "total": 7,
-              "emoji": "💵"
+              "emoji": "💵",
+              "desc": "Le finanziarie dei prestiti facili. I contanti sono segnati: serve il disturbatore."
             },
             {
               "name": "Banche Fleeca",
               "counter": "prog:rapine:banche-fleeca",
               "total": 8,
-              "emoji": "🏦"
+              "emoji": "🏦",
+              "desc": "Le filiali verdi che conosci da Los Santos. Qui si fa sul serio."
             },
             {
               "name": "Banche Shorefront",
               "counter": "prog:rapine:banche-shorefront",
               "total": 6,
-              "emoji": "🌊"
+              "emoji": "🌊",
+              "desc": "La banca della costa: sportelli eleganti, casseforti ancora di più."
             },
             {
               "name": "Lombank",
               "counter": "prog:rapine:lombank",
               "total": 6,
-              "emoji": "🏛️"
+              "emoji": "🏛️",
+              "desc": "Un nome storico, e un caveau all'altezza."
             },
             {
               "name": "Banche indipendenti",
               "counter": "prog:rapine:banche-indipendenti",
               "total": 2,
-              "emoji": "💰"
+              "emoji": "💰",
+              "desc": "Poche, piccole, e proprio per questo meno prevedibili."
             }
           ]
         }

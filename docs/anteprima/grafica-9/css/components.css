@@ -2790,3 +2790,4 @@ html[data-posture="closed"] .ptile2 { aspect-ratio: 5 / 4; }
 .shead .ptile3__face { width: 64px; height: 64px; }
 html[data-posture="closed"] .ptls3 { grid-template-columns: 1fr 1fr; }
 html[data-posture="closed"] .ptile3 { min-height: 140px; }
+.shead__lore { grid-column: 1 / -1; margin: 0; font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.4; color: rgba(255, 255, 255, .88); }
