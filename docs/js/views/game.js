@@ -9,7 +9,7 @@ import { counts as sfideCounts } from './sfide.js';
 import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
-import { SECTIONS, stats, vis, isMet } from './shared.js';
+import { SECTIONS, stats, vis, isMet, sectionHead } from './shared.js';
 
 /** Le sezioni che stanno dentro «Game» (tutto tranne Home, La banda e News) */
 /** Missioni, Veicoli e Armi sui telefoni stanno in Progressi, come nel gioco (25/11) */
@@ -40,7 +40,7 @@ export function render() {
   const tile = (s) => `<a class="gtile" href="#${s.path}" style="--h:${s.hue}">
       <span class="gtile__icon" aria-hidden="true"><svg><use href="#n-${s.id}"/></svg></span>
       <span class="gtile__text"><span class="gtile__name">${esc(s.title)}</span><span class="gtile__num">${esc(n[s.id] || s.tagline || '')}</span></span></a>`;
-  const left = `<header class="ghead"><h1>Guida</h1><p class="ghead__sub">Come si gioca, dove andare, chi incontri.</p></header>
+  const left = `${sectionHead({ id: 'meccaniche', title: 'Guida', tagline: 'Come si gioca, dove andare, chi incontri', hue: 172, bg: 'oceandrive.jpg' }, `${secs.length} sezioni`)}
     <div class="ggrid">${secs.map(tile).join('')}</div>
     <div class="glinks"><a class="btn btn--ghost" href="#/trucchi">Trucchi</a><a class="btn btn--ghost" href="#/ricerca"><svg aria-hidden="true"><use href="#i-search"/></svg>Cerca nella guida</a></div>`;
   return { left, right: '', show: 'left', accent: 'teal', title: 'Guida' };
