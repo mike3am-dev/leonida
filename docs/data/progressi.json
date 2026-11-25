@@ -908,13 +908,26 @@
               "name": "Bret Vogel",
               "met": "chr-bret-vogel",
               "chapter": 2,
-              "desc": "Veterano e cacciatore. Ti manda sulle tracce degli animali più rari, e compra quello che riporti."
+              "desc": "Veterano e cacciatore. Ti manda sulle tracce degli animali più rari, e compra quello che riporti.",
+              "counters": [
+                {
+                  "name": "Cacce completate",
+                  "key": "prog:contatti:chr-bret-vogel:0",
+                  "total": 15
+                }
+              ]
             },
             {
               "name": "Brian Heder",
               "met": "chr-brian",
               "chapter": 1,
-              "desc": "Contrabbandiere della vecchia scuola: per lui i bei tempi delle Keys non sono mai finiti."
+              "desc": "Contrabbandiere della vecchia scuola: per lui i bei tempi delle Keys non sono mai finiti.",
+              "counters": [
+                {
+                  "name": "Lavori completati",
+                  "key": "prog:contatti:chr-brian:0"
+                }
+              ]
             },
             {
               "name": "Donnie Carter",
@@ -932,19 +945,45 @@
               "name": "Kenton Rees",
               "met": "chr-kenton-rees",
               "chapter": 1,
-              "desc": "Cacciatore di tesori: conosce i relitti di Leonida come le sue tasche, e paga bene i dobloni."
+              "desc": "Cacciatore di tesori: conosce i relitti di Leonida come le sue tasche, e paga bene i dobloni.",
+              "counters": [
+                {
+                  "name": "Relitti ripuliti",
+                  "key": "prog:contatti:chr-kenton-rees:0",
+                  "total": 7
+                },
+                {
+                  "name": "Dobloni venduti",
+                  "key": "prog:contatti:chr-kenton-rees:1",
+                  "total": 99
+                }
+              ]
             },
             {
               "name": "Moses Watkins",
               "met": "chr-moses",
               "chapter": 2,
-              "desc": "Meccanico e ricettatore di Port Gellhorn. Auto senza localizzatore, nessuna domanda."
+              "desc": "Meccanico e ricettatore di Port Gellhorn. Auto senza localizzatore, nessuna domanda.",
+              "counters": [
+                {
+                  "name": "Veicoli consegnati",
+                  "key": "prog:contatti:chr-moses:0",
+                  "total": 6
+                }
+              ]
             },
             {
               "name": "Pete Wozniak",
               "met": "chr-pilot-pete",
               "chapter": 3,
-              "desc": "Pilot Pete: un vecchio contatto di Brian che lavora dall'alto."
+              "desc": "Pilot Pete: un vecchio contatto di Brian che lavora dall'alto.",
+              "counters": [
+                {
+                  "name": "Consegne in volo",
+                  "key": "prog:contatti:chr-pilot-pete:0",
+                  "total": 5
+                }
+              ]
             },
             {
               "name": "Randy Kozlov",
@@ -956,7 +995,14 @@
               "name": "Tyrone Russo",
               "met": "chr-tyrone",
               "chapter": 3,
-              "desc": "Spacciatore di La Perle. Prima di tutto chiede se sei un federale."
+              "desc": "Spacciatore di La Perle. Prima di tutto chiede se sei un federale.",
+              "counters": [
+                {
+                  "name": "Laboratori chiusi",
+                  "key": "prog:contatti:chr-tyrone:0",
+                  "total": 14
+                }
+              ]
             },
             {
               "name": "Yasmani Cabrera",

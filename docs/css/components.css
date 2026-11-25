@@ -2825,3 +2825,17 @@ html[data-posture="closed"] .ptile3 { min-height: 140px; }
 .ptile3__have { border-color: color-mix(in srgb, var(--c) 55%, var(--rule)); background: color-mix(in srgb, var(--c) 8%, var(--paper)); color: var(--ink); }
 .pstep--tile b { color: var(--ink); } .pstep--tile b span { opacity: 1; color: var(--ink-3); }
 .pstep--tile button { border-color: color-mix(in srgb, var(--c) 55%, var(--rule)); color: var(--ink); background: color-mix(in srgb, var(--c) 8%, var(--paper)); }
+/* Scheda di un contatto (Progressi › Contatti) */
+.shead--who .ptile3__face { width: 84px; height: 84px; }
+.shead__role { margin: 2px 0 0; font: 700 .78rem var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--c); }
+.cmeta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }
+.cpill { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 5px 14px; border-radius: 999px; border: 1.5px solid color-mix(in srgb, var(--c) 50%, var(--rule)); background: var(--paper); color: var(--ink); font: 700 .88rem var(--font-ui, inherit); text-decoration: none; cursor: pointer; }
+.cpill svg { width: 15px; height: 15px; opacity: .3; }
+.cpill.is-on { background: var(--teal); border-color: var(--teal); color: #0b0a0f; } .cpill.is-on svg { opacity: 1; }
+span.cpill { cursor: default; }
+.cpill--link { font-weight: 600; color: var(--ink-2); }
+.pgroup .sbar { margin-bottom: var(--s-3); }
+.cjobs .srow__todo { font-size: var(--fs-sm); color: var(--ink-3); }
+.cstats { display: grid; gap: 8px; }
+.cstat { --c: hsl(var(--h) 78% 56%); display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: var(--s-3); align-items: center; padding: 10px var(--s-3); border-radius: 14px; background: var(--paper); border: var(--hair) solid var(--rule); }
+.cstat__name { font-weight: 600; }

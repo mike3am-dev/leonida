@@ -106,7 +106,7 @@ function page(n) {
     const done = r.on || (!r.single && !r.counter && r.total && r.done >= r.total);
     const face = c.single?.met && !covered ? byId(c.single.met) : null;
     // Voci senza sottocategorie (Attrezzatura, Contatti, Rapine): si spunta o si conta dal tassello, la «i» apre due righe di spiegazione
-    if (c.single) { const i = c.single, l = leaf(i, st), kk = k++;
+    if (c.single && !c.single.met) { const i = c.single, l = leaf(i, st), kk = k++;
       const [dk, dv] = i.owned ? ['owned', i.owned] : i.met ? ['met', i.met] : i.collected ? ['coll', i.collected] : ['check', i.check || ''];
       const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto';
       return `<div class="scat ptile3 ptile3--act ${done ? 'is-full' : ''}" style="--h:${hueOf(n, kk)}">
@@ -125,11 +125,35 @@ function page(n) {
     ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>` : ''}<div class="scats ptls3">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
 }
 
+/** La scheda di un contatto: chi è, se l'hai incontrato (da solo, dalla storia), gli incarichi che ti dà con quanti ne hai fatti, e i suoi contatori */
+function contactSheet(n, c, st) {
+  const i = c.single, ch = byId(i.met), met = !!(ch && isMet(ch));
+  const covered = !met && i.chapter > spoiler.reachedAct();
+  const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
+  const jobs = [...vis(db.missions || []), ...vis(db.sideMissions || [])].filter((m) => m.contact === i.met);
+  const done = jobs.filter((m) => st.missions[m.id]?.state === 'completata').length;
+  const auto = ch?.firstMissionId && st.missions[ch.firstMissionId]?.state;
+  const step = (x) => { const v = Number(st.counters?.[x.key]) || 0;
+    return `<div class="cstat"><span class="cstat__name">${esc(x.name)}</span><span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(x.key)}" data-d="-1" data-max="${x.total || ''}" aria-label="Uno in meno">−</button><b>${v}${x.total ? `<span> / ${x.total}</span>` : ''}</b><button type="button" data-prog-step="${esc(x.key)}" data-d="1" data-max="${x.total || ''}" aria-label="Uno in più">+</button></span></div>`; };
+  if (covered) return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a><header class="shead" style="--h:${hue}"><span class="scat__emoji" aria-hidden="true">❔</span><div class="shead__text"><h1>Da scoprire</h1></div><p class="shead__lore">Lo incontri più avanti nella storia.</p></header>`;
+  return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a>
+    <header class="shead shead--who" style="--h:${hue}">${ch?.image ? `<img class="ptile3__face" src="${esc(mini(ch.image) || ch.image)}" data-fallback="${esc([ch.image, ch.imageUrl].filter(Boolean).join('|'))}" alt="">` : `<span class="scat__emoji" aria-hidden="true">👤</span>`}
+      <div class="shead__text"><h1>${esc(c.name)}</h1>${ch?.role ? `<p class="shead__role">${esc(ch.role)}</p>` : ''}</div>
+      ${c.desc ? `<p class="shead__lore">${esc(c.desc)}</p>` : ''}
+      <div class="cmeta">${auto ? `<span class="cpill is-on"><svg aria-hidden="true"><use href="#i-check"/></svg>Incontrato</span>` : `<button type="button" class="cpill ${met ? 'is-on' : ''}" role="checkbox" aria-checked="${met}" data-prog-met="${esc(i.met)}"><svg aria-hidden="true"><use href="#i-check"/></svg>${met ? 'Incontrato' : 'Non ancora incontrato'}</button>`}
+        <a class="cpill cpill--link" href="#/personaggi/${esc(i.met)}">Scheda completa ›</a></div></header>
+    ${jobs.length ? `<section class="pgroup"><h2 class="pgroup__h">Incarichi<span>${done} / ${jobs.length}</span></h2><span class="sbar"><i style="width:${(done / jobs.length) * 100}%;background:hsl(${hue} 78% 56%)"></i></span>
+      <ul class="slist cjobs">${jobs.map((m) => { const on = st.missions[m.id]?.state === 'completata', named = spoiler.missionNamed(m) || !!st.missions[m.id]?.state;
+        return `<li class="sitem ${on ? 'is-done' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" data-prog-mission="${esc(m.id)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${named ? esc(m.title) : 'Da scoprire'}</span><span class="srow__todo">${m.optional || m.kind ? 'Opzionale' : 'Missione'}</span></span></button>${named ? `<a class="sitem__pin" href="#/missioni/${esc(m.id)}" aria-label="Apri la missione"><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>` : ''}</li>`; }).join('')}</ul></section>` : ''}
+    ${(i.counters || []).length ? `<section class="pgroup"><h2 class="pgroup__h">Nel menu del gioco</h2><div class="cstats" style="--h:${hue}">${i.counters.map(step).join('')}</div></section>` : ''}`;
+}
+
 /** Terzo livello: la scheda che entra da destra, con le cose da spuntare. Solo nomi: niente muri di parole. */
 function sheet(n, c) {
   const st = progress.get(), r = catCount(c, st);
   const tick = (on, attr, name, where = '', id = '') => `<li class="sitem ${on ? 'is-done' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${esc(where)}</p>` : ''}</li>`;
   let body;
+  if (c.single?.met) return contactSheet(n, c, st);
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
     body = `<div class="pbig"><button type="button" data-prog-step="${k}" data-d="-1" data-max="${max}" aria-label="Uno in meno">−</button><b>${l.n}${max ? `<span> / ${max}</span>` : ''}</b><button type="button" data-prog-step="${k}" data-d="1" data-max="${max}" aria-label="Uno in più">+</button></div>`; }
   else if (c.single) { const i = c.single, l = leaf(i, st); const [k, v] = i.owned ? ['owned', i.owned] : i.collected ? ['coll', i.collected] : i.met ? ['met', i.met] : ['check', i.check];
@@ -165,12 +189,13 @@ export function bind(root, rerender) {
       showSheet({ title: c.name, body }); return; }
     const w = e.target.closest('[data-prog-where]');
     if (w) { const id = w.dataset.progWhere; if (whereOpen.has(id)) whereOpen.delete(id); else whereOpen.add(id); w.closest('.sitem')?.classList.toggle('is-open'); return; }
-    const b = e.target.closest('[data-prog-check],[data-prog-owned],[data-prog-coll],[data-prog-met],[data-prog-step]'); if (!b) return;
+    const b = e.target.closest('[data-prog-check],[data-prog-owned],[data-prog-coll],[data-prog-met],[data-prog-step],[data-prog-mission]'); if (!b) return;
     const d = b.dataset;
     if (d.progCheck) progress.toggleCheck(d.progCheck);
     else if (d.progOwned) progress.toggleOwned(d.progOwned);
     else if (d.progColl) progress.toggleCollected(d.progColl);
     else if (d.progMet) progress.toggleDiscovered(d.progMet);
+    else if (d.progMission) progress.setMissionState(d.progMission, progress.missionState(d.progMission) === 'completata' ? null : 'completata');
     else if (d.progStep) progress.update((s) => { s.counters = s.counters || {}; const max = Number(d.max) || Infinity; const v = Math.max(0, Math.min(max, (Number(s.counters[d.progStep]) || 0) + Number(d.d))); if (v) s.counters[d.progStep] = v; else delete s.counters[d.progStep]; });
     rerender();
   });
