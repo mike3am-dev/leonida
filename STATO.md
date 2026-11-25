@@ -40,6 +40,11 @@ Pubblicata al «pubblica la 2.0» di Mike, che ha confermato di aver lanciato la
 - **Attenzione alla migrazione**: nessun formato cambiato; campi nuovi e facoltativi nello stato (`checks` con chiavi `prog:…` e `sfida:…`, `counters`, `playHours`, `crime`). Le vecchie spunte `activities` e `lmk-…` restano salvate ma non contano più nella percentuale: qualcuno può scendere di qualche punto (dirlo nel changelog: «la percentuale è stata ricalcolata»).
 - **Cose note non finite (non bloccano)**: nomi inglesi di gare, droni, operazioni e sfide; simboli delle bande scelti da noi tranne i Kingfisher; Fenicotteri 59/125 e Stili 52/79; contatori dentro le attività (righe del gioco) non fatti; il gioco scrive «Progresso», noi «Progressi» (Mike non ha chiesto di cambiarlo).
 
+## 0-ter. Scatti: polvere magica sulle foto spoiler (chat Grafica, 27/11, dopo la 2.0) — IN ATTESA DELL'OK DI MIKE, solo sul ramo `claude/great-turing-94rkcc` (anteprima `grafica-29`)
+- Le foto con spoiler non sono più sfocate: stanno sotto la polvere magica (`spoiler.ink`, `.shot__ink`): un tocco le scopre, il secondo le apre. Etichetta in alto «Spoiler» o «Spoiler · capitolo N». La propria foto si vede sempre.
+- Chi carica o modifica sceglie: nessuno spoiler · **«Sì: coprila per tutti»** (`spoiler = 9`, valore già accettato dal server) · «Sì, fino al capitolo N» (come prima: coperta solo per chi non c'è arrivato).
+- **Admin**: nella scheda della foto di un altro, «Copri con la polvere (admin)» / «Togli la polvere (admin)» → funzione nuova `scatto_copri` in `scripts/supabase/scatti-admin.sql`: **Mike deve lanciarla** (testo dato in chat). Senza, il pulsante dà «manca un passaggio in Supabase»; tutto il resto funziona senza SQL.
+
 ## 1. Cos'è, in una riga
 Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Edition), web app installata sull'iPhone Duo di Mike (usata aperta, verticale), pubblicata da GitHub Pages: https://mike3am-dev.github.io/leonida/ . Vanilla HTML/CSS/JS, dati in `docs/data/*.json`, zero build.
 

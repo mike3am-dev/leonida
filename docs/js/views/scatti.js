@@ -1,7 +1,7 @@
 /**
  * Scatti: galleria di foto della banda (ispirata agli Scapes di GT7), con mi piace e commenti.
  * Le foto vanno nel bucket pubblico «scatti» di Supabase, rimpicciolite sul telefono (lato lungo 1600 px, JPEG).
- * Una foto con spoiler (capitolo N) resta sfocata per chi non è ancora arrivato a quel capitolo.
+ * Una foto con spoiler resta sotto la polvere magica (spoiler.js): fino al capitolo N per chi non c'è arrivato, oppure per tutti (9).
  */
 import { db } from '../data.js';
 import * as cloud from '../store/cloud.js';
@@ -14,7 +14,14 @@ let cache = null, loading = false, error = '';
 
 const when = (iso) => { try { return new Date(iso).toLocaleString('it-IT', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); } catch { return ''; } };
 const heart = (on) => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
-const hidden = (s) => s.spoiler > 0 && s.spoiler > currentAct() && !revealed.has(s.id);
+/** Spoiler: 1-5 = capitolo (coperta per chi non c'è ancora arrivato); 9 = coperta per tutti, l'ha chiesto chi l'ha caricata o l'admin.
+ *  Coperta vuol dire sotto la polvere magica: un tocco la scopre, il secondo la apre. La propria foto si vede sempre. */
+const COVER = 9;
+const hidden = (s) => !s.mio && !revealed.has(s.id) && (Number(s.spoiler) === COVER || (s.spoiler > 0 && s.spoiler > currentAct()));
+const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler · capitolo ${s.spoiler}`);
+const spOptions = (cur = 0) => `<option value="0">Nessuno spoiler</option><option value="${COVER}" ${Number(cur) === COVER ? 'selected' : ''}>Sì: coprila per tutti</option>${[1, 2, 3, 4, 5].map((n) => `<option value="${n}" ${Number(cur) === n ? 'selected' : ''}>Sì, fino al capitolo ${n}</option>`).join('')}`;
+// la polvere si scopre con un tocco (spoiler.js ferma il tocco): qui si ricorda quale foto è stata scoperta, così resta scoperta
+document.addEventListener('click', (e) => { const el = e.target.closest?.('[data-shot-ink]'); if (el) revealed.add(el.dataset.shotInk); }, true);
 const revealed = new Set();
 const errMsg = (e) => (/404|PGRST202/.test(String(e?.message)) ? 'Gli Scatti non sono ancora attivi: manca un passaggio in Supabase.' : (e?.message || 'Qualcosa non ha funzionato.'));
 
@@ -25,10 +32,10 @@ async function load() {
   finally { loading = false; document.dispatchEvent(new CustomEvent('leonida:rerender')); }
 }
 
-const tile = (s, i) => `<button type="button" class="shot ${hidden(s) ? 'is-spoiler' : ''}" data-shot="${i}">
-    <img src="${esc(cloud.photoUrl(s.percorso))}" alt="${esc(s.didascalia || 'Scatto di ' + s.nick)}" loading="lazy">
-    ${hidden(s) ? `<span class="shot__veil">Spoiler del capitolo ${s.spoiler}<br><small>tocca per vedere</small></span>` : ''}
-    <span class="shot__foot"><b>${esc(s.nick)}</b><span>${heart(s.piace)} ${s.likes}${s.commenti ? ` · 💬 ${s.commenti}` : ''}</span></span></button>`;
+const tile = (s, i) => { const img = `<img src="${esc(cloud.photoUrl(s.percorso))}" alt="${esc(hidden(s) ? 'Foto coperta: spoiler' : s.didascalia || 'Scatto di ' + s.nick)}" loading="lazy">`;
+  return `<button type="button" class="shot ${hidden(s) ? 'is-spoiler' : ''}" data-shot="${i}">
+    ${hidden(s) ? `<span class="ink shot__ink" data-ink data-shot-ink="${esc(s.id)}" role="button" tabindex="0" aria-label="Spoiler: tocca per vedere la foto"><span class="ink__body" aria-hidden="true">${img}</span></span><span class="shot__sp">${esc(spLabel(s))}</span>` : img}
+    <span class="shot__foot"><b>${esc(s.nick)}</b><span>${heart(s.piace)} ${s.likes}${s.commenti ? ` · 💬 ${s.commenti}` : ''}</span></span></button>`; };
 
 /** La galleria, in fondo alla pagina della banda */
 export function galleryBlock() {
@@ -66,9 +73,9 @@ function uploadSheet(prep) {
     <form data-shot-form>
       <label class="field"><span>Didascalia</span><input class="input" name="did" maxlength="280" placeholder="Tramonto su Ocean Drive…" autocomplete="off"></label>
       <label class="field"><span>Zona</span><select class="select" name="zona"><option value="">Non lo dico</option>${zones.map((d) => `<option>${esc(d.name)}</option>`).join('')}</select></label>
-      <label class="field"><span>Spoiler?</span><select class="select" name="sp"><option value="0">Nessuno spoiler</option>${[1, 2, 3, 4, 5].map((n) => `<option value="${n}">Sì, del capitolo ${n}</option>`).join('')}</select></label>
+      <label class="field"><span>Spoiler?</span><select class="select" name="sp">${spOptions()}</select></label>
       <button class="btn btn--accent btn--block" type="submit">Pubblica</button>
-      <p class="small muted">La vedono tutti quelli della banda. Le foto con spoiler restano sfocate per chi non è ancora arrivato a quel capitolo.</p>
+      <p class="small muted">La vedono tutti quelli della banda. Le foto con spoiler restano sotto la polvere magica: un tocco e si scoprono.</p>
     </form>`;
   body.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault(); const f = e.target, btn = f.querySelector('button'); btn.disabled = true; btn.textContent = 'Carico…';
@@ -93,7 +100,7 @@ function editSheet(s) {
     <form data-shot-edit-form>
       <label class="field"><span>Didascalia</span><input class="input" name="did" maxlength="280" value="${esc(s.didascalia || '')}" autocomplete="off"></label>
       <label class="field"><span>Zona</span><select class="select" name="zona"><option value="">Non lo dico</option>${zones.map((d) => `<option ${d.name === s.zona ? 'selected' : ''}>${esc(d.name)}</option>`).join('')}</select></label>
-      <label class="field"><span>Spoiler?</span><select class="select" name="sp"><option value="0">Nessuno spoiler</option>${[1, 2, 3, 4, 5].map((n) => `<option value="${n}" ${Number(s.spoiler) === n ? 'selected' : ''}>Sì, del capitolo ${n}</option>`).join('')}</select></label>
+      <label class="field"><span>Spoiler?</span><select class="select" name="sp">${spOptions(s.spoiler)}</select></label>
       <button class="btn btn--accent btn--block" type="submit">Salva le modifiche</button>
     </form>`;
   body.querySelector('form').addEventListener('submit', async (e) => {
@@ -110,11 +117,12 @@ async function shotSheet(s) {
   const body = document.createElement('div'); body.className = 'shotview';
   const paint = (comments) => {
     body.innerHTML = `<a class="shotview__open" href="${esc(cloud.photoUrl(s.percorso))}" target="_blank" rel="noopener" aria-label="Apri la foto grande"><img src="${esc(cloud.photoUrl(s.percorso))}" alt=""></a>
-      <div class="shotview__meta"><b>${esc(s.nick)}</b><span class="small muted">${esc(when(s.creato))}${s.zona ? ' · ' + esc(s.zona) : ''}${s.spoiler ? ` · spoiler capitolo ${s.spoiler}` : ''}</span></div>
+      <div class="shotview__meta"><b>${esc(s.nick)}</b><span class="small muted">${esc(when(s.creato))}${s.zona ? ' · ' + esc(s.zona) : ''}${s.spoiler ? ` · ${esc(spLabel(s).toLowerCase())}` : ''}</span></div>
       ${s.didascalia ? `<p>${esc(s.didascalia)}</p>` : ''}
       <div class="btn-row"><button class="btn ${s.piace ? 'btn--accent' : ''} shot-like" type="button" data-like>${heart(s.piace)} ${s.likes}</button>
         <a class="btn btn--ghost" href="${esc(cloud.photoUrl(s.percorso))}" target="_blank" rel="noopener">Apri la foto</a>
         ${s.mio ? '<button class="btn btn--ghost" type="button" data-shot-edit>Modifica</button>' : ''}
+        ${!s.mio && cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-cover>${Number(s.spoiler) ? 'Togli la polvere (admin)' : 'Copri con la polvere (admin)'}</button>` : ''}
         ${s.mio || cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-del style="color:var(--orange)">Cancella${s.mio ? '' : ' (admin)'}</button>` : ''}</div>
       <h3 class="fsec__t">Commenti</h3>
       ${comments === null ? '<p class="muted small">Carico…</p>' : comments.length ? `<ul class="cmts">${comments.map((c) => `<li><b>${esc(c.nick)}</b> <span class="small muted">${esc(when(c.creato))}</span>${c.mio || cloud.isAdmin() ? ` <button type="button" class="linkbtn small" data-cmt-del="${esc(c.id)}">cancella</button>` : ''}<p>${esc(c.testo)}</p></li>`).join('')}</ul>` : '<p class="muted small">Nessun commento: scrivi il primo.</p>'}
@@ -128,6 +136,12 @@ async function shotSheet(s) {
       return;
     }
     if (e.target.closest('[data-shot-edit]')) { editSheet(s); return; }
+    if (e.target.closest('[data-shot-cover]')) {
+      const v = Number(s.spoiler) ? 0 : COVER;
+      try { await cloud.call('scatto_copri', { p_id: s.id, p_spoiler: v, p_codice: cloud.adminCode() || null }); s.spoiler = v; revealed.add(s.id); reload(); toast(v ? 'Foto coperta per tutti' : 'Polvere tolta'); document.dispatchEvent(new CustomEvent('leonida:rerender')); }
+      catch (err) { toast(errMsg(err)); }
+      return;
+    }
     if (e.target.closest('[data-shot-del]')) {
       if (!confirm(s.mio ? 'Sei sicuro? La foto sparisce per tutti, con i suoi commenti, e non si può recuperare.' : `Sei sicuro di cancellare la foto di ${s.nick}? Sparisce per tutti e non si può recuperare.`)) return;
       try {

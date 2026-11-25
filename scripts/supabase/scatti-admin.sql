@@ -46,6 +46,16 @@ begin
   if not found then raise exception 'puoi modificare solo le tue foto'; end if;
 end $$;
 
+-- l'admin copre (9 = polvere magica per tutti) o scopre (0) la foto di chiunque; l'autore usa scatto_modifica (27/11)
+create or replace function public.scatto_copri(p_email text, p_id uuid, p_spoiler int, p_codice text default null)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not leonida_admin_ok(p_codice) then raise exception 'serve il codice admin'; end if;
+  update scatti set spoiler = greatest(0, least(coalesce(p_spoiler, 0), 9)) where id = p_id;
+end $$;
+revoke all on function public.scatto_copri(text, uuid, int, text) from public;
+grant execute on function public.scatto_copri(text, uuid, int, text) to anon;
+
 -- cancella un commento: chi l'ha scritto, oppure l'admin
 create or replace function public.commento_cancella(p_email text, p_id uuid, p_codice text default null)
 returns void language plpgsql security definer set search_path = public as $$
