@@ -1319,7 +1319,7 @@
           "text": "Per gta.wiki il suo vero nome è Gilbert e ha un cugino, Pooch, che nei titoli di coda di Rockstar è interpretato da Ralph Adriel Johnson."
         }
       ],
-      "imageUrl": "https://gta.wiki/images/thumb/DWNPLY.png/600px-DWNPLY.png",
+      "imageUrl": "https://gta.wiki/images/DWNPLY-GTAVI-Portrait.png",
       "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
@@ -2470,7 +2470,7 @@
       "imageCredit": "gta.wiki"
     },
     {
-      "image": "assets/img/vice/personaggi/chr-randy.png",
+      "image": "assets/img/vice/personaggi/chr-randy.webp",
       "status": "verificato",
       "source": "trailer",
       "spoilerLevel": 0,
@@ -2919,7 +2919,7 @@
       "relations": [
         "chr-billy"
       ],
-      "image": "assets/img/vice/personaggi/chr-ej.png",
+      "image": "assets/img/vice/personaggi/chr-ej.webp",
       "gallery": [],
       "status": "da verificare",
       "source": "leak",
@@ -3215,9 +3215,12 @@
       "sourceUrl": "https://gta.wiki/w/Gutless_Wonders",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "isProtagonist": false,
-      "insight": ""
+      "insight": "",
+      "image": "assets/img/vice/personaggi/chr-gutless-wonders.png",
+      "imageUrl": "https://gta.wiki/images/Marketing-GTAVI-CaribbeanClubTRAGutlessWonders.png",
+      "imageCredit": "gta.wiki — da confermare che sia lui/lei"
     },
     {
       "id": "chr-the-hummers-the-strummers",
@@ -3809,13 +3812,13 @@
       "relations": [
         "chr-skunk-ape"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-kirk.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/",
@@ -3823,14 +3826,17 @@
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.videogameschronicle.com/guide/gta-6-bigfoot-explained-how-to-find-bigfoot-in-gta-6/",
-        "https://gta.wiki/w/Strangers_%26_Freaks"
+        "https://gta.wiki/w/Strangers_%26_Freaks",
+        "https://www.gtabase.com/gta-6/characters/kirk"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Jim Burke: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-kirk.jpg",
+      "imageCredit": "gtabase (ritratto, da scaricare sul Mac); online intanto PowerPyx (screenshot)"
     },
     {
       "id": "chr-pilot-pete",
@@ -3845,7 +3851,7 @@
         "chr-brian",
         "chr-jason"
       ],
-      "image": "assets/img/vice/personaggi/chr-pilot-pete.png",
+      "image": "assets/img/vice/personaggi/chr-pilot-pete.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
@@ -4009,7 +4015,7 @@
         "chr-lucia",
         "chr-dr-bill"
       ],
-      "image": "assets/img/vice/personaggi/chr-dunk.png",
+      "image": "assets/img/vice/personaggi/chr-dunk.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
@@ -4050,7 +4056,7 @@
       "districtId": null,
       "firstMissionId": "mis-check-out-mckittrick-farm",
       "relations": [],
-      "image": "assets/img/vice/personaggi/chr-kyle.png",
+      "image": "assets/img/vice/personaggi/chr-kyle.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
@@ -4124,7 +4130,7 @@
       "relations": [
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-mia.png",
+      "image": "assets/img/vice/personaggi/chr-mia.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/",
@@ -4199,7 +4205,7 @@
         "chr-boobie",
         "chr-jason"
       ],
-      "image": "assets/img/vice/personaggi/chr-yasmani.png",
+      "image": "assets/img/vice/personaggi/chr-yasmani.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
@@ -4239,7 +4245,7 @@
         "chr-jason",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-karim.png",
+      "image": "assets/img/vice/personaggi/chr-karim.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
@@ -4278,7 +4284,7 @@
         "chr-raul",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-andrea.png",
+      "image": "assets/img/vice/personaggi/chr-andrea.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
@@ -4316,7 +4322,7 @@
       "relations": [
         "chr-raul"
       ],
-      "image": "assets/img/vice/personaggi/chr-felipe.png",
+      "image": "assets/img/vice/personaggi/chr-felipe.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
@@ -4354,7 +4360,7 @@
         "chr-lucia",
         "chr-jason"
       ],
-      "image": "assets/img/vice/personaggi/chr-nicole.png",
+      "image": "assets/img/vice/personaggi/chr-nicole.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
@@ -4393,7 +4399,7 @@
         "chr-jason",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-evelyn-andrews.png",
+      "image": "assets/img/vice/personaggi/chr-evelyn-andrews.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
@@ -4466,7 +4472,7 @@
         "chr-andrea",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-monty.png",
+      "image": "assets/img/vice/personaggi/chr-monty.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
@@ -4503,7 +4509,7 @@
         "chr-nicole",
         "chr-rodney"
       ],
-      "image": "assets/img/vice/personaggi/chr-gil.png",
+      "image": "assets/img/vice/personaggi/chr-gil.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
@@ -4536,7 +4542,7 @@
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-pool-day",
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-eddie-acosta.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
@@ -4545,8 +4551,11 @@
       "updatedAt": "2026-11-25",
       "insight": "",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough"
-      ]
+        "https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough",
+        "https://www.powerpyx.com/gta-6-eddie-acosta-character/"
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-eddie-acosta.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-abe-gonzalez",
@@ -4562,7 +4571,7 @@
         "chr-lucia",
         "chr-valentina"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-abe-gonzalez.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
@@ -4581,7 +4590,9 @@
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-abraham-gonzalez-abe-gonzalez-character/",
         "https://www.ign.com/wikis/gta-6/Lawyer_Up_Walkthrough"
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-abe.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-shayna",
@@ -4595,7 +4606,7 @@
       "relations": [
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-shayna.png",
+      "image": "assets/img/vice/personaggi/chr-shayna.webp",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
@@ -4665,13 +4676,13 @@
         "chr-delta-dawne",
         "chr-mud-dog-mike"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-mw.jpg",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/music",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "moreSources": [
         "https://www.ign.com/articles/gta-6-reveals-a-handful-of-radio-stations-djs-and-songs-ahead-of-release",
@@ -4684,7 +4695,9 @@
           "source": "stampa",
           "text": "Lo interpreta Morgan Wallen, che firma anche un brano originale dell'album di GTA VI (annuncio delle radio di Rockstar, ripreso da IGN)."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/MorganWallen-Musician.jpg",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-el-martillo",
@@ -4796,11 +4809,11 @@
     },
     {
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-frankie-delight.jpg",
       "status": "verificato",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "id": "chr-frankie-delight",
       "name": "Frankie Delight",
@@ -4820,22 +4833,25 @@
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.videogameschronicle.com/guide/gta-6-girls-trip-mission-walkthrough/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-delights-mission-help-or-dont-help/"
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-delights-mission-help-or-dont-help/",
+        "https://www.powerpyx.com/gta-6-frankie-delight-character/"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Eric William Morris: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-frankie-delight.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-manuel.jpg",
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "id": "chr-manuel",
       "name": "Manuel",
@@ -4851,13 +4867,16 @@
       "spoilerLevel": 3,
       "sourceUrl": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/"
-      ]
+        "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+        "https://www.powerpyx.com/gta-6-manuel-character/"
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-manuel-2.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-kordell",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-kordell.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -4880,19 +4899,22 @@
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough",
+        "https://www.gtabase.com/gta-6/characters/kordell-grant"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Michael Jai White (Spawn, Black Dynamite, Il cavaliere oscuro): titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-kordell.jpg",
+      "imageCredit": "gtabase (ritratto, da scaricare sul Mac); online intanto PowerPyx (screenshot)"
     },
     {
       "id": "chr-nate",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-nate.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -4914,19 +4936,22 @@
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough",
+        "https://www.gtabase.com/gta-6/characters/nate"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Brendan Sagalow: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-nate.jpg",
+      "imageCredit": "gtabase (ritratto, da scaricare sul Mac); online intanto PowerPyx (screenshot)"
     },
     {
       "id": "chr-raina",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-raina.jpg",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -4948,19 +4973,22 @@
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough",
+        "https://www.powerpyx.com/gta-6-raina-koleva-character/"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "La interpreta Oksana Grishina, campionessa di fitness: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-raina.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-cisco",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-cisco.jpg",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -4984,19 +5012,22 @@
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-francisco-delgado-character/",
-        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough",
+        "https://www.gtabase.com/gta-6/characters/francisco-delgado"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Mario D'Leon: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-francisco.jpg",
+      "imageCredit": "gtabase (ritratto, da scaricare sul Mac); online intanto PowerPyx (screenshot)"
     },
     {
       "id": "chr-giorgio-gallo",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-giorgio-gallo.jpg",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -5020,19 +5051,22 @@
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-giorgio-gallo-character/",
         "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
-        "https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough",
+        "https://www.gtabase.com/gta-6/characters/giorgio-gallo"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Sergio Castellitto, attore e regista romano (Non ti muovere; Re Miraz in Le cronache di Narnia: il principe Caspian): titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-giorgio-2.jpg",
+      "imageCredit": "gtabase (ritratto, da scaricare sul Mac); online intanto PowerPyx (screenshot)"
     },
     {
       "id": "chr-kd",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-kd.jpg",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -5052,19 +5086,22 @@
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough",
+        "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Jordan J. Adams: titoli di coda pubblicati da Rockstar il 19/11. Royce Jones è Charles S. Holt."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-headliners-9.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-santino",
       "isProtagonist": false,
-      "image": "assets/img/vice/personaggi/chr-santino.png",
+      "image": "assets/img/vice/personaggi/chr-santino.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -5098,10 +5135,10 @@
     {
       "id": "chr-lorena",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-lorena.jpg",
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "status": "verificato",
       "source": "stampa",
       "relations": [
@@ -5127,12 +5164,14 @@
           "source": "stampa",
           "text": "La interpreta Yadira Correa: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio è Lorena Caminos."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-lorena-caminos.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-peggy",
       "isProtagonist": false,
-      "image": "assets/img/vice/personaggi/chr-peggy.png",
+      "image": "assets/img/vice/personaggi/chr-peggy.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-19",
@@ -5166,7 +5205,7 @@
     {
       "id": "chr-ms-sharleen",
       "isProtagonist": false,
-      "image": "assets/img/vice/personaggi/chr-ms-sharleen.png",
+      "image": "assets/img/vice/personaggi/chr-ms-sharleen.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-19",
@@ -5268,7 +5307,7 @@
       "relations": [
         "chr-boobie"
       ],
-      "image": "assets/img/vice/personaggi/chr-little-sam.png",
+      "image": "assets/img/vice/personaggi/chr-little-sam.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.gamespot.com/articles/gta-6-has-a-surprise-cameo-from-someone-you-probably-didnt-expect/",
@@ -5299,23 +5338,26 @@
       "districtId": "dis-vice-city",
       "firstMissionId": null,
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-maleek-rivers.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.rockstargames.com/VI/credits",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations"
+        "https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations",
+        "https://www.powerpyx.com/gta-6-maleek-character/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Tyreek Hill, l'ex ricevitore dei Miami Dolphins: titoli di coda pubblicati da Rockstar il 19/11. È il primo giocatore della NFL nel cast di un GTA, come hanno scritto Sporting News e Bleacher Report."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-maleek.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-rafa",
@@ -5331,14 +5373,15 @@
         "chr-jason",
         "chr-petra"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-rafa.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough",
+        "https://www.powerpyx.com/gta-6-rafa-character/"
       ],
       "spoilerLevel": 4,
       "example": false,
@@ -5349,7 +5392,9 @@
           "source": "stampa",
           "text": "Lo interpreta Sebastian Montañez: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-rafa.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-omar",
@@ -5364,13 +5409,14 @@
         "chr-jason",
         "chr-andrea"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-omar.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://www.ign.com/wikis/gta-6/Too_Much_Baggage_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Too_Much_Baggage_Walkthrough",
+        "https://www.powerpyx.com/gta-6-omar-dawoud-character/"
       ],
       "spoilerLevel": 4,
       "example": false,
@@ -5381,7 +5427,9 @@
           "source": "stampa",
           "text": "Lo interpreta Barzin Akhavan: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-omar-dawoud.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-paulo",
@@ -5396,13 +5444,14 @@
         "chr-andres",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-paulo.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough",
+        "https://www.powerpyx.com/gta-6-paulo-character/"
       ],
       "spoilerLevel": 4,
       "example": false,
@@ -5413,7 +5462,9 @@
           "source": "stampa",
           "text": "Lo interpreta Mike Smith Rivera: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-paulo.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-vinny",
@@ -5429,7 +5480,7 @@
         "chr-jason",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-vinny.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
@@ -5441,14 +5492,16 @@
       ],
       "spoilerLevel": 5,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Roger Wayne: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio è Vinny Capsik."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-vinny.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-dook",
@@ -5463,7 +5516,7 @@
         "chr-tyrone",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dook.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
@@ -5475,14 +5528,16 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Maleek Rae: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-dook.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-andrew",
@@ -5496,25 +5551,28 @@
       "relations": [
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-andrew.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Gear_Up_Walkthrough",
         "https://www.powerpyx.com/gta-6-all-contacts/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-andrew-chucks-gun-shop-character/"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Ryan Lee Dunlap: titoli di coda pubblicati da Rockstar il 19/11, dove il ruolo è «Andrew from Chuck's»."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-andrew-chucks-gun-shop.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-felix",
@@ -5530,7 +5588,7 @@
         "chr-lucia",
         "chr-andy"
       ],
-      "image": "assets/img/vice/personaggi/chr-felix.png",
+      "image": "assets/img/vice/personaggi/chr-felix.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/",
@@ -5599,7 +5657,7 @@
         "chr-dunk",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-dr-bill.png",
+      "image": "assets/img/vice/personaggi/chr-dr-bill.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
@@ -5665,7 +5723,7 @@
         "chr-lucia",
         "chr-jason"
       ],
-      "image": "assets/img/vice/personaggi/chr-joe.png",
+      "image": "assets/img/vice/personaggi/chr-joe.webp",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Joe_(GTA_VI)",
@@ -5697,7 +5755,7 @@
       "relations": [
         "chr-apex"
       ],
-      "image": "assets/img/vice/personaggi/chr-chase.png",
+      "image": "assets/img/vice/personaggi/chr-chase.webp",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Chase",
@@ -5749,7 +5807,7 @@
       "districtId": null,
       "firstMissionId": null,
       "relations": [],
-      "image": "assets/img/vice/personaggi/chr-wade-hebert.png",
+      "image": "assets/img/vice/personaggi/chr-wade-hebert.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.thegamer.com/gta-6-true-crime-podcast-trevor-michael-franklin/",
@@ -5809,7 +5867,7 @@
         "chr-lucia",
         "chr-jason"
       ],
-      "image": "assets/img/vice/personaggi/chr-papa-audacity.png",
+      "image": "assets/img/vice/personaggi/chr-papa-audacity.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
@@ -5848,7 +5906,7 @@
       "relations": [
         "chr-kirk"
       ],
-      "image": "assets/img/vice/personaggi/chr-skunk-ape.png",
+      "image": "assets/img/vice/personaggi/chr-skunk-ape.webp",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Skunk_Ape",
@@ -5865,10 +5923,10 @@
     },
     {
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-mario.jpg",
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "id": "chr-mario",
       "name": "Mario",
       "role": "Spogliarellista del Delights",
@@ -5886,7 +5944,8 @@
       "sourceUrl": "https://www.videogameschronicle.com/guide/gta-6-afternoon-delight-walkthrough-safe-code-jasons-dance-choice-and-rewards/",
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-delights-mission-help-or-dont-help/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-mario-character/"
       ],
       "spoilerLevel": 2,
       "extras": [
@@ -5894,11 +5953,13 @@
           "source": "stampa",
           "text": "Il collega Lucky, nei titoli di coda pubblicati da Rockstar il 19/11, lo interpreta Jake Ryan Lozano."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-mario.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "isProtagonist": false,
-      "image": "assets/img/vice/personaggi/chr-zach.png",
+      "image": "assets/img/vice/personaggi/chr-zach.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-24",
@@ -5999,7 +6060,7 @@
         "chr-cesar",
         "chr-petra"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-gustavo-herrera.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-gustavo-herrera-character/",
@@ -6017,7 +6078,9 @@
           "source": "stampa",
           "text": "Lo interpreta Josue Gutierrez: titoli di coda pubblicati da Rockstar il 19/11, dove compare tra i personaggi principali."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-gustavo-herrera.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-dardan",
@@ -6031,7 +6094,7 @@
       "relations": [
         "chr-giorgio-gallo"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dardan.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dardan-character/",
@@ -6053,7 +6116,9 @@
           "source": "stampa",
           "text": "Dardan e Bledar si chiamavano anche due albanesi di GTA IV (Dardan Petrela e Bledar Morina): nessuna guida dice se siano gli stessi."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-dardan.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-liz-jackson",
@@ -6069,7 +6134,7 @@
         "chr-vinny",
         "chr-kevin-kueh"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-liz-jackson.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-liz-character/",
@@ -6079,14 +6144,16 @@
       ],
       "spoilerLevel": 5,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "La interpreta Tifané Williams: titoli di coda pubblicati da Rockstar il 19/11, tra i personaggi principali."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-liz.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-kevin-kueh",
@@ -6102,7 +6169,7 @@
         "chr-vinny",
         "chr-liz-jackson"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-kevin-kueh.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-kevin-crumbles-character/",
@@ -6113,14 +6180,16 @@
       ],
       "spoilerLevel": 5,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Abraham Lim: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio si chiama Kevin Kueh. PowerPyx lo chiama «Kevin Crumbles»: forse un soprannome sentito nei dialoghi, da controllare nel gioco."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-kevin-crumbles.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-bledar",
@@ -6135,7 +6204,7 @@
         "chr-giorgio-gallo",
         "chr-dardan"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-bledar.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bledar-character/",
@@ -6144,14 +6213,16 @@
       ],
       "spoilerLevel": 5,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Gabriel Furman: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-bledar.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-viper",
@@ -6167,7 +6238,7 @@
         "chr-lucia",
         "chr-terro"
       ],
-      "image": "assets/img/vice/personaggi/chr-viper.png",
+      "image": "assets/img/vice/personaggi/chr-viper.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-viper-character/",
@@ -6204,7 +6275,7 @@
         "chr-viper",
         "chr-bones"
       ],
-      "image": "assets/img/vice/personaggi/chr-terro.png",
+      "image": "assets/img/vice/personaggi/chr-terro.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-terro-character/",
@@ -6241,7 +6312,7 @@
       "relations": [
         "chr-terro"
       ],
-      "image": "assets/img/vice/personaggi/chr-bones.png",
+      "image": "assets/img/vice/personaggi/chr-bones.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bones-character/",
@@ -6274,7 +6345,7 @@
       "relations": [
         "chr-boobie"
       ],
-      "image": "assets/img/vice/personaggi/chr-big-mike.png",
+      "image": "assets/img/vice/personaggi/chr-big-mike.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-big-mike-character/",
@@ -6308,7 +6379,7 @@
         "chr-tyrone",
         "chr-dook"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-roscoe.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-roscoe-character/",
@@ -6318,14 +6389,16 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Quaz Degraft: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-roscoe.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-bush",
@@ -6340,7 +6413,7 @@
         "chr-dwnply",
         "chr-drequan"
       ],
-      "image": "assets/img/vice/personaggi/chr-bush.png",
+      "image": "assets/img/vice/personaggi/chr-bush.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bush-character/",
@@ -6374,7 +6447,7 @@
         "chr-yago",
         "chr-manuel"
       ],
-      "image": "assets/img/vice/personaggi/chr-santiago.png",
+      "image": "assets/img/vice/personaggi/chr-santiago.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-santiago-character/",
@@ -6402,7 +6475,7 @@
         "chr-tyrone",
         "chr-dook"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-charles.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-charles-character/",
@@ -6411,9 +6484,11 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-charles.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-bailey",
@@ -6428,7 +6503,7 @@
         "chr-andy",
         "chr-cecilia"
       ],
-      "image": "assets/img/vice/personaggi/chr-bailey.png",
+      "image": "assets/img/vice/personaggi/chr-bailey.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bailey-character/",
@@ -6497,7 +6572,7 @@
         "chr-sir-todd-bancroft",
         "chr-kenton-rees"
       ],
-      "image": "assets/img/vice/personaggi/chr-cameron.png",
+      "image": "assets/img/vice/personaggi/chr-cameron.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Cameron",
@@ -6531,7 +6606,7 @@
         "chr-kat",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-burim.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-burim-character/",
@@ -6540,14 +6615,16 @@
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Nickola Shreli: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-burim.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-lucky",
@@ -6562,7 +6639,7 @@
         "chr-mario",
         "chr-frankie-delight"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-lucky.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-lucky-character/",
@@ -6572,14 +6649,16 @@
       ],
       "spoilerLevel": 2,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Jake Ryan Lozano: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-lucky.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-royce-jones",
@@ -6595,7 +6674,7 @@
         "chr-kd",
         "chr-briana"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-royce-jones.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-royce-jones-character/",
@@ -6612,7 +6691,9 @@
           "source": "stampa",
           "text": "Lo interpreta Charles S. Holt: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-royce.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-briana",
@@ -6626,7 +6707,7 @@
       "relations": [
         "chr-royce-jones"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-briana.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-briana-character/",
@@ -6643,7 +6724,9 @@
           "source": "stampa",
           "text": "La interpreta Shannon Condon: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-brianna.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-sexyy-red",
@@ -6658,7 +6741,7 @@
         "chr-drequan",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-sexyy-red.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-sexyy-red-character/",
@@ -6679,7 +6762,9 @@
           "source": "stampa",
           "text": "La conferma anche la guida ufficiale IGN del capitolo 4 (25/11): arriva in auto davanti al locale e Dre'Quan la accoglie come ospite speciale."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-sexyy-red.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-stevie-j",
@@ -6695,7 +6780,7 @@
         "chr-bae-luxe",
         "chr-roxy"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-stevie-j.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-stevie-j-character/",
@@ -6704,14 +6789,16 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta il produttore DJ Stevie J: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-stevie-j.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-donatello",
@@ -6725,7 +6812,7 @@
       "relations": [
         "chr-andres"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-donatello.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-donatello-character/",
@@ -6742,7 +6829,9 @@
           "source": "stampa",
           "text": "Lo interpreta Alex Boniello: titoli di coda pubblicati da Rockstar il 19/11, dove compare anche «l'assistente di Donatello»."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-donatello.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-jalen-wang",
@@ -6756,7 +6845,7 @@
       "relations": [
         "chr-kordell"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-jalen-wang.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-j-wang-jalen-character/",
@@ -6773,7 +6862,9 @@
           "source": "stampa",
           "text": "Lo interpreta John-Henry Hirozawa: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-j-wang.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-judd-beaven",
@@ -6821,7 +6912,7 @@
         "chr-nate",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-janice.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-janice-character/",
@@ -6839,7 +6930,9 @@
           "source": "stampa",
           "text": "La interpreta Gemma Dawson: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-janice.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-camila-fuentes",
@@ -6851,7 +6944,7 @@
       "districtId": null,
       "firstMissionId": "mis-close-surveillance",
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-camila-fuentes.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-camila-fuentes-character/",
@@ -6861,14 +6954,16 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "La interpreta Annie Henk: titoli di coda pubblicati da Rockstar il 19/11, dove è «la senatrice Camila Fuentes». La scheda personaggio di PowerPyx la chiama governatrice, ma la soluzione della missione di PowerPyx e i titoli di coda dicono senatrice."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-camila-fuentes.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-yvonne",
@@ -6919,24 +7014,27 @@
         "chr-yvonne",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-rosebud.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sisters_of_the_Sea",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Dodos_Rising",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "La interpreta Alexandra Zellerbach: titoli di coda pubblicati da Rockstar il 19/11 («Dodo Rosebud»)."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-sisters-of-the-sea-4.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-noah",
@@ -6951,24 +7049,27 @@
         "chr-yvonne",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-noah.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Bring_Out_the_Chimp",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Dodos_Rising",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Zane Pais: titoli di coda pubblicati da Rockstar il 19/11 («Dodo Noah»)."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-bring-out-the-chimp-3.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-tyler",
@@ -6983,24 +7084,27 @@
         "chr-yvonne",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-tyler.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Twin_Flames",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Dodos_Rising",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Niguel Quinn: titoli di coda pubblicati da Rockstar il 19/11 («Dodo Tyler»)."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-twin-flames-3.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-jeff",
@@ -7044,17 +7148,18 @@
       "districtId": null,
       "firstMissionId": "mis-final-flush",
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dr-merle.png",
       "status": "verificato",
       "source": "gioco-mike",
       "sourceUrl": "https://www.sportskeeda.com/gta/gta-6-walkthrough-how-complete-no-flushers-side-mission",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://gta.wiki/w/Strangers_%26_Freaks"
+        "https://gta.wiki/w/Strangers_%26_Freaks",
+        "https://www.gtabase.com/gta-6/characters/dr-merle"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -7065,7 +7170,9 @@
           "source": "stampa",
           "text": "Per gta.wiki la sua serie si fa con Jason o con Lucia e conta per il trofeo «Sconosciuti e folli». Mike ha finito la missione nel capitolo 1: resta da sapere se il contatto era lui."
         }
-      ]
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/characters/dr-merle.png",
+      "imageCredit": "gtabase (ritratto)"
     },
     {
       "id": "chr-alvan-west",
@@ -7105,7 +7212,7 @@
       "districtId": null,
       "firstMissionId": "mis-retest-freddies-defenses",
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-freddie.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Strangers_%26_Freaks",
@@ -7116,14 +7223,16 @@
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta il rapper Freddie Gibbs: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta6-walkthrough-retest-freddies-defenses-16.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-bud",
@@ -7163,7 +7272,7 @@
       "relations": [
         "chr-jason"
       ],
-      "image": "assets/img/vice/personaggi/chr-dolores.png",
+      "image": "assets/img/vice/personaggi/chr-dolores.webp",
       "status": "da verificare",
       "source": "community",
       "sourceUrl": "https://gta.wiki/w/Dolores",
@@ -7186,24 +7295,27 @@
       "districtId": null,
       "firstMissionId": null,
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-kent-paul.webp",
       "status": "da verificare",
       "source": "community",
       "sourceUrl": "https://gta.wiki/w/3D_Universe_Portal",
       "moreSources": [
         "https://insider-gaming.com/tommy-vercetti-gta-6-easter-egg/",
-        "https://gta.wiki/w/Kent_Paul_(HD_Universe)"
+        "https://gta.wiki/w/Kent_Paul_(HD_Universe)",
+        "https://gta.wiki/w/Kent_Paul"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Il portale l'hanno raccontato il 23/11 Insider Gaming, Forbes e VICE (premio: la camicia di Tommy Vercetti e la moto Malibu Zombie Bobber); che dentro ci sia Kent Paul per ora lo dice solo gta.wiki."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/3DUMalibuClub-GTAVI-KentPaul.png",
+      "imageCredit": "gta.wiki"
     },
     {
       "id": "chr-sunny",
@@ -7281,7 +7393,7 @@
       "relations": [
         "chr-madame-brigitte"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dj-al.jpg",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7291,14 +7403,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta «Weird Al» Yankovic, che firma anche parte dei testi della radio: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/WeirdAlYankovic-Voiceactor.jpg",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-madame-brigitte",
@@ -7342,7 +7456,7 @@
       "relations": [
         "chr-alex-consani"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-robyn.jpg",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7352,14 +7466,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "È la cantante svedese Robyn, nel ruolo di sé stessa: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/Robyn-Singer.jpg",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-alex-consani",
@@ -7373,7 +7489,7 @@
       "relations": [
         "chr-robyn"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-alex-consani.webp",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7383,14 +7499,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "È la modella Alex Consani, nel ruolo di sé stessa: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/AlexConsani-Model.png",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-burna",
@@ -7404,7 +7522,7 @@
       "relations": [
         "chr-palmsy"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-burna.jpg",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7414,14 +7532,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Burna Boy: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/BurnaBoy-Musician.jpg",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-palmsy",
@@ -7435,7 +7555,7 @@
       "relations": [
         "chr-burna"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-palmsy.webp",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7445,14 +7565,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta il DJ inglese Jay Donaldson, cioè Palms Trax (già in GTA Online): titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/PalmsTrax-DJ.png",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-dj-kerry",
@@ -7467,7 +7589,7 @@
         "chr-dj-tom",
         "chr-big-fan-brian"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dj-kerry.webp",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7477,14 +7599,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Kerry King degli Slayer: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/KerryKing-VoiceActor.png",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-dj-tom",
@@ -7499,7 +7623,7 @@
         "chr-dj-kerry",
         "chr-big-fan-brian"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dj-tom.webp",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7509,14 +7633,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Tom Araya degli Slayer: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/TomAraya-VoiceActor.png",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-big-fan-brian",
@@ -7561,7 +7687,7 @@
       "relations": [
         "chr-trina"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-trick-daddy.png",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
@@ -7571,14 +7697,16 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "È il rapper di Miami Trick Daddy, nel ruolo di sé stesso: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/TrickDaddy-Musician.png",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-trina",
@@ -7592,23 +7720,26 @@
       "relations": [
         "chr-trick-daddy"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-trina.png",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://gta.wiki/w/Trina"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "È la rapper di Miami Trina, nel ruolo di sé stessa: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/Trina-Musician.png",
+      "imageCredit": "gta.wiki (foto reale di chi gli dà la voce)"
     },
     {
       "id": "chr-rocky-chavez",
@@ -7683,7 +7814,7 @@
         "chr-jason",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-jaylah-marv.png",
+      "image": "assets/img/vice/personaggi/chr-jaylah-marv.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jaylah-marv-characters/",
@@ -7761,7 +7892,7 @@
         "chr-lucia",
         "chr-dice"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-arlo.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-arlo-character/",
@@ -7770,14 +7901,16 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Dada 5000: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-arlo.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-dice",
@@ -7792,7 +7925,7 @@
         "chr-arlo",
         "chr-kordell"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dice.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dice-character/",
@@ -7803,7 +7936,9 @@
       "example": false,
       "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-dice.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-kamal",
@@ -7818,7 +7953,7 @@
         "chr-roxy",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-kamal.png",
+      "image": "assets/img/vice/personaggi/chr-kamal.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-kamal-character/",
@@ -7851,16 +7986,18 @@
         "chr-roxy",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-jackie.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jackie-character/",
       "moreSources": [],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-jackie.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-pooch",
@@ -7875,7 +8012,7 @@
         "chr-real-dimez",
         "chr-drequan"
       ],
-      "image": "assets/img/vice/personaggi/chr-pooch.png",
+      "image": "assets/img/vice/personaggi/chr-pooch.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-pooch-character/",
@@ -7907,7 +8044,7 @@
       "relations": [
         "chr-real-dimez"
       ],
-      "image": "assets/img/vice/personaggi/chr-levi.png",
+      "image": "assets/img/vice/personaggi/chr-levi.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-levi-character/",
@@ -7940,7 +8077,7 @@
         "chr-andy",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-jenna.png",
+      "image": "assets/img/vice/personaggi/chr-jenna.webp",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jenna-character/",
@@ -7973,16 +8110,18 @@
         "chr-mia",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-pedro.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-pedro-character/",
       "moreSources": [],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-pedro.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-martin",
@@ -7997,16 +8136,18 @@
         "chr-vicki",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-martin.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-martin-character/",
       "moreSources": [],
       "spoilerLevel": 2,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-martin.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "id": "chr-celine",
@@ -8018,7 +8159,7 @@
       "districtId": "dis-vice-city",
       "firstMissionId": null,
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-celine.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-celine-character/",
@@ -8027,14 +8168,16 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "La interpreta Mia Matthews; il barista Pablo è Rob Raco: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-celine.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-emelda",
@@ -8049,7 +8192,7 @@
         "chr-andres",
         "chr-rafa"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-emelda.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-emelda-character/",
@@ -8058,14 +8201,16 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "La interpreta Susanna Guzman: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-emelda.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-hector",
@@ -8080,7 +8225,7 @@
         "chr-andres",
         "chr-marti"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-hector.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-hector-character/",
@@ -8091,7 +8236,9 @@
       "example": false,
       "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-hector.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-marti",
@@ -8105,7 +8252,7 @@
       "relations": [
         "chr-hector"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-marti.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-marti-character/",
@@ -8116,7 +8263,9 @@
       "example": false,
       "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-marti.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-rocco-spacciatore",
@@ -8130,7 +8279,7 @@
       "relations": [
         "chr-andres"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-rocco-spacciatore.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-rocco-character/",
@@ -8146,7 +8295,9 @@
           "source": "stampa",
           "text": "Da non confondere con Rocco, il pastore tedesco con il giubbotto K9 che compare con Jason nel trailer di lancio e in una foto ufficiale."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-rocco.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-tip-dollaz",
@@ -8160,7 +8311,7 @@
       "relations": [
         "chr-drequan"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-tip-dollaz.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dj-tip-dollaz-character/",
@@ -8169,14 +8320,16 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Barron B. Bass: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-dj-tip-dollaz.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-lavaughn",
@@ -8191,7 +8344,7 @@
         "chr-dwnply",
         "chr-real-dimez"
       ],
-      "image": "assets/img/vice/personaggi/chr-lavaughn.png",
+      "image": "assets/img/vice/personaggi/chr-lavaughn.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-levaughn-character/",
@@ -8224,7 +8377,7 @@
         "chr-shayna",
         "chr-lucia"
       ],
-      "image": "assets/img/vice/personaggi/chr-raph.png",
+      "image": "assets/img/vice/personaggi/chr-raph.webp",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-raph-character/",
@@ -8250,7 +8403,7 @@
         "chr-santino",
         "chr-valentina"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-rob.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-rob-character/",
@@ -8261,7 +8414,9 @@
       "example": false,
       "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-rob.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-sandy",
@@ -8276,16 +8431,18 @@
         "chr-abe-gonzalez",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-sandy.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-sandy-character/",
       "moreSources": [],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-sandy.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-dumpster-man",
@@ -8297,16 +8454,18 @@
       "districtId": "dis-vice-city",
       "firstMissionId": null,
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-dumpster-man.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dumpster-man-dumpster-lawyer-character/",
       "moreSources": [],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-dumpster-man-lawyer-3.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-d-man",
@@ -8322,7 +8481,7 @@
         "chr-lucia",
         "chr-donnie"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-d-man.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/D-Man",
@@ -8331,9 +8490,11 @@
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/fc/Gta6-coming-home-17-dman.jpg",
+      "imageCredit": "IGN (screenshot)"
     },
     {
       "id": "chr-elonzo",
@@ -8348,7 +8509,7 @@
         "chr-andres",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-elonzo.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-elonzo-character/",
@@ -8357,14 +8518,16 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Rodrigo Lopresti: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-elonzo.jpg",
+      "imageCredit": "PowerPyx (screenshot)"
     },
     {
       "id": "chr-jackson-poligono",
@@ -8376,16 +8539,18 @@
       "districtId": "dis-vice-city",
       "firstMissionId": null,
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-jackson-poligono.jpg",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jackson-character/",
       "moreSources": [],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-jackson-3.jpg",
+      "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
     },
     {
       "isProtagonist": false,
@@ -8394,7 +8559,7 @@
       "relations": [
         "chr-linda"
       ],
-      "image": "assets/img/vice/personaggi/chr-danny.png",
+      "image": "assets/img/vice/personaggi/chr-danny.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -8619,6 +8784,51 @@
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/credits",
       "spoilerLevel": 0
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "relations": [
+        "chr-dwnply"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "imageUrl": null,
+      "id": "chr-levaughn",
+      "name": "LeVaughn",
+      "role": "Uomo di DWNPLY",
+      "tagline": "Una comparsa, alla festa.",
+      "bio": "Compare una sola volta, nel capitolo 4, durante la serata con le Real Dimez. È uno degli uomini di DWNPLY.",
+      "firstMissionId": "mis-headliners",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-levaughn-character/"
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "relations": [
+        "chr-giorgio-gallo",
+        "chr-dardan"
+      ],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "imageUrl": null,
+      "id": "chr-alexi",
+      "name": "Alexi",
+      "role": "Della mafia albanese, solo nominato",
+      "tagline": "Un nome che salta fuori nel capitolo 4.",
+      "bio": "Non lo vedi mai in scena: se ne parla nel capitolo 4, nelle missioni con Giorgio Gallo.",
+      "firstMissionId": null,
+      "sourceUrl": "https://www.powerpyx.com/gta-6-alexi-character/"
     }
   ],
   "schemaVersion": 1
