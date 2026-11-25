@@ -27,6 +27,20 @@ function leaf(i, st) {
   if (i.counter) { const n = Number(st.counters?.[i.counter]) || 0; return { n, total: i.total || 0, on: !!i.total && n >= i.total }; }
   return null;
 }
+/** { done, total } di una voce principale di Progressi (per la Home) */
+export const nodeCount = (id) => { const n = (db.progressi || []).find((x) => x.id === id); return (n && count(n)) || { done: 0, total: 0 }; };
+/** Dove sta oggi una categoria della vecchia pagina Collezionabili (i vecchi collegamenti #/collezionabili?cat=… arrivano qui) */
+export function routeForCategory(cat) {
+  if (!cat) return '/progressi/collezioni';
+  for (const n of db.progressi || []) {
+    if (n.catsFrom?.cat === cat) return `/progressi/${n.id}`;
+    const all = sections(n).flatMap((s) => s.cats);
+    const one = all.filter((c) => c.list?.cat === cat);
+    if (one.length === 1 && !one[0].list.prefix) return `/progressi/${n.id}/${one[0].id}`;
+    if (one.length) return `/progressi/${n.id}`;
+  }
+  return '/progressi/collezioni';
+}
 /** { done, total } di una voce, come il numero che il gioco mostra accanto */
 function count(n, st = progress.get()) {
   const c = n.count; let r = null;
@@ -36,7 +50,7 @@ function count(n, st = progress.get()) {
   else if (c?.type === 'owned') { const l = vis(db[c.of] || []); r = { done: l.filter((x) => st.owned?.[x.id]).length, total: l.length }; }
   else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = { done: l.filter((x) => st.collectibles?.[x.id]).length, total: l.length }; }
   else if (n.groups) {
-    const items = n.groups.flatMap((g) => g.items);
+    const items = n.groups.filter((g) => !g.extra).flatMap((g) => g.items);
     if (n.sum) { const all = items.map((i) => count(i, st) || { done: 0, total: i.total || 0 }); r = { done: all.reduce((a, x) => a + x.done, 0), total: all.reduce((a, x) => a + x.total, 0) }; }
     else if (n.unit === 'groups') r = { done: n.groups.filter((g) => g.items.every((i) => full(i, st))).length, total: n.groups.length };
     else r = { done: items.filter((i) => full(i, st)).length, total: items.length };   // una voce = 1, come nel gioco (Sport 9, Attrezzatura 12…)

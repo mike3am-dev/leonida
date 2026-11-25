@@ -99,7 +99,7 @@ function index() {
         <div class="acc__body">${off ? `<p class="small muted" style="padding:var(--s-2) 0 var(--s-3)">${esc(db.actsNote || 'Capitolo segnaposto.')}</p>` : ''}${c.list.length ? `<ol class="mlist">${c.list.map((m, i) => missionRow(m, { n: i + 1, state: st.missions[m.id]?.state, next: nx && nx.id === m.id })).join('')}</ol>` : ''}${(() => {
           const side = vis(db.sideMissions || []).filter((m) => m.actId === a.id);
           if (!side.length || (!c.started && !isCur && shield)) return '';
-          return `<p class="kicker side-head">Facoltative e compiti · ${side.filter((m) => st.missions[m.id]?.state === 'completata').length} di ${side.length}</p><ol class="mlist mlist--side">${side.map((m, i) => missionRow(m, { n: i + 1, state: st.missions[m.id]?.state, side: true })).join('')}</ol>`;
+          return `<p class="kicker side-head">Opzionali · ${side.filter((m) => st.missions[m.id]?.state === 'completata').length} di ${side.length}</p><ol class="mlist mlist--side">${side.map((m, i) => missionRow(m, { n: i + 1, state: st.missions[m.id]?.state, side: true })).join('')}</ol>`;
         })()}</div></div>`; }).join('')}</div>
     ${db.actsExtras?.length ? `<div class="block"><span class="kicker">Indiscrezioni sulla struttura</span>${spoiler.wrap({ spoilerLevel: 9 }, extrasHtml({ extras: db.actsExtras }))}</div>` : ''}`;
 }
@@ -122,7 +122,7 @@ function chapterCard(a, cs, pct, curMission, nx, missions, st) {
         <p class="chapcard__count"><b>${cs.done}</b> di ${cs.list.length} missioni della storia${left && cs.list.length ? ` · ne mancano ${left}` : ''}</p></div>
     </div>
     ${cs.list.length ? `<div class="chapcard__bar" role="img" aria-label="${cs.done} missioni fatte su ${cs.list.length}">${cs.list.map((x) => `<i class="${st.missions[x.id]?.state === 'completata' ? 'is-done' : st.missions[x.id]?.state === 'in-corso' ? 'is-cur' : ''}"></i>`).join('')}</div>` : ''}
-    ${side.length ? `<p class="chapcard__side">Facoltative e compiti: <b>${sideDone}</b> di ${side.length}</p>` : ''}
+    ${side.length ? `<p class="chapcard__side">Opzionali: <b>${sideDone}</b> di ${side.length}</p>` : ''}
     ${m ? `<a class="chapcard__cta" href="#/missioni/${esc(m.id)}"><span class="chapcard__cta-dot ${curMission ? 'is-cur' : ''}" aria-hidden="true"></span><span class="chapcard__cta-text"><small>${curMission ? 'In corso' : 'La prossima'}</small><b>${esc(spoiler.missionName(m, 'Si scopre quando parti'))}</b></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>` : ''}
   </section>`;
 }
@@ -420,7 +420,7 @@ function beforeChapterEnds(a, st, shield, cur, nx) {
       <span class="pcf__num" aria-label="${done} fatte su ${total}"><b>${done}</b><span>/ ${total}</span></span><svg class="pcf__chev" aria-hidden="true"><use href="#i-arrow"/></svg>
       <span class="pcf__meter" aria-hidden="true"><i style="width:${total ? (done / total) * 100 : 0}%"></i></span></summary>
     <div class="pcf__body">
-      ${sec('Missioni che poi spariscono', 'Facoltative: si fanno solo in questo capitolo', gone)}
+      ${sec('Missioni che poi spariscono', 'Opzionali: si fanno solo in questo capitolo', gone)}
       ${sec('Da prendere o fare adesso', 'Dopo il capitolo non si può più', due)}
       ${sec(cur ? `Nella missione in corso: ${spoiler.missionName(cur, 'quella che stai giocando')}` : '', 'Promemoria, non contano nel totale', now)}
       ${sec(next.length ? `Prima della prossima: ${spoiler.missionName(nx, 'la prossima missione')}` : '', shield ? 'Coperto dalla polvere: lo leggi con un tocco' : '', next)}
