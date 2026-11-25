@@ -2715,3 +2715,11 @@ html[data-posture="closed"] .sgoal__num b { font-size: 2.4rem; }
 .pcat.is-full { border-color: var(--gold); }
 html[data-posture="closed"] .pcats { grid-template-columns: 1fr 1fr; }
 html[data-posture="open"] .plist { grid-template-columns: 1fr 1fr; }
+/* Cinque voci nella barra dei telefoni, «Progressi» in mezzo (25/11) */
+html[data-posture="closed"] .tabbar { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+html[data-posture="closed"] .tabbar .tab--four { margin: 0 2px; }
+html[data-posture="closed"] .tabbar .tab--four span:last-child { font-size: .72rem; }
+html[data-posture="closed"] .tabbar .tab--mid svg { color: var(--teal); }
+html[data-posture="closed"] .tabbar .tab--mid .tab__pill { width: 46px; height: 30px; border-radius: 12px; background: color-mix(in srgb, var(--teal) 16%, transparent) !important; box-shadow: 0 0 0 1px color-mix(in srgb, var(--teal) 45%, transparent); }
+html[data-posture="closed"] .tabbar .tab--mid[aria-current="page"] { background: color-mix(in srgb, var(--teal) 18%, transparent); color: var(--teal); }
+html[data-posture="closed"] .tabbar .tab--mid[aria-current="page"] svg, html[data-posture="closed"] .tabbar .tab--mid[aria-current="page"] span:last-child { color: var(--teal); }

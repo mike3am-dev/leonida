@@ -7,9 +7,12 @@
 import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
-import { vis } from './shared.js';
+import { vis, sectionHead, sectionOf } from './shared.js';
 import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
+
+/** Le pagine che stanno dentro «Progressi» (barra dei telefoni, pulsante «‹ Progressi», fila del Duo) */
+export const isProgressPath = (p) => ['/progressi', '/collezionabili', '/sfide'].some((x) => p === x || p.startsWith(x + '/'));
 
 /** { done, total } di una voce, oppure null se la guida non la traccia ancora */
 function count(n, st = progress.get()) {
@@ -33,7 +36,8 @@ function index() {
         <svg class="prow__ico" aria-hidden="true"><use href="#n-${esc(n.icon || 'collezionabili')}"/></svg>
         <span class="prow__main"><span class="prow__name">${esc(n.name)}</span>${tracked ? bar(r) : `<span class="prow__todo">${esc(n.todo || 'Non ancora tracciato nella guida')}</span>`}</span>
         <b class="prow__n">${tracked ? `${r.done}<span> / ${r.total}</span>` : `<span>${n.total || r?.total || ''}</span>`}</b>${to ? '<svg class="prow__chev" aria-hidden="true"><use href="#i-arrow"/></svg>' : ''}</${to ? 'a' : 'div'}>`; };
-  return `<header class="phead"><h1>Progressi</h1><p>Le stesse voci del menu Progressi del gioco, nello stesso ordine.</p></header>
+  const tot = (db.progressi || []).map((n) => count(n, st)).filter((r) => r && r.tracked !== false);
+  return `${sectionHead(sectionOf('progressi'), `${tot.reduce((a, r) => a + r.done, 0)} fatti`)}
     <a class="pstory" href="#/missioni"><span class="pstory__k">Riassunto della storia</span>
       <span class="pstory__nums"><span><b>${done(main)}</b> / ${main.length}<small>Missioni</small></span><span><b>${done(side)}</b> / ${side.length}<small>Opzionali</small></span></span>
       <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
