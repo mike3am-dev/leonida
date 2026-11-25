@@ -9,6 +9,7 @@ import { newsImgTag } from './novita.js';
 import { cup } from './trofei.js';
 import * as spoiler from '../spoiler.js';
 import * as criminale from './criminale.js';
+import { nodeCount } from './progressi.js';
 
 const section = sectionOf('home');
 const HERO = 'assets/img/sfondi/keyart.jpg';
@@ -51,6 +52,7 @@ export function render() {
   const playSessions = (st.sessions || []).filter((x) => new Date(x.start) >= rel);
   const playDays = new Set(playSessions.map((x) => x.start.slice(0, 10))).size;
   const circ = 2 * Math.PI * 54;
+  const pc = nodeCount('collezioni'), pa = nodeCount('attivita');   // gli stessi numeri della pagina Progressi
   const metCount = chars.filter(met).length, foundCount = zones.filter((z) => z.found).length;
 
   const left = `
@@ -69,9 +71,9 @@ export function render() {
         </div>
         <div class="tiles tiles--neon">
           <a class="tile tile--teal" href="#/missioni"><svg aria-hidden="true"><use href="#i-flag"/></svg><b>${s.missions.done}<span>/${s.missions.total}</span></b><small>Missioni</small><i class="progress"><i style="--p:${s.missions.total ? s.missions.done / s.missions.total * 100 : 0}%"></i></i></a>
-          <a class="tile tile--orange" href="#/collezionabili"><svg aria-hidden="true"><use href="#i-star"/></svg><b>${s.collectibles.done}<span>/${s.collectibles.total}</span></b><small>Collezionabili</small><i class="progress"><i style="--p:${s.collectibles.total ? s.collectibles.done / s.collectibles.total * 100 : 0}%"></i></i></a>
+          <a class="tile tile--orange" href="#/progressi/collezioni"><svg aria-hidden="true"><use href="#i-star"/></svg><b>${pc.done}<span>/${pc.total}</span></b><small>Collezioni</small><i class="progress"><i style="--p:${pc.total ? pc.done / pc.total * 100 : 0}%"></i></i></a>
           <a class="tile tile--gold" href="#/trofei">${cup('oro', 22)}<b>${trophies}<span>/${trophyTotal || '?'}</span></b><small>Trofei</small><i class="progress"><i style="--p:${tpct}%"></i></i></a>
-          <a class="tile tile--magenta" href="#/mappa"><svg aria-hidden="true"><use href="#i-map"/></svg><b>${s.activities.done}<span>/${s.activities.total}</span></b><small>Attività</small><i class="progress"><i style="--p:${s.activities.total ? s.activities.done / s.activities.total * 100 : 0}%"></i></i></a>
+          <a class="tile tile--magenta" href="#/progressi/attivita"><svg aria-hidden="true"><use href="#i-map"/></svg><b>${pa.done}<span>/${pa.total}</span></b><small>Attività</small><i class="progress"><i style="--p:${pa.total ? pa.done / pa.total * 100 : 0}%"></i></i></a>
         </div>
       </div>
       <dl class="facts facts--row">
@@ -125,7 +127,7 @@ function storyHero(st) {
           ? `<a class="btn btn--accent" href="#/missioni/${esc(cur.id)}"><svg aria-hidden="true"><use href="#i-book"/></svg>Apri la missione</a><button class="btn home-hero__done" type="button" data-mission="${esc(cur.id)}" data-set="completata"><svg aria-hidden="true"><use href="#i-check"/></svg>Compiuta</button>`
           : `<button class="btn btn--accent" type="button" data-start-mission="${esc(next.id)}"><svg aria-hidden="true"><use href="#i-flag"/></svg>Inizia</button><a class="btn home-hero__done" href="#/missioni">Tutte le missioni</a>`}</div>`;
   } else if (missions.length) {
-    body = `<span class="home-hero__eyebrow">La storia</span><h1 class="home-hero__title">Completata. Bravo.</h1><div class="home-hero__actions"><a class="btn btn--accent" href="#/trofei">Verso il Platino</a><a class="btn home-hero__done" href="#/collezionabili">Collezionabili</a></div>`;
+    body = `<span class="home-hero__eyebrow">La storia</span><h1 class="home-hero__title">Completata. Bravo.</h1><div class="home-hero__actions"><a class="btn btn--accent" href="#/trofei">Verso il Platino</a><a class="btn home-hero__done" href="#/progressi">Progressi</a></div>`;
   } else body = countdownHtml();
   return `<section class="home-hero home-hero--story">
       <img src="${HERO}" alt="">

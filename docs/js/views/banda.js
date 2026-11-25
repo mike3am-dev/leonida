@@ -81,7 +81,7 @@ export function render() {
 
 function compare(r) {
   const me = progress.get(), mine = summary(me), his = r.s, o = r.progressi;
-  const rowsCmp = [['Storia', mine.mainDone, his.mainDone, mine.mainTot], ['Facoltative e compiti', mine.sideDone, his.sideDone, mine.sideTot], ['Trofei', mine.tro, his.tro, mine.troTot], ['Collezionabili', mine.coll, his.coll, mine.collTot], ['Attività completate', mine.att, his.att, mine.attTot]];
+  const rowsCmp = [['Missioni', mine.mainDone, his.mainDone, mine.mainTot], ['Opzionali', mine.sideDone, his.sideDone, mine.sideTot], ['Trofei', mine.tro, his.tro, mine.troTot], ['Collezionabili', mine.coll, his.coll, mine.collTot], ['Attività completate', mine.att, his.att, mine.attTot]];
   const colls = vis(db.collectibles || []).filter((c) => o.collectibles?.[c.id] && !me.collectibles?.[c.id]);
   const catName = (id) => (db.collectibleCategories || []).find((k) => k.id === id)?.name || '';
   const tros = vis(db.trophies || []).filter((t) => o.trophies?.[t.id] && !me.trophies?.[t.id]);

@@ -571,6 +571,48 @@
               "desc": "Le auto d'epoca che Wyman vuole ritrovare. Solo con l'Ultimate Edition."
             }
           ]
+        },
+        {
+          "name": "Altre raccolte",
+          "extra": true,
+          "items": [
+            {
+              "name": "Street art e murales",
+              "emoji": "🎨",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-murales"
+              },
+              "desc": "I murales e le opere di strada di Leonida, da scansionare con WAiNK."
+            },
+            {
+              "name": "Frammenti di meteorite",
+              "emoji": "☄️",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-meteoriti"
+              },
+              "desc": "Pezzi caduti dal cielo: a Kenton Rees interessano parecchio."
+            },
+            {
+              "name": "Canestri",
+              "emoji": "🏀",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-canestri"
+              },
+              "desc": "I canestri sparsi per Leonida: contano per il basket."
+            },
+            {
+              "name": "Rifugi e garage",
+              "emoji": "🏠",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-rifugi"
+              },
+              "desc": "Le case sicure e i garage dove fermarsi e cambiare mezzo."
+            }
+          ]
         }
       ],
       "hue": 275,

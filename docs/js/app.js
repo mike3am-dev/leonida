@@ -159,6 +159,7 @@ function render(match, { dir, refresh } = {}) {
   }
   // Primo avvio (amici): una volta sola la pagina di benvenuto
   if (match.path === '/' && !progress.settings().welcomeSeen) { router.go('/benvenuto', { replace: true }); return; }
+  if (match.path === '/collezionabili') { router.go(progressi.routeForCategory(match.query?.cat), { replace: true }); return; }
   if (!refresh) { trackPos(); closeSheet(); }
   currentRender = () => render(router.parse() || match, { refresh: true });
   const out = match.route.handler(match.params, match.query);
