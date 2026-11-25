@@ -77,13 +77,6 @@
           "title": "I lavori a casa di Jason",
           "text": "Le riparazioni della casa di Key Lento si fanno solo prima che Lucia torni a casa: dopo non si possono più finire.",
           "sourceUrl": "https://www.keengamer.com/articles/guides/gta-6-how-to-repair-jasons-house-all-repair-locations/"
-        },
-        {
-          "kind": "collezionabile",
-          "id": "meditazione-balcone",
-          "title": "La prima meditazione sul balcone",
-          "text": "A casa di Jason, quando Lucia propone di meditare sul balcone, accetta: è una meditazione che si fa solo nel capitolo 1 e poi non torna.",
-          "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
         }
       ],
       "titleEn": "Just Like Paradise"
@@ -206,6 +199,27 @@
           "title": "La telefonata di Shayna",
           "text": "Con Lucia, dopo l'incontro con l'avvocato: ha la clessidra e resta solo per un periodo del capitolo. Falla appena Shayna ti scrive (fino a circa 6.500 $ in roba da vendere).",
           "sourceUrl": "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
+        },
+        {
+          "kind": "missione",
+          "id": "yasmani-bancomat",
+          "title": "I bancomat di Yasmani",
+          "text": "Dopo il primo allenamento di Lucia al Trauma Floor Yasmani può chiamarla per tre colpi ai bancomat (Megamart, Xero Gas, casinò): hanno il tempo contato, falli subito.",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Blood_Sweat_and_Gear_Walkthrough"
+        },
+        {
+          "kind": "bonus",
+          "id": "completo-nola",
+          "title": "Il completo di Nola",
+          "text": "In una missione di Jason con Dre'Quan scegli tra due completi di Nola: quello che non prendi non lo avrai più.",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough"
+        },
+        {
+          "kind": "bonus",
+          "id": "relazione-fine-capitolo",
+          "title": "Relazione di coppia prima della reception",
+          "text": "Prima di ritirare il messaggio alla reception dello Y Hotel porta la relazione di coppia almeno al livello 3 su 4: con un livello più basso subito dopo arriva una domanda che può cambiare per sempre il rapporto tra Jason e Lucia.",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough"
         }
       ],
       "titleEn": "Vice City, Baby"
@@ -1572,7 +1586,7 @@
       "extraObjectives": [],
       "tips": [
         "Spara a braccia e gambe se vuoi un profilo da professionista.",
-        "Dopo la missione Lucia ti insegna la meditazione: conta come la prima delle 18, ma sulla mappa non è segnata come punto.",
+        "Dopo la missione Lucia ti insegna a meditare sulla terrazza (o te lo propone una mattina in cucina). Conta come una delle 18 meditazioni ma non è un punto di meditazione: non serve per il trofeo «Mentalità positiva» né per il 100%. Se la salti, nel capitolo 2 compare «Learn to Meditate Together», che la sostituisce.",
         "Ammara piano, frenando con L2: se tocchi l'acqua troppo forte l'aereo esplode e la missione fallisce. Se resti corto, sull'acqua puoi avanzare come una barca.",
         "A casa la merce va nella lavatrice del capanno.",
         "La mattina dopo la borsa nascosta nella lavatrice compare sulla mappa: riprendila e vendila a un ricettatore (Eurogamer)."
@@ -1583,7 +1597,7 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
       "contact": "chr-brian",
       "objectives": [
@@ -1598,26 +1612,21 @@
       "startableBy": [
         "jason"
       ],
-      "missables": [
-        {
-          "when": "durante",
-          "text": "A fine missione segui Lucia per casa: sulla terrazza ti insegna a meditare. Se te la perdi, una mattina in cucina te lo propone: seguila sul balcone e accetta. Si fa solo nel capitolo 1.",
-          "trophy": "Mentalità positiva"
-        }
-      ],
+      "missables": [],
       "moreSources": [
         "https://www.videogameschronicle.com/guide/gta-6-down-to-earth-mission-walkthrough/",
         "https://www.youtube.com/watch?v=pAi0ZeNp8ig",
         "https://www.youtube.com/watch?v=63SbhtRpXAY",
         "https://www.ign.com/wikis/gta-6/Down_to_Earth_Walkthrough",
-        "https://www.eurogamer.net/gta-6-down-to-earth-walkthrough"
+        "https://www.eurogamer.net/gta-6-down-to-earth-walkthrough",
+        "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
       ],
       "titleEn": "Down to Earth",
       "trophyTips": [
         {
           "trophyId": "tro-positive-mental-attitude",
-          "tipo": "attento",
-          "testo": "A fine missione segui Lucia sulla terrazza e medita con lei. Se la perdi, una mattina in cucina te lo ripropone: accetta. Solo nel capitolo 1."
+          "tipo": "occasione",
+          "testo": "Qui puoi fare la prima meditazione con Lucia: alza il contatore, ma il trofeo chiede solo i punti viola sulla mappa, quindi non è un problema se la salti."
         }
       ]
     },
@@ -2092,7 +2101,7 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
       "subtitle": "Talk to Lucia",
       "contact": "chr-lucia",
@@ -2121,13 +2130,7 @@
       ],
       "titleEn": "Recalibration",
       "titleNote": "Titolo italiano da due giocatori italiani (Jugin Gamer e PANZA MARANZA GAMING).",
-      "trophyTips": [
-        {
-          "trophyId": "tro-positive-mental-attitude",
-          "tipo": "attento",
-          "testo": "Il capitolo 1 sta per chiudersi: se non hai ancora meditato con Lucia sul balcone di casa, fallo ora. Dopo non si può più."
-        }
-      ]
+      "trophyTips": []
     },
     {
       "id": "mis-tourist-trap",
@@ -2156,7 +2159,7 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
       "subtitle": "Take Up Mattia's Offer",
       "contact": "chr-mattia",
@@ -2180,8 +2183,7 @@
         },
         {
           "when": "prima di iniziare",
-          "text": "Prima di iniziarla fai un salvataggio manuale in uno slot da non sovrascrivere, fai la meditazione con Lucia e leggi le 5 riviste in casa di Jason. Spendi o metti nel Risparmio Familiare quello che hai (almeno 5.000 $): i contanti in tasca si perdono e, secondo IGN, si azzera anche il conto BuckMe. Da qui al capitolo 2 non c'è gioco libero.",
-          "trophy": "Mentalità positiva",
+          "text": "Prima di iniziarla fai un salvataggio manuale in uno slot da non sovrascrivere e leggi le 5 riviste in casa di Jason. Spendi o metti nel Risparmio Familiare quello che hai (almeno 5.000 $): i contanti in tasca si perdono e, secondo IGN, si azzera anche il conto BuckMe. Da qui al capitolo 2 non c'è gioco libero.",
           "ponr": true
         },
         {
@@ -2198,17 +2200,12 @@
         "https://www.ign.com/wikis/gta-6/All_Chapter_1_Missables",
         "https://www.eurogamer.net/everything-to-do-before-finishing-chapter-one-gta-6",
         "https://www.radiotimes.com/technology/gaming/gta-6-chapter-1-money/",
-        "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/"
+        "https://gamerant.com/gta-6-chapter-1-point-of-no-return-grand-theft-auto-6/",
+        "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/"
       ],
       "titleEn": "Tourist Trap",
       "titleNote": "Titolo italiano da un solo giocatore italiano (Jugin Gamer). GTABase.it non conta: traduce i titoli in automatico e il gioco l'ha già smentito almeno una volta. Da confermare a schermo.",
-      "trophyTips": [
-        {
-          "trophyId": "tro-positive-mental-attitude",
-          "tipo": "attento",
-          "testo": "Prima di parlare con Lucia sulla spiaggia fai la meditazione con lei a casa di Jason: da qui non torni più a Key Lento nel capitolo 1."
-        }
-      ]
+      "trophyTips": []
     },
     {
       "id": "mis-home-sweet-home",
@@ -5852,6 +5849,7 @@
         }
       ],
       "rewards": [
+        "150.000 $, la tua parte del colpo: arrivano su BuckMe mentre scendi le scale (IGN).",
         "La stanza 701 dello Y Hotel."
       ],
       "extraObjectives": [],
@@ -5860,15 +5858,17 @@
         "All'ingresso dell'hotel il concierge ti prende l'auto.",
         "Nel guardaroba della suite ci sono vestiti nuovi per questo capitolo.",
         "Solo con la Ultimate Edition: al molo del canale di Washington Beach c'è il motoscafo Squalo con la cassa di armi ed esplosivi (lo trovi nella sezione Personale dell'indice della mappa). C'è solo nel capitolo 4: prendilo subito.",
-        "Appena inizia il capitolo fai un salvataggio manuale in uno slot a parte: le missioni non si possono rigiocare."
+        "Appena inizia il capitolo fai un salvataggio manuale in uno slot a parte: le missioni non si possono rigiocare.",
+        "Sul balcone, dopo l'abbraccio, aspetta un attimo: se compare il tasto per baciare Lucia premilo subito, sale la relazione.",
+        "Nella camera degli ospiti ci sono snack da comprare: la barretta Fuel Tank ricarica e potenzia salute ed energia (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/",
       "startableBy": [
         "entrambi"
@@ -5877,7 +5877,8 @@
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/ocean-beach",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://game8.co/games/GTA-6/archives/638531"
+        "https://game8.co/games/GTA-6/archives/638531",
+        "https://www.ign.com/wikis/gta-6/Ocean_Beach_Walkthrough"
       ],
       "objectives": [
         "Guida fino allo Y Hotel, dalla parte di Vice Beach",
@@ -5920,20 +5921,23 @@
       ],
       "rewards": [
         "Conto BuckMe Black (fino a 2.000.000 $).",
-        "Trofeo «Vice City, baby!»."
+        "Trofeo «Vice City, baby!».",
+        "Servizi auto dello Y Hotel: autista, auto a noleggio e parcheggiatore (IGN)."
       ],
       "extraObjectives": [],
       "tips": [
         "Parte da sola, appena passi a Lucia dopo la sistemazione in hotel.",
-        "Alla fine il conto BuckMe passa da solo a Premium (nel messaggio lo chiamano «BuckMe Black»): il conto corrente arriva fino a 2 milioni e le livree costano il 10% in meno."
+        "Alla fine il conto BuckMe passa da solo a Premium (nel messaggio lo chiamano «BuckMe Black»): il conto corrente arriva fino a 2 milioni e le livree costano il 10% in meno.",
+        "Con il conto Black hai anche il 20% di sconto su RydeMe e sui garage (IGN).",
+        "Puoi consolare Tomás con tre oggetti al massimo: quali scegli non cambia niente."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-another-life-walkthrough/",
       "startableBy": [
         "lucia"
@@ -5942,7 +5946,8 @@
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/another-life",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
+        "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+        "https://www.ign.com/wikis/gta-6/Another_Life_Walkthrough"
       ],
       "trophyTips": [
         {
@@ -5994,15 +5999,16 @@
       "tips": [
         "Se dici di no, Lucia resta sul balcone ad aspettare: la missione parte solo quando accetti. Se provi a uscire dalla suite, ti richiama.",
         "[spoiler] Al bar ti si presenta Eddie Acosta, un tipo fissato con le cripto: puoi accettare o rifiutare, l'invito alla sua festa arriva comunque e ti segna una missione facoltativa.",
-        "Alla fine ti chiama Valentina e sulla mappa compaiono due missioni nuove."
+        "Alla fine ti chiama Valentina e sulla mappa compaiono due missioni nuove.",
+        "Il Tequila Sunrise costa 36 $: portarlo a Lucia e camminare con lei per mano fa salire la relazione (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
       "kind": "compito",
       "contact": "chr-lucia",
@@ -6016,7 +6022,8 @@
         "jason"
       ],
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/"
+        "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+        "https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough"
       ]
     },
     {
@@ -6036,7 +6043,8 @@
         }
       ],
       "rewards": [
-        "Auto nuove per Jason e Lucia."
+        "Due auto a scelta, una per Jason e una per Lucia.",
+        "Il garage di Thompson Court, a Vice Beach, con due posti (IGN)."
       ],
       "extraObjectives": [],
       "tips": [
@@ -6044,15 +6052,16 @@
         "Il servizio auto dell'hotel funziona come un taxi gratis: lo prendi davanti all'ingresso.",
         "Nel salone ci sono auto di lusso da scansionare con WAiNK.",
         "La Pfister Comet S2 ha le statistiche di base migliori. Le due auto restano tue: puoi modificarle o venderle. Per Lucia un pickup o un SUV bilanciano il garage.",
-        "Se le ammacchi durante la gara non succede niente, ma Lucia ti prende in giro."
+        "Se le ammacchi durante la gara non succede niente, ma Lucia ti prende in giro.",
+        "Le cinque auto: Pfister Comet S2 (la più veloce), Pfister Comet '88, Grotti Carbonizzare, Canis Kamacho (la migliore fuoristrada) e Gallivanter Baller ST-D (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/",
       "contact": "Santino (concierge dello Y Hotel)",
       "objectives": [
@@ -6068,7 +6077,8 @@
       ],
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-garage-locations/",
-        "https://game8.co/games/GTA-6/archives/639468"
+        "https://game8.co/games/GTA-6/archives/639468",
+        "https://www.ign.com/wikis/gta-6/Company_Cars_Walkthrough"
       ]
     },
     {
@@ -6099,15 +6109,16 @@
       "extraObjectives": [],
       "tips": [
         "Valentina ti chiama dopo la giornata in piscina.",
-        "Qualche missione più avanti Abe chiede di pagare la sua parcella: tieni da parte un po' di soldi."
+        "Qualche missione più avanti Abe chiede di pagare la sua parcella: tieni da parte un po' di soldi.",
+        "Lo studio è nel palazzo del Lucretia Law Group: l'ufficio di Abe è la stanza 201, in cima alle scale (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/",
       "contact": "chr-valentina",
       "objectives": [
@@ -6121,7 +6132,8 @@
       "subtitle": "Meet Abe Gonzalez",
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
-        "https://www.gtabase.com/gta-6/missions/lawyer-up"
+        "https://www.gtabase.com/gta-6/missions/lawyer-up",
+        "https://www.ign.com/wikis/gta-6/Lawyer_Up_Walkthrough"
       ]
     },
     {
@@ -6196,17 +6208,20 @@
         "[spoiler] Nel grattacielo si passa da Jason a Lucia più volte. Con Lucia hai solo una pistola silenziata senza munizioni di scorta: non sprecare colpi.",
         "La concentrazione evidenzia i punti deboli: in rosso quelli letali, in giallo quelli per mettere fuori combattimento. Tenuto premuto senza mirare, mostra anche i nemici vicini.",
         "[spoiler] Se ti scoprono o spari con un'arma rumorosa, ti cercano tutti. Quando spari verso il piano di sotto attento agli ostaggi.",
-        "[spoiler] Nelle lotte corpo a corpo premi ripetutamente il tasto indicato; sulle scale, quando compare il comando, colpiscilo con la scarpa a terra."
+        "[spoiler] Nelle lotte corpo a corpo premi ripetutamente il tasto indicato; sulle scale, quando compare il comando, colpiscilo con la scarpa a terra.",
+        "Se non accompagni Andrés al bar dei succhi non succede niente: si arrabbia e basta.",
+        "Con Lucia puoi anche non strisciare: prendi alle spalle il sequestratore più vicino e usa il suo fucile d'assalto contro gli altri. È più difficile, ma salti il pezzo sopra l'ascensore (IGN).",
+        "Se finisci sopra l'ascensore, non sparare ai cavi mentre ci sei sopra: elimina prima l'uomo svenuto, oppure sali sulla scala e solo dopo spara ai cavi (IGN)."
       ],
       "secrets": [
         "Nell'ascensore suona «Against All Odds» di Phil Collins."
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
       "objectives": [
         "All'aeroporto VCIA fai da autista ad Andrés e segui l'auto davanti",
@@ -6224,7 +6239,8 @@
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/party-hard",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Party_Hard_Walkthrough"
       ],
       "contact": "chr-valentina"
     },
@@ -6248,15 +6264,16 @@
         "Sul telefono di Nate apri WhatUp, scorri i messaggi ed esci subito.",
         "Pedinamento: resta abbastanza lontano da tenere bianca la freccia sopra di loro; se si riempie di giallo sei troppo vicino. Dura parecchio.",
         "Prima di uscire dalla palestra puoi rimetterti i vestiti normali.",
-        "Secondo Game8 è già dopo questa missione che Jason e Lucia devono stare separati per buona parte del capitolo (PowerPyx lo mette più avanti): se vuoi alzare la relazione con le attività di coppia, falle prima."
+        "Secondo Game8 è già dopo questa missione che Jason e Lucia devono stare separati per buona parte del capitolo (PowerPyx lo mette più avanti): se vuoi alzare la relazione con le attività di coppia, falle prima.",
+        "Nel pedinamento, se tamponi la loro auto o ti avvicini troppo ti scoprono e riparti dal ristorante. Se invece li perdi di vista, Jason fa rintracciare il telefono di Nate da Karim (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
       "startableBy": [
         "entrambi"
@@ -6274,7 +6291,8 @@
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/heavy-lifting",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://game8.co/games/GTA-6/archives/639468"
+        "https://game8.co/games/GTA-6/archives/639468",
+        "https://www.ign.com/wikis/gta-6/Heavy_Lifting_Walkthrough"
       ],
       "contact": "chr-raul"
     },
@@ -6292,6 +6310,10 @@
         {
           "type": "mission",
           "ref": "mis-making-gainz"
+        },
+        {
+          "type": "mission",
+          "ref": "mis-drequans-gift"
         }
       ],
       "rewards": [
@@ -6302,15 +6324,16 @@
       "tips": [
         "[spoiler] Nell'inseguimento in moto non puoi sparare all'auto che insegui; dopo il secondo salto arrivano altre auto, e a quelle sì.",
         "[spoiler] Sotto la sopraelevata i nemici arrivano in auto da destra e dalle saracinesche a sinistra.",
-        "Ricompensa: 6.000 $ e due varianti della W-10, quella di Roxy e quella di Bae-Luxe."
+        "Ricompensa: 6.000 $ e due varianti della W-10, quella di Roxy e quella di Bae-Luxe.",
+        "Qualche giorno dopo Dre'Quan ti lascia un regalo a La Perle: compare come missione facoltativa (PowerPyx, IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
       "contact": "chr-drequan",
       "objectives": [
@@ -6327,7 +6350,8 @@
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/photo-shoot",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Photo/Shoot_Walkthrough"
       ]
     },
     {
@@ -6343,7 +6367,7 @@
       "unlocks": [],
       "rewards": [
         "Se elimini Felipe: 20.000 $.",
-        "Se lo risparmi: più avanti ti lascia in regalo il suo veicolo, da andare a ritirare."
+        "Se lo risparmi: dopo un po' di tempo segna la sua auto sulla mappa con un segnalino viola e la vai a ritirare (PowerPyx)."
       ],
       "extraObjectives": [],
       "tips": [
@@ -6356,7 +6380,7 @@
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
       "optional": true,
       "objectives": [
@@ -6371,7 +6395,8 @@
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://game8.co/games/GTA-6/archives/638542"
+        "https://game8.co/games/GTA-6/archives/638542",
+        "https://www.powerpyx.com/gta-6-felipe-character/"
       ],
       "contact": "chr-andrea",
       "missable": true,
@@ -6457,20 +6482,24 @@
           "ref": "mis-adventures-in-babysitting"
         }
       ],
-      "rewards": [],
+      "rewards": [
+        "7.500 $, che Dre'Quan manda a Jason a fine missione (IGN)."
+      ],
       "extraObjectives": [],
       "tips": [
         "Raul chiama Lucia un paio di giorni di gioco dopo il pedinamento dei culturisti: va iniziata con Lucia da sola.",
         "Dopo questa missione Jason e Lucia non possono più farsi vedere insieme in pubblico per buona parte del capitolo, fino alla fine dei preparativi del colpo: si ritrovano solo nella stanza dello Y Hotel. Le attività di coppia per la relazione falle prima.",
-        "Durante il montaggio la scena passa spesso a Jason con Dre'Quan: continua gli esercizi quando torni a Lucia."
+        "Durante il montaggio la scena passa spesso a Jason con Dre'Quan: continua gli esercizi quando torni a Lucia.",
+        "Per farti notare da Nate basta aspettargli davanti, togliere un disco dalla sua panca o far finta di non farcela su un attrezzo vicino: funziona tutto (IGN).",
+        "La richiesta di radergli la schiena puoi accettarla o rifiutarla: non cambia niente."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/",
       "contact": "chr-raul",
       "objectives": [
@@ -6493,13 +6522,14 @@
         }
       ],
       "choice": {
-        "irreversible": true,
-        "note": "Nate offre gli steroidi a Lucia: se accetti, il suo fisico cambia per il resto del gioco (PowerPyx) e gli esercizi del montaggio diventano più facili (Game8). La risposta predefinita è no: per accettare devi sceglierlo tu."
+        "irreversible": false,
+        "note": "Nate offre gli steroidi a Lucia: se accetti il suo fisico cambia e gli esercizi del montaggio diventano più facili (Game8). Secondo IGN l'effetto non è per sempre: sparisce se la forma fisica di Lucia scende al livello 4 o sotto e torna al livello 5 (PowerPyx diceva per tutto il gioco). La risposta predefinita è no: per accettare devi sceglierlo tu."
       },
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.gtabase.com/gta-6/missions/making-gainz",
-        "https://game8.co/games/GTA-6/archives/638542"
+        "https://game8.co/games/GTA-6/archives/638542",
+        "https://www.ign.com/wikis/gta-6/Making_Gainz_Walkthrough"
       ]
     },
     {
@@ -6513,19 +6543,22 @@
       "summary": "Jason e Dre'Quan si vestono bene per incontrare Royce Jones, il padrone del locale VYB, che a Vice City decide chi entra nel giro dell'hip-hop.",
       "prerequisites": [],
       "unlocks": [],
-      "rewards": [],
+      "rewards": [
+        "Un completo di Nola a scelta: Refined o Relaxed."
+      ],
       "extraObjectives": [],
       "tips": [
         "Il completo che scegli da Nola lo paga Dre'Quan; l'altro lo prende lui.",
-        "Nel parcheggio i rinforzi sparano appena arrivano: mettiti al riparo dietro un'auto."
+        "Nel parcheggio i rinforzi sparano appena arrivano: mettiti al riparo dietro un'auto.",
+        "Nel parcheggio Cruda, a sinistra dell'auto del venditore, c'è un salto acrobatico: usalo per scappare in fretta (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-watch-it-walkthrough/",
       "contact": "chr-drequan",
       "objectives": [
@@ -6542,7 +6575,14 @@
       ],
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.gtabase.com/gta-6/missions/watch-it"
+        "https://www.gtabase.com/gta-6/missions/watch-it",
+        "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough"
+      ],
+      "missables": [
+        {
+          "when": "durante",
+          "text": "Da Nola scegli il completo da tenere: l'altro lo indossa Dre'Quan e non lo avrai. Se non scegli in tempo, a Jason va il Refined (IGN)."
+        }
       ]
     },
     {
@@ -6565,15 +6605,17 @@
       "extraObjectives": [],
       "tips": [
         "Nell'inseguimento non puoi fermare l'auto sparando al guidatore: stagli dietro e basta.",
-        "Quando compare il tasto, premilo subito per togliere la pistola all'uomo accanto a te."
+        "Quando compare il tasto, premilo subito per togliere la pistola all'uomo accanto a te.",
+        "Scorciatoia: se nell'inseguimento elimini il guidatore e recuperi l'auto di Nate prima che arrivi, salti la sparatoria e la polizia sparisce. Se tardi a salire in macchina arriva la polizia: seminala e vai direttamente al palazzo (IGN).",
+        "Andando alla gelateria con l'auto di Nate puoi farla sistemare a un Pay 'n' Spray: c'è un dialogo in più."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/",
       "contact": "chr-nate",
       "objectives": [
@@ -6591,7 +6633,8 @@
       ],
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.gtabase.com/gta-6/missions/cash-injections"
+        "https://www.gtabase.com/gta-6/missions/cash-injections",
+        "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough"
       ]
     },
     {
@@ -6616,15 +6659,16 @@
       "extraObjectives": [],
       "tips": [
         "Spara alle gomme del camper: si ferma molto prima.",
-        "Ricompensa: 1.000 $."
+        "Ricompensa: 1.000 $.",
+        "Se elimini il guidatore del camper, Judd scappa a piedi: inseguilo finché si ferma. Se stendi Judd, Francisco ti fa prendere i soldi dal suo portafoglio (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
       "contact": "chr-cisco",
       "objectives": [
@@ -6641,7 +6685,8 @@
       ],
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.gtabase.com/gta-6/missions/amateur-hour"
+        "https://www.gtabase.com/gta-6/missions/amateur-hour",
+        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough"
       ]
     },
     {
@@ -6659,15 +6704,17 @@
       "extraObjectives": [],
       "tips": [
         "Parte solo quando sia Jason (con il lavoro all'aeroporto) sia Lucia (con Nate) hanno finito i loro preparativi.",
-        "Bastano poche foto: poi Lucia se ne va da sola."
+        "Bastano poche foto: poi Lucia se ne va da sola.",
+        "Per le foto vanno bene il balcone (ci sali col montacarichi del cantiere a sinistra), il tetto (scala sull'edificio di fronte) o i container: si vede bene da tutti (IGN).",
+        "Carta collezionabile: uscito dalla stanza, scendi le scale e gira due volte a sinistra. Davanti a una sedia rossa c'è Skyla, della serie America's Next Top Hooker (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/",
       "objectives": [
         "Vai alla sala pianificazione, con Jason o con Lucia, e parla con Andrea",
@@ -6685,7 +6732,8 @@
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
-        "https://www.gtabase.com/gta-6/missions/dirty-work"
+        "https://www.gtabase.com/gta-6/missions/dirty-work",
+        "https://www.ign.com/wikis/gta-6/Dirty_Work_Walkthrough"
       ],
       "contact": "chr-andrea"
     },
@@ -6708,15 +6756,16 @@
       "rewards": [],
       "extraObjectives": [],
       "tips": [
-        "Lancio delle valigie: tieni premuto e lascia appena prima che la barra arrivi a metà, perché dopo il rilascio sale ancora un po'."
+        "Lancio delle valigie: tieni premuto e lascia appena prima che la barra arrivi a metà, perché dopo il rilascio sale ancora un po'.",
+        "Prima di uscire dal bagno puoi rinfrescarti al lavandino: ti dà concentrazione in più (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
       "objectives": [
         "Con Jason vai all'aeroporto, parla con la guardia ed entra nel parcheggio",
@@ -6741,7 +6790,8 @@
       "contact": "chr-andrea",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.gtabase.com/gta-6/missions/too-much-baggage"
+        "https://www.gtabase.com/gta-6/missions/too-much-baggage",
+        "https://www.ign.com/wikis/gta-6/Too_Much_Baggage_Walkthrough"
       ]
     },
     {
@@ -6768,15 +6818,17 @@
         "Nella sparatoria attento ai civili in fuga se vuoi tenere pulito il profilo criminale; raccogli le armi dei nemici.",
         "Quando un nemico ti placca, premi ripetutamente il tasto indicato.",
         "Fuori dal tettuccio dell'auto prendi molti colpi: tieni d'occhio la salute di Jason.",
-        "Sull'elicottero il fucile ha colpi infiniti e cambi lato col tasto indicato; il lanciarazzi spara quando il riquadro sul bersaglio diventa rosso."
+        "Sull'elicottero il fucile ha colpi infiniti e cambi lato col tasto indicato; il lanciarazzi spara quando il riquadro sul bersaglio diventa rosso.",
+        "Non avvicinarti alla guardiola della villa con un'arma, nemmeno un fucile a tracolla: le guardie diventano ostili (IGN).",
+        "Sotto la consolle del DJ c'è uno Zombix, se ti serve durante la sparatoria."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
       "contact": "chr-andres",
       "objectives": [
@@ -6796,7 +6848,8 @@
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
-        "https://www.gtabase.com/gta-6/missions/adventures-in-babysitting"
+        "https://www.gtabase.com/gta-6/missions/adventures-in-babysitting",
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
       ]
     },
     {
@@ -6816,17 +6869,18 @@
       "extraObjectives": [],
       "tips": [
         "Si apre quando Jason ha chiuso gli ultimi lavori per Dre'Quan e per Andrés.",
-        "Se perdi a carta-forbice-sasso tocca a te aprire la porta: sui murali c'è un simbolo che manca nel buco del muro (la mano col microfono); prendi l'oggetto con quel simbolo, di solito quello blu al centro sulla destra, e staccalo col tasto indicato.",
-        "Prima di uscire dalla stanza della sorveglianza scegli una o due armi dalla parete: la fuga è tutta a fuoco.",
+        "Per distrarre la tigre puoi tirare la carne del frigo, la bottiglia sull'isola o il coltello sul bancone: funziona tutto (IGN).",
+        "Carta-forbice-sasso la perde sempre Jason. Sui murali c'è un simbolo che manca nel buco del muro: ⟦la mano che tiene un microfono⟧. Prendi l'oggetto con quel simbolo (⟦quello blu metallizzato in fondo a destra sulla mensola⟧, per IGN) e giralo con le frecce della croce.",
+        "Prima di uscire dalla stanza della sorveglianza scegli una o due armi dalla parete: la fuga è tutta a fuoco. Comunque scappi, prendi 3 stelle di sospetto.",
         "Ricompensa: 10.000 $."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/",
       "contact": "chr-drequan",
       "objectives": [
@@ -6845,7 +6899,8 @@
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.pushsquare.com/guides/gta-6-chapters-and-story-missions",
-        "https://game8.co/games/GTA-6/archives/639468"
+        "https://game8.co/games/GTA-6/archives/639468",
+        "https://www.ign.com/wikis/gta-6/Fresh_Evidence_Walkthrough"
       ],
       "subtitle": "Meet Dre'Quan"
     },
@@ -6865,26 +6920,29 @@
       ],
       "extraObjectives": [],
       "tips": [
-        "Nella sala si possono fotografare anche magliette e borse, ma conta solo il retro della lavagna.",
+        "Le foto: per IGN dopo la lavagna servono anche le borse e i giubbotti; per PowerPyx conta solo la lavagna. Fotografa tutto e sei a posto.",
+        "Carta collezionabile: con Jason, salita la scala sul retro, salta sul muretto davanti e passa dalla porta a sinistra. Per terra c'è Tracy, della serie Delights Dancers (IGN).",
+        "Non entrare dalla porta principale con Jason: se insisti con la receptionist chiama la polizia. Attento anche ai due impiegati in pausa sul retro.",
         "Nel cantiere i nemici arrivano dai lati aperti dei piani; in cima resta al riparo con la banda.",
+        "Sulla superstrada puoi seguire Kordell oppure saltare giù a sinistra con Nate e seminare la polizia a piedi: cambia solo la scena dopo (IGN).",
         "Non prendere le auto girate verso di te: da quella parte la strada è chiusa.",
         "In fuga la banda spara a chi ti sta dietro: tu pensa solo a seminare. Prendi la prima a destra sulla superstrada per evitare il posto di blocco.",
         "Ricompensa: 40.000 $."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/",
       "contact": "chr-kordell",
       "objectives": [
         "Con Lucia vai alla base della banda a Salton, chiedi di Kordell alla reception e raggiungilo nella stanza in fondo al corridoio a sinistra",
         "Con Jason entra senza farti vedere: sali la scala sul lato destro dell'edificio, attraversa il tetto e scendi al livello basso dall'altra parte, dove c'è una porta aperta",
         "Scendi al piano terra e apri con la Snap Gun la porta a destra, quella della sala pianificazione",
-        "Guarda la lavagna con la mira, girala e fotografa il lato nascosto con i piani",
+        "Gira la lavagna con la mira e fotografa i piani; poi fotografa anche le borse di fronte e i giubbotti a destra della porta",
         "Tornato a Lucia, metti in fila i coni sulla strada per fermare il traffico, poi prendi il fucile d'assalto dal retro del furgone",
         "Copri la banda dalla polizia, che arriva da tutti i lati dell'incrocio, mentre svuotano il portavalori",
         "Segui Kordell sotto la superstrada, su per il cantiere fino al salto sulla superstrada e giù tra le auto incidentate",
@@ -6894,7 +6952,8 @@
         "lucia"
       ],
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Power_Play_Walkthrough"
       ],
       "subtitle": "Help Kordell's Crew"
     },
@@ -6920,20 +6979,21 @@
       ],
       "extraObjectives": [],
       "tips": [
-        "Sulla mappa sembra a tempo, ma non lo è: puoi rimandarla, e il gioco te la fa fare quando hai chiuso tutto il resto prima della missione dopo.",
+        "Sulla mappa sembra a tempo, ma non lo è: puoi rimandarla, e il gioco te la fa fare quando hai chiuso tutto il resto prima della missione dopo. Secondo IGN, però, se aspetti troppo perdi qualche punto del profilo criminale.",
         "Col binocolo puoi anche segnare i nemici guardandoli e premendo il tasto indicato.",
         "Con Rafa in braccio Lucia mira peggio: fermati a sparare prima di riprenderlo.",
         "Quando ti afferrano premi ripetutamente il tasto indicato, poi spara subito a chi tiene Rafa.",
         "Al SUV: tieni premuto a raffica il grilletto per tagliare la cintura, poi ruota la levetta e premi il tasto indicato per tirarlo fuori.",
+        "[spoiler] Alla fine, sul bordo della superstrada, decidi tu cosa fare dell'uomo che è scappato: non cambia niente (IGN).",
         "Ricompensa: 30.000 $."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
       "titleEn": "Child's Play",
       "objectives": [
@@ -6954,7 +7014,8 @@
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/childs-play",
         "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Child%27s_Play_Walkthrough"
       ],
       "trophyTips": [
         {
@@ -7044,18 +7105,22 @@
       ],
       "extraObjectives": [],
       "tips": [
-        "Ai tavoli VIP contano due cose: l'offerta che pagano subito e i follower, che portano altri soldi a fine serata. Una buona terna: Donatello Lambrini (più follower di tutti), gli sviluppatori di videogiochi (offerta più alta) e KD.",
-        "Quando devi liberare un tavolo manda via gli sviluppatori: i loro 50.000 $ li hai già incassati, portano pochi follower e accettano senza storie.",
+        "Ai tavoli VIP contano due cose: l'offerta che pagano subito e i follower, che portano altri soldi a fine serata. Le cinque scelte (IGN): VIP 20.000 $ e 23.303 follower; sviluppatori di videogiochi 50.000 $ e 5.282; KD 5.000 $ e 150.991; Donatello Lambrini niente soldi ma quasi 61 milioni di follower; Jimmy De Santa 35.000 $ e 55.275.",
+        "Una buona terna: Donatello Lambrini, gli sviluppatori di videogiochi e, per soldi subito, Jimmy De Santa (IGN: 85.000 $) oppure, per i follower, KD (PowerPyx).",
+        "Più avanti un uomo ti prega di farlo entrare: fallo entrare, così il locale incassa di più e sale anche la tua parte (IGN).",
+        "Quando devi liberare un tavolo manda via gli sviluppatori: i loro 50.000 $ li hai già incassati, portano pochi follower e accettano senza storie. Il gruppo che sposti va sulla balconata, non perdi soldi.",
         "L'omone al piano di sopra è l'avversario a mani nude più duro del gioco e porta il tirapugni: schiva molto e, appena puoi, prendi il coltello dal bancone del bar.",
-        "Nel camerino, appena finisce il filmato, colpisci subito DWNPLY per togliergli la pistola."
+        "Alla fine della rissa: se continui a colpirlo col tirapugni il profilo criminale va verso «Violento»; se ti fermi Jason lo lascia cadere e il profilo va verso «Professionale» (IGN).",
+        "Nel camerino, appena finisce il filmato, colpisci subito DWNPLY per togliergli la pistola.",
+        "Alla fine, se resti nel locale invece di uscire, sale la relazione tra Jason e Lucia (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/",
       "titleEn": "Headliners",
       "objectives": [
@@ -7081,7 +7146,8 @@
       "contact": "chr-drequan",
       "subtitle": "Help With The Launch Party",
       "moreSources": [
-        "https://game8.co/games/GTA-6/archives/639468"
+        "https://game8.co/games/GTA-6/archives/639468",
+        "https://www.ign.com/wikis/gta-6/Headliners_Walkthrough"
       ]
     },
     {
@@ -7104,11 +7170,11 @@
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/",
       "objectives": [
         "Con Jason sali all'ultimo piano del parcheggio segnato a Vice Beach e raggiungi Karim nel furgone",
@@ -7124,7 +7190,10 @@
         "jason"
       ],
       "contact": "chr-karim",
-      "subtitle": "Spy on the Bodybuilders"
+      "subtitle": "Spy on the Bodybuilders",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Close_Surveillance_Walkthrough"
+      ]
     },
     {
       "id": "mis-delivery-method",
@@ -7141,15 +7210,18 @@
       "extraObjectives": [],
       "tips": [
         "Al piano di sopra non perdere tempo: se qualcuno rientra ti scopre e ti denuncia per violazione di proprietà.",
-        "Se fai tutto senza farti scoprire ottieni un bonus «Professionale»."
+        "Se fai tutto senza farti scoprire ottieni un bonus «Professionale».",
+        "Dopo l'allarme antincendio hai 90 secondi prima che arrivino i pompieri. Sali solo quando sono usciti tutti, o la receptionist chiama la polizia (IGN).",
+        "Se l'hack non riesce la missione non fallisce, ma più avanti Lucia troverà più controlli all'aeroporto (IGN).",
+        "Se scegli le maniere forti: distruggi i filmati nella stanza delle macchine accanto all'ufficio del direttore ed esci dal tetto scendendo dal retro (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/",
       "contact": "chr-andrea",
       "objectives": [
@@ -7163,7 +7235,10 @@
       "startableBy": [
         "jason"
       ],
-      "subtitle": "Help Andrea"
+      "subtitle": "Help Andrea",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Delivery_Method_Walkthrough"
+      ]
     },
     {
       "id": "mis-team-building",
@@ -7183,11 +7258,11 @@
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/",
       "contact": "chr-kordell",
       "objectives": [
@@ -7200,7 +7275,10 @@
       "startableBy": [
         "lucia"
       ],
-      "subtitle": "Meet Kordell"
+      "subtitle": "Meet Kordell",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Team_Building_Walkthrough"
+      ]
     },
     {
       "id": "mis-fully-catered",
@@ -7222,15 +7300,16 @@
       "extraObjectives": [],
       "tips": [
         "Gli addetti ti denunciano per violazione di proprietà se ti vedono: passando dal tetto li eviti quasi tutti.",
-        "Raul ti chiama poco dopo i due lavori di Jason con Karim e con Andrea."
+        "Raul ti chiama poco dopo i due lavori di Jason con Karim e con Andrea.",
+        "Se rompi il finestrino del camion scatta l'allarme: con lo Slim Jim è più silenzioso. Se arriva la polizia devi seminarla prima della consegna (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/",
       "objectives": [
         "Raggiungi i camion del catering all'aeroporto, con Jason o con Lucia",
@@ -7245,7 +7324,8 @@
       "subtitle": "Steal a Catering Truck",
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
-        "https://www.gtabase.com/gta-6/missions/fully-catered"
+        "https://www.gtabase.com/gta-6/missions/fully-catered",
+        "https://www.ign.com/wikis/gta-6/Fully_Catered_Walkthrough"
       ],
       "contact": "chr-raul"
     },
@@ -7283,11 +7363,11 @@
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
       "titleEn": "VCIA Takedown",
       "contact": "chr-raul",
@@ -7308,7 +7388,8 @@
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/vcia-takedown",
-        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "https://www.ign.com/wikis/gta-6/VCIA_Takedown_Walkthrough"
       ],
       "trophyTips": [
         {
@@ -7466,15 +7547,17 @@
       "extraObjectives": [],
       "tips": [
         "Il messaggio arriva qualche tempo dopo il colpo all'aeroporto; chiamare Valentina lo fa arrivare prima. I servizi di Santino restano disponibili fino a quando inizi.",
-        "Sulla barca le munizioni sono contate: quando finisci quelle del fucile d'assalto passi all'altro personaggio, che prende il tuo posto."
+        "Sulla barca le munizioni sono contate: quando finisci quelle del fucile d'assalto passi all'altro personaggio, che prende il tuo posto.",
+        "In fondo al molo, accanto alla barca della fuga, prendi il lanciagranate Boomer. Dietro il posto di guida c'è un armadietto con munizioni, adrenalina e due fucili d'assalto (IGN).",
+        "[spoiler] Nel bagno puoi scegliere se sparare: se non lo fai tu lo fa il partner, e non cambia niente (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
       "objectives": [
         "Ritira il messaggio alla reception dello Y Hotel (non al banco di Santino)",
@@ -7495,7 +7578,8 @@
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/sunset",
-        "https://game8.co/games/GTA-6/archives/639468"
+        "https://game8.co/games/GTA-6/archives/639468",
+        "https://www.ign.com/wikis/gta-6/Sunset_Walkthrough"
       ],
       "missables": [
         {
@@ -7532,15 +7616,17 @@
       "tips": [
         "Ti cercano in tutta la città: se la polizia ti vede, Andrea se ne va e ti lascia il disco da raccogliere.",
         "Se hai contanti, passa da un negozio di abbigliamento vicino e cambiati: ti riconoscono meno.",
-        "La scelta con la pistola nell'attico non ha conseguenze: fai come preferisci."
+        "La scelta con la pistola nell'attico non ha conseguenze: fai come preferisci.",
+        "[spoiler] La domanda è se Jason e Lucia restano una coppia: se si lasciano la relazione resta a «Breakdown» per il resto del gioco (IGN).",
+        "Se la polizia ti vede mentre vai all'Aqua Stadium, Andrea non si presenta: spezza la linea di vista con gli agenti appena vedi l'indicatore di attenzione (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "sourceUrl": "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
       "startableBy": [
         "entrambi"
@@ -7554,7 +7640,8 @@
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.gtabase.com/gta-6/missions/chapter-4-finale",
         "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
-        "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/"
+        "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
+        "https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough"
       ],
       "trophyTips": [
         {
@@ -7571,7 +7658,11 @@
         "Con Lucia entra nell'hotel indicato da Mattia, prendi l'ascensore e segui la hostess al tavolo",
         "Con Jason sali in ascensore fino alla terrazza",
         "Segui Giorgio nel giro dell'attico, poi chi ti accompagna in camera"
-      ]
+      ],
+      "choice": {
+        "irreversible": true,
+        "note": "All'inizio, con la relazione di coppia al livello 2 su 4 o più basso, arriva una domanda importante: per non cambiare niente scegli «Lu… No» (Croce). La risposta è definitiva; al livello 1, se non rispondi in tempo, la scelta va nell'altro verso. Con la relazione a 3 o 4 la domanda non c'è (IGN)."
+      }
     },
     {
       "id": "mis-bird-in-the-hand",
@@ -9152,14 +9243,15 @@
       "extraObjectives": [],
       "tips": [
         "Se non la trovi sulla mappa, apri l'elenco delle missioni (icona del libro rosa sulla mappa).",
-        "Arriva per messaggio subito dopo la serata di sicurezza del capitolo 4 ed è obbligatoria: senza pagare la storia non va avanti. Tieni da parte i soldi."
+        "Arriva per messaggio subito dopo la serata di sicurezza del capitolo 4 ed è obbligatoria: senza pagare la storia non va avanti. Tieni da parte i soldi.",
+        "Puoi pagare a rate: apri la richiesta di pagamento in BuckMe e manda quanto hai, non serve tutto in una volta (IGN)."
       ],
       "secrets": [],
       "image": null,
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "title": "Pay Abe's Fee",
       "actId": "act-4",
       "order": 12,
@@ -9173,7 +9265,8 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/",
       "moreSources": [
         "https://www.gtabase.com/gta-6/missions/",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Party_Hard_Walkthrough"
       ],
       "contact": "chr-abe-gonzalez",
       "objectives": [
@@ -9189,19 +9282,24 @@
         {
           "type": "mission",
           "ref": "mis-amateur-hour"
+        },
+        {
+          "type": "mission",
+          "ref": "mis-yasmanis-atm-jobs"
         }
       ],
       "rewards": [],
       "extraObjectives": [],
       "tips": [
-        "Con Kordell puoi rispondere come preferisci."
+        "Con Kordell puoi rispondere come preferisci.",
+        "Dopo questa missione Yasmani può chiamare Lucia per tre colpi ai bancomat: durano poco, falli subito (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "title": "Blood Sweat and Gear",
       "actId": "act-4",
       "order": 17,
@@ -9215,7 +9313,8 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-blood-sweat-and-gear-work-out-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.gtabase.com/gta-6/missions/"
+        "https://www.gtabase.com/gta-6/missions/",
+        "https://www.ign.com/wikis/gta-6/Blood_Sweat_and_Gear_Walkthrough"
       ],
       "subtitle": "Work Out",
       "objectives": [
@@ -9412,14 +9511,14 @@
       "rewards": [],
       "extraObjectives": [],
       "tips": [
-        "Chiamala dal telefono di Jason o di Lucia, oppure seleziona l'obiettivo sulla mappa: il seguito della storia arriva prima. Se non la chiami arriva lo stesso, solo più tardi."
+        "Valentina chiama circa mezz'ora reale dopo la fine del colpo all'aeroporto. Richiamala dal telefono di Jason o di Lucia, oppure seleziona l'obiettivo sulla mappa: pochi minuti dopo Santino ti dice che c'è un messaggio alla reception. Se non la richiami la chiamata arriva lo stesso, ma dopo circa tre ore reali, e il risultato è identico (IGN)."
       ],
       "secrets": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "title": "Call Valentina Back",
       "actId": "act-4",
       "order": 40,
@@ -9432,7 +9531,8 @@
       "summary": "Tappa breve della storia: Valentina vuole che la richiami.",
       "sourceUrl": "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/",
       "moreSources": [
-        "https://www.gtabase.com/gta-6/missions/"
+        "https://www.gtabase.com/gta-6/missions/",
+        "https://www.ign.com/wikis/gta-6/Should_You_Call_Back_Valentina_or_Wait%3F"
       ],
       "contact": "chr-valentina",
       "objectives": [
@@ -9912,7 +10012,7 @@
       ],
       "rewards": [
         "Niente soldi: sale la relazione tra Jason e Lucia.",
-        "Da soli: tre varianti uniche di armi e gli occhiali."
+        "Da soli: gli occhiali di chi affronti alla fine, e la strada per le tre varianti uniche di armi."
       ],
       "extraObjectives": [],
       "tips": [
@@ -9925,7 +10025,7 @@
       "secrets": [],
       "image": null,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "id": "mis-gellhorns-missing-tourists",
       "title": "Gellhorn's Missing Tourists",
       "actId": "act-2",
@@ -9949,12 +10049,12 @@
       ],
       "choice": {
         "irreversible": true,
-        "note": "Puoi tornare al capannone da solo o in coppia. Da solo la missione continua più a lungo in un altro posto, dove trovi tre varianti uniche di armi (Island Poacher FF-50, Mahi Nipper 38, Mason and Keen Longshot) e un paio di occhiali da prendere; in coppia finisce subito ma quelle cose le perdi."
+        "note": "Puoi tornare al capannone da solo o in coppia. Da solo la missione continua più a lungo in un altro posto, dove ci sono tre varianti uniche di armi (Island Poacher FF-50, Mahi Nipper 38, Mason and Keen Longshot) e un paio di occhiali. In coppia finisce subito: secondo VGC perdi solo gli occhiali, perché in quel posto si può tornare anche dopo per le armi."
       },
       "missables": [
         {
           "when": "durante",
-          "text": "Se torni al capannone in coppia perdi le tre varianti uniche di armi e gli occhiali che si trovano solo nella versione lunga, da soli."
+          "text": "Se torni al capannone in coppia perdi gli occhiali, che si prendono solo nella versione lunga, da soli. Le tre varianti uniche di armi, secondo VGC, si recuperano anche dopo."
         }
       ],
       "status": "verificato",
@@ -10024,7 +10124,7 @@
       "extraObjectives": [],
       "tips": [
         "È la versione lunga del ritorno al capannone, quella che si gioca da soli: vedi la scelta della missione precedente.",
-        "Nella miniera ci sono tre varianti uniche di armi e un paio di occhiali (VGC e GamesRadar): cercali prima di uscire.",
+        "Nella miniera ci sono tre varianti uniche di armi: se te ne scappa qualcuna, secondo VGC puoi tornarci anche dopo la missione. Gli occhiali invece li prendi solo qui, dal corpo di Alvan.",
         "Secondo PowerPyx chiude una delle serie che contano per il trofeo «Sconosciuti e folli»."
       ],
       "secrets": [],
@@ -10032,7 +10132,7 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "id": "mis-missing-person",
       "title": "Missing Person",
       "subtitle": "Return to the Trophy Room",
@@ -10149,7 +10249,7 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "id": "mis-the-unknown-stuntman",
       "title": "The Unknown Stuntman",
       "actId": "act-3",
@@ -10163,7 +10263,7 @@
       ],
       "districtId": "dis-vice-beach",
       "contact": "chr-papa-audacity",
-      "summary": "Uno stuntman presenta un evento promozionale a Vice Beach: lo annuncia un volantino nell'atrio del Bayside Apartment. Prima delle cinque missioni di Papa Audacity.",
+      "summary": "Uno stuntman presenta un evento promozionale a Vice Beach: lo annuncia un volantino nell'atrio del Bayside Apartment. Prima delle sei missioni di Papa Audacity.",
       "objectives": [
         "Vai al parco all'estremità sud del lungomare di Vice Beach e parla con lo stuntman vestito di bianco",
         "Ascolta la sua proposta, poi vai in fondo alla pista e sistema la bombola del gas fissata al lato della rampa",
@@ -10241,14 +10341,14 @@
       "tips": [
         "Durante il lancio, tenendo X lasci una scia di fumo.",
         "Niente soldi come premio: se non ti interessa la livrea, vendere il Sandking conviene.",
-        "Qualche tempo dopo Papa Audacity ti richiama: la serie continua con altre due missioni."
+        "Qualche tempo dopo Papa Audacity ti richiama: la serie continua con altre tre missioni."
       ],
       "secrets": [],
       "image": null,
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "id": "mis-quit-your-job-sell-your-house",
       "title": "Quit Your Job, Sell Your House",
       "subtitle": "Help Papa Audacity",
@@ -10341,7 +10441,7 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "actId": "act-3",
       "chapter": 3,
       "optional": true,
@@ -10371,13 +10471,164 @@
       "tips": [
         "Nessuna ricompensa.",
         "Durante le acrobazie il gioco ti suggerisce la visuale cinematografica: usala pure, ma tieni l'aereo lontano da terra.",
-        "Chiude la serie di Papa Audacity (PowerPyx)."
+        "Non è l'ultima: circa un giorno di gioco dopo Papa Audacity ti chiama per un'altra missione (PowerPyx)."
       ],
-      "unlocks": [],
+      "unlocks": [
+        {
+          "type": "mission",
+          "ref": "mis-the-audacity"
+        }
+      ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ]
+    },
+    {
+      "id": "mis-the-audacity",
+      "title": "The Audacity",
+      "subtitle": "Attend the Launch Party",
+      "actId": "act-3",
+      "chapter": 3,
+      "order": 57,
+      "optional": true,
+      "protagonist": "entrambi",
+      "startableBy": [
+        "jason",
+        "lucia"
+      ],
+      "contact": "chr-papa-audacity",
+      "districtId": "dis-vice-city",
+      "summary": "Papa Audacity dà la festa di lancio della sua moneta digitale, la DacityCoin, ai Neo Paloma Apartments di Tequesta: sei invitato.",
+      "prerequisites": [],
+      "unlocks": [],
+      "objectives": [
+        "Circa un giorno di gioco dopo il volo con Papa Audacity, raggiungi il punto segnato a Tequesta",
+        "Entra nel palazzo e vai in fondo, vicino all'ascensore, dagli ingegneri di AudaCity",
+        "Segui l'ingegnere in ascensore fino alla festa e poi dietro il palco, da Papa Audacity",
+        "Dopo il giro in elicottero seguilo in cima al trampolino e salta in moto: tieni premuto il tasto del turbo e atterra nella piscina sul tetto dell'hotel",
+        "Fatti strada a colpi d'arma tra gli uomini che ti attaccano: dal lato opposto della piscina entra nel palazzo e prendi l'ascensore",
+        "Fuori sali sul primo veicolo che trovi e semina la polizia",
+        "Chiama Papa Audacity dalla rubrica del telefono: poi torni da solo a casa"
+      ],
+      "tips": [
+        "Dalla festa in poi puoi vendere le DacityCoin dall'app. Il prezzo più alto lo trovi in cima al trampolino, prima del salto: vendi lì, perché finita la missione non valgono più niente (PowerPyx).",
+        "Tra vendere subito e aspettare il trampolino ci sono solo circa 3.000 $ di differenza.",
+        "È l'ultima missione di Papa Audacity e conta per il trofeo «Sconosciuti e folli»."
+      ],
+      "rewards": [
+        "Circa 25.000 $, se vendi le DacityCoin prima della fine della missione."
+      ],
+      "trophyTips": [
+        {
+          "trophyId": "tro-strangers-freaks",
+          "tipo": "occasione",
+          "testo": "Chiude la serie di Papa Audacity, una di quelle che contano per il trofeo (PowerPyx)."
+        }
+      ],
+      "extraObjectives": [],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta.wiki/wiki/Strangers_%26_Freaks"
+      ]
+    },
+    {
+      "id": "mis-drequans-gift",
+      "title": "Dre'Quan's Gift",
+      "actId": "act-4",
+      "chapter": 4,
+      "order": 15,
+      "optional": true,
+      "protagonist": "entrambi",
+      "startableBy": [
+        "jason",
+        "lucia"
+      ],
+      "contact": "chr-drequan",
+      "districtId": "dis-vice-city",
+      "summary": "Dre'Quan ti ringrazia per l'aiuto con il servizio fotografico: ti ha lasciato un regalo in un vicolo di La Perle.",
+      "prerequisites": [],
+      "unlocks": [],
+      "objectives": [
+        "Qualche giorno di gioco dopo il servizio fotografico, quando Dre'Quan ti scrive, raggiungi il punto segnato a La Perle",
+        "Nel vicolo dietro il Pay 'n' Spray prendi la moto Nagasaki KD's SFB 1000 e decidi se tenerla o venderla"
+      ],
+      "tips": [
+        "Per tenerla registrala al Pay 'n' Spray lì accanto: costa 3.150 $. Venduta vale circa 8.085 $ (IGN).",
+        "Se non hai ancora una moto da corsa conviene tenerla: potenziata è velocissima (PowerPyx)."
+      ],
+      "rewards": [
+        "Moto da corsa Nagasaki KD's SFB 1000."
+      ],
+      "extraObjectives": [],
+      "secrets": [],
+      "image": null,
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Photo/Shoot_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/Chapter_4_Walkthrough_and_Guide"
+      ]
+    },
+    {
+      "id": "mis-yasmanis-atm-jobs",
+      "title": "Yasmani's ATM Jobs",
+      "actId": "act-4",
+      "chapter": 4,
+      "order": 17,
+      "optional": true,
+      "protagonist": "entrambi",
+      "startableBy": [
+        "lucia",
+        "jason"
+      ],
+      "contact": "chr-yasmani",
+      "districtId": "dis-vice-city",
+      "summary": "Yasmani ha tre bancomat da svuotare: uno al Megamart, uno a un distributore Xero Gas e uno al casinò. È un lavoro a tempo.",
+      "prerequisites": [],
+      "unlocks": [],
+      "objectives": [
+        "Rispondi alla chiamata di Yasmani: secondo IGN arriva a Lucia dopo il primo allenamento al Trauma Floor",
+        "Rapina il bancomat del Megamart",
+        "Rapina il bancomat del distributore Xero Gas",
+        "Rapina il bancomat del casinò"
+      ],
+      "tips": [
+        "Ha il tempo contato: falla appena Yasmani te la propone (IGN).",
+        "Yasmani passa questi colpi in cambio di una parte del bottino; non conta per il trofeo «Sconosciuti e folli» (PowerPyx, gta.wiki)."
+      ],
+      "missables": [
+        {
+          "when": "prima di iniziare",
+          "text": "Dura poco: se aspetti troppo dopo la chiamata di Yasmani la perdi (IGN)."
+        }
+      ],
+      "rewards": [],
+      "extraObjectives": [],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Blood_Sweat_and_Gear_Walkthrough",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-yasmani-cabrera-character/",
+        "https://gta.wiki/wiki/Strangers_%26_Freaks"
       ]
     }
   ]
