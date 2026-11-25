@@ -3,6 +3,53 @@
   "source": "gioco-mike",
   "updatedAt": "2026-11-26",
   "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters).",
+  "score": [
+    {
+      "id": "missioni",
+      "name": "Missioni",
+      "weight": 50,
+      "parts": {
+        "missioni": 1
+      }
+    },
+    {
+      "id": "trofei",
+      "name": "Trofei",
+      "weight": 15
+    },
+    {
+      "id": "scoperte",
+      "name": "Scoperte",
+      "weight": 15,
+      "parts": {
+        "collezioni": 40,
+        "veicoli": 25,
+        "animali": 20,
+        "armi": 10,
+        "attrezzatura": 5
+      }
+    },
+    {
+      "id": "opzionali",
+      "name": "Opzionali",
+      "weight": 10,
+      "parts": {
+        "opzionali": 1
+      }
+    },
+    {
+      "id": "attivita-sfide",
+      "name": "Attività e sfide",
+      "weight": 10,
+      "parts": {
+        "attivita": 35,
+        "sfide": 35,
+        "bande": 15,
+        "rapine": 10,
+        "contatti": 5
+      }
+    }
+  ],
   "tree": [
     {
       "id": "missioni",
