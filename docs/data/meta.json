@@ -1,10 +1,21 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2.0.1",
+  "dataVersion": "2.0.2",
   "updatedAt": "2026-11-25",
   "releaseDate": "2026-11-19",
   "mapImage": null,
   "changelog": [
+    {
+      "version": "2.0.2",
+      "date": "2026-11-25",
+      "changes": [
+        "Scatti: le foto con spoiler tornano sfocate, al posto della polvere magica. Una foto del capitolo N resta sfocata finché non hai finito tutte le missioni di quel capitolo. Chi carica sceglie solo «No» oppure il capitolo, da 1 a 5.",
+        "Banda: gli avvisi «Dalla banda» compaiono anche aprendo la Banda (prima il pallino spariva senza mostrarli).",
+        "Sfide: le 80 sfide hanno i nomi e i testi italiani del gioco, presi dalle tue 111 foto del menu Progresso. Anche attività, Kenton, WAiNK e bande sono allineati al gioco.",
+        "Veicoli: foto per quasi tutti (286 nuove) e 196 veicoli con dove trovarli, prezzo e statistiche.",
+        "Missioni: tutte con i passi e il contatto, 53 titoli in italiano e 2 missioni nuove. Anche 8 personaggi nuovi, armi, Come si gioca e 17 notizie."
+      ]
+    },
     {
       "version": "2.0.1",
       "date": "2026-11-25",
