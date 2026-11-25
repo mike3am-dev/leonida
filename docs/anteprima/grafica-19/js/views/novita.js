@@ -64,7 +64,7 @@ function article(it) {
   const im = newsImage(it);
   const fb = isGuide ? (it.blocks || []).find((x) => x.t === 'img')?.src : null;
   return `
-    ${backLink('/news', 'News')}
+    ${backLink('/news', 'Novità')}
     <div class="hero">${im ? `<img src="${esc(im)}" ${fb && fb !== im ? `data-fallback="${esc(fb)}"` : ''} alt=""><div class="hero__veil"></div>` : ''}
       <div class="hero__chips chips">${statusChip(it)}</div>
       <div class="hero__text"><span class="kicker">${esc(kicker)}</span><h1>${esc(it.title)}</h1>${isGuide && it.lead ? `<p class="lede">${esc(it.lead)}</p>` : ''}</div></div>
@@ -181,5 +181,5 @@ export function render(params, query) {
     <div class="cards cards--feat">${featured.slice(1).map((x) => card(x)).join('')}</div>
     ${body}
     ${creditsHtml()}`;
-  return { left, right: '', show: 'left', accent: section.accent, title: 'News' };
+  return { left, right: '', show: 'left', accent: section.accent, title: 'Novità' };
 }

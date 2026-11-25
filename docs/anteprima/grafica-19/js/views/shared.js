@@ -6,7 +6,7 @@ import { isOpen } from '../posture.js';
 
 // hue = colore della banda di testata (ogni sezione il suo), tagline = sottotitolo
 export const SECTIONS = [
-  { id: 'home', num: 1, title: 'Home', path: '/', icon: 'home', accent: 'magenta', hue: 335, tagline: 'La tua plancia di comando', tab: true },
+  { id: 'home', num: 1, title: 'Gioca', path: '/', icon: 'home', accent: 'magenta', hue: 335, tagline: 'La tua plancia di comando', tab: true },
   { id: 'missioni', num: 2, title: 'Missioni', path: '/missioni', icon: 'flag', accent: 'teal', hue: 172, tagline: 'La storia, capitolo per capitolo', tab: true, bg: 'rapina.jpg' },
   { id: 'meccaniche', num: 3, title: 'Come si gioca', path: '/meccaniche', icon: 'book', accent: 'teal', hue: 150, tagline: 'Ogni sistema di gioco, spiegato', tab: true, bg: 'oceandrive.jpg' },
   { id: 'mappa', num: 4, title: 'Mappa', path: '/mappa', icon: 'map', accent: 'orange', hue: 24, tagline: 'Lo stato di Leonida, regione per regione', tab: true, bg: 'molo.jpg' },
@@ -20,7 +20,7 @@ export const SECTIONS = [
   { id: 'banda', num: 10, title: 'La banda', path: '/banda', icon: 'person', accent: 'magenta', hue: 300, tagline: 'Tu e i tuoi amici: chi è più avanti', bg: 'palme.jpg' },
   { id: 'radio', num: 11, title: 'Radio', path: '/cultura', icon: 'radio', accent: 'orange', hue: 350, tagline: 'Le stazioni e la colonna sonora', bg: 'molo-album.jpg' },
   { id: 'mondo', num: 12, title: 'Mondo', path: '/mondo', icon: 'globe', accent: 'teal', hue: 190, tagline: 'Marchi, app, gang, polizia, TV', bg: 'stripclub.jpg' },
-  { id: 'news', num: 13, title: 'News', path: '/news', icon: 'bolt', accent: 'magenta', hue: 5, tagline: 'Notizie e guide, giorno per giorno', bg: 'molo.jpg' },
+  { id: 'news', num: 13, title: 'Novità', path: '/news', icon: 'bolt', accent: 'magenta', hue: 5, tagline: 'Notizie e guide, giorno per giorno', bg: 'molo.jpg' },
   { id: 'diario', num: 14, title: 'Appunti', path: '/diario', icon: 'pen', accent: 'magenta', hue: 40, tagline: 'Il taccuino da gioco', bg: 'palme.jpg', hidden: true },
 ];
 

@@ -103,7 +103,7 @@ export function render() {
 
     <div class="actions actions--home"><a class="btn btn--ghost" href="#/ricerca"><svg aria-hidden="true"><use href="#i-search"/></svg>Cerca nella guida</a></div>`;
 
-  return { left, right: '', show: 'left', accent: section.accent, title: 'Home' };
+  return { left, right: '', show: 'left', accent: section.accent, title: 'Gioca' };
 }
 
 /** La copertina della Home: un banner solo con dove sei nella storia (missione, capitolo, «N di X») e i suoi pulsanti.
