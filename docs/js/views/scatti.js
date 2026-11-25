@@ -1,30 +1,38 @@
 /**
  * Scatti: galleria di foto della banda (ispirata agli Scapes di GT7), con mi piace e commenti.
  * Le foto vanno nel bucket pubblico «scatti» di Supabase, rimpicciolite sul telefono (lato lungo 1600 px, JPEG).
- * Una foto con spoiler resta sfocata: fino al capitolo N per chi non c'è arrivato, oppure per tutti (9).
+ * Una foto con spoiler resta sfocata: finché non hai FINITO il capitolo N, oppure per tutti (9).
  */
-import { db } from '../data.js';
+import { db, actNum } from '../data.js';
+import * as progress from '../store/progress.js';
 import * as cloud from '../store/cloud.js';
 import { esc, toast } from '../ui/dom.js';
 import { showSheet, closeSheet } from '../ui/sheet.js';
 import { vis } from './shared.js';
-import { currentAct } from '../spoiler.js';
 
 let cache = null, loading = false, error = '';
 
 const when = (iso) => { try { return new Date(iso).toLocaleString('it-IT', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); } catch { return ''; } };
 const heart = (on) => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
-/** Spoiler: 1-5 = capitolo (coperta per chi non c'è ancora arrivato); 9 = coperta per tutti, l'ha chiesto chi l'ha caricata o l'admin.
+/** Spoiler: 1-5 = capitolo (coperta finché non hai FINITO quel capitolo); 9 = coperta per tutti, l'ha chiesto chi l'ha caricata o l'admin.
+ *  Prima bastava averlo iniziato: una foto della fine del capitolo 1 si vedeva da chi era ancora a metà (Mike, 28/11).
  *  Coperta vuol dire sfocata: un tocco la scopre, il secondo la apre. La propria foto si vede sempre. */
 const COVER = 9;
-const hidden = (s) => !s.mio && !revealed.has(s.id) && (Number(s.spoiler) === COVER || (s.spoiler > 0 && s.spoiler > currentAct()));
+/** Hai finito il capitolo n: tutte le sue missioni principali compiute (o il capitolo scelto a mano in Impostazioni è più avanti) */
+function finished(n) {
+  const manual = progress.settings().manualAct; if (manual !== null && manual !== undefined) return Number(manual) > n;
+  const st = progress.get().missions || {};
+  const list = vis(db.missions || []).filter((m) => actNum(m.actId) === n);
+  return list.length > 0 && list.every((m) => st[m.id]?.state === 'completata');
+}
+const hidden = (s) => !s.mio && !revealed.has(s.id) && (Number(s.spoiler) === COVER || (s.spoiler > 0 && !finished(Number(s.spoiler))));
 const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler del capitolo ${s.spoiler}`);
 /** Scelta a pastiglie al posto delle tendine di sistema (Mike non le vuole): un campo nascosto più i pulsanti */
 const picks = (name, label, opts, cur) => `<div class="field"><span>${label}</span><input type="hidden" name="${name}" value="${esc(cur)}"><div class="picks" data-picks="${name}">${opts.map(([v, l]) => `<button type="button" class="pick" data-pick="${esc(v)}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join('')}</div></div>`;
 const wirePicks = (body) => body.addEventListener('click', (e) => { const b = e.target.closest('[data-pick]'); if (!b) return; const box = b.closest('[data-picks]'); box.previousElementSibling.value = b.dataset.pick; box.querySelectorAll('[data-pick]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
 const spPicks = (cur = 0) => { const c = Number(cur) || 0; const b = (v, l) => `<button type="button" class="pick" data-pick="${v}" aria-pressed="${v === c}">${l}</button>`;
   return `<div class="field"><span>È uno spoiler?</span><input type="hidden" name="sp" value="${c}"><div class="picks" data-picks="sp">${b(0, 'No')}${b(COVER, 'Sì, coprila per tutti')}
-    <span class="picks__or">Oppure coprila solo per chi non è ancora arrivato al capitolo</span>${[1, 2, 3, 4, 5].map((n) => b(n, String(n))).join('')}</div></div>`; };
+    <span class="picks__or">Oppure: è del capitolo… (resta sfocata per chi non l'ha ancora finito)</span>${[1, 2, 3, 4, 5].map((n) => b(n, String(n))).join('')}</div></div>`; };
 const zonaPicks = (zones, cur = '') => picks('zona', 'Zona', [['', 'Non lo dico'], ...zones.map((d) => [d.name, d.name])], cur || '');
 // Foto con spoiler: sfocata (Mike, 25/11: meglio della polvere). Il primo tocco la mette a fuoco e non apre la foto;
 // qui si ricorda quale è stata scoperta, così resta scoperta
