@@ -49,13 +49,25 @@
       "id": "animali",
       "name": "Animali",
       "icon": "animali",
-      "href": "#/collezionabili?cat=cat-fauna",
       "count": {
         "type": "collectibles",
         "cat": "cat-fauna"
       },
       "total": 255,
-      "hue": 130
+      "hue": 130,
+      "catsFrom": {
+        "cat": "cat-fauna",
+        "by": "group",
+        "labels": {
+          "domestici": "Cani, gatti e animali domestici",
+          "foresta": "Foresta e campagna",
+          "paludi": "Paludi",
+          "uccelli": "Uccelli",
+          "pesci": "Pesci",
+          "marini": "Animali marini",
+          "altri": "Altri"
+        }
+      }
     },
     {
       "id": "attrezzatura",
@@ -162,8 +174,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Flamingos"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Vice City Flamingos"
+              }
             },
             {
               "name": "Vice City Narcos",
@@ -172,8 +183,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Narcos"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Vice City Narcos"
+              }
             },
             {
               "name": "Vice City Manatees",
@@ -182,8 +192,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Manatees"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Vice City Manatees"
+              }
             },
             {
               "name": "Vice City Club De Fútbol",
@@ -192,8 +201,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Club De Fútbol"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Vice City Club De Fútbol"
+              }
             },
             {
               "name": "Liberty City Swingers",
@@ -202,8 +210,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Liberty City Swingers"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Swingers"
+              }
             },
             {
               "name": "Liberty City Penetrators",
@@ -212,8 +219,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Liberty City Penetrators"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Penetrators"
+              }
             },
             {
               "name": "Liberty City Wrath",
@@ -222,8 +228,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Liberty City Wrath"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Wrath"
+              }
             },
             {
               "name": "Los Santos Corkers",
@@ -232,8 +237,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Los Santos Corkers"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Corkers"
+              }
             },
             {
               "name": "Los Santos Panic",
@@ -242,8 +246,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Los Santos Panic"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Panic"
+              }
             },
             {
               "name": "Los Santos Pounders",
@@ -252,8 +255,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Los Santos Pounders"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Pounders"
+              }
             },
             {
               "name": "Backyard Wrestling",
@@ -262,8 +264,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Backyard Wrestling"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Backyard Wrestling"
+              }
             },
             {
               "name": "America's Next Top Hooker",
@@ -272,8 +273,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "America's Next Top Hooker"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=America's Next Top Hooker"
+              }
             },
             {
               "name": "Delights Dancers",
@@ -282,8 +282,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Delights Dancers"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Delights Dancers"
+              }
             },
             {
               "name": "Jack of Hearts Dancers",
@@ -292,8 +291,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Jack of Hearts Dancers"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Jack of Hearts Dancers"
+              }
             },
             {
               "name": "Nine1Nine Dancers",
@@ -302,8 +300,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Nine1Nine Dancers"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Nine1Nine Dancers"
+              }
             },
             {
               "name": "The Legends of Ratface",
@@ -312,8 +309,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "The Legends of Ratface"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=The Legends of Ratface"
+              }
             },
             {
               "name": "Right Wing: America's Hero",
@@ -322,8 +318,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Right Wing: America's Hero"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Right Wing: America's Hero"
+              }
             },
             {
               "name": "Ed Comics Universe",
@@ -332,8 +327,7 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Ed Comics Universe"
-              },
-              "href": "#/collezionabili?cat=cat-carte&q=Ed Comics Universe"
+              }
             }
           ]
         },
@@ -347,8 +341,7 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Punto di interesse"
-              },
-              "href": "#/collezionabili?cat=cat-waink&q=Punto di interesse"
+              }
             },
             {
               "name": "Curiosità",
@@ -357,8 +350,7 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Curiosità"
-              },
-              "href": "#/collezionabili?cat=cat-waink&q=Curiosità"
+              }
             },
             {
               "name": "Sculture",
@@ -367,8 +359,7 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Scultura"
-              },
-              "href": "#/collezionabili?cat=cat-waink&q=Scultura"
+              }
             },
             {
               "name": "Cartelloni PeeWee",
@@ -377,8 +368,7 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Cartellone PeeWee"
-              },
-              "href": "#/collezionabili?cat=cat-waink&q=Cartellone PeeWee"
+              }
             },
             {
               "name": "No Flusher",
@@ -387,8 +377,7 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "No Flusher"
-              },
-              "href": "#/collezionabili?cat=cat-waink&q=No Flusher"
+              }
             }
           ]
         },
@@ -401,8 +390,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-relitti"
-              },
-              "href": "#/collezionabili?cat=cat-relitti"
+              }
             },
             {
               "name": "Riviste, libri e fumetti",
@@ -410,8 +398,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-riviste"
-              },
-              "href": "#/collezionabili?cat=cat-riviste"
+              }
             },
             {
               "name": "Scambi di libri",
@@ -419,8 +406,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-scambio-libri"
-              },
-              "href": "#/collezionabili?cat=cat-scambio-libri"
+              }
             },
             {
               "name": "Meditazioni",
@@ -428,8 +414,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-meditazione"
-              },
-              "href": "#/collezionabili?cat=cat-meditazione"
+              }
             },
             {
               "name": "Fenicotteri della cocaina",
@@ -437,8 +422,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-fenicotteri"
-              },
-              "href": "#/collezionabili?cat=cat-fenicotteri"
+              }
             },
             {
               "name": "Playlist uniche",
@@ -446,8 +430,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-playlist"
-              },
-              "href": "#/collezionabili?cat=cat-playlist"
+              }
             },
             {
               "name": "Stili",
@@ -455,8 +438,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-stili"
-              },
-              "href": "#/collezionabili?cat=cat-stili"
+              }
             },
             {
               "name": "Le auto di Wyman",
@@ -464,8 +446,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-wyman"
-              },
-              "href": "#/collezionabili?cat=cat-wyman"
+              }
             }
           ]
         }
@@ -696,8 +677,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-salti"
-              },
-              "href": "#/collezionabili?cat=cat-salti"
+              }
             },
             {
               "name": "Sotto i ponti",
@@ -705,8 +685,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-sotto-ponti"
-              },
-              "href": "#/collezionabili?cat=cat-sotto-ponti"
+              }
             },
             {
               "name": "Voli tra i palazzi",
@@ -714,8 +693,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-voli-coltello"
-              },
-              "href": "#/collezionabili?cat=cat-voli-coltello"
+              }
             },
             {
               "name": "Lanci col paracadute",
@@ -723,8 +701,7 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-base-jump"
-              },
-              "href": "#/collezionabili?cat=cat-base-jump"
+              }
             }
           ]
         },

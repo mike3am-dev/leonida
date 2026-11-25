@@ -35,7 +35,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova grafica-6';
+window.__LEONIDA_VERSION__ = 'prova grafica-7';
 
 const $ = (id) => document.getElementById(id);
 let currentRender = null;
@@ -92,7 +92,7 @@ const views = {
   '/mondo/:id?': (p, q) => editoriale.renderMondo(p, q),
   '/trofei': (p, q) => trofei.render(p, q),
   '/sfide/:id?': (p) => sfide.render(p),
-  '/progressi/:id?': (p) => progressi.render(p),
+  '/progressi/:id?/:cat?': (p) => progressi.render(p),
   '/collezionabili': collezionabili.render,
   '/personaggi/:id?': (p, q) => editoriale.renderPersonaggi(p, q),
   '/cultura/:id?': (p, q) => editoriale.renderCultura(p, q),
