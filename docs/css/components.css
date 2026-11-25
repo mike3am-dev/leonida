@@ -2898,3 +2898,4 @@ html[data-posture="closed"] .profile .ring { width: 132px; height: 132px; }
 html[data-posture="closed"] .profile .ring svg { width: 100%; height: 100%; }
 .pside__t small { font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 @media (max-width: 410px) { html[data-posture="closed"] .crim .crim__opt b { font-size: .58rem; } }
+.crim__opt .devil { filter: none; opacity: .7; } .crim__opt.is-on .devil { opacity: 1; }
