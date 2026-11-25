@@ -15,7 +15,7 @@ let cache = null, loading = false, error = '';
 const when = (iso) => { try { return new Date(iso).toLocaleString('it-IT', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); } catch { return ''; } };
 const heart = (on) => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
 /** Spoiler: 1-5 = capitolo (coperta per chi non c'è ancora arrivato); 9 = coperta per tutti, l'ha chiesto chi l'ha caricata o l'admin.
- *  Coperta vuol dire sotto la polvere magica: un tocco la scopre, il secondo la apre. La propria foto si vede sempre. */
+ *  Coperta vuol dire sfocata: un tocco la scopre, il secondo la apre. La propria foto si vede sempre. */
 const COVER = 9;
 const hidden = (s) => !s.mio && !revealed.has(s.id) && (Number(s.spoiler) === COVER || (s.spoiler > 0 && s.spoiler > currentAct()));
 const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler del capitolo ${s.spoiler}`);
@@ -134,7 +134,7 @@ async function shotSheet(s) {
       <div class="btn-row"><button class="btn ${s.piace ? 'btn--accent' : ''} shot-like" type="button" data-like>${heart(s.piace)} ${s.likes}</button>
         <a class="btn btn--ghost" href="${esc(cloud.photoUrl(s.percorso))}" target="_blank" rel="noopener">Apri la foto</a>
         ${s.mio ? '<button class="btn btn--ghost" type="button" data-shot-edit>Modifica</button>' : ''}
-        ${!s.mio && cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-cover>${Number(s.spoiler) ? 'Togli la polvere (admin)' : 'Copri con la polvere (admin)'}</button>` : ''}
+        ${!s.mio && cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-cover>${Number(s.spoiler) ? 'Togli la sfocatura (admin)' : 'Sfoca per tutti (admin)'}</button>` : ''}
         ${s.mio || cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-del style="color:var(--orange)">Cancella${s.mio ? '' : ' (admin)'}</button>` : ''}</div>
       <h3 class="fsec__t">Commenti</h3>
       ${comments === null ? '<p class="muted small">Carico…</p>' : comments.length ? `<ul class="cmts">${comments.map((c) => `<li><b>${esc(c.nick)}</b> <span class="small muted">${esc(when(c.creato))}</span>${c.mio || cloud.isAdmin() ? ` <button type="button" class="linkbtn small" data-cmt-del="${esc(c.id)}">cancella</button>` : ''}<p>${esc(c.testo)}</p></li>`).join('')}</ul>` : '<p class="muted small">Nessun commento: scrivi il primo.</p>'}
@@ -150,7 +150,7 @@ async function shotSheet(s) {
     if (e.target.closest('[data-shot-edit]')) { editSheet(s); return; }
     if (e.target.closest('[data-shot-cover]')) {
       const v = Number(s.spoiler) ? 0 : COVER;
-      try { await cloud.call('scatto_copri', { p_id: s.id, p_spoiler: v, p_codice: cloud.adminCode() || null }); s.spoiler = v; revealed.add(s.id); reload(); toast(v ? 'Foto coperta per tutti' : 'Polvere tolta'); document.dispatchEvent(new CustomEvent('leonida:rerender')); }
+      try { await cloud.call('scatto_copri', { p_id: s.id, p_spoiler: v, p_codice: cloud.adminCode() || null }); s.spoiler = v; revealed.add(s.id); reload(); toast(v ? 'Foto coperta per tutti' : 'Sfocatura tolta'); document.dispatchEvent(new CustomEvent('leonida:rerender')); }
       catch (err) { toast(errMsg(err)); }
       return;
     }
