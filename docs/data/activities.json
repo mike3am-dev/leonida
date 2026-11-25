@@ -12,7 +12,7 @@
       ],
       "rewards": [
         "Nuotare alza il cardio, cioè la resistenza.",
-        "Sfide di fitness: 3 miglia a nuoto in un giorno; «Tequesta Swim», da Tequesta Retreat a Starfish Island a nuoto in meno di 15 minuti."
+        "Sfide di fitness: 4,9 chilometri a nuoto in un giorno; «Nuotata a Tequesta», da Tequesta Retreat a Starfish Island a nuoto in meno di 15 minuti."
       ],
       "steps": [
         "Scansiona ogni barca nuova che incroci: su (croce direzionale) per WAiNK, poi tieni premuto R1.",
@@ -157,24 +157,34 @@
       ],
       "menuRows": [
         {
-          "name": "Species Caught",
-          "total": 35
+          "name": "Specie catturate",
+          "total": 35,
+          "nameEn": "Species Caught",
+          "source": "gioco-mike"
         },
         {
-          "name": "Fish Caught",
-          "total": null
+          "name": "Pesci catturati",
+          "total": null,
+          "nameEn": "Fish Caught",
+          "source": "gioco-mike"
         },
         {
-          "name": "Fish Lost",
-          "total": null
+          "name": "Pesci persi",
+          "total": null,
+          "nameEn": "Fish Lost",
+          "source": "gioco-mike"
         },
         {
-          "name": "Largest Fish Caught",
-          "total": null
+          "name": "Pesce più grande catturato",
+          "total": null,
+          "nameEn": "Largest Fish Caught",
+          "source": "gioco-mike"
         },
         {
-          "name": "Largest Fish Weight",
-          "total": null
+          "name": "Peso del pesce più grande",
+          "total": null,
+          "nameEn": "Largest Fish Weight",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -316,7 +326,7 @@
         "Per il 100% non serve: i distributori si segnano da soli quando togli la nebbia dalla mappa, in Mappa › Veicoli › Distributori, con il contatore di quelli trovati."
       ],
       "rewards": [
-        "Sfida di esplorazione «Road Trip»: passa da ogni città e paese di Leonida in un giorno senza scendere dal veicolo, se non per fare benzina."
+        "Sfida di esplorazione «Scampagnata»: passa da ogni città e paese di Leonida in un giorno senza scendere dal veicolo, se non per fare benzina."
       ],
       "steps": [
         "L'indicatore del carburante compare sopra la minimappa premendo giù sulla croce direzionale: verde pieno, giallo in riserva, rosso a secco.",
@@ -413,29 +423,41 @@
       ],
       "menuRows": [
         {
-          "name": "Hoops Score",
-          "total": 100
+          "name": "Canestri segnati",
+          "total": 100,
+          "nameEn": "Hoops Score",
+          "source": "gioco-mike"
         },
         {
-          "name": "Jump Shots",
-          "total": null
-        },
-        {
-          "name": "Layups",
-          "total": null
-        },
-        {
-          "name": "Longest Score Streak",
-          "total": null
-        },
-        {
-          "name": "Shots",
-          "total": null
-        },
-        {
-          "name": "Eris Challenge Completed",
+          "name": "Tiri in sospensione",
           "total": null,
-          "check": true
+          "nameEn": "Jump Shots",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Sottomano",
+          "total": null,
+          "nameEn": "Layups",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Serie di canestri più lunga",
+          "total": null,
+          "nameEn": "Longest Score Streak",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Tiri",
+          "total": null,
+          "nameEn": "Shots",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Sfida di Eris completata",
+          "total": null,
+          "check": true,
+          "nameEn": "Eris Challenge Completed",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -470,19 +492,25 @@
       ],
       "menuRows": [
         {
-          "name": "Discovered",
+          "name": "Acrobazie scoperte",
           "total": 25,
-          "voce": "Base Jumps"
+          "voce": "Salti col paracadute",
+          "nameEn": "Discovered",
+          "source": "gioco-mike"
         },
         {
-          "name": "Completed",
+          "name": "Acrobazie completate",
           "total": 25,
-          "voce": "Base Jumps"
+          "voce": "Salti col paracadute",
+          "nameEn": "Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Par Times Beaten",
+          "name": "Tempi di riferimento battuti",
           "total": 25,
-          "voce": "Base Jumps"
+          "voce": "Salti col paracadute",
+          "nameEn": "Par Times Beaten",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -518,29 +546,53 @@
       "group": "Sport e fitness",
       "menuRows": [
         {
+          "name": "Tempo al poligono",
+          "total": null,
+          "voce": "Ranch e poligono Rodgers",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Colpi sparati",
+          "total": null,
+          "voce": "Ranch e poligono Rodgers",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Poligoni sbloccati",
+          "total": 6,
+          "voce": "Ranch e poligono Rodgers",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Medaglie",
+          "total": 72,
+          "voce": "Ranch e poligono Rodgers",
+          "source": "gioco-mike"
+        },
+        {
           "name": "Level",
           "total": 4,
-          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+          "voce": "ognuno dei 6 percorsi del Ranch e poligono Rodgers"
         },
         {
           "name": "Medal",
           "total": null,
-          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+          "voce": "ognuno dei 6 percorsi del Ranch e poligono Rodgers"
         },
         {
           "name": "Best Score",
           "total": null,
-          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+          "voce": "ognuno dei 6 percorsi del Ranch e poligono Rodgers"
         },
         {
           "name": "Bullseyes",
           "total": null,
-          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+          "voce": "ognuno dei 6 percorsi del Ranch e poligono Rodgers"
         },
         {
           "name": "Accuracy",
           "total": null,
-          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+          "voce": "ognuno dei 6 percorsi del Ranch e poligono Rodgers"
         },
         {
           "name": "Level",
@@ -610,112 +662,154 @@
       ],
       "menuRows": [
         {
-          "name": "9-Hole Games Completed",
+          "name": "Partite a 9 buche completate",
           "total": null,
-          "voce": "King Gator Adventure Golf"
+          "voce": "King Gator Adventure Golf",
+          "nameEn": "9-Hole Games Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Best Score – 9 Holes",
+          "name": "Miglior punteggio - 9 buche",
           "total": null,
-          "voce": "King Gator Adventure Golf"
+          "voce": "King Gator Adventure Golf",
+          "nameEn": "Best Score – 9 Holes",
+          "source": "gioco-mike"
         },
         {
-          "name": "18-Hole Games Completed",
+          "name": "Partite a 18 buche completate",
           "total": null,
-          "voce": "King Gator Adventure Golf"
+          "voce": "King Gator Adventure Golf",
+          "nameEn": "18-Hole Games Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Best Score – 18 Holes",
+          "name": "Miglior punteggio - 18 buche",
           "total": null,
-          "voce": "King Gator Adventure Golf"
+          "voce": "King Gator Adventure Golf",
+          "nameEn": "Best Score – 18 Holes",
+          "source": "gioco-mike"
         },
         {
-          "name": "Holes in One",
+          "name": "Buche in uno",
           "total": null,
-          "voce": "King Gator Adventure Golf"
+          "voce": "King Gator Adventure Golf",
+          "nameEn": "Holes in One",
+          "source": "gioco-mike"
         },
         {
-          "name": "9-Hole Games Completed",
+          "name": "Partite a 9 buche completate",
           "total": null,
-          "voce": "Frontier Adventure Golf"
+          "voce": "Frontier Adventure Golf",
+          "nameEn": "9-Hole Games Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Best Score – 9 Holes",
+          "name": "Miglior punteggio - 9 buche",
           "total": null,
-          "voce": "Frontier Adventure Golf"
+          "voce": "Frontier Adventure Golf",
+          "nameEn": "Best Score – 9 Holes",
+          "source": "gioco-mike"
         },
         {
-          "name": "18-Hole Games Completed",
+          "name": "Partite a 18 buche completate",
           "total": null,
-          "voce": "Frontier Adventure Golf"
+          "voce": "Frontier Adventure Golf",
+          "nameEn": "18-Hole Games Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Best Score – 18 Holes",
+          "name": "Miglior punteggio - 18 buche",
           "total": null,
-          "voce": "Frontier Adventure Golf"
+          "voce": "Frontier Adventure Golf",
+          "nameEn": "Best Score – 18 Holes",
+          "source": "gioco-mike"
         },
         {
-          "name": "Holes in One",
+          "name": "Buche in uno",
           "total": null,
-          "voce": "Frontier Adventure Golf"
+          "voce": "Frontier Adventure Golf",
+          "nameEn": "Holes in One",
+          "source": "gioco-mike"
         },
         {
-          "name": "Full Challenge Completed",
+          "name": "Sfida interamente completata",
           "total": null,
           "check": true,
-          "voce": "Sfida Dino Golf"
+          "voce": "Sfida Dino Golf",
+          "nameEn": "Full Challenge Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Best Score",
+          "name": "Miglior punteggio",
           "total": null,
-          "voce": "Sfida Dino Golf"
+          "voce": "Sfida Dino Golf",
+          "nameEn": "Best Score",
+          "source": "gioco-mike"
         },
         {
-          "name": "Holes in One",
+          "name": "Buche in uno",
           "total": null,
-          "voce": "Sfida Dino Golf"
+          "voce": "Sfida Dino Golf",
+          "nameEn": "Holes in One",
+          "source": "gioco-mike"
         },
         {
-          "name": "Driving Range Record",
+          "name": "Record del campo pratica",
           "total": null,
-          "voce": "Sfida Dino Golf"
+          "voce": "Sfida Dino Golf",
+          "nameEn": "Driving Range Record",
+          "source": "gioco-mike"
         },
         {
-          "name": "Full Challenge Completed",
-          "total": null,
-          "check": true,
-          "voce": "Sfida golfistica Leaf Links"
-        },
-        {
-          "name": "Best Score",
-          "total": null,
-          "voce": "Sfida golfistica Leaf Links"
-        },
-        {
-          "name": "Holes in One",
-          "total": null,
-          "voce": "Sfida golfistica Leaf Links"
-        },
-        {
-          "name": "Full Challenge Completed",
+          "name": "Sfida interamente completata",
           "total": null,
           "check": true,
-          "voce": "Sfida golfistica Mount Hailes"
+          "voce": "Sfida golfistica Leaf Links",
+          "nameEn": "Full Challenge Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Best Score",
+          "name": "Miglior punteggio",
           "total": null,
-          "voce": "Sfida golfistica Mount Hailes"
+          "voce": "Sfida golfistica Leaf Links",
+          "nameEn": "Best Score",
+          "source": "gioco-mike"
         },
         {
-          "name": "Holes in One",
+          "name": "Buche in uno",
           "total": null,
-          "voce": "Sfida golfistica Mount Hailes"
+          "voce": "Sfida golfistica Leaf Links",
+          "nameEn": "Holes in One",
+          "source": "gioco-mike"
         },
         {
-          "name": "Driving Range Record",
+          "name": "Sfida interamente completata",
           "total": null,
-          "voce": "Sfida golfistica Mount Hailes"
+          "check": true,
+          "voce": "Sfida golfistica Mount Hailes",
+          "nameEn": "Full Challenge Completed",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Miglior punteggio",
+          "total": null,
+          "voce": "Sfida golfistica Mount Hailes",
+          "nameEn": "Best Score",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Buche in uno",
+          "total": null,
+          "voce": "Sfida golfistica Mount Hailes",
+          "nameEn": "Holes in One",
+          "source": "gioco-mike"
+        },
+        {
+          "name": "Record del campo pratica",
+          "total": null,
+          "voce": "Sfida golfistica Mount Hailes",
+          "nameEn": "Driving Range Record",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -806,7 +900,7 @@
       ],
       "rewards": [
         "Trofeo «Ci serve una barca più grossa».",
-        "Sfide di esplorazione: 25 stranezze sul fondale, 85 tesori subacquei, tutti e 11 i relitti «Black Hole» (Black Hole Wrecks)."
+        "Sfide di esplorazione: 25 stranezze sul fondale, 85 tesori subacquei, tutti e 11 i relitti «Black Hole» (Relitti del buco nero)."
       ],
       "steps": [
         "Dalla ruota scegli il metal detector e nuota nella zona rosa finché la luce diventa verde."
@@ -1129,9 +1223,10 @@
           "voce": "Criminali"
         },
         {
-          "name": "Membri uccisi",
+          "name": "Criminali uccisi",
           "total": null,
-          "voce": "Criminali"
+          "voce": "Criminali",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -1487,7 +1582,7 @@
       ],
       "rewards": [
         "Camminare, correre e pedalare alzano il cardio, cioè la resistenza.",
-        "Sfide di fitness: 5 miglia a piedi in un giorno; «Waning Sands Run», dal cancello del molo di The Tip a Waning Sands a piedi in meno di 13 minuti senza subire danni."
+        "Sfide di fitness: 8 chilometri a piedi in un giorno; «Corsa a Waning Sands», dal cancello del molo di The Tip a Waning Sands a piedi in meno di 13 minuti senza subire danni."
       ],
       "steps": [
         "Sulla vetta andate in due, Jason e Lucia: l'ultima meditazione richiede entrambi."
@@ -1610,7 +1705,7 @@
         "Per il 100% servono 100 animali studiati su 255; ogni razza di cane e di gatto conta a parte."
       ],
       "rewards": [
-        "Sfida di sopravvivenza «Zoologist»: studia 20 specie diverse.",
+        "Sfida di sopravvivenza «Zoologia»: studia 20 specie diverse.",
         "Le uscite in coppia alzano la relazione tra Jason e Lucia."
       ],
       "steps": [
@@ -2125,81 +2220,91 @@
       ],
       "menuRows": [
         {
-          "name": "A++ Grades",
+          "name": "Voti A++",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck",
+          "nameEn": "A++ Grades",
+          "source": "gioco-mike"
         },
         {
-          "name": "A++ Grade in Every Stage",
+          "name": "Voti A++ in ogni livello",
           "total": 3,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck",
+          "nameEn": "A++ Grade in Every Stage",
+          "source": "gioco-mike"
         },
         {
-          "name": "Top Spot in All Cabinets",
+          "name": "Primo posto in tutti i cabinati",
           "total": 15,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck",
+          "nameEn": "Top Spot in All Cabinets",
+          "source": "gioco-mike"
         },
         {
-          "name": "B Grade on All Stages – Rifle Only",
+          "name": "Voto B in tutte le fasi - solo con fucile a canna rigata",
           "total": 3,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck",
+          "nameEn": "B Grade on All Stages – Rifle Only",
+          "source": "gioco-mike"
         },
         {
-          "name": "Complete a Stage and Kill All Does",
+          "name": "Completa un livello e uccidi tutti i cervi",
           "total": null,
           "check": true,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck",
+          "nameEn": "Complete a Stage and Kill All Does",
+          "source": "gioco-mike"
         },
         {
           "name": "100% Accuracy in All Stages",
           "total": null,
           "check": true,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Time Played",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Stages Completed",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Trophies Killed",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Shotgun Kills",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Rifle Kills",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Minigun Kills",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Average Accuracy",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Buck Kills",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Doe Kills",
           "total": null,
-          "voce": "Bang For Your Buck"
+          "voce": "Bang for Your Buck"
         },
         {
           "name": "Successfully Extract",
@@ -2431,20 +2536,28 @@
       ],
       "menuRows": [
         {
-          "name": "Tables Played",
-          "total": null
+          "name": "Tavoli ai quali hai giocato",
+          "total": 17,
+          "nameEn": "Tables Played",
+          "source": "gioco-mike"
         },
         {
-          "name": "Opponents Defeated",
-          "total": 7
+          "name": "Avversari battuti",
+          "total": 7,
+          "nameEn": "Opponents Defeated",
+          "source": "gioco-mike"
         },
         {
-          "name": "Games Won",
-          "total": null
+          "name": "Partite vinte",
+          "total": null,
+          "nameEn": "Games Won",
+          "source": "gioco-mike"
         },
         {
-          "name": "Games with Partner",
-          "total": null
+          "name": "Partite con partner",
+          "total": null,
+          "nameEn": "Games with Partner",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -2514,129 +2627,149 @@
       "group": "Corse",
       "menuRows": [
         {
-          "name": "Discovered",
+          "name": "Acrobazie scoperte",
           "total": 130,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli",
+          "nameEn": "Discovered",
+          "source": "gioco-mike"
         },
         {
-          "name": "Completed",
+          "name": "Acrobazie completate",
           "total": 130,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli",
+          "nameEn": "Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Challenges Completed",
+          "name": "Sfide completate",
           "total": 130,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli",
+          "nameEn": "Challenges Completed",
+          "source": "gioco-mike"
         },
         {
           "name": "Completed – Vice-Dale County",
           "total": 55,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Completed – Mariana County",
           "total": 17,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Completed – Leonard County",
           "total": 13,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Completed – Lummox County",
           "total": 16,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Completed – Kelly County",
           "total": 29,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Challenges Completed – Vice-Dale County",
           "total": 55,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Challenges Completed – Mariana County",
           "total": 17,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Challenges Completed – Leonard County",
           "total": 13,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Challenges Completed – Lummox County",
           "total": 16,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
           "name": "Challenges Completed – Kelly County",
           "total": 29,
-          "voce": "Stunt Jumps"
+          "voce": "Acrobazie folli"
         },
         {
-          "name": "Discovered",
+          "name": "Acrobazie scoperte",
           "total": 202,
-          "voce": "Under the Bridges"
+          "voce": "Voli sotto i ponti",
+          "nameEn": "Discovered",
+          "source": "gioco-mike"
         },
         {
-          "name": "Completed",
+          "name": "Acrobazie completate",
           "total": 202,
-          "voce": "Under the Bridges"
+          "voce": "Voli sotto i ponti",
+          "nameEn": "Completed",
+          "source": "gioco-mike"
         },
         {
           "name": "Completed – Vice-Dale County",
           "total": 67,
-          "voce": "Under the Bridges"
+          "voce": "Voli sotto i ponti"
         },
         {
           "name": "Completed – Mariana County",
           "total": 35,
-          "voce": "Under the Bridges"
+          "voce": "Voli sotto i ponti"
         },
         {
           "name": "Completed – Leonard County",
           "total": 32,
-          "voce": "Under the Bridges"
+          "voce": "Voli sotto i ponti"
         },
         {
           "name": "Completed – Lummox County",
           "total": 17,
-          "voce": "Under the Bridges"
+          "voce": "Voli sotto i ponti"
         },
         {
           "name": "Completed – Kelly County",
           "total": 51,
-          "voce": "Under the Bridges"
+          "voce": "Voli sotto i ponti"
         },
         {
-          "name": "Discovered",
+          "name": "Acrobazie scoperte",
           "total": 40,
-          "voce": "Knife Flights"
+          "voce": "Voli a coltello",
+          "nameEn": "Discovered",
+          "source": "gioco-mike"
         },
         {
-          "name": "Completed",
+          "name": "Acrobazie completate",
           "total": 40,
-          "voce": "Knife Flights"
+          "voce": "Voli a coltello",
+          "nameEn": "Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Discovered",
+          "name": "Acrobazie scoperte",
           "total": 25,
-          "voce": "Base Jumps"
+          "voce": "Salti col paracadute",
+          "nameEn": "Discovered",
+          "source": "gioco-mike"
         },
         {
-          "name": "Completed",
+          "name": "Acrobazie completate",
           "total": 25,
-          "voce": "Base Jumps"
+          "voce": "Salti col paracadute",
+          "nameEn": "Completed",
+          "source": "gioco-mike"
         },
         {
-          "name": "Par Times Beaten",
+          "name": "Tempi di riferimento battuti",
           "total": 25,
-          "voce": "Base Jumps"
+          "voce": "Salti col paracadute",
+          "nameEn": "Par Times Beaten",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -2931,14 +3064,18 @@
       ],
       "menuRows": [
         {
-          "name": "Best Time",
+          "name": "Miglior tempo",
           "total": null,
-          "voce": "ognuna delle 13 sfide"
+          "voce": "ognuna delle 13 sfide",
+          "nameEn": "Best Time",
+          "source": "gioco-mike"
         },
         {
-          "name": "Medal",
+          "name": "Medaglia",
           "total": null,
-          "voce": "ognuna delle 13 sfide"
+          "voce": "ognuna delle 13 sfide",
+          "nameEn": "Medal",
+          "source": "gioco-mike"
         }
       ]
     },
@@ -2947,10 +3084,10 @@
       "type": "sfida",
       "name": "Sfide: combattimento",
       "districtId": null,
-      "description": "Speed Kills, Headshots, Stealth Sniping e le altre: dieci sfide di combattimento, tutte fattibili dall'inizio. Gli scontri con le bande sono il posto giusto.",
+      "description": "Uccisioni rapide, Colpi alla testa, Tiro di precisione furtivo e le altre: dieci sfide di combattimento, tutte fattibili dall'inizio. Gli scontri con le bande sono il posto giusto.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Le più dure: High Explosive e Long-Range Sniping. Per Headshots riempi prima la barra della concentrazione."
+        "Le più dure: Furia esplosiva e Tiro di precisione da lunga distanza. Per Colpi alla testa riempi prima la barra della concentrazione."
       ],
       "rewards": [
         "5 sfide: trucco del veicolo Speeder 700 GT (dopo la storia).",
@@ -2962,7 +3099,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -2970,7 +3107,7 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
@@ -2982,48 +3119,56 @@
         {
           "id": "melee-combat",
           "name": "Combattimento corpo a corpo",
-          "todo": "uccidi o stendi 5 nemici di fila con armi da mischia, senza morire.",
+          "todo": "uccidi o neutralizza 5 nemici di fila con armi corpo a corpo senza morire.",
           "nameEn": "Melee Combat"
         },
         {
           "id": "explosive-combat",
-          "name": "Explosive Combat",
-          "todo": "uccidi o ferisci 3 nemici con un solo esplosivo."
+          "name": "Combattimento esplosivo",
+          "todo": "uccidi o ferisci 3 nemici con un solo esplosivo.",
+          "nameEn": "Explosive Combat"
         },
         {
           "id": "headshots",
-          "name": "Headshots",
-          "todo": "4 colpi alla testa mortali in un'unica attivazione della concentrazione in combattimento."
+          "name": "Colpi alla testa",
+          "todo": "uccidi 4 nemici con colpi alla testa durante un'unica concentrazione in combattimento.",
+          "nameEn": "Headshots"
         },
         {
           "id": "drive-bys",
-          "name": "Drive-Bys",
-          "todo": "uccidi 5 nemici sparando dal veicolo in meno di un minuto, senza scendere."
+          "name": "Agguati da veicolo",
+          "todo": "uccidi 5 nemici da un veicolo in meno di 1 minuto senza uscire dal veicolo.",
+          "nameEn": "Drive-Bys"
         },
         {
           "id": "stealth-sniping",
-          "name": "Stealth Sniping",
-          "todo": "uccidi 7 nemici che non ti hanno visto con un fucile di precisione con mirino, senza morire né farti arrestare."
+          "name": "Tiro di precisione furtivo",
+          "todo": "uccidi 7 nemici non allertati utilizzando un fucile da cecchino a canna rigata con mirino senza morire o farti arrestare.",
+          "nameEn": "Stealth Sniping"
         },
         {
           "id": "incendiary",
-          "name": "Incendiary",
-          "todo": "uccidi o ferisci 5 nemici col fuoco in meno di 15 secondi."
+          "name": "Incendiario",
+          "todo": "uccidi o ferisci 5 nemici con il fuoco in meno di 15 secondi.",
+          "nameEn": "Incendiary"
         },
         {
           "id": "revolver-headshots",
-          "name": "Revolver Headshots",
-          "todo": "6 colpi alla testa mortali col revolver, senza ricaricare né cambiare arma."
+          "name": "Colpi alla testa con revolver",
+          "todo": "uccidi 6 nemici con colpi alla testa con un revolver senza ricaricare o cambiare arma.",
+          "nameEn": "Revolver Headshots"
         },
         {
           "id": "long-range-sniping",
-          "name": "Long-Range Sniping",
-          "todo": "uccidi 3 nemici in meno di 10 secondi col fucile di precisione da almeno 300 piedi (circa 90 m)."
+          "name": "Tiro di precisione da lunga distanza",
+          "todo": "uccidi 3 nemici in meno di 10 secondi con un fucile da cecchino a canna rigata con mirino da una distanza di 91,5 metri.",
+          "nameEn": "Long-Range Sniping"
         },
         {
           "id": "high-explosive",
-          "name": "High Explosive",
-          "todo": "uccidi o ferisci 8 nemici con esplosivi in meno di 20 secondi, senza subire danni."
+          "name": "Furia esplosiva",
+          "todo": "uccidi o ferisci 8 nemici con esplosivi in meno di 20 secondi senza subire danni.",
+          "nameEn": "High Explosive"
         }
       ],
       "short": "Combattimento",
@@ -3048,7 +3193,7 @@
       "description": "Scippi, rapine ai negozi, furti d'auto e di auto della polizia: dieci sfide criminali.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Le più lunghe: Stick Up Spree (serve un mezzo veloce o un elicottero) e Carjacking Pro (con le auto della lista di Randy fai prima)."
+        "Le più lunghe: Serie di rapine a mano armata (serve un mezzo veloce o un elicottero) e Professionista di furti di auto (con le auto della lista di Randy fai prima)."
       ],
       "rewards": [
         "5 sfide: trucco della Maibatsu Sanchez (dopo la storia).",
@@ -3060,7 +3205,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -3068,58 +3213,68 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
           "id": "mugging",
-          "name": "Mugging",
-          "todo": "rapina 5 passanti."
+          "name": "Rapine ai passanti",
+          "todo": "rapina 5 passanti.",
+          "nameEn": "Mugging"
         },
         {
           "id": "stick-ups",
-          "name": "Stick Ups",
-          "todo": "rapina 3 negozi nello stesso giorno, senza morire né farti arrestare."
+          "name": "Rapine a mano armata",
+          "todo": "rapina 3 negozi nella stessa giornata senza morire o farti arrestare.",
+          "nameEn": "Stick Ups"
         },
         {
           "id": "carjacking",
-          "name": "Carjacking",
-          "todo": "ruba 3 veicoli col conducente a bordo e portali a un Pay 'n' Spray nello stesso giorno, senza morire né farti arrestare."
+          "name": "Furti di auto con la forza",
+          "todo": "ruba 3 veicoli con la forza e portali da Pay 'n' Spray nella stessa giornata senza morire o farti arrestare.",
+          "nameEn": "Carjacking"
         },
         {
           "id": "mugging-spree",
-          "name": "Mugging Spree",
-          "todo": "prendi 500 $ ai passanti nello stesso giorno, senza morire né farti arrestare."
+          "name": "Serie di rapine ai passanti",
+          "todo": "ruba 500 $ in contanti dai passanti nella stessa giornata senza morire o farti arrestare.",
+          "nameEn": "Mugging Spree"
         },
         {
           "id": "cop-car-theft",
-          "name": "Cop Car Theft",
-          "todo": "resta con un livello di sospetto per 5 minuti su un veicolo delle forze dell'ordine rubato."
+          "name": "Auto della polizia rubate",
+          "todo": "mantieni un livello di sospetto in un veicolo delle forze dell'ordine rubato per 5 minuti.",
+          "nameEn": "Cop Car Theft"
         },
         {
           "id": "cop-weapon-theft",
-          "name": "Cop Weapon Theft",
-          "todo": "prendi un'arma dal bagagliaio di 5 veicoli della polizia diversi, senza morire né farti arrestare."
+          "name": "Armi della polizia rubate",
+          "todo": "ruba un'arma dal portabagagli di 5 veicoli delle forze dell'ordine diversi senza morire o farti arrestare.",
+          "nameEn": "Cop Weapon Theft"
         },
         {
           "id": "stick-up-spree",
-          "name": "Stick Up Spree",
-          "todo": "rapina 2 negozi in ognuna delle 5 contee in meno di 20 minuti, senza morire né farti arrestare."
+          "name": "Serie di rapine a mano armata",
+          "todo": "rapina 2 negozi in ognuna delle 5 contee in meno di 20 minuti senza morire o farti arrestare.",
+          "nameEn": "Stick Up Spree"
         },
         {
           "id": "cop-tow",
-          "name": "Cop Tow",
-          "todo": "traina per un miglio un veicolo della polizia con gli agenti a bordo, senza fermarti."
+          "name": "Polizia rimorchiata",
+          "todo": "rimorchia un veicolo delle forze dell'ordine occupato per 1,6 chilometri senza fermarti.",
+          "nameEn": "Cop Tow"
         },
         {
           "id": "carjacking-spree",
-          "name": "Carjacking Spree",
-          "todo": "registra o rivernicia a un Pay 'n' Spray veicoli rubati di 10 marche diverse in meno di 30 minuti, senza morire né farti arrestare."
+          "name": "Serie di furti di auto",
+          "todo": "registra o rivernicia un veicolo rubato di 10 case automobilistiche diverse da Pay 'n' Spray in meno di 30 minuti senza morire o farti arrestare.",
+          "nameEn": "Carjacking Spree"
         },
         {
           "id": "carjacking-pro",
-          "name": "Carjacking Pro",
-          "todo": "guadagna 100.000 $ vendendo veicoli rubati a ricettatori o Pay 'n' Spray nello stesso giorno, senza morire né farti arrestare."
+          "name": "Professionista di furti di auto",
+          "todo": "guadagna 100.000 $ vendendo veicoli rubati a un ricettatore o da Pay 'n' Spray nella stessa giornata senza morire o farti arrestare.",
+          "nameEn": "Carjacking Pro"
         }
       ],
       "short": "Crimine",
@@ -3144,7 +3299,7 @@
       "description": "WAiNK, grattacieli, carte, fondali e viaggi: dieci sfide di esplorazione, molte si chiudono da sole facendo il 100%.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Encyclopedia, WAiNK Locations e Collectible Cards arrivano da sole scansionando e raccogliendo. Le più dure: Helipad Flyovers e Road Trip."
+        "Enciclopedia, Luoghi di WAiNK e Carte collezionabili arrivano da sole scansionando e raccogliendo. Le più dure: Eliporti in sorvolo e Scampagnata."
       ],
       "rewards": [
         "5 sfide: trucco dell'elicottero Nagasaki Sea Sparrow (dopo la storia).",
@@ -3156,7 +3311,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -3164,58 +3319,68 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
           "id": "waink-locations",
-          "name": "WAiNK Locations",
-          "todo": "scansiona con WAiNK 4 monumenti, curiosità o sculture qualsiasi."
+          "name": "Luoghi di WAiNK",
+          "todo": "scansiona 4 punti di interesse, curiosità o sculture con WAiNK.",
+          "nameEn": "WAiNK Locations"
         },
         {
           "id": "skyscrapers",
-          "name": "Skyscrapers",
-          "todo": "sali in cima ai 5 grattacieli più alti della contea di Vice-Dale."
+          "name": "Grattacieli",
+          "todo": "raggiungi il punto più alto dei 5 grattacieli più alti della contea di Vice-Dale.",
+          "nameEn": "Skyscrapers"
         },
         {
           "id": "collectible-cards",
-          "name": "Collectible Cards",
-          "todo": "trova 3 carte collezionabili in ognuna delle 5 contee."
+          "name": "Carte collezionabili",
+          "todo": "trova 3 carte collezionabili in tutte e 5 le contee.",
+          "nameEn": "Collectible Cards"
         },
         {
           "id": "encyclopedia",
-          "name": "Encyclopedia",
-          "todo": "scopri 100 tra animali, veicoli e armi."
+          "name": "Enciclopedia",
+          "todo": "scopri 100 animali, veicoli e armi.",
+          "nameEn": "Encyclopedia"
         },
         {
           "id": "underwater-discoveries",
-          "name": "Underwater Discoveries",
-          "todo": "trova ed esplora 25 stranezze sul fondale."
+          "name": "Scoperte subacquee",
+          "todo": "trova ed esplora 25 punti di interesse insoliti sul fondo dell'oceano.",
+          "nameEn": "Underwater Discoveries"
         },
         {
           "id": "rail-tour",
-          "name": "Rail Tour",
-          "todo": "fai un miglio in treno in ognuna delle 5 contee nello stesso giorno, senza saltare il viaggio."
+          "name": "Tour su rotaia",
+          "todo": "resta sul treno per 1,6 chilometri in ognuna delle 5 contee in una sola giornata senza saltare il viaggio.",
+          "nameEn": "Rail Tour"
         },
         {
           "id": "underwater-treasures",
-          "name": "Underwater Treasures",
-          "todo": "trova 85 tesori sott'acqua."
+          "name": "Tesori subacquei",
+          "todo": "trova 85 tesori subacquei.",
+          "nameEn": "Underwater Treasures"
         },
         {
           "id": "black-hole-wrecks",
-          "name": "Black Hole Wrecks",
-          "todo": "trova tutti e 11 i relitti «black hole» in mare."
+          "name": "Relitti del buco nero",
+          "todo": "trova tutti gli 11 relitti del buco nero nell'oceano.",
+          "nameEn": "Black Hole Wrecks"
         },
         {
           "id": "road-trip",
-          "name": "Road Trip",
-          "todo": "passa da ogni città e paese di Leonida nello stesso giorno senza scendere dal veicolo, se non per fare benzina."
+          "name": "Scampagnata",
+          "todo": "guida in tutte le città e i villaggi della Leonida nella stessa giornata senza uscire dal veicolo, se non per fare rifornimento.",
+          "nameEn": "Road Trip"
         },
         {
           "id": "helipad-flyovers",
-          "name": "Helipad Flyovers",
-          "todo": "sorvola sotto i 100 piedi (circa 30 m) tutti i 41 eliporti di Vice City e Vice Beach in meno di 10 minuti."
+          "name": "Eliporti in sorvolo",
+          "todo": "sorvola tutti i 41 eliporti di Vice City e Vice Beach a un'altitudine non superiore ai 30,5 metri in meno di 10 minuti.",
+          "nameEn": "Helipad Flyovers"
         }
       ],
       "short": "Esplorazione",
@@ -3240,7 +3405,7 @@
       "description": "Palestra, corsa, nuoto e bici: dieci sfide di fitness. Due chiedono Jason e Lucia allenati insieme.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Strength Regime e Cardio Regime si fanno solo quando puoi usare entrambi, dal capitolo 2: allenatevi insieme, così l'altro si allena da solo."
+        "Regime di forza e Regime cardio si fanno solo quando puoi usare entrambi, dal capitolo 2: allenatevi insieme, così l'altro si allena da solo."
       ],
       "rewards": [
         "5 sfide: trucco della Tuff BMX (dopo la storia).",
@@ -3252,7 +3417,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -3260,58 +3425,68 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
           "id": "gym-member",
-          "name": "Gym Member",
-          "todo": "iscriviti a una palestra qualsiasi."
+          "name": "Membro della palestra",
+          "todo": "registrati in qualsiasi palestra.",
+          "nameEn": "Gym Member"
         },
         {
           "id": "foot-travel",
-          "name": "Foot Travel",
-          "todo": "percorri 5 miglia a piedi nello stesso giorno."
+          "name": "Viaggio a piedi",
+          "todo": "percorri 8 chilometri a piedi in un giorno solo.",
+          "nameEn": "Foot Travel"
         },
         {
           "id": "pro-cyclist",
-          "name": "Pro Cyclist",
-          "todo": "pedala per 15 miglia nello stesso giorno."
+          "name": "Professionista del ciclismo",
+          "todo": "fai 24 chilometri in bicicletta in un giorno solo.",
+          "nameEn": "Pro Cyclist"
         },
         {
           "id": "pro-swimmer",
-          "name": "Pro Swimmer",
-          "todo": "nuota per 3 miglia nello stesso giorno."
+          "name": "Professionista del nuoto",
+          "todo": "nuota per 4,9 chilometri in una sola giornata.",
+          "nameEn": "Pro Swimmer"
         },
         {
           "id": "balanced-workout",
-          "name": "Balanced Workout",
-          "todo": "allenati su ogni tipo di attrezzo della palestra nello stesso giorno."
+          "name": "Allenamento bilanciato",
+          "todo": "completa un allenamento con ogni tipo di attrezzo della palestra in una sola giornata.",
+          "nameEn": "Balanced Workout"
         },
         {
           "id": "strength-regime",
-          "name": "Strength Regime",
-          "todo": "tieni la forza al livello 4 sia con Jason sia con Lucia per 5 giorni di fila."
+          "name": "Regime di forza",
+          "todo": "mantieni il livello di forza 4 contemporaneamente con Jason e Lucia per 5 giorni consecutivi.",
+          "nameEn": "Strength Regime"
         },
         {
           "id": "cardio-regime",
-          "name": "Cardio Regime",
-          "todo": "tieni la resistenza al livello 4 sia con Jason sia con Lucia per 5 giorni di fila."
+          "name": "Regime cardio",
+          "todo": "mantieni il livello cardio 4 contemporaneamente con Jason e Lucia per 5 giorni consecutivi.",
+          "nameEn": "Cardio Regime"
         },
         {
           "id": "waning-sands-run",
-          "name": "Waning Sands Run",
-          "todo": "dal cancello del molo di The Tip a Waning Sands a piedi in meno di 13 minuti, senza subire danni."
+          "name": "Corsa a Waning Sands",
+          "todo": "vai dal molo The Tip a Waning Sands a piedi in meno di 13 minuti senza subire danni.",
+          "nameEn": "Waning Sands Run"
         },
         {
           "id": "tequesta-swim",
-          "name": "Tequesta Swim",
-          "todo": "a nuoto da Tequesta Retreat a Starfish Island in meno di 15 minuti."
+          "name": "Nuotata a Tequesta",
+          "todo": "nuota da Tequesta Retreat a Starfish Island in meno di 15 minuti.",
+          "nameEn": "Tequesta Swim"
         },
         {
           "id": "southwind-cycle",
-          "name": "Southwind Cycle",
-          "todo": "in bici dalla Williams Guest House di Grayson al Chicky's Tiki Bar di Southwind in meno di 22 minuti, senza cadere."
+          "name": "Pedalata a Southwind",
+          "todo": "vai in bicicletta dalla Williams Guest House di Grayson al Chicky's Tiki Bar di Southwind in meno di 22 minuti senza cadere.",
+          "nameEn": "Southwind Cycle"
         }
       ],
       "short": "Fitness",
@@ -3336,7 +3511,7 @@
       "description": "Officine, Ammu-Nation, vestiti, barbieri e risparmi: dieci sfide di shopping, quasi tutte una questione di soldi.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Vanno insieme al trofeo «Trattati bene» (100.000 $ nei negozi). Nest Egg chiede tanti soldi fermi: lasciala per la fine, quando le rapine ai caveau rendono di più."
+        "Vanno insieme al trofeo «Trattati bene» (100.000 $ nei negozi). Gruzzolo chiede tanti soldi fermi: lasciala per la fine, quando le rapine ai caveau rendono di più."
       ],
       "rewards": [
         "5 sfide: trucco del Maibatsu Boomazoom (dopo la storia).",
@@ -3348,7 +3523,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -3356,58 +3531,68 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
           "id": "vehicle-modder",
-          "name": "Vehicle Modder",
-          "todo": "fai 5 modifiche al veicolo in un'officina."
+          "name": "Amante delle modifiche",
+          "todo": "effettua 5 modifiche al tuo veicolo in un'officina.",
+          "nameEn": "Vehicle Modder"
         },
         {
           "id": "grocery-shopper",
-          "name": "Grocery Shopper",
-          "todo": "spendi più di 250 $ in minimarket o negozi di liquori nello stesso giorno."
+          "name": "Acquirente alimentare",
+          "todo": "spendi più di 250 $ nei minimarket o nei negozi di alcolici in un solo giorno.",
+          "nameEn": "Grocery Shopper"
         },
         {
           "id": "well-armed",
-          "name": "Well Armed",
-          "todo": "compra 3 armi corte e 3 armi lunghe all'Ammu-Nation."
+          "name": "Armi giuste",
+          "todo": "acquista 3 armi da fianco e 3 armi lunghe da Ammu-Nation.",
+          "nameEn": "Well Armed"
         },
         {
           "id": "well-groomed",
-          "name": "Well Groomed",
-          "todo": "spendi più di 1.000 $ da barbieri, parrucchieri o saloni."
+          "name": "Aspetto giusto",
+          "todo": "spendi più di 1.000 $ tra barbieri, parrucchieri e saloni di bellezza.",
+          "nameEn": "Well Groomed"
         },
         {
           "id": "stylishly-armed",
-          "name": "Stylishly Armed",
-          "todo": "compra modifiche estetiche per 5 armi corte e 5 armi lunghe all'Ammu-Nation."
+          "name": "Armi ed eleganza",
+          "todo": "acquista modifiche cosmetiche per 5 armi da fianco e 5 armi lunghe da Ammu-Nation.",
+          "nameEn": "Stylishly Armed"
         },
         {
           "id": "well-dressed",
-          "name": "Well Dressed",
-          "todo": "spendi più di 5.000 $ in vestiti."
+          "name": "Vestiti giusti",
+          "todo": "spendi più di 5.000 $ in vestiti.",
+          "nameEn": "Well Dressed"
         },
         {
           "id": "custom-ride",
-          "name": "Custom Ride",
-          "todo": "spendi più di 20.000 $ in una sola visita all'officina."
+          "name": "Veicolo modificato",
+          "todo": "spendi più di 20.000 $ in una sola visita all'officina.",
+          "nameEn": "Custom Ride"
         },
         {
           "id": "heavily-armed",
-          "name": "Heavily Armed",
-          "todo": "spendi più di 50.000 $ all'Ammu-Nation."
+          "name": "Armi per tutte le occasioni",
+          "todo": "spendi più di 50.000 $ da Ammu-Nation.",
+          "nameEn": "Heavily Armed"
         },
         {
           "id": "serious-modder",
-          "name": "Serious Modder",
-          "todo": "spendi più di 125.000 $ nelle officine."
+          "name": "Professionista delle modifiche",
+          "todo": "spendi più di 125.000 $ nelle officine.",
+          "nameEn": "Serious Modder"
         },
         {
           "id": "nest-egg",
-          "name": "Nest Egg",
-          "todo": "tieni 1.500.000 $ sul conto corrente BuckMe."
+          "name": "Gruzzolo",
+          "todo": "deposita 1.500.000 $ nel conto corrente di BuckMe.",
+          "nameEn": "Nest Egg"
         }
       ],
       "short": "Shopping",
@@ -3432,7 +3617,7 @@
       "description": "Basket, minigolf e biliardo: dieci sfide sportive.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Per il 100% servono 90 canestri: Basketball Pro ne chiede 10 in più. 8-Ball Break e Double Hole In One sono soprattutto fortuna: lasciale per ultime."
+        "Per il 100% servono 90 canestri: Cestista professionista ne chiede 10 in più. Spaccata e Doppia buca in uno sono soprattutto fortuna: lasciale per ultime."
       ],
       "rewards": [
         "5 sfide: trucco del Vapid Stanier G2 Taxi (dopo la storia).",
@@ -3444,7 +3629,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -3452,58 +3637,68 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
           "id": "basketball-rookie",
-          "name": "Basketball Rookie",
-          "todo": "fai canestro a 3 canestri diversi nello stesso giorno."
+          "name": "Cestista principiante",
+          "todo": "metti a segno un tiro in 3 canestri diversi in una sola giornata.",
+          "nameEn": "Basketball Rookie"
         },
         {
           "id": "golf-rookie",
-          "name": "Golf Rookie",
-          "todo": "18 buche al King Gator o al Frontier Adventure Golf in meno di 30 minuti, chiudendo almeno 3 sotto il par."
+          "name": "Golfista principiante",
+          "todo": "gioca a 18 buche da King Gator o Frontier Adventure Golf in meno di 30 minuti con un punteggio inferiore al par di almeno 3 colpi.",
+          "nameEn": "Golf Rookie"
         },
         {
           "id": "basketball-streak",
-          "name": "Basketball Streak",
-          "todo": "10 canestri di fila in meno di 2 minuti."
+          "name": "Serie cestistica",
+          "todo": "metti a segno 10 canestri di fila in meno di 2 minuti.",
+          "nameEn": "Basketball Streak"
         },
         {
           "id": "pool-streak",
-          "name": "Pool Streak",
-          "todo": "vinci a biliardo in 3 posti diversi nello stesso giorno, senza perdere né ritirarti."
+          "name": "Serie di biliardo",
+          "todo": "vinci una partita a biliardo in 3 luoghi diversi in una sola giornata senza perdere o abbandonare.",
+          "nameEn": "Pool Streak"
         },
         {
           "id": "basketball-tour",
-          "name": "Basketball Tour",
-          "todo": "fai canestro in ogni contea."
+          "name": "Tour cestistico",
+          "todo": "fai un canestro in ogni contea.",
+          "nameEn": "Basketball Tour"
         },
         {
           "id": "golf-pro",
-          "name": "Golf Pro",
-          "todo": "18 buche sia al King Gator sia al Frontier nello stesso giorno, chiudendo al par o meglio."
+          "name": "Golfista professionista",
+          "todo": "gioca a 18 buche sia da King Gator che da Frontier Adventure Golf in una sola giornata, con un punteggio pari al par o inferiore.",
+          "nameEn": "Golf Pro"
         },
         {
           "id": "triple-bank",
-          "name": "Triple Bank",
-          "todo": "fai toccare 3 sponde alla bilia bianca prima di mandare in buca."
+          "name": "Tripla sponda",
+          "todo": "fai rimbalzare la palla bianca su 3 sponde prima di imbucare una palla.",
+          "nameEn": "Triple Bank"
         },
         {
           "id": "basketball-pro",
-          "name": "Basketball Pro",
-          "todo": "fai canestro a tutti i 100 canestri di Leonida."
+          "name": "Cestista professionista",
+          "todo": "metti a segno un tiro in tutti i 100 canestri della Leonida.",
+          "nameEn": "Basketball Pro"
         },
         {
           "id": "8-ball-break",
-          "name": "8-Ball Break",
-          "todo": "vinci una partita mandando in buca la nera al tiro d'apertura."
+          "name": "Spaccata",
+          "todo": "vinci una partita a biliardo mettendo in buca la palla 8 alla spaccata.",
+          "nameEn": "8-Ball Break"
         },
         {
           "id": "double-hole-in-one",
-          "name": "Double Hole In One",
-          "todo": "due buche in uno di fila nella stessa partita, al King Gator o al Frontier."
+          "name": "Doppia buca in uno",
+          "todo": "fai buca in uno due volte di fila in una sola partita da King Gator o Frontier Adventure Golf.",
+          "nameEn": "Double Hole In One"
         }
       ],
       "short": "Sport",
@@ -3528,7 +3723,7 @@
       "description": "Caccia, pesca, animali e poligoni di tiro: dieci sfide di sopravvivenza.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Zoologist arriva da sola studiando animali col binocolo per il 100%. Le più lunghe: Pro Angler e Legendary Hunter."
+        "Zoologia arriva da sola studiando animali col binocolo per il 100%. Le più lunghe: Professionista della pesca e Leggenda della caccia."
       ],
       "rewards": [
         "5 sfide: trucco dell'Airboat 09 (dopo la storia).",
@@ -3540,7 +3735,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -3549,58 +3744,68 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
           "id": "alligator-kills",
-          "name": "Alligator Kills",
-          "todo": "uccidi 3 alligatori selvatici."
+          "name": "Alligatori uccisi",
+          "todo": "uccidi 3 alligatori selvatici.",
+          "nameEn": "Alligator Kills"
         },
         {
           "id": "big-fish",
-          "name": "Big Fish",
-          "todo": "pesca un pesce da almeno 20 libbre (circa 9 kg)."
+          "name": "Pescione",
+          "todo": "prendi un pesce che pesa almeno 9,1 chili.",
+          "nameEn": "Big Fish"
         },
         {
           "id": "marksman",
-          "name": "Marksman",
-          "todo": "prendi una medaglia in tutti e due i poligoni di tiro nello stesso giorno."
+          "name": "Amante del tiro a segno",
+          "todo": "ottieni una medaglia in entrambi i poligoni di tiro in una sola giornata.",
+          "nameEn": "Marksman"
         },
         {
           "id": "catch-of-the-day",
-          "name": "Catch of the Day",
-          "todo": "pesca 3 pesci con ciascun tipo di esca nello stesso giorno."
+          "name": "Preda del giorno",
+          "todo": "prendi tre pesci utilizzando ciascun tipo di esca in una sola giornata.",
+          "nameEn": "Catch of the Day"
         },
         {
           "id": "zoologist",
-          "name": "Zoologist",
-          "todo": "studia 20 specie di animali diverse."
+          "name": "Zoologia",
+          "todo": "studia 20 specie di animali diverse.",
+          "nameEn": "Zoologist"
         },
         {
           "id": "angler",
-          "name": "Angler",
-          "todo": "pesca 4 specie diverse in meno di 6 minuti."
+          "name": "Amante della pesca",
+          "todo": "prendi 4 diverse specie di pesci in meno di 6 minuti.",
+          "nameEn": "Angler"
         },
         {
           "id": "pro-marksman",
-          "name": "Pro Marksman",
-          "todo": "oro nel livello Master di 3 prove diverse del poligono di fila, senza fallire né ritirarti."
+          "name": "Professionista del tiro a segno",
+          "todo": "ottieni una medaglia d'oro nella sfida Esperto in 3 eventi diversi del poligono di tiro di fila senza fallire o abbandonare.",
+          "nameEn": "Pro Marksman"
         },
         {
           "id": "hunting-spree",
-          "name": "Hunting Spree",
-          "todo": "uccidi un cinghiale, un serpente a sonagli e una pantera in meno di 15 minuti, senza farti ferire da nemici o animali."
+          "name": "Furia venatoria",
+          "todo": "uccidi un cinghiale, un serpente a sonagli e una pantera in meno di 15 minuti senza subire danni da nemici o animali.",
+          "nameEn": "Hunting Spree"
         },
         {
           "id": "pro-angler",
-          "name": "Pro Angler",
-          "todo": "pesca ogni specie di pesce."
+          "name": "Professionista della pesca",
+          "todo": "cattura tutte le specie di pesci.",
+          "nameEn": "Pro Angler"
         },
         {
           "id": "legendary-hunter",
-          "name": "Legendary Hunter",
-          "todo": "uccidi tutti e 8 gli animali unici. Quali siano non è ancora chiaro: la guida IGN elenca 9 animali «Snapmatic» che Bret segnala con un indizio, più il granchio gigante Karkinos e la Gang Panther (scheda «Caccia: le missioni di Bret»)."
+          "name": "Leggenda della caccia",
+          "todo": "uccidi tutti gli 8 animali unici. Quali siano non è ancora chiaro: la guida IGN elenca 9 animali «Snapmatic» che Bret segnala con un indizio, più il granchio gigante Karkinos e la Gang Panther (scheda «Caccia: le missioni di Bret»).",
+          "nameEn": "Legendary Hunter"
         }
       ],
       "short": "Sopravvivenza",
@@ -3620,12 +3825,12 @@
     {
       "id": "act-sfide-veicoli",
       "type": "sfida",
-      "name": "Sfide: veicoli",
+      "name": "Sfide: veicolo",
       "districtId": null,
       "description": "Velocità, salti, gare e atterraggi sui treni: dieci sfide dei veicoli.",
       "requirements": [
         "Ogni sfida conta per il trofeo «Un'ultima cosa…» (50 su 80) e per il 100% (70 su 80): puoi saltarne 10 in tutto.",
-        "Le più difficili: Train Landing, Train Jump e Oceanarium Jump. Per Top Speed serve una supercar su un rettilineo lungo."
+        "Le più difficili: Atterraggio sul treno, Salto del treno e Salto all'Oceanarium. Per Velocità max serve una supercar su un rettilineo lungo."
       ],
       "rewards": [
         "5 sfide: trucco dell'idrovolante Lapwing Mallard (dopo la storia).",
@@ -3637,7 +3842,7 @@
       ],
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
       "moreSources": [
         "https://insider-gaming.com/gta-6-challenges/",
@@ -3645,61 +3850,71 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "group": "Svago",
       "challenges": [
         {
           "id": "vehicle-discovery",
-          "name": "Vehicle Discovery",
-          "todo": "esamina o scopri 6 veicoli diversi."
+          "name": "Scoperta di veicoli",
+          "todo": "esamina o scopri 6 veicoli diversi.",
+          "nameEn": "Vehicle Discovery"
         },
         {
           "id": "wheelie",
-          "name": "Wheelie",
-          "todo": "impennata per 0,25 miglia (circa 400 m)."
+          "name": "Impennata",
+          "todo": "esegui un'impennata per 0,4 chilometri.",
+          "nameEn": "Wheelie"
         },
         {
           "id": "winning-streak",
-          "name": "Winning Streak",
-          "todo": "vinci 3 gare qualsiasi, una con una muscle car, una con una sportiva e una con una supercar."
+          "name": "Serie vincente",
+          "todo": "piazzati al primo posto in 3 gare utilizzando una muscle car, un'auto sportiva e una supercar.",
+          "nameEn": "Winning Streak"
         },
         {
           "id": "throttled",
-          "name": "Throttled",
-          "todo": "resta sopra le 100 miglia orarie (160 km/h) con un veicolo a motore per 2 minuti (Insider Gaming scrive 2 miglia)."
+          "name": "Velocità costante",
+          "todo": "mantieni una velocità superiore ai 161 km/h con un veicolo per 3,2 chilometri.",
+          "nameEn": "Throttled"
         },
         {
           "id": "drawbridge-jump",
-          "name": "Drawbridge Jump",
-          "todo": "salta per più di 100 piedi sopra un ponte levatoio 3 volte senza scendere dal veicolo."
+          "name": "Salto di ponte mobile",
+          "todo": "salta con un veicolo per più di 31 metri su un ponte mobile per tre volte senza uscire dal veicolo.",
+          "nameEn": "Drawbridge Jump"
         },
         {
           "id": "top-speed",
-          "name": "Top Speed",
-          "todo": "tocca le 175 miglia orarie (circa 280 km/h) in auto, camion o moto."
+          "name": "Velocità max",
+          "todo": "raggiungi una velocità di 282 km/h su un'auto, un furgone o una moto.",
+          "nameEn": "Top Speed"
         },
         {
           "id": "train-landing",
-          "name": "Train Landing",
-          "todo": "fai toccare terra a un aereo in volo sopra un treno in corsa, senza distruggerlo."
+          "name": "Atterraggio sul treno",
+          "todo": "fai atterrare un aereo su un treno in movimento senza distruggere il velivolo.",
+          "nameEn": "Train Landing"
         },
         {
           "id": "oceanarium-jump",
-          "name": "Oceanarium Jump",
-          "todo": "lanciati da un aereo da almeno mezzo miglio di quota (circa 800 m) e atterra col paracadute nella vasca dell'orca o dei delfini del Vice City Oceanarium, senza morire."
+          "name": "Salto all'Oceanarium",
+          "todo": "salta da un velivolo da un'altezza di almeno 0,8 chilometri o più e, utilizzando un paracadute, atterra nella vasca delle orche o in quella dei delfini del Vice City Oceanarium senza morire.",
+          "nameEn": "Oceanarium Jump"
         },
         {
           "id": "rally-winner",
-          "name": "Rally Winner",
-          "todo": "vinci 3 gare di fila nello stesso giorno al Thrillbilly Mud Club, al Gellhorn International Raceway e al Boone Speedway, senza ritirarti né ricominciare."
+          "name": "Primatista del rally",
+          "todo": "partecipa alle gare e piazzati al primo posto per 3 volte di fila in un solo giorno al Thrillbilly Mud Club, Gellhorn International Raceway e Boone Speedway senza abbandonare o riavviare.",
+          "nameEn": "Rally Winner"
         },
         {
           "id": "train-jump",
-          "name": "Train Jump",
-          "todo": "salta con la moto per almeno 75 piedi e atterra su un treno in corsa, due volte in 20 minuti."
+          "name": "Salto del treno",
+          "todo": "salta con una moto per almeno 23 metri e atterra su un treno in movimento due volte nell'arco di 20 minuti.",
+          "nameEn": "Train Jump"
         }
       ],
-      "short": "Veicoli",
+      "short": "Veicolo",
       "emoji": "🏎️",
       "hue": 205,
       "milestones": [

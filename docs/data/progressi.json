@@ -249,27 +249,33 @@
           "items": [
             {
               "name": "Nuestra Señora del Ocio",
-              "collected": "col-relitti-1"
+              "collected": "col-relitti-1",
+              "desc": "Il relitto di una nave da carico spagnola al largo della costa di Key Lento."
             },
             {
               "name": "Nuestra Señora de la Ética Laxa",
-              "collected": "col-relitti-3"
+              "collected": "col-relitti-3",
+              "desc": "Un galeone spagnolo affondato al largo delle Leonida Keys."
             },
             {
               "name": "Nuestra Señora de la Noche",
-              "collected": "col-relitti-2"
-            },
-            {
-              "name": "Nuestra Señora Lujuriosa",
-              "collected": "col-relitti-5"
+              "collected": "col-relitti-2",
+              "desc": "Un famoso relitto leonidiano originario dell'Impero spagnolo."
             },
             {
               "name": "Urca de Cinco Torres",
-              "collected": "col-relitti-4"
+              "collected": "col-relitti-4",
+              "desc": "Una nave spagnola carica di tesori naufragata nelle Keys."
+            },
+            {
+              "name": "Nuestra Señora Lujuriosa",
+              "collected": "col-relitti-5",
+              "desc": "Una nave da carico spagnola naufragata sulla costa della Leonida."
             },
             {
               "name": "Urca de Santa Eulalia",
-              "collected": "col-relitti-6"
+              "collected": "col-relitti-6",
+              "desc": "Un'imbarcazione spagnola sommersa nella Leonida del sud."
             }
           ],
           "emoji": "🤿",
@@ -493,7 +499,7 @@
                 "prefix": "Punto di interesse"
               },
               "emoji": "📍",
-              "desc": "I posti che WAiNK considera da vedere: monumenti, edifici e angoli di Leonida con una storia."
+              "desc": "Punti di interesse trovati in Leonida e scansionati con l'app WAiNK."
             },
             {
               "name": "Curiosità",
@@ -504,7 +510,7 @@
                 "prefix": "Curiosità"
               },
               "emoji": "🧐",
-              "desc": "Le stranezze di Leonida: cose che non dovrebbero esserci, e invece sono lì."
+              "desc": "Curiosità trovate in Leonida e scansionate con l'app WAiNK."
             },
             {
               "name": "Sculture",
@@ -515,7 +521,7 @@
                 "prefix": "Scultura"
               },
               "emoji": "🗿",
-              "desc": "Statue e installazioni sparse per lo Stato, dalle piazze ai giardini privati."
+              "desc": "Sculture trovate in Leonida e scansionate con l'app WAiNK."
             },
             {
               "name": "Cartelloni PeeWee",
@@ -775,7 +781,7 @@
               "check": "prog:sfide-gara:hamlet-bmx-stunt-run"
             },
             {
-              "name": "Boone Speedway Trial",
+              "name": "Prova a tempo - Boone Speedway",
               "check": "prog:sfide-gara:boone-speedway-trial"
             },
             {
@@ -826,7 +832,7 @@
           "name": "Poligoni di tiro",
           "items": [
             {
-              "name": "Poligono Ranch Rodgers",
+              "name": "Ranch e poligono Rodgers",
               "check": "prog:poligoni:poligono-ranch-rodgers"
             },
             {
@@ -892,20 +898,20 @@
           "name": "Giochi",
           "items": [
             {
-              "name": "Tenebrae Lux",
-              "check": "prog:giochi:tenebrae-lux"
+              "name": "Bang for Your Buck",
+              "check": "prog:giochi:bang-for-your-buck"
             },
             {
               "name": "Street Trash III",
               "check": "prog:giochi:street-trash-iii"
             },
             {
-              "name": "Time Jackers: Rewind",
-              "check": "prog:giochi:time-jackers-rewind"
+              "name": "Tenebrae Lux",
+              "check": "prog:giochi:tenebrae-lux"
             },
             {
-              "name": "Bang For Your Buck",
-              "check": "prog:giochi:bang-for-your-buck"
+              "name": "Time Jackers: Rewind",
+              "check": "prog:giochi:time-jackers-rewind"
             }
           ],
           "emoji": "🕹️",
@@ -918,44 +924,44 @@
           "name": "Acrobazie",
           "items": [
             {
-              "name": "Salti acrobatici",
+              "name": "Acrobazie folli",
               "total": 130,
               "count": {
                 "type": "collectibles",
                 "cat": "cat-salti"
               },
               "emoji": "🏍️",
-              "desc": "Rampe con un nome proprio, sparse per tutte le contee: basta staccare le ruote da terra una volta."
+              "desc": "Salta da rampe, ponti, cantieri e molto altro. Mettiti alla prova utilizzando veicoli specifici e cimentati in acrobazie aeree."
             },
             {
-              "name": "Sotto i ponti",
+              "name": "Voli sotto i ponti",
               "total": 202,
               "count": {
                 "type": "collectibles",
                 "cat": "cat-sotto-ponti"
               },
               "emoji": "🌉",
-              "desc": "In volo sotto i ponti di Leonida. Serve un aereo o un elicottero, e un po' di incoscienza."
+              "desc": "Vola attraverso spazi ristretti sotto i ponti ed emergi dal lato opposto senza subire danni."
             },
             {
-              "name": "Voli tra i palazzi",
+              "name": "Voli a coltello",
               "total": 40,
               "count": {
                 "type": "collectibles",
                 "cat": "cat-voli-coltello"
               },
               "emoji": "🛩️",
-              "desc": "Di taglio, nello spazio stretto tra due grattacieli di Vice City."
+              "desc": "Inclina il tuo aereo di 90° e sguscia tra gli spazi ristretti degli alti edifici di Vice City."
             },
             {
-              "name": "Lanci col paracadute",
+              "name": "Salti col paracadute",
               "total": 25,
               "count": {
                 "type": "collectibles",
                 "cat": "cat-base-jump"
               },
               "emoji": "🪂",
-              "desc": "Dai tetti dei grattacieli, dalle antenne e dalle rupi del Mount Kalaga, attraverso gli anelli."
+              "desc": "Lanciati dalle cime e dagli edifici più alti della Leonida e passa attraverso i checkpoint il più velocemente possibile prima di paracadutarti sul bersaglio."
             }
           ],
           "trophies": [
@@ -1185,7 +1191,7 @@
             }
           ],
           "emoji": "🐊",
-          "desc": "Nati e cresciuti nei Grassrivers, i Kingfisher se ne allontanano malvolentieri. Il nome viene dal martin pescatore: conoscono le paludi come nessuno e le usano per contrabbandare droga e altre merci dalla costa al cuore della Leonida del sud."
+          "desc": "Nati e cresciuti nei Grassrivers, i Kingfisher se ne allontanano malvolentieri. Il riferimento al martin pescatore, in inglese «kingfisher», e la loro reputazione derivano dalla loro profonda conoscenza delle paludi, che sfruttano per contrabbandare droghe e altre merci dalla costa al cuore della Leonida del sud."
         },
         {
           "name": "Kolt & Associates",
@@ -1268,7 +1274,7 @@
             }
           ],
           "emoji": "💀",
-          "desc": "Il club motociclistico di Ambrosia, nato nel 1982: gilet neri, revolver e un teschio incappucciato come emblema."
+          "desc": "Nell'immaginario collettivo, i Final Chapter sono un gruppo di motociclisti dalla reputazione impeccabile: patriottici, rispettosi della legge, dediti a organizzare eventi di beneficenza per veterani e bisognosi. Ma in realtà, sono una banda di brutali malviventi, spacciatori di metanfetamina e strozzini."
         },
         {
           "name": "San4San",
@@ -1388,7 +1394,7 @@
             }
           ],
           "emoji": "🥷",
-          "desc": "Chi non porta i colori di nessuno: laboratori, magazzini e traffici di gente che lavora in proprio."
+          "desc": "Le attività criminali non sono circoscritte alle sole gang affermate. La Leonida brulica di malviventi, malfattori e delinquenti che cercano di lasciare il segno. Tieni d'occhio le loro operazioni e preparati a spennarli."
         }
       ],
       "unit": "groups",
