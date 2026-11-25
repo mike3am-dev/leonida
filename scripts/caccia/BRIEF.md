@@ -25,6 +25,11 @@ Il proprietario ha trovato da solo una canzone della radio («Feels», Calvin Ha
 
 - CODICI E SOLUZIONI (Mike, 24/11): codici di casseforti, porte e garage, password e soluzioni degli enigmi vanno sempre tra ⟦…⟧ (es. «codice ⟦1234⟧»): l'app li copre con la polvere magica. Nella risposta finale NON scrivere mai codici o soluzioni: il coordinatore la riassume al proprietario. Nei testi visibili scrivi cosa fare, non cosa succede nella storia.
 
+## Buchi da chiudere (dal 25/11, obbligatorio)
+- Il coordinatore ti dà la lista dei TUOI buchi (`buchi.mjs`): campi vuoti di voci che esistono già (foto, passi, prezzi, nomi italiani, totali). Valgono quanto le voci nuove. Per ognuno: chiuso / non esiste nel gioco / non trovato.
+- Prima di dire «non trovato» provi almeno 3 fonti e le scrivi. Parti dagli indici completi (PowerPyx «all …», gtabase, IGN Wiki, API di gta.wiki) e confronti l'elenco intero con il nostro.
+- Non chiudere in fretta: meglio 30 buchi chiusi bene che 100 voci viste di corsa.
+
 ## Formato di uscita
 Array JSON in <CARTELLA>/<TUO-NOME>.json (la cartella di lavoro te la dice il coordinatore: di solito lo scratchpad della sessione):
 - `{"file": "brands.json", "id": "<id nuovo>", "action": "add", "fields": { …tutti i campi, id compreso… }}`

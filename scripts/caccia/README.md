@@ -4,8 +4,19 @@
 
 **Quando.** Ogni 12 ore finché la guida non è esaustiva (Mike, 18/11). Dal 20/11 non c'è più il promemoria programmato: il giro parte solo quando Mike lo chiede. Momenti in cui le fonti esplodono: l'uscita in America (sera del 18/11 ora italiana) e il primo weekend (21-23/11).
 
+## LEZIONI DEL 25/11 (Mike: «cacce superficiali, ho dovuto lanciarne di mirate a mano») — valgono prima di tutto il resto
+Cosa è andato storto: le squadre partivano da un TEMA («personaggi») e cercavano voci nuove; nessuno guardava i CAMPI vuoti delle voci che c'erano già. Così 99 personaggi senza foto (Kirk compreso), 287 veicoli senza foto, 78 sfide senza nome italiano e i buchi del menu Progressi sono rimasti lì finché Mike non li ha visti. E finivano in fretta: una fonte, «non trovato», avanti.
+Come si fa da ora:
+1. **Si parte dai buchi, non dai temi.** Primo passo di ogni giro: `node scripts/caccia/buchi.mjs --tutto`. Ogni squadra riceve la SUA lista di id da chiudere (campo per campo) oltre al compito solito, e nel rapporto dice per ciascun id: chiuso / non esiste nel gioco / non trovato con le fonti provate.
+2. **Il menu del gioco è la lista di controllo.** I totali del menu Progressi (`scripts/caccia/progressi.md`) e del 100% valgono come «totale»: ogni riga sotto il 100% in `completezza.mjs` è un compito. Ogni richiesta nuova di Mike diventa una riga di `completezza.mjs` (fatto il 25/11 per Progressi e foto), così non si perde.
+3. **Indici completi, non ricerche a campione.** Per ogni sezione si scorre l'indice intero di chi ha una scheda per ogni voce: PowerPyx `gta-6-all-characters/` (≈140 schede con ritratto `wp-content/uploads/gta-6-<nome>.jpg`) e le altre pagine «all …»; gtabase `gtabase.com/gta-6/characters/` e `/vehicles/`, `/weapons/`; IGN Wiki; l'API di gta.wiki (`list=allimages`, `prop=pageimages`). Prima di dire «non c'è» si confronta l'elenco intero dell'indice con il nostro.
+4. **Minimo 3 fonti per buco**, elencate nel rapporto. «Non trovato» senza fonti provate = squadra da rimandare.
+5. **Seconda passata di controllo**: finite le squadre, un'altra squadra riceve SOLO l'elenco dei «non trovato» e riprova con fonti diverse (anche YouTube/reel/infografiche: i reel di Lollo e le infografiche sono arrivati prima delle guide).
+6. **Le foto si provano come le vedrà Mike**: alcuni siti (gtabase) bloccano il link diretto da un altro sito; si controlla nel browser (Playwright, pagina della scheda) e, se bloccano, online si usa un'altra copia e il file buono va in `scripts/immagini.json`.
+7. **Fine giro**: `buchi.mjs` di nuovo e nel riepilogo a Mike il prima/dopo dei buchi, non solo le voci aggiunte.
+
 ## Procedura (coordinatore)
-1. **Prima di partire**: leggi CLAUDE.md, STATO.md (sezioni 4u e successive: cosa è stato fatto e cosa manca), lancia `node scripts/completezza.mjs` per avere i numeri attuali.
+1. **Prima di partire**: leggi CLAUDE.md, STATO.md (sezioni 4u e successive: cosa è stato fatto e cosa manca), lancia `node scripts/completezza.mjs` per avere i numeri attuali **e `node scripts/caccia/buchi.mjs --tutto` per la lista dei buchi da dividere tra le squadre (lezione del 25/11)**.
 2. **Aggiorna i compiti**: in `compiti/*.md` le righe di stato («Stato: … 56/255 …», «due ore fa nessuna guida aveva…») sono di un giro vecchio: riscrivile con i numeri di oggi e con l'elenco «ancora da fare» di STATO.
 3. **Cartella di lavoro**: crea `<scratchpad>/caccia/` e copiaci `BRIEF.md` sostituendo `<CARTELLA>` con il percorso vero.
 4. **Lancia le otto squadre in parallelo** (Agent, in background, modello Opus se il limite di Fable è vicino: il primo giro si è fermato tutto insieme sul limite). Prompt di ognuna: «Leggi e segui `<scratchpad>/caccia/BRIEF.md` e il tuo compito `<repo>/scripts/caccia/compiti/<nome>.md`. Il tuo nome file di uscita è `<nome>`.»
