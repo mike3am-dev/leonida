@@ -1,7 +1,7 @@
 /**
  * Scatti: galleria di foto della banda (ispirata agli Scapes di GT7), con mi piace e commenti.
  * Le foto vanno nel bucket pubblico «scatti» di Supabase, rimpicciolite sul telefono (lato lungo 1600 px, JPEG).
- * Una foto con spoiler resta sotto la polvere magica (spoiler.js): fino al capitolo N per chi non c'è arrivato, oppure per tutti (9).
+ * Una foto con spoiler resta sfocata: fino al capitolo N per chi non c'è arrivato, oppure per tutti (9).
  */
 import { db } from '../data.js';
 import * as cloud from '../store/cloud.js';
@@ -26,8 +26,14 @@ const spPicks = (cur = 0) => { const c = Number(cur) || 0; const b = (v, l) => `
   return `<div class="field"><span>È uno spoiler?</span><input type="hidden" name="sp" value="${c}"><div class="picks" data-picks="sp">${b(0, 'No')}${b(COVER, 'Sì, coprila per tutti')}
     <span class="picks__or">Oppure coprila solo per chi non è ancora arrivato al capitolo</span>${[1, 2, 3, 4, 5].map((n) => b(n, String(n))).join('')}</div></div>`; };
 const zonaPicks = (zones, cur = '') => picks('zona', 'Zona', [['', 'Non lo dico'], ...zones.map((d) => [d.name, d.name])], cur || '');
-// la polvere si scopre con un tocco (spoiler.js ferma il tocco): qui si ricorda quale foto è stata scoperta, così resta scoperta
-document.addEventListener('click', (e) => { const el = e.target.closest?.('[data-shot-ink]'); if (el) revealed.add(el.dataset.shotInk); }, true);
+// Foto con spoiler: sfocata (Mike, 25/11: meglio della polvere). Il primo tocco la mette a fuoco e non apre la foto;
+// qui si ricorda quale è stata scoperta, così resta scoperta
+document.addEventListener('click', (e) => {
+  const el = e.target.closest?.('[data-shot-blur]'); if (!el) return;
+  e.preventDefault(); e.stopPropagation(); revealed.add(el.dataset.shotBlur);
+  const tile = el.closest('.shot'); tile?.classList.remove('is-spoiler'); tile?.classList.add('is-revealed'); el.removeAttribute('data-shot-blur');
+  el.removeAttribute('role'); el.removeAttribute('tabindex'); tile?.querySelector('.shot__sp')?.remove();
+}, true);
 const revealed = new Set();
 const errMsg = (e) => (/404|PGRST202/.test(String(e?.message)) ? 'Gli Scatti non sono ancora attivi: manca un passaggio in Supabase.' : (e?.message || 'Qualcosa non ha funzionato.'));
 
@@ -40,7 +46,7 @@ async function load() {
 
 const tile = (s, i) => { const img = `<img src="${esc(cloud.photoUrl(s.percorso))}" alt="${esc(hidden(s) ? 'Foto coperta: spoiler' : s.didascalia || 'Scatto di ' + s.nick)}" loading="lazy">`;
   return `<button type="button" class="shot ${hidden(s) ? 'is-spoiler' : ''}" data-shot="${i}">
-    ${hidden(s) ? `<span class="ink shot__ink" data-ink data-shot-ink="${esc(s.id)}" role="button" tabindex="0" aria-label="Spoiler: tocca per vedere la foto"><span class="ink__body" aria-hidden="true">${img}</span></span><span class="shot__sp">${esc(spLabel(s))}</span>` : img}
+    ${hidden(s) ? `<span class="shot__blur" data-shot-blur="${esc(s.id)}" role="button" tabindex="0" aria-label="Spoiler: tocca per vedere la foto">${img}</span><span class="shot__sp">${esc(spLabel(s))}</span>` : img}
     <span class="shot__foot"><b>${esc(s.nick)}</b><span>${heart(s.piace)} ${s.likes}${s.commenti ? ` · 💬 ${s.commenti}` : ''}</span></span></button>`; };
 
 /** La galleria, in fondo alla pagina della banda */
@@ -81,7 +87,7 @@ function uploadSheet(prep) {
       ${zonaPicks(zones)}
       ${spPicks()}
       <button class="btn btn--accent btn--block" type="submit">Pubblica</button>
-      <p class="small muted">La vedono tutti quelli della banda. Le foto con spoiler restano sotto la polvere magica: un tocco e si scoprono.</p>
+      <p class="small muted">La vedono tutti quelli della banda. Le foto con spoiler restano sfocate: un tocco e si scoprono.</p>
     </form>`;
   body.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault(); const f = e.target, btn = f.querySelector('button'); btn.disabled = true; btn.textContent = 'Carico…';

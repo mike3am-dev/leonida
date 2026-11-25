@@ -2923,3 +2923,9 @@ html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absol
 .pick[aria-pressed="true"] { background: var(--magenta); border-color: var(--magenta); color: #fff; }
 .picks__or { flex: 0 0 100%; margin-top: 4px; font-size: var(--fs-sm); color: var(--ink-3); }
 .picks__or ~ .pick { min-width: 44px; padding-inline: 0; }
+/* Banda, foto con spoiler: sfocata invece della polvere (Mike, 25/11); un tocco la mette a fuoco */
+.shot__blur { display: block; width: 100%; overflow: hidden; cursor: pointer; }
+.shot .shot__blur img { display: block; width: 100%; height: auto; transition: filter .45s var(--ease), transform .45s var(--ease); }
+.shot.is-spoiler .shot__blur img { filter: blur(24px) brightness(.75) saturate(1.1); transform: scale(1.15); }
+.shot.is-revealed .shot__blur img { filter: none; transform: none; }
+

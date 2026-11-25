@@ -407,6 +407,9 @@ Mike: le 80 sfide erano «incastrate» nei tabbini delle Attività dentro «Come
 - Le voci delle sfide non compaiono più tra le Attività di «Come si gioca» e non contano più tra le attività della percentuale (`isChallenge` in shared.js, `summary` in banda.js): prima valevano come 9 attività.
 - **Da decidere con Mike (ci stiamo ragionando)**: peso delle sfide nella percentuale (sua idea: 5%) e riga nella banda. Per la banda serve che la funzione `banda` di Supabase passi anche `checks` (oggi non lo fa): altro passaggio di Mike nel SQL Editor.
 
+## 5l. Banda: foto con spoiler sfocate invece della polvere (chat Bug, 25/11, anteprima bug-5)
+Mike preferisce la sfocatura alla polvere magica sulle foto con spoiler degli Scatti. In `scatti.js` la foto coperta è dentro `.shot__blur` (sfocata, `blur(24px)`); il primo tocco la mette a fuoco (transizione) senza aprirla, il secondo apre la foto; resta scoperta finché non ricarichi (`revealed`). Il testo «Spoiler del capitolo N» resta in alto. Le scritte con spoiler nel resto dell'app restano con la polvere (Mike ha parlato delle foto): se le vuole sfocate anche lì, è `ink()` in `spoiler.js`.
+
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.
 **Fine di ogni aggiornamento (richiesta di Mike, 18/11):** `node scripts/completezza.mjs --salva "vX.Y.Z"` e poi `node scripts/grafico-completezza.mjs <scratchpad>/completezza.png`, e mandare il PNG a Mike (SendUserFile): barre per sezione, in rosa chiaro la crescita rispetto all'aggiornamento prima. I totali delle categorie dei collezionabili stanno in `collectibles.categories[].total`.
