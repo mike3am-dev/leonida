@@ -22,7 +22,8 @@ hole('Missioni', 'senza titolo italiano', ms.items.filter((m) => !m.titleEn).map
 hole('Missioni', 'senza contatto', ms.items.filter((m) => !m.contact).map((m) => m.id), ms.items.length);
 
 const w = D('weapons').items.filter((x) => x.class !== 'equipaggiamento');
-hole('Armi', 'senza statistiche', w.filter((x) => !x.stats || !Object.keys(x.stats).length).map((x) => x.id), w.length);
+// armi bianche ed esplosivi nel gioco non hanno barre (caccia del 25/11 sera, RPS/Game8/IGN/DayOne)
+hole('Armi', 'senza statistiche', w.filter((x) => !['corpo-a-corpo', 'lancio'].includes(x.class) && (!x.stats || !Object.keys(x.stats).length)).map((x) => x.id), w.length);
 hole('Armi', 'senza prezzo', w.filter((x) => x.price == null).map((x) => x.id), w.length);
 const v = D('vehicles').items;
 hole('Veicoli', 'senza dove trovarlo', v.filter((x) => !x.whereToFind).map((x) => x.id), v.length);
@@ -37,11 +38,13 @@ for (const c of co.categories) {
 const ac = D('activities').items;
 const sf = ac.flatMap((a) => a.challenges || []);
 hole('Progressi', 'sfide senza nome italiano', sf.filter((s) => !s.nameEn).map((s) => s.id), sf.length);
-hole('Attività', 'senza righe del menu (menuRows)', ac.filter((a) => !(a.menuRows || []).length).map((a) => a.id), ac.length);
+// attività che nel menu Progressi non hanno una scheda con righe proprie (caccia del 25/11 sera)
+const NOMENU = new Set(['act-pesca-dettagli', 'act-zoo-dettagli', 'act-caccia-snapmatic', 'act-sconosciuti-folli', 'act-nautica', 'act-airboat', 'act-rifornimento', 'act-dirt-bike', 'act-nightlife', 'act-wrestling', 'act-appuntamenti', 'act-hiking', 'act-moto-d-acqua-jet-ski', 'act-kayak', 'act-immersioni-con-bombole-scuba', 'act-combattimenti-in-gabbia', 'act-football-americano', 'act-sfide', 'act-palestra', 'act-eventi-casuali', 'act-riviste', 'act-auto-wyman']);
+hole('Attività', 'senza righe del menu (menuRows)', ac.filter((a) => !NOMENU.has(a.id) && !(a.challenges || []).length && !(a.menuRows || []).length).map((a) => a.id), ac.length);
 const tr = D('trophies').items;
 hole('Trofei', 'senza consiglio verificato', tr.filter((t) => !(t.guide && t.status === 'verificato')).map((t) => t.id), tr.length);
 const ra = D('radio').items;
-hole('Radio', 'senza scaletta', ra.filter((r) => !(r.highlights || r.tracks || []).length).map((r) => r.id), ra.length);
+hole('Radio', 'senza scaletta', ra.filter((r) => r.genre !== 'Talk radio' && !(r.highlights || r.tracks || []).length).map((r) => r.id), ra.length);
 const pois = D('districts').items.flatMap((d) => d.pois || []);
 hole('Mappa', 'punti senza coordinate', pois.filter((p) => !Array.isArray(p.xy)).map((p) => p.id), pois.length);
 

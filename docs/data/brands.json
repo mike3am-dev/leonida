@@ -805,13 +805,16 @@
       "id": "brd-peekhole",
       "name": "Peekhole",
       "category": "App",
-      "description": "Piattaforma di abbonamento che parodia OnlyFans: il logo con QR code è su un manifesto all'ingresso del Jack of Hearts, lo strip club di Vice City. Il QR code funziona e rimanda al sito ufficiale di GTA VI. Il suo ruolo nel gioco non è ancora noto.",
+      "description": "Piattaforma di abbonamento che parodia OnlyFans: il logo con QR code è su un manifesto all'ingresso del Jack of Hearts, lo strip club di Vice City, e se ne parla anche alla radio. Il QR code funziona davvero (porta a pagine sul sito di Rockstar). Sul telefono può comparire un articolo del Daily Globe che dà a Peekhole la colpa del calo delle prostitute di strada nella capitale. Il sito peekhole.de non è di Rockstar.",
       "status": "da verificare",
       "source": "community",
       "sourceUrl": "https://vice-central.com/gta-vi-peekhole-parodie-onlyfans",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-07"
+      "updatedAt": "2026-11-25",
+      "moreSources": [
+        "https://www.gtaboom.com/missing-gta-6-prostitutes-explained-with-in-game-peekhole-news-story-94db"
+      ]
     },
     {
       "id": "brd-jack-of-hearts",
@@ -4208,6 +4211,34 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-24"
+    },
+    {
+      "id": "brd-daily-globe",
+      "name": "Daily Globe",
+      "category": "Azienda",
+      "description": "Testata del mondo di gioco i cui articoli arrivano nell'app delle notizie del telefono. Uno, firmato Oliver Fairfax, racconta come il governo sia preoccupato per il calo record delle prostitute di strada nella capitale, dando la colpa a Peekhole.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.gtaboom.com/missing-gta-6-prostitutes-explained-with-in-game-peekhole-news-story-94db",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "image": null
+    },
+    {
+      "id": "brd-tiki-touchdown",
+      "name": "Tiki Touchdown",
+      "category": "Luoghi di ritrovo",
+      "description": "Bar sulla spiaggia di Key Lento, nelle Leonida Keys, dove si comprano e si bevono alcolici. Lì vicino c'è un resort naturista con personaggi nudi: le foto scattate lì non vanno mandate con i messaggi del PSN (un giocatore è stato sospeso 30 giorni).",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.repubblica.it/tecnologia/2026/11/25/news/gta_6_utente_bannato_scattato_inviato_foto_nudo-425748952/",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "image": null
     }
   ]
 }

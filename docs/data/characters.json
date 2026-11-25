@@ -2848,7 +2848,7 @@
       "tagline": "",
       "bio": "Socia storica del Thrillbilly Mud Club. Compare con gli altri membri del club, fugge in sella a una Sanchez con Jason e Billy attraverso Gator Plaza e gareggia contro Jason e Lucia sulla pista del club.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-thrillbillies",
       "relations": [
         "chr-billy"
       ],
@@ -2859,7 +2859,7 @@
       "sourceUrl": "https://gta.wiki/w/Sam_(Mud_Club)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "imageUrl": "https://gta.wiki/images/Sam-MudClub-GTAVI-OfficialScreenshot-EdgeMagazine08.png",
       "isProtagonist": false,
       "insight": "",
@@ -2915,7 +2915,7 @@
       "tagline": "",
       "bio": "Membro del Thrillbilly Mud Club, trattato dal giro di Billy come «quello lento». È tra gli avversari della gara fuoristrada organizzata da Billy.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-thrillbillies",
       "relations": [
         "chr-billy"
       ],
@@ -2926,13 +2926,17 @@
       "sourceUrl": "https://gta.wiki/w/EJ",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "isProtagonist": false,
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "EJ è nei titoli di coda pubblicati da Rockstar il 19/11: lo interpreta Christian Clements. Il personaggio quindi c'è; il suo ruolo nel club resta da confermare con una guida."
+        },
+        {
+          "source": "stampa",
+          "text": "Il nome «EJ» c'è davvero nei titoli di coda pubblicati da Rockstar il 19/11 (lo interpreta Christian Clements): il personaggio è nel gioco finito. Il ruolo nel Mud Club per ora viene solo da gta.wiki."
         }
       ],
       "moreSources": [
@@ -2947,9 +2951,9 @@
       "name": "Ian",
       "role": "Thrillbilly Mud Club",
       "tagline": "",
-      "bio": "Membro del Thrillbilly Mud Club. Con gli altri soci è avversario di Jason nella gara di iniziazione in dirt bike organizzata da Billy.",
+      "bio": "Membro della banda di Billy del Thrillbilly Mud Club. Lo conosci nel primo lavoro con Billy, l'assalto al furgone portavalori: durante l'inseguimento parla alla radio e poi ti aspetta in cima alla collina con un sacco di soldi.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-twist-wrist-smash-grab",
       "relations": [
         "chr-billy"
       ],
@@ -2960,13 +2964,15 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "isProtagonist": false,
       "insight": "",
       "moreSources": [
         "https://gta.wiki/w/Ian",
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.powerpyx.com/gta-6-ian-character/",
+        "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab"
       ],
       "extras": [
         {
@@ -2996,13 +3002,17 @@
       "sourceUrl": "https://gta.wiki/w/Sparky_Malarky",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "isProtagonist": false,
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 compare come «Sparky», interpretato da Daniel Walton: il personaggio c'è, il soprannome «Malarky» resta solo dal video trapelato."
+        },
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 c'è «Sparky» (lo interpreta Daniel Walton): il personaggio è nel gioco finito, anche se le guide non dicono ancora in quale missione si vede."
         }
       ],
       "moreSources": [
@@ -3139,7 +3149,7 @@
       "tagline": "",
       "bio": "Amico d'infanzia di Brian Heder, di cui Brian parla sul tetto dell'Effluvia. Da ragazzini si intrufolarono in un luna park e fecero partire una giostra: Brian saltò giù in tempo, Jimmy si spaccò la testa e morì quella notte. Brian usa la storia per mettere in guardia Jason e Lucia.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-el-effluvia",
       "relations": [
         "chr-brian"
       ],
@@ -3150,9 +3160,13 @@
       "sourceUrl": "https://www.rockstargames.com/newswire/article/9k2kaa1o3297k9/grand-theft-auto-vi-an-extended-look",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "isProtagonist": false,
-      "insight": ""
+      "insight": "",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Meet_the_Heders_Walkthrough",
+        "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
+      ]
     },
     {
       "id": "chr-lil-ricky-sawdust",
@@ -4607,24 +4621,29 @@
         "chr-lucia"
       ],
       "image": "assets/img/vice/personaggi/chr-shayna.webp",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "La interpreta Lindsey Akers: titoli di coda pubblicati da Rockstar il 19/11."
+        },
+        {
+          "source": "stampa",
+          "text": "GTABase mette la sua missione nel capitolo 3, PowerPyx nel capitolo 4 (la chiamata arriva andando verso un lavoro di Kordell): qui teniamo il capitolo 4. Le due guide concordano sul resto: ex compagna di cella, missione solo per Lucia, a tempo e perdibile."
         }
       ],
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-shayna-character/",
-        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
+        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from"
       ],
       "imageUrl": "https://gta.wiki/images/thumb/Shayna-GTAVI-Portrait.png/600px-Shayna-GTAVI-Portrait.png?2084b",
       "imageCredit": "gta.wiki (CC BY-SA)"
@@ -5303,7 +5322,7 @@
       "tagline": "Una scopa e una maglietta Rockstar.",
       "bio": "Un signore anziano che spazza il pavimento in un locale dove accompagni Boobie: non dice una parola e porta una maglietta bianca col logo Rockstar. È il ritratto di Sam Houser, cofondatore e presidente di Rockstar.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-boobie-time",
       "relations": [
         "chr-boobie"
       ],
@@ -5313,11 +5332,12 @@
       "sourceUrl": "https://www.gamespot.com/articles/gta-6-has-a-surprise-cameo-from-someone-you-probably-didnt-expect/",
       "moreSources": [
         "https://kotaku.com/rockstar-wouldnt-confirm-or-deny-if-thats-studio-president-sam-houser-in-gta-6-2000758489",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://gta.wiki/w/Little_Sam"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -5336,7 +5356,7 @@
       "tagline": "Il numero uno dei Manatees.",
       "bio": "Il campione dei Vice City Manatees, la squadra di football di Vice City. Lo trovi sulle carte collezionabili dei Manatees, in tre versioni (bronzo, argento e oro).",
       "districtId": "dis-vice-city",
-      "firstMissionId": null,
+      "firstMissionId": "mis-headliners",
       "relations": [],
       "image": "assets/img/vice/personaggi/chr-maleek-rivers.jpg",
       "status": "verificato",
@@ -5344,7 +5364,9 @@
       "sourceUrl": "https://www.rockstargames.com/VI/credits",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/All_Vice_City_Manatees_Football_Card_Locations",
-        "https://www.powerpyx.com/gta-6-maleek-character/"
+        "https://www.powerpyx.com/gta-6-maleek-character/",
+        "https://www.ign.com/wikis/gta-6/headliners_Walkthrough",
+        "https://www.gtabase.com/gta-6/missions/headliners"
       ],
       "spoilerLevel": 0,
       "example": false,
@@ -5354,6 +5376,10 @@
         {
           "source": "stampa",
           "text": "Lo interpreta Tyreek Hill, l'ex ricevitore dei Miami Dolphins: titoli di coda pubblicati da Rockstar il 19/11. È il primo giocatore della NFL nel cast di un GTA, come hanno scritto Sporting News e Bleacher Report."
+        },
+        {
+          "source": "stampa",
+          "text": "Di persona lo vedi nel capitolo 4: passa come ospite VIP alla serata in discoteca con le Real Dimez, e puoi scambiarci due parole (PowerPyx, IGN, GTABase)."
         }
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-maleek.jpg",
@@ -5481,14 +5507,16 @@
         "chr-lucia"
       ],
       "image": "assets/img/vice/personaggi/chr-vinny.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://www.powerpyx.com/gta-6-vinny-character/",
         "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
-        "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/"
+        "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/bird-in-the-hand",
+        "https://www.gtabase.com/gta-6/missions/doggie-bag"
       ],
       "spoilerLevel": 5,
       "example": false,
@@ -5691,24 +5719,27 @@
       "relations": [
         "chr-gil"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-rodney.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
+        "https://www.gtabase.com/gta-6/missions/safe-word"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Luigi Sottile: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/0d/Gta6-safe-word-punches.jpg?width=800",
+      "imageCredit": "IGN"
     },
     {
       "id": "chr-joe",
@@ -5724,15 +5755,17 @@
         "chr-jason"
       ],
       "image": "assets/img/vice/personaggi/chr-joe.webp",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Joe_(GTA_VI)",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+        "https://www.ign.com/wikis/gta-6/Down_to_Earth_Walkthrough"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -5907,15 +5940,16 @@
         "chr-kirk"
       ],
       "image": "assets/img/vice/personaggi/chr-skunk-ape.webp",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Skunk_Ape",
       "moreSources": [
-        "https://www.gamespot.com/articles/bigfoot-is-back-in-gta-6-and-apparently-he-smells-revolting/"
+        "https://www.gamespot.com/articles/bigfoot-is-back-in-gta-6-and-apparently-he-smells-revolting/",
+        "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [],
       "imageUrl": "https://gta.wiki/images/thumb/SkunkApe-GTAVI-Portrait.png/600px-SkunkApe-GTAVI-Portrait.png?1fa8a",
@@ -6135,12 +6169,13 @@
         "chr-kevin-kueh"
       ],
       "image": "assets/img/vice/personaggi/chr-liz-jackson.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-liz-character/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.gtabase.com/gta-6/missions/operation-savage-glory"
       ],
       "spoilerLevel": 5,
       "example": false,
@@ -6170,13 +6205,14 @@
         "chr-liz-jackson"
       ],
       "image": "assets/img/vice/personaggi/chr-kevin-kueh.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-kevin-crumbles-character/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
         "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.gtabase.com/gta-6/missions/bird-in-the-hand"
       ],
       "spoilerLevel": 5,
       "example": false,
@@ -6186,6 +6222,10 @@
         {
           "source": "stampa",
           "text": "Lo interpreta Abraham Lim: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio si chiama Kevin Kueh. PowerPyx lo chiama «Kevin Crumbles»: forse un soprannome sentito nei dialoghi, da controllare nel gioco."
+        },
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda di Rockstar il nome è «Kevin Kueh» (lo interpreta Abraham Lim); PowerPyx lo chiama «Kevin Crumbles». Teniamo il nome dei titoli di coda."
         }
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-kevin-crumbles.jpg",
@@ -6498,7 +6538,7 @@
       "tagline": "La mentore di Andy.",
       "bio": "Nella Cellerica è il «pilastro», cioè la mentore, di Andy: l'ha formata e l'ha spinta a portare Lucia nel gruppo. Compare più volte nelle missioni con Andy, ma non te ne affida.",
       "districtId": "dis-vice-city",
-      "firstMissionId": null,
+      "firstMissionId": "mis-climbing-the-cellerichain",
       "relations": [
         "chr-andy",
         "chr-cecilia"
@@ -6513,7 +6553,7 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -6879,13 +6919,14 @@
         "chr-lucia",
         "chr-cisco"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-judd-beaven.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-judd-beavan-character/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough",
+        "https://www.gtabase.com/gta-6/missions/amateur-hour"
       ],
       "spoilerLevel": 4,
       "example": false,
@@ -6896,7 +6937,9 @@
           "source": "stampa",
           "text": "Lo interpreta Brian Hansbury: titoli di coda pubblicati da Rockstar il 19/11, dove il cognome è scritto «Beaven» (PowerPyx: «Beavan»)."
         }
-      ]
+      ],
+      "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-judd.jpg",
+      "imageCredit": "PowerPyx"
     },
     {
       "id": "chr-janice",
@@ -6945,7 +6988,7 @@
       "firstMissionId": "mis-close-surveillance",
       "relations": [],
       "image": "assets/img/vice/personaggi/chr-camila-fuentes.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-camila-fuentes-character/",
       "moreSources": [
@@ -6960,6 +7003,10 @@
         {
           "source": "stampa",
           "text": "La interpreta Annie Henk: titoli di coda pubblicati da Rockstar il 19/11, dove è «la senatrice Camila Fuentes». La scheda personaggio di PowerPyx la chiama governatrice, ma la soluzione della missione di PowerPyx e i titoli di coda dicono senatrice."
+        },
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda pubblicati da Rockstar è «Senator Camila Fuentes», senatrice (la interpreta Annie Henk); PowerPyx la chiama governatrice: vale il titolo ufficiale."
         }
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-camila-fuentes.jpg",
@@ -6973,7 +7020,7 @@
       "tagline": "La «madre» dei Dodo.",
       "bio": "Guida i Dodos Rising, gli animalisti radicali che vogliono liberare gli animali da acquari, laboratori e zoo e fermare le trivellazioni. La loro è una serie di missioni facoltative del capitolo 3, che nelle guide si gioca con Lucia: per tutta la serie lavori con i suoi attivisti, lei la incontri solo alla fine, e a cose fatte ti manda 5.000 $.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-dodo-rise",
       "relations": [
         "chr-rosebud",
         "chr-noah",
@@ -6992,7 +7039,7 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -7009,7 +7056,7 @@
       "tagline": "Vuole liberare l'orca.",
       "bio": "Attivista dei Dodos Rising con i capelli verdi. La trovi davanti al Vice City Oceanarium di Catalan Key mentre fotografa un compagno dipinto da orca e incollato all'insegna: vuole liberare l'orca dell'acquario. Ti chiede il numero e ti richiama per entrare nel parco di notte; il punto d'incontro è segnato sulla mappa da un piccolo dodo rosa.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-sisters-of-the-sea",
       "relations": [
         "chr-yvonne",
         "chr-lucia"
@@ -7044,7 +7091,7 @@
       "tagline": "Il megafono della protesta.",
       "bio": "Il Dodo col megafono che protesta sotto un gazebo giallo, sul bordo dell'autostrada a sud dell'aeroporto di Vice City, contro un laboratorio che tiene le scimmie in gabbia. Ti lascia il suo contatto e ti scrive quando è pronto a entrarci di notte, in barca. L'acquario e il laboratorio si fanno nell'ordine che vuoi.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-bring-out-the-chimp",
       "relations": [
         "chr-yvonne",
         "chr-lucia"
@@ -7079,7 +7126,7 @@
       "tagline": "Contro le trivelle.",
       "bio": "Un altro Dodo, che ti scrive dopo che hai dato una mano sia all'acquario sia al laboratorio. Ti dà appuntamento a Watson Bay, a nord di Key Lento, con il compagno Steve: vuole entrare in un sito di fracking e fermare la trivella, e a guidare il camion fino al cancello sei tu.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-twin-flames",
       "relations": [
         "chr-yvonne",
         "chr-lucia"
@@ -7114,12 +7161,12 @@
       "tagline": "Medita in camper.",
       "bio": "Il Dodo a cui devi consegnare il «carico» dell'ultimo lavoro della serie, partito dallo zoo di Emerald Springs, a est di Port Gellhorn: lo trovi a meditare dentro un camper. Da lì in poi ti accompagna lui.",
       "districtId": null,
-      "firstMissionId": null,
+      "firstMissionId": "mis-dodo-rise",
       "relations": [
         "chr-yvonne",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-jeff.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Dodo,_Rise!",
@@ -7129,14 +7176,16 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Ben Fine: titoli di coda pubblicati da Rockstar il 19/11 («Dodo Jeff»)."
         }
-      ]
+      ],
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/14/Rise15.jpg?width=800",
+      "imageCredit": "IGN"
     },
     {
       "id": "chr-dr-merle",
@@ -7180,20 +7229,22 @@
       "role": "Contatto di Sconosciuti e folli",
       "isProtagonist": false,
       "tagline": "Cerca chi è sparito.",
-      "bio": "Ha una serie di missioni facoltative del capitolo 2 intorno a Port Gellhorn, per Jason o per Lucia, che parte da alcuni turisti scomparsi. Per gta.wiki conta per il trofeo «Sconosciuti e folli»; le guide non l'hanno ancora raccontata passo per passo.",
+      "bio": "Il suo nome lega due missioni facoltative del capitolo 2 intorno a Port Gellhorn, per Jason o per Lucia: tutto parte da un manifesto di persone scomparse. Finite entrambe, valgono per il trofeo «Sconosciuti e folli».",
       "districtId": "dis-port-gellhorn",
-      "firstMissionId": null,
+      "firstMissionId": "mis-gellhorns-missing-tourists",
       "relations": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Strangers_%26_Freaks",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
       ],
       "spoilerLevel": 2,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -7213,7 +7264,7 @@
       "firstMissionId": "mis-retest-freddies-defenses",
       "relations": [],
       "image": "assets/img/vice/personaggi/chr-freddie.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Strangers_%26_Freaks",
       "moreSources": [
@@ -7809,7 +7860,7 @@
       "tagline": "Sempre seduti davanti al portone.",
       "bio": "Una coppia che vive al pianterreno del palazzo di Bayside, la casa del capitolo 3. Stanno seduti in strada davanti al portone: puoi salutarli e, ogni volta che passi, commentano le notizie del giorno. Ci restano anche dopo la storia; non danno lavori.",
       "districtId": "dis-vice-city",
-      "firstMissionId": null,
+      "firstMissionId": "mis-welcome-to-vice-city",
       "relations": [
         "chr-jason",
         "chr-lucia"
@@ -7823,7 +7874,7 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -7842,7 +7893,7 @@
       "tagline": "La refurtiva la viene a prendere lui.",
       "bio": "Finiti i tre colpi in gioielleria per Yasmani, ti scrive dal contatto «Vape & Smoke Shop». Se lo chiami passa lui a ritirare la refurtiva che hai lasciato nei garage: comodo, ma si prende una commissione e incassi meno che portandola di persona ai ricettatori.",
       "districtId": "dis-vice-city",
-      "firstMissionId": null,
+      "firstMissionId": "mis-yasmanis-jewelry-jobs",
       "relations": [
         "chr-yasmani"
       ],
@@ -7853,7 +7904,7 @@
       "moreSources": [],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": []
     },
@@ -7865,7 +7916,7 @@
       "tagline": "Se n'è andata senza dirlo a nessuno.",
       "bio": "Abitava prima di Jason e Lucia nell'appartamento di Bayside, la casa del capitolo 3: vendeva foto online, e in casa c'è ancora il suo palo da lap dance. Leggendo i biglietti sparsi per l'appartamento trovi la password del suo portatile e puoi leggerne i messaggi.",
       "districtId": "dis-vice-city",
-      "firstMissionId": null,
+      "firstMissionId": "mis-welcome-to-vice-city",
       "relations": [],
       "image": null,
       "status": "da verificare",
@@ -7874,7 +7925,7 @@
       "moreSources": [],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": []
     },
@@ -8078,7 +8129,7 @@
         "chr-lucia"
       ],
       "image": "assets/img/vice/personaggi/chr-jenna.webp",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jenna-character/",
       "moreSources": [
@@ -8086,12 +8137,16 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Nei titoli di coda di Rockstar c'è «Jenna the Whisper», interpretata da Emily Dayton Evans: il titolo è quello dei gradi della Cellerica. Che sia la stessa Jenna è probabile ma non detto."
+        },
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda pubblicati da Rockstar è «Jenna the Whisper»: «Whisper» è un grado della Cellerica, come «Pillar» per Bailey (la interpreta Emily Dayton Evans)."
         }
       ],
       "imageUrl": "https://gta.wiki/images/thumb/Jenna-GTAVI-Portrait.png/600px-Jenna-GTAVI-Portrait.png?1fc1f",
@@ -8432,10 +8487,13 @@
         "chr-jason"
       ],
       "image": "assets/img/vice/personaggi/chr-sandy.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-sandy-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/missions/lawyer-up",
+        "https://www.rockstargames.com/VI/credits"
+      ],
       "spoilerLevel": 4,
       "example": false,
       "updatedAt": "2026-11-25",
@@ -8567,6 +8625,10 @@
         {
           "source": "stampa",
           "text": "Lo interpreta Adrián Alvarado: nei titoli di coda pubblicati da Rockstar il 19/11 è «Danny the Night Manager». In che missione compare nessuna guida lo dice ancora."
+        },
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda pubblicati da Rockstar è «Danny the Night Manager», il direttore di notte (lo interpreta Adrián Alvarado)."
         }
       ],
       "moreSources": [
@@ -8577,7 +8639,7 @@
       "role": "Direttore di notte dello Starlet Motel",
       "tagline": "Il turno di notte alla reception.",
       "bio": "Fa il turno di notte alla reception dello Starlet Motel, nella contea di Kelly: quando Linda non c'è, al banco trovi lui.",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Danny_(GTA_VI)",
       "spoilerLevel": 2,
@@ -8789,28 +8851,6 @@
       "isProtagonist": false,
       "districtId": null,
       "relations": [
-        "chr-dwnply"
-      ],
-      "image": null,
-      "status": "da verificare",
-      "source": "stampa",
-      "spoilerLevel": 4,
-      "example": false,
-      "updatedAt": "2026-11-25",
-      "insight": "",
-      "imageUrl": null,
-      "id": "chr-levaughn",
-      "name": "LeVaughn",
-      "role": "Uomo di DWNPLY",
-      "tagline": "Una comparsa, alla festa.",
-      "bio": "Compare una sola volta, nel capitolo 4, durante la serata con le Real Dimez. È uno degli uomini di DWNPLY.",
-      "firstMissionId": "mis-headliners",
-      "sourceUrl": "https://www.powerpyx.com/gta-6-levaughn-character/"
-    },
-    {
-      "isProtagonist": false,
-      "districtId": null,
-      "relations": [
         "chr-giorgio-gallo",
         "chr-dardan"
       ],
@@ -8827,8 +8867,264 @@
       "role": "Della mafia albanese, solo nominato",
       "tagline": "Un nome che salta fuori nel capitolo 4.",
       "bio": "Non lo vedi mai in scena: se ne parla nel capitolo 4, nelle missioni con Giorgio Gallo.",
-      "firstMissionId": null,
+      "firstMissionId": "mis-starting-from-zero",
       "sourceUrl": "https://www.powerpyx.com/gta-6-alexi-character/"
+    },
+    {
+      "id": "chr-dante-fresh",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "relations": [
+        "chr-royce-jones",
+        "chr-drequan"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Haas Manning: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "name": "Dante Fresh",
+      "role": "Superstar del rap",
+      "tagline": "Una villa a Starfish Island.",
+      "bio": "Una star del rap di Vice City, vecchio amico di Royce Jones. Ha una villa con molo a Starfish Island: nel capitolo 4 ci entri di notte con Dre'Quan, e per andartene puoi usare il suo motoscafo.",
+      "firstMissionId": "mis-fresh-evidence",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Fresh_Evidence_Walkthrough",
+        "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "chr-danica-howard",
+      "isProtagonist": false,
+      "districtId": null,
+      "relations": [
+        "chr-lucia"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Lana Autumn Schupbach: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "name": "Danica Howard",
+      "role": "Procuratrice dello Stato",
+      "tagline": "La legge, dall'altra parte del tavolo.",
+      "bio": "Procuratrice statale di Leonida. Parla con Lucia nel capitolo 5.",
+      "firstMissionId": "mis-protective-custody",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/missions/protective-custody",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 5
+    },
+    {
+      "id": "chr-maryam-ansari",
+      "isProtagonist": false,
+      "districtId": "dis-capri",
+      "relations": [
+        "chr-halifax",
+        "chr-evelyn-andrews"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Pooya Mohseni: titoli di coda pubblicati da Rockstar il 19/11, dove il nome completo è Maryam Ansari."
+        }
+      ],
+      "name": "Maryam Ansari",
+      "role": "Una casa a Capri",
+      "tagline": "L'unico indirizzo che hai.",
+      "bio": "Abita in una casa nel nord-ovest di Capri, a Vice City. Nel capitolo 3 è l'unico indirizzo che Evelyn Andrews conosce di Benedict Halifax, e ci vai a cercarlo con Jason e Lucia.",
+      "firstMissionId": "mis-dubious-provenance",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Dubious_Provenance_Walkthrough",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/dubious-provenance",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "chr-sasha-samantha",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "relations": [
+        "chr-gil",
+        "chr-rodney"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Le interpretano Tianna Mendez (Sasha) e Valerie Chandler (Samantha): titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "name": "Sasha e Samantha",
+      "role": "Attrici sul set di Gil",
+      "tagline": "Il film si gira a bordo piscina.",
+      "bio": "Due attrici del film che si gira nella villa di Gil Reynolds a Peacock Estates. Per reggere la copertura sul set segui le indicazioni del regista: prima guardi Samantha sul lettino, poi spalmi la crema solare sulla schiena di Sasha, e si rifà la scena.",
+      "firstMissionId": "mis-safe-word",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/safe-word",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "chr-doug",
+      "isProtagonist": false,
+      "districtId": "dis-grassrivers",
+      "relations": [
+        "chr-brian"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Tommy Buck: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "name": "Doug",
+      "role": "Allevatore di maiali",
+      "tagline": "Un recinto nelle paludi.",
+      "bio": "Ha un allevamento di maiali nelle paludi, sorvegliato dai Kingfishers. Nel capitolo 1 ci vai con Brian: lui parla con Doug, tu dai un'occhiata al recinto.",
+      "firstMissionId": "mis-swamped",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-swamped-walkthrough/",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/missions/swamped",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 1
+    },
+    {
+      "id": "chr-cullen",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "relations": [
+        "chr-rosebud",
+        "chr-yvonne"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Brandon Zelman: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "name": "Cullen",
+      "role": "Attivista dei Dodos Rising",
+      "tagline": "Le maniere forti.",
+      "bio": "Un Dodo che entra con te e Rosebud nel Vice City Oceanarium di notte, per liberare l'orca: è lui a occuparsi della prima guardia, mentre tu segui Rosebud tra i cespugli.",
+      "firstMissionId": "mis-sisters-of-the-sea",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3
+    },
+    {
+      "id": "chr-wax",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "relations": [
+        "chr-drequan",
+        "chr-real-dimez"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Cardo Got Wings, produttore musicale vero: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "name": "Wax",
+      "role": "Dell'ambiente di Dre'Quan",
+      "tagline": "Due parole alla festa.",
+      "bio": "Lo trovi con Dre'Quan alla serata in discoteca con le Real Dimez, nel capitolo 4: se resti al locale puoi fermarti a parlare con lui. Non dà lavori.",
+      "firstMissionId": "mis-headliners",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/headliners_Walkthrough",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4
+    },
+    {
+      "id": "chr-dobbs",
+      "isProtagonist": false,
+      "districtId": "dis-keys",
+      "relations": [
+        "chr-kenton-rees"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "extras": [],
+      "name": "Dobbs",
+      "role": "Turista in immersione",
+      "tagline": "Incastrato nel relitto.",
+      "bio": "Uno dei tre amici di un addio al celibato che pagano un'immersione con la ditta di Kenton Rees, nelle Keys. Durante l'immersione resta incastrato in una grata del relitto: avvicinati e tiralo fuori.",
+      "firstMissionId": "mis-island-dreams",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Island_Dreams_Walkthrough",
+      "moreSources": [
+        "https://gta.wiki/w/Dobbs"
+      ],
+      "spoilerLevel": 1
     }
   ],
   "schemaVersion": 1

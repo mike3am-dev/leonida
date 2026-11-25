@@ -269,7 +269,7 @@
       "sourceUrl": "https://www.keengamer.com/articles/news/gta-6-extended-look-recap-all-gameplay-details/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "group": "Lavoretti e crimini",
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-codes-combinations/",
@@ -277,6 +277,33 @@
         "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
         "https://www.ign.com/wikis/gta-6/GTA_6_100_Percent_Guide",
         "https://www.eurogamer.net/gta-6-100-percent-completion"
+      ],
+      "menuRows": [
+        {
+          "name": "Convenience Stores",
+          "total": 72,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Liquor Stores",
+          "total": 14,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Fast Food Joints",
+          "total": 23,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Jewelry Stores",
+          "total": 20,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Pawn Shops",
+          "total": 15,
+          "voce": "Rapine"
+        }
       ]
     },
     {
@@ -436,10 +463,27 @@
       "sourceUrl": "https://www.keengamer.com/articles/news/gta-6-extended-look-recap-all-gameplay-details/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "group": "Sport e fitness",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Stunts"
+      ],
+      "menuRows": [
+        {
+          "name": "Discovered",
+          "total": 25,
+          "voce": "Base Jumps"
+        },
+        {
+          "name": "Completed",
+          "total": 25,
+          "voce": "Base Jumps"
+        },
+        {
+          "name": "Par Times Beaten",
+          "total": 25,
+          "voce": "Base Jumps"
+        }
       ]
     },
     {
@@ -471,7 +515,59 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-25",
-      "group": "Sport e fitness"
+      "group": "Sport e fitness",
+      "menuRows": [
+        {
+          "name": "Level",
+          "total": 4,
+          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+        },
+        {
+          "name": "Medal",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+        },
+        {
+          "name": "Best Score",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+        },
+        {
+          "name": "Bullseyes",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+        },
+        {
+          "name": "Accuracy",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono Ranch Rodgers"
+        },
+        {
+          "name": "Level",
+          "total": 3,
+          "voce": "ognuno dei 6 percorsi del Poligono di tiro Griffin"
+        },
+        {
+          "name": "Medal",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono di tiro Griffin"
+        },
+        {
+          "name": "Best Score",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono di tiro Griffin"
+        },
+        {
+          "name": "Bullseyes",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono di tiro Griffin"
+        },
+        {
+          "name": "Accuracy",
+          "total": null,
+          "voce": "ognuno dei 6 percorsi del Poligono di tiro Griffin"
+        }
+      ]
     },
     {
       "id": "act-minigolf-zoo",
@@ -699,7 +795,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "act-tesoro",
       "name": "Relitti e tesori sommersi",
       "type": "attività",
@@ -716,7 +812,29 @@
         "Dalla ruota scegli il metal detector e nuota nella zona rosa finché la luce diventa verde."
       ],
       "sourceUrl": "https://www.vice.com/en/article/gta-6-new-gameplay-features-details-revealed/",
-      "group": "Sport acquatici"
+      "group": "Sport acquatici",
+      "menuRows": [
+        {
+          "name": "Relitti ripuliti",
+          "total": 7,
+          "voce": "Contatti › Kenton Rees"
+        },
+        {
+          "name": "Meteorites Sold",
+          "total": null,
+          "voce": "Contatti › Kenton Rees"
+        },
+        {
+          "name": "Dobloni venduti",
+          "total": 99,
+          "voce": "Contatti › Kenton Rees"
+        },
+        {
+          "name": "Cash Earned",
+          "total": null,
+          "voce": "Contatti › Kenton Rees"
+        }
+      ]
     },
     {
       "image": null,
@@ -755,7 +873,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "id": "act-covi",
       "name": "Raid ai covi delle gang",
       "type": "attività",
@@ -788,6 +906,233 @@
         "https://insider-gaming.com/can-you-repeat-robberies-in-gta-6-make-more-money-fast/",
         "https://www.ign.com/wikis/gta-6/June_Warehouse",
         "https://www.ign.com/wikis/gta-6/Backroom_Weed_Front"
+      ],
+      "menuRows": [
+        {
+          "name": "Operazioni scoperte",
+          "total": 3,
+          "voce": "Kingfisher"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 3,
+          "voce": "Kingfisher"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "Kingfisher"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "Kingfisher"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "Kingfisher"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 5,
+          "voce": "Kolt & Associates"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 5,
+          "voce": "Kolt & Associates"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "Kolt & Associates"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "Kolt & Associates"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "Kolt & Associates"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 2,
+          "voce": "M7"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 2,
+          "voce": "M7"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "M7"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "M7"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "M7"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 2,
+          "voce": "La Polilla Negra"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 2,
+          "voce": "La Polilla Negra"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "La Polilla Negra"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "La Polilla Negra"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "La Polilla Negra"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 4,
+          "voce": "Final Chapter"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 4,
+          "voce": "Final Chapter"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "Final Chapter"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "Final Chapter"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "Final Chapter"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 5,
+          "voce": "San4San"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 5,
+          "voce": "San4San"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "San4San"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "San4San"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "San4San"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 2,
+          "voce": "PTT Youngin$"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 2,
+          "voce": "PTT Youngin$"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "PTT Youngin$"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "PTT Youngin$"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "PTT Youngin$"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 3,
+          "voce": "The Guardia Brothers"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 3,
+          "voce": "The Guardia Brothers"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "The Guardia Brothers"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "The Guardia Brothers"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "The Guardia Brothers"
+        },
+        {
+          "name": "Operazioni scoperte",
+          "total": 13,
+          "voce": "Criminali"
+        },
+        {
+          "name": "Operazioni smantellate",
+          "total": 13,
+          "voce": "Criminali"
+        },
+        {
+          "name": "Merce delle operazioni rubata",
+          "total": null,
+          "voce": "Criminali"
+        },
+        {
+          "name": "Incontri",
+          "total": null,
+          "voce": "Criminali"
+        },
+        {
+          "name": "Membri uccisi",
+          "total": null,
+          "voce": "Criminali"
+        }
       ]
     },
     {
@@ -828,7 +1173,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "id": "act-ricettazione",
       "name": "Furto d'auto su commissione",
       "type": "attività",
@@ -852,6 +1197,34 @@
         "https://www.ign.com/wikis/gta-6/Chapter_3_Guide_and_Tips",
         "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/",
         "https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f"
+      ],
+      "menuRows": [
+        {
+          "name": "Vehicles Fenced",
+          "total": null,
+          "voce": "Contatti › Moses Watkins"
+        },
+        {
+          "name": "Cash Earned",
+          "total": null,
+          "voce": "Contatti › Moses Watkins"
+        },
+        {
+          "name": "Export List Completed",
+          "total": null,
+          "check": true,
+          "voce": "Contatti › Randy Kozlov"
+        },
+        {
+          "name": "Vehicles Fenced",
+          "total": null,
+          "voce": "Contatti › Randy Kozlov"
+        },
+        {
+          "name": "Cash Earned",
+          "total": null,
+          "voce": "Contatti › Randy Kozlov"
+        }
       ]
     },
     {
@@ -860,7 +1233,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "id": "act-fence-tips",
       "name": "Soffiate dagli NPC",
       "type": "attività",
@@ -884,6 +1257,58 @@
         "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "menuRows": [
+        {
+          "name": "Tips Completed",
+          "total": null,
+          "voce": "Contatti › Dunk Porter"
+        },
+        {
+          "name": "Narcotics Fenced",
+          "total": null,
+          "voce": "Contatti › Dunk Porter"
+        },
+        {
+          "name": "Jewellery Fenced",
+          "total": null,
+          "voce": "Contatti › Dunk Porter"
+        },
+        {
+          "name": "Marked Bills Fenced",
+          "total": null,
+          "voce": "Contatti › Dunk Porter"
+        },
+        {
+          "name": "Cash Earned",
+          "total": null,
+          "voce": "Contatti › Dunk Porter"
+        },
+        {
+          "name": "Robbery Tips Completed",
+          "total": null,
+          "voce": "Contatti › Yasmani Cabrera"
+        },
+        {
+          "name": "Narcotics Fenced",
+          "total": null,
+          "voce": "Contatti › Yasmani Cabrera"
+        },
+        {
+          "name": "Jewelry Fenced",
+          "total": null,
+          "voce": "Contatti › Yasmani Cabrera"
+        },
+        {
+          "name": "Marked Bills Fenced",
+          "total": null,
+          "voce": "Contatti › Yasmani Cabrera"
+        },
+        {
+          "name": "Cash Earned",
+          "total": null,
+          "voce": "Contatti › Yasmani Cabrera"
+        }
       ]
     },
     {
@@ -1112,7 +1537,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "id": "act-caccia-dettagli",
       "name": "Caccia: le missioni di Bret",
       "type": "attività",
@@ -1140,6 +1565,33 @@
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
         "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations_(Legendary_Animals)"
+      ],
+      "menuRows": [
+        {
+          "name": "Target Decks Completed",
+          "total": 15,
+          "voce": "Contatti › Bret Vogel"
+        },
+        {
+          "name": "Species Sold",
+          "total": null,
+          "voce": "Contatti › Bret Vogel"
+        },
+        {
+          "name": "Animals Sold",
+          "total": null,
+          "voce": "Contatti › Bret Vogel"
+        },
+        {
+          "name": "Most Sold Species",
+          "total": null,
+          "voce": "Contatti › Bret Vogel"
+        },
+        {
+          "name": "Cash Earned",
+          "total": null,
+          "voce": "Contatti › Bret Vogel"
+        }
       ]
     },
     {
@@ -1346,6 +1798,13 @@
           "source": "stampa",
           "text": "PowerPyx (25/11): è confermato che la meditazione del capitolo 1 sul balcone non conta per il trofeo «Mentalità positiva», perché non è un punto segnato sulla mappa."
         }
+      ],
+      "menuRows": [
+        {
+          "name": "Luoghi di meditazione trovati",
+          "total": 18,
+          "voce": "Collezioni › Esplorazione › Meditazioni"
+        }
       ]
     },
     {
@@ -1372,8 +1831,262 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "group": "Corse"
+      "updatedAt": "2026-11-25",
+      "group": "Corse",
+      "menuRows": [
+        {
+          "name": "Deep Roots",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Hamlet"
+        },
+        {
+          "name": "Power Station South",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Hamlet"
+        },
+        {
+          "name": "Power Station North",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Hamlet"
+        },
+        {
+          "name": "Leonida RC Raceway",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Watson Bay"
+        },
+        {
+          "name": "Watson Bay",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Watson Bay"
+        },
+        {
+          "name": "Marshland Animal Park",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Watson Bay"
+        },
+        {
+          "name": "Capri Train Station",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Capri"
+        },
+        {
+          "name": "Ravella Drive",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Capri"
+        },
+        {
+          "name": "Capri Lake",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Capri"
+        },
+        {
+          "name": "Kowaachobee Village",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Buckskin Swamp"
+        },
+        {
+          "name": "Swampy Sal's Safari Park",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Buckskin Swamp"
+        },
+        {
+          "name": "Camp Moonflower",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Buckskin Swamp"
+        },
+        {
+          "name": "Navitrak",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Balsero"
+        },
+        {
+          "name": "Apollo Aggregates",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Balsero"
+        },
+        {
+          "name": "Tisha-Wocka Flea Market",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Balsero"
+        },
+        {
+          "name": "Future Leonida Art Museum",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Downtown"
+        },
+        {
+          "name": "Shoreline Market",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Downtown"
+        },
+        {
+          "name": "Wildland Zoo",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Downtown"
+        },
+        {
+          "name": "Avarice Petroleum",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Dalton Island"
+        },
+        {
+          "name": "The Jamaica",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Dalton Island"
+        },
+        {
+          "name": "Ivory Towers",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Dalton Island"
+        },
+        {
+          "name": "Leaf Links",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Vice Beach"
+        },
+        {
+          "name": "Vice Regal Hotel",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Vice Beach"
+        },
+        {
+          "name": "St. Vitus Medical Center",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Vice Beach"
+        },
+        {
+          "name": "Hot Skidz",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Waning Sands"
+        },
+        {
+          "name": "Thundergolf",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Waning Sands"
+        },
+        {
+          "name": "Evergreen Mall",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Waning Sands"
+        },
+        {
+          "name": "Captain O'Malley Marina",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Ambrosia"
+        },
+        {
+          "name": "Allied Crystal",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Ambrosia"
+        },
+        {
+          "name": "Waste Transfer Services",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Ambrosia"
+        },
+        {
+          "name": "Manifest Canyon",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Port Gellhorn"
+        },
+        {
+          "name": "Red Apple Orchard",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Port Gellhorn"
+        },
+        {
+          "name": "Port Gellhorn",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Port Gellhorn"
+        },
+        {
+          "name": "Draper Island Terminal",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Draper Island"
+        },
+        {
+          "name": "Draper Refinery East",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Draper Island"
+        },
+        {
+          "name": "Draper Refinery West",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Draper Island"
+        },
+        {
+          "name": "Abandoned Mining Pit",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Moreau Sawmill"
+        },
+        {
+          "name": "Adler Creek",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Moreau Sawmill"
+        },
+        {
+          "name": "Macalister Gold Mine",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Moreau Sawmill"
+        },
+        {
+          "name": "Millport",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Millport"
+        },
+        {
+          "name": "Rushwood Logging",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Millport"
+        },
+        {
+          "name": "Tallaloko Lakeside Resort",
+          "total": null,
+          "check": true,
+          "voce": "Top Fun Drones - Millport"
+        }
+      ]
     },
     {
       "id": "act-videogiochi",
@@ -1797,8 +2510,135 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "group": "Corse"
+      "updatedAt": "2026-11-25",
+      "group": "Corse",
+      "menuRows": [
+        {
+          "name": "Discovered",
+          "total": 130,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Completed",
+          "total": 130,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Challenges Completed",
+          "total": 130,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Completed – Vice-Dale County",
+          "total": 55,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Completed – Mariana County",
+          "total": 17,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Completed – Leonard County",
+          "total": 13,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Completed – Lummox County",
+          "total": 16,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Completed – Kelly County",
+          "total": 29,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Challenges Completed – Vice-Dale County",
+          "total": 55,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Challenges Completed – Mariana County",
+          "total": 17,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Challenges Completed – Leonard County",
+          "total": 13,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Challenges Completed – Lummox County",
+          "total": 16,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Challenges Completed – Kelly County",
+          "total": 29,
+          "voce": "Stunt Jumps"
+        },
+        {
+          "name": "Discovered",
+          "total": 202,
+          "voce": "Under the Bridges"
+        },
+        {
+          "name": "Completed",
+          "total": 202,
+          "voce": "Under the Bridges"
+        },
+        {
+          "name": "Completed – Vice-Dale County",
+          "total": 67,
+          "voce": "Under the Bridges"
+        },
+        {
+          "name": "Completed – Mariana County",
+          "total": 35,
+          "voce": "Under the Bridges"
+        },
+        {
+          "name": "Completed – Leonard County",
+          "total": 32,
+          "voce": "Under the Bridges"
+        },
+        {
+          "name": "Completed – Lummox County",
+          "total": 17,
+          "voce": "Under the Bridges"
+        },
+        {
+          "name": "Completed – Kelly County",
+          "total": 51,
+          "voce": "Under the Bridges"
+        },
+        {
+          "name": "Discovered",
+          "total": 40,
+          "voce": "Knife Flights"
+        },
+        {
+          "name": "Completed",
+          "total": 40,
+          "voce": "Knife Flights"
+        },
+        {
+          "name": "Discovered",
+          "total": 25,
+          "voce": "Base Jumps"
+        },
+        {
+          "name": "Completed",
+          "total": 25,
+          "voce": "Base Jumps"
+        },
+        {
+          "name": "Par Times Beaten",
+          "total": 25,
+          "voce": "Base Jumps"
+        }
+      ]
     },
     {
       "id": "act-sfide",
@@ -1867,11 +2707,43 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "group": "Lavoretti e crimini",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+      ],
+      "menuRows": [
+        {
+          "name": "ATMs",
+          "total": null,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Payday Loans",
+          "total": 7,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Fleeca Banks",
+          "total": 8,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Shorefront Banks",
+          "total": 6,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Lombanks",
+          "total": 6,
+          "voce": "Rapine"
+        },
+        {
+          "name": "Independent Banks",
+          "total": 2,
+          "voce": "Rapine"
+        }
       ]
     },
     {
@@ -1901,7 +2773,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "group": "Lavoretti e crimini",
       "extras": [
         {
@@ -1915,6 +2787,34 @@
       ],
       "moreSources": [
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/"
+      ],
+      "menuRows": [
+        {
+          "name": "Kitty Litter Operation Shut Down",
+          "total": null,
+          "check": true,
+          "voce": "Contatti › Tyrone Russo"
+        },
+        {
+          "name": "Narcotics Fenced",
+          "total": null,
+          "voce": "Contatti › Tyrone Russo"
+        },
+        {
+          "name": "Jewelry Fenced",
+          "total": null,
+          "voce": "Contatti › Tyrone Russo"
+        },
+        {
+          "name": "Marked Bills Fenced",
+          "total": null,
+          "voce": "Contatti › Tyrone Russo"
+        },
+        {
+          "name": "Cash Earned",
+          "total": null,
+          "voce": "Contatti › Tyrone Russo"
+        }
       ]
     },
     {
