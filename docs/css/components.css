@@ -2858,3 +2858,4 @@ span.cpill { cursor: default; }
 .pcup.is-on > span:first-child { filter: none; opacity: 1; }
 .pcup.is-on b::after { content: " ✓"; color: var(--teal); }
 .phead2 + .pcup { margin-top: calc(-1 * var(--s-2)); }
+.section-head + .pcup { margin-top: var(--s-3); } .pcup + .pcup { margin-top: calc(-1 * var(--s-2)); }

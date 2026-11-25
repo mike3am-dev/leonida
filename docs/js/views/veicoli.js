@@ -72,6 +72,8 @@ export function render(params, query) {
   const q = fold(query.q).trim();
   const tools = `<div class="wtools wtools--one"><input class="input" type="search" placeholder="Cerca un veicolo da mettere nel garage…" value="${esc(query.q || '')}" data-vehicle-q aria-label="Cerca un veicolo" autocomplete="off" autocorrect="off" enterkeyhint="search"></div>`;
   const head = '<a class="vback pback" href="#/progressi">‹ Progressi</a>' + sectionHead(section, `${found} / ${total} scoperti`);
+  // trofei collegati ai veicoli: una riga sola ciascuno, come nelle altre pagine di Progressi (progressi.json → veicoli.trophies)
+  const cups = ((db.progressi || []).find((n) => n.id === 'veicoli')?.trophies || []).map((id) => byId(id)).filter(Boolean).map((t) => { const on = !!progress.get().trophies?.[t.id], hid = spoiler.isHidden(t) && !on; return `<p class="pcup ${on ? 'is-on' : ''}"><span aria-hidden="true">🏆</span><span><b>${hid ? 'Un trofeo nascosto' : esc(t.name)}</b>${hid ? '' : ` · ${esc(t.description || '')}`}</span></p>`; }).join('');
 
   if (q) {
     const hits = all.filter((v) => fold(`${v.name} ${v.manufacturer || ''} ${v.realModel || ''} ${classLabel(v.class)}`).includes(q));
@@ -123,7 +125,7 @@ export function render(params, query) {
   queueMicrotask(() => { const r = document.querySelector('.vtabs:not(.vtabs--sheet)'); if (!r) return;
     if (tabsX != null) { r.scrollLeft = tabsX; return; }
     const on = r.querySelector('[aria-selected="true"]'); if (on && g !== groups()[0]) r.scrollLeft = on.offsetLeft - r.offsetLeft - 8; });
-  const left = `${head}${tools}${garage}${tabs}${body}`;
+  const left = `${head}${c ? "" : cups}${tools}${garage}${tabs}${body}`;
   return { left, right: '', show: 'left', accent: section.accent, title: 'Veicoli' };
 }
 
