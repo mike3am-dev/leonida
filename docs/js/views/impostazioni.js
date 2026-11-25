@@ -62,7 +62,7 @@ export function render() {
 export function bind(root, rerender, { applyTheme, checkUpdate }) {
   root.addEventListener('click', async (e) => {
     const sw = e.target.closest('[data-switch]');
-    if (sw) { progress.setSetting(sw.dataset.switch, sw.getAttribute('aria-checked') !== 'true'); rerender(); return; }
+    if (sw) { progress.setSetting(sw.dataset.switch, sw.getAttribute('aria-checked') !== 'true'); document.documentElement.dataset.avvisi = progress.settings().avvisi === false ? '0' : document.documentElement.dataset.avvisi || '0'; rerender(); return; }
     const th = e.target.closest('[data-theme-set]');
     if (th) { progress.setSetting('theme', th.dataset.themeSet); applyTheme(); rerender(); return; }
     if (e.target.closest('[data-export]')) {

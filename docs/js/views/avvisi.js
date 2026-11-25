@@ -15,7 +15,8 @@ const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || null;
 const write = (s) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
 let pending = null;   // { items: [{ kind, text, href }], snap }
 
-export const count = () => pending?.items.length || 0;
+const on = () => progress.settings().avvisi !== false;   // si spengono da Impostazioni › Profilo
+export const count = () => (on() ? pending?.items.length || 0 : 0);
 const paint = () => { document.documentElement.dataset.avvisi = count() ? '1' : '0'; };
 
 /** Confronta la fotografia vecchia con quella di adesso */
@@ -36,7 +37,7 @@ export function diff(old, now) {
 
 /** Da chiamare all'apertura: legge banda e Scatti, prepara gli avvisi */
 export async function check(onReady) {
-  if (!cloud.account() || progress.settings().banda === false) return;
+  if (!cloud.account() || progress.settings().banda === false || !on()) return;
   try {
     const [rows, shots] = await Promise.all([cloud.call('banda'), cloud.call('scatti_lista').catch(() => [])]);
     const list = (rows || []).map((r) => ({ nick: r.nick, me: r.sei_tu, s: summary(r.sei_tu ? progress.get() : r.progressi) })).sort((x, y) => y.s.pct - x.s.pct || y.s.tro - x.s.tro);

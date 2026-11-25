@@ -56,6 +56,8 @@ export function panelHtml({ compact = false } = {}) {
         <button class="btn" type="submit">Cambia nick</button></form>`}
       ${compact ? '' : `<div class="switch-row"><div><div>Mostrami nella banda</div><p>Gli amici vedono il tuo nick e le tue percentuali (mai l'email né gli appunti).</p></div>
         <button class="switch" role="switch" aria-checked="${progress.settings().banda !== false}" data-switch="banda" aria-label="Mostrami nella banda"></button></div>`}
+      ${compact ? '' : `<div class="switch-row"><div><div>Avvisi dalla banda</div><p>In cima a Gioca: membri nuovi, sorpassi in classifica, foto nuove.</p></div>
+        <button class="switch" role="switch" aria-checked="${progress.settings().avvisi !== false}" data-switch="avvisi" aria-label="Avvisi dalla banda"></button></div>`}
       ${compact ? '' : `<div class="btn-row"><button class="btn btn--solid" type="button" data-cloud-now>Salva progressi</button>
       <button class="btn btn--ghost" type="button" data-cloud-out>Esci</button></div>`}
       ${compact ? '' : `<p class="small muted acct__admin">${cloud.isAdmin() ? 'Su questo telefono sei <b>admin</b>: puoi cancellare qualsiasi foto e commento degli Scatti. <button type="button" class="linkbtn small" data-admin-out>Smetti di essere admin</button>' : '<button type="button" class="linkbtn small" data-admin-in>Ho un codice admin</button>'}</p>`}
