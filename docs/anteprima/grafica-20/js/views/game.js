@@ -20,7 +20,7 @@ function numbers() {
   const chars = vis(db.characters || []);
   return {
     missioni: `${s.missions.done} / ${s.missions.total} fatte`,
-    meccaniche: `${vis(db.meccaniche || []).length} schede`,
+    meccaniche: `${vis(db.meccaniche || []).filter((m) => m.id !== 'mec-trucchi').length} schede`,   // i Trucchi hanno la loro pagina: stesso conto della pagina Come si gioca
     mappa: `${vis(db.districts || []).filter((d) => d.id !== 'dis-da-collocare').length} regioni`,
     personaggi: `${chars.filter(isMet).length} / ${chars.length} incontrati`,
     armi: `${vis(db.weapons || []).filter((w) => st.owned?.[w.id]).length} / ${vis(db.weapons || []).length} nello zaino`,
