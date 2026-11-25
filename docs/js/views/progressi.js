@@ -8,7 +8,7 @@ import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { byId } from '../data.js';
-import { vis, isMet, mini } from './shared.js';
+import { vis, isMet, mini, sectionHead, sectionOf, stats } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { showSheet } from '../ui/sheet.js';
 import { vehicleCounts } from './veicoli.js';
@@ -54,7 +54,7 @@ function index() {
     return `<${to ? `a href="${to}"` : 'div'} class="gtile ptile ${tracked ? '' : 'ptile--off'} ${tracked && r.total && r.done >= r.total ? 'is-full' : ''}" style="--h:${n.hue ?? 172}">
         <span class="gtile__icon" aria-hidden="true"><svg><use href="#n-${esc(n.icon || 'progressi')}"/></svg></span>
         <span class="gtile__text"><span class="gtile__name">${esc(n.name)}</span><span class="gtile__num">${tracked ? `<b>${r.done}</b> / ${r.total}` : (n.total || r?.total || '')}</span>${tracked ? bar(r) : ''}</span></${to ? 'a' : 'div'}>`; };
-  return `<header class="ghead"><h1>Progressi</h1></header>
+  return `${sectionHead(sectionOf('progressi'), `${stats().pct}% di GTA VI`)}
     <div class="ggrid ggrid--prog">${(db.progressi || []).map(tile).join('')}</div>`;
 }
 
@@ -87,7 +87,9 @@ const whereOpen = new Set();
 const PAL = [335, 24, 44, 130, 172, 205, 265, 300, 0, 95];
 const hueOf = (n, k) => PAL[(Math.max(0, PAL.indexOf(n.hue)) + k) % PAL.length];
 /** I collezionabili di una categoria-elenco */
-const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value));
+const az = (a, b) => String(a).localeCompare(String(b), 'it', { sensitivity: 'base', numeric: true });
+/** In ordine alfabetico (Mike, 27/11): è più facile trovare la riga da spuntare */
+const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value)).sort((a, b) => az(a.name, b.name));
 /** { done, total, on, n } di una categoria */
 function catCount(c, st) {
   if (c.single) { const l = leaf(c.single, st); return i18n(l, c.single); }
@@ -111,10 +113,11 @@ function page(n) {
       const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto';
       return `<div class="scat ptile3 ptile3--act ${done ? 'is-full' : ''}" style="--h:${hueOf(n, kk)}">
         ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
+        ${(i.trophies || []).length ? '<span class="ptile3__cup" title="C\'è un trofeo collegato" aria-label="Trofeo collegato">🏆</span>' : ''}
         ${covered || !c.desc ? '' : `<button type="button" class="ptile3__i" data-prog-info="${esc(n.id)}/${esc(c.id)}" aria-label="Che cos'è">i</button>`}
         <span class="scat__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
         ${i.counter ? `<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(i.counter)}" data-d="-1" data-max="${i.total || ''}" aria-label="Uno in meno">−</button><b>${l.n}${i.total ? `<span> / ${i.total}</span>` : ''}</b><button type="button" data-prog-step="${esc(i.counter)}" data-d="1" data-max="${i.total || ''}" aria-label="Uno in più">+</button></span>`
-          : `<button type="button" class="ptile3__have ${l.on ? 'is-on' : ''}" role="checkbox" aria-checked="${l.on}" data-prog-${dk}="${esc(dv)}"><svg aria-hidden="true"><use href="#i-check"/></svg>${label}</button>`}</div>`; }
+          : `<button type="button" class="ptile3__have ${l.on ? 'is-on' : ''}" role="checkbox" aria-checked="${l.on}" data-prog-${dk}="${esc(dv)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>${label}</button>`}</div>`; }
     return `<a class="scat ptile3 ${done ? 'is-full' : ''}" href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
         ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
         <b class="scat__n">${r.single ? (r.on ? '✓' : '—') : `${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}`}</b>
@@ -159,7 +162,7 @@ function sheet(n, c) {
   else if (c.single) { const i = c.single, l = leaf(i, st); const [k, v] = i.owned ? ['owned', i.owned] : i.collected ? ['coll', i.collected] : i.met ? ['met', i.met] : ['check', i.check];
     const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto'; const to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
     body = `<ul class="slist">${tick(l.on, `data-prog-${k}="${esc(v)}"`, label)}</ul>${to ? `<a class="pcf__link" href="${to}">Apri la scheda ›</a>` : ''}`; }
-  else if (c.items) body = `<ul class="slist">${c.items.map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met]; return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name)); }).join('')}</ul>`;
+  else if (c.items) body = `<ul class="slist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met]; return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name)); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
     body = `<ul class="slist">${listOf(c.list).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), x.directions || '', x.id)).join('')}</ul>`; }
   const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
@@ -184,7 +187,8 @@ export function bind(root, rerender) {
     if (inf) { const [nid, cid] = inf.dataset.progInfo.split('/'); const n = (db.progressi || []).find((x) => x.id === nid); const c = n && sections(n).flatMap((x) => x.cats).find((x) => x.id === cid); if (!c) return;
       const i = c.single || {}, to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
       const body = document.createElement('div');
-      body.innerHTML = `<p class="pinfo"><span class="pinfo__e" aria-hidden="true">${esc(c.emoji || '')}</span>${esc(c.desc || '')}</p>${to ? `<div class="actions" style="margin-bottom:0"><a class="btn btn--ghost" href="${to}">Scheda completa</a></div>` : ''}`;
+      const cups = (i.trophies || []).map((id) => byId(id)).filter(Boolean).map((t) => `<p class="pinfo pinfo--cup"><span class="pinfo__e" aria-hidden="true">🏆</span><span><b>${spoiler.isHidden(t) ? 'Un trofeo nascosto' : `Trofeo «${esc(t.name)}»`}</b>${spoiler.isHidden(t) ? '' : `<br>${esc(t.description || '')}`}</span></p>`).join('');
+      body.innerHTML = `<p class="pinfo"><span class="pinfo__e" aria-hidden="true">${esc(c.emoji || '')}</span>${esc(c.desc || '')}</p>${cups}${to ? `<div class="actions" style="margin-bottom:0"><a class="btn btn--ghost" href="${to}">Scheda completa</a></div>` : ''}`;
       body.addEventListener('click', (ev) => { if (ev.target.closest('a')) setTimeout(() => document.querySelector('.sheet-backdrop')?.click(), 0); });
       showSheet({ title: c.name, body }); return; }
     const w = e.target.closest('[data-prog-where]');
