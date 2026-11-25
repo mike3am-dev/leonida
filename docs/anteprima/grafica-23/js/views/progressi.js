@@ -16,8 +16,8 @@ import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
 
 /** Le pagine che stanno dentro «Progressi» (barra dei telefoni, pulsante «‹ Progressi», fila del Duo) */
-/** Veicoli e Armi stanno dentro Progressi ovunque; `wide`: sui telefoni anche Missioni (sul Duo ha la sua voce nella fila, Mike ci va sempre da lì) */
-export const isProgressPath = (p, wide = false) => ['/progressi', '/collezionabili', '/sfide', '/veicoli', '/armi', '/trofei', ...(wide ? ['/missioni'] : [])].some((x) => p === x || p.startsWith(x + '/'));
+/** Veicoli e Armi stanno dentro Progressi ovunque; `wide`: sui telefoni anche Missioni e Trofei (sul Duo hanno la loro voce nella fila) */
+export const isProgressPath = (p, wide = false) => ['/progressi', '/collezionabili', '/sfide', '/veicoli', '/armi', ...(wide ? ['/missioni', '/trofei'] : [])].some((x) => p === x || p.startsWith(x + '/'));
 
 /** Stato di una voce-foglia che si spunta o si conta da qui: { on } oppure { n, total } */
 function leaf(i, st) {
