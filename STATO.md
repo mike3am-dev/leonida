@@ -1,6 +1,6 @@
 # LEONIDA — stato dei lavori e passaggio di consegne
 
-Aggiornato il 25 novembre 2026 (giro di caccia 11), versione live **v2.0.0** (pubblicata il 25/11 dalla chat Pubblicazione); il lavoro nuovo si fa sul ramo **`sviluppo`**. Da leggere insieme a `CLAUDE.md` (regole, routine, «Le chat di Leonida»). Questo file dice **dove siamo, cosa manca, come lavora Mike**. Le sezioni 2 e 4b-4m sono storiche (prima dell'uscita): lo stato di oggi è nella sezione 0 e nelle sezioni 4, 4o-4z, 5-5e.
+Aggiornato il 25 novembre 2026 (giro di caccia 11), versione live **v2.0.1** (pubblicata il 25/11 dalla chat Pubblicazione); il lavoro nuovo si fa sul ramo **`sviluppo`**. Da leggere insieme a `CLAUDE.md` (regole, routine, «Le chat di Leonida»). Questo file dice **dove siamo, cosa manca, come lavora Mike**. Le sezioni 2 e 4b-4m sono storiche (prima dell'uscita): lo stato di oggi è nella sezione 0 e nelle sezioni 4, 4o-4z, 5-5e.
 
 ## 0. Da dove ripartire (passaggio di consegne del 20/11 sera)
 Da qui Mike lavora con più chat (Caccia e news · Dal gioco · Grafica e nuove funzioni · Bug · Pubblicazione: CLAUDE.md «Le chat di Leonida»). Tutte partono dal ramo `sviluppo`.
@@ -40,7 +40,7 @@ Pubblicata al «pubblica la 2.0» di Mike, che ha confermato di aver lanciato la
 - **Attenzione alla migrazione**: nessun formato cambiato; campi nuovi e facoltativi nello stato (`checks` con chiavi `prog:…` e `sfida:…`, `counters`, `playHours`, `crime`). Le vecchie spunte `activities` e `lmk-…` restano salvate ma non contano più nella percentuale: qualcuno può scendere di qualche punto (dirlo nel changelog: «la percentuale è stata ricalcolata»).
 - **Cose note non finite (non bloccano)**: nomi inglesi di gare, droni, operazioni e sfide; simboli delle bande scelti da noi tranne i Kingfisher; Fenicotteri 59/125 e Stili 52/79; contatori dentro le attività (righe del gioco) non fatti; il gioco scrive «Progresso», noi «Progressi» (Mike non ha chiesto di cambiarlo).
 
-## 0-ter. Scatti: polvere magica sulle foto spoiler (chat Grafica, 27/11, dopo la 2.0) — approvato da Mike, su `sviluppo` (anteprima `grafica-30`), va online con la prossima versione
+## 0-ter. Scatti: polvere magica sulle foto spoiler (chat Grafica, 27/11, dopo la 2.0) — approvato da Mike, **online con la v2.0.1** (25/11, «vai di 2.0.1 con spoiler foto»)
 - Le foto con spoiler non sono più sfocate: stanno sotto la polvere magica (`spoiler.ink`, `.shot__ink`): un tocco le scopre, il secondo le apre. Etichetta in alto «Spoiler» o «Spoiler · capitolo N». La propria foto si vede sempre.
 - Chi carica o modifica sceglie: nessuno spoiler · **«Sì: coprila per tutti»** (`spoiler = 9`, valore già accettato dal server) · «Sì, fino al capitolo N» (come prima: coperta solo per chi non c'è arrivato).
 - Nei fogli «Nuovo scatto» e «Modifica la foto» zona e spoiler si scelgono con pastiglie (`picks()` in scatti.js), non più con le tendine di sistema.
