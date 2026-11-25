@@ -10,6 +10,7 @@ import { esc } from '../ui/dom.js';
 import { byId } from '../data.js';
 import { vis, isMet, mini } from './shared.js';
 import * as spoiler from '../spoiler.js';
+import { showSheet } from '../ui/sheet.js';
 import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
 
@@ -104,6 +105,16 @@ function page(n) {
   const tile = (c) => { const r = catCount(c, st); const covered = c.single?.met && !r.on && c.single.chapter > reached;
     const done = r.on || (!r.single && !r.counter && r.total && r.done >= r.total);
     const face = c.single?.met && !covered ? byId(c.single.met) : null;
+    // Voci senza sottocategorie (Attrezzatura, Contatti, Rapine): si spunta o si conta dal tassello, la «i» apre due righe di spiegazione
+    if (c.single) { const i = c.single, l = leaf(i, st), kk = k++;
+      const [dk, dv] = i.owned ? ['owned', i.owned] : i.met ? ['met', i.met] : i.collected ? ['coll', i.collected] : ['check', i.check || ''];
+      const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto';
+      return `<div class="scat ptile3 ptile3--act ${done ? 'is-full' : ''}" style="--h:${hueOf(n, kk)}">
+        ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
+        ${covered || !c.desc ? '' : `<button type="button" class="ptile3__i" data-prog-info="${esc(n.id)}/${esc(c.id)}" aria-label="Che cos'è">i</button>`}
+        <span class="scat__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
+        ${i.counter ? `<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(i.counter)}" data-d="-1" data-max="${i.total || ''}" aria-label="Uno in meno">−</button><b>${l.n}${i.total ? `<span> / ${i.total}</span>` : ''}</b><button type="button" data-prog-step="${esc(i.counter)}" data-d="1" data-max="${i.total || ''}" aria-label="Uno in più">+</button></span>`
+          : `<button type="button" class="ptile3__have ${l.on ? 'is-on' : ''}" role="checkbox" aria-checked="${l.on}" data-prog-${dk}="${esc(dv)}"><svg aria-hidden="true"><use href="#i-check"/></svg>${label}</button>`}</div>`; }
     return `<a class="scat ptile3 ${done ? 'is-full' : ''}" href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
         ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
         <b class="scat__n">${r.single ? (r.on ? '✓' : '—') : `${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}`}</b>
@@ -145,6 +156,13 @@ export function render(params) {
 
 export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
+    const inf = e.target.closest('[data-prog-info]');
+    if (inf) { const [nid, cid] = inf.dataset.progInfo.split('/'); const n = (db.progressi || []).find((x) => x.id === nid); const c = n && sections(n).flatMap((x) => x.cats).find((x) => x.id === cid); if (!c) return;
+      const i = c.single || {}, to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
+      const body = document.createElement('div');
+      body.innerHTML = `<p class="pinfo"><span class="pinfo__e" aria-hidden="true">${esc(c.emoji || '')}</span>${esc(c.desc || '')}</p>${to ? `<div class="actions" style="margin-bottom:0"><a class="btn btn--ghost" href="${to}">Scheda completa</a></div>` : ''}`;
+      body.addEventListener('click', (ev) => { if (ev.target.closest('a')) setTimeout(() => document.querySelector('.sheet-backdrop')?.click(), 0); });
+      showSheet({ title: c.name, body }); return; }
     const w = e.target.closest('[data-prog-where]');
     if (w) { const id = w.dataset.progWhere; if (whereOpen.has(id)) whereOpen.delete(id); else whereOpen.add(id); w.closest('.sitem')?.classList.toggle('is-open'); return; }
     const b = e.target.closest('[data-prog-check],[data-prog-owned],[data-prog-coll],[data-prog-met],[data-prog-step]'); if (!b) return;

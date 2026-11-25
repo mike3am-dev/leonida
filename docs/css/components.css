@@ -2791,3 +2791,14 @@ html[data-posture="closed"] .ptile2 { aspect-ratio: 5 / 4; }
 html[data-posture="closed"] .ptls3 { grid-template-columns: 1fr 1fr; }
 html[data-posture="closed"] .ptile3 { min-height: 140px; }
 .shead__lore { grid-column: 1 / -1; margin: 0; font-family: var(--font-display); font-style: italic; font-size: 1.05rem; line-height: 1.4; color: rgba(255, 255, 255, .88); }
+/* Voci senza sottocategorie: spunta veloce e «i» sul tassello (Mike, 26/11 sera) */
+.ptile3--act { min-height: 170px; }
+.ptile3__i { position: absolute; top: 10px; right: 10px; width: 30px; height: 30px; border-radius: 50%; border: var(--hair) solid rgba(255, 255, 255, .35); background: rgba(10, 8, 16, .5); color: #fff; font: italic 700 1rem var(--font-display); cursor: pointer; }
+.ptile3__have { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 38px; padding: 6px 12px; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, .5); background: rgba(10, 8, 16, .35); color: #fff; font: 700 .9rem var(--font-ui, inherit); cursor: pointer; }
+.ptile3__have svg { width: 16px; height: 16px; opacity: .35; }
+.ptile3__have.is-on { background: var(--teal); border-color: var(--teal); color: #0b0a0f; } .ptile3__have.is-on svg { opacity: 1; }
+.pstep--tile { grid-template-columns: 36px minmax(0, 1fr) 36px; }
+.pstep--tile b { font: italic 600 1.2rem var(--font-display); color: #fff; } .pstep--tile b span { font-size: .8em; opacity: .7; }
+.pstep--tile button { width: 36px; height: 36px; border-color: rgba(255, 255, 255, .5); color: #fff; background: rgba(10, 8, 16, .35); }
+.pinfo { display: flex; gap: var(--s-3); align-items: flex-start; margin: 0 0 var(--s-3); font-family: var(--font-display); font-style: italic; font-size: 1.1rem; line-height: 1.4; }
+.pinfo__e { font-size: 2.2rem; line-height: 1; font-style: normal; }
