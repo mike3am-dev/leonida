@@ -21,7 +21,7 @@ function index(q) {
     : needle ? `<div class="mgrid">${list.map(card).join('') || '<p class="muted small">Niente con questa parola.</p>'}</div>`
     : GROUPS.map(([g, emoji, sub]) => { const l = list.filter((m) => m.group === g); return l.length ? `<div class="group-head"><span class="group-head__emoji" aria-hidden="true">${emoji}</span><div><h2>${esc(g)}</h2><p>${esc(sub)}</p></div></div><div class="mgrid">${l.map(card).join('')}</div>` : ''; }).join('')
       + (() => { const rest = list.filter((m) => !GROUPS.some(([g]) => g === m.group)); return rest.length ? `<div class="mgrid">${rest.map(card).join('')}</div>` : ''; })();
-  const acts = vis(db.activities || []).filter((a) => a.group);
+  const acts = vis(db.activities || []).filter((a) => a.group && !a.challenges && !a.challengeHub);   // le sfide hanno la loro sezione
   const AG = ['Corse', 'Sport acquatici', 'Pesca e caccia', 'Sport e fitness', 'Lavoretti e crimini', 'Svago'];
   const actBlock = needle || !acts.length ? '' : `<div class="group-head"><span class="group-head__emoji" aria-hidden="true">🎯</span><div><h2>Attività</h2><p>Cosa fare fuori dalle missioni</p></div></div>
     <div class="filters" data-act-filters><button class="filter" type="button" aria-pressed="true" data-act-f="">Tutte</button>${AG.filter((g) => acts.some((a) => a.group === g)).map((g) => `<button class="filter" type="button" aria-pressed="false" data-act-f="${esc(g)}">${esc(g)}</button>`).join('')}</div>

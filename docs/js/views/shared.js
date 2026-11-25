@@ -15,6 +15,7 @@ export const SECTIONS = [
   { id: 'garage', num: 7, title: 'Veicoli', path: '/veicoli', icon: 'car', accent: 'orange', hue: 205, tagline: 'Auto, moto, barche e velivoli, come nel gioco', bg: 'oceandrive.jpg' },
   { id: 'collezionabili', num: 8, title: 'Collezionabili', path: '/collezionabili', icon: 'star', accent: 'teal', hue: 95, tagline: 'Tutto quello che c’è da trovare', bg: 'palme.jpg' },
   { id: 'trofei', num: 9, title: 'Trofei', path: '/trofei', icon: 'trophy', accent: 'orange', hue: 44, tagline: 'La strada verso il Platino', bg: 'palme.jpg' },
+  { id: 'sfide', num: 10, title: 'Sfide', path: '/sfide', icon: 'target', accent: 'orange', hue: 14, tagline: 'Le 80 sfide, categoria per categoria', bg: 'oceandrive.jpg' },
   { id: 'banda', num: 10, title: 'La banda', path: '/banda', icon: 'person', accent: 'magenta', hue: 300, tagline: 'Tu e i tuoi amici: chi è più avanti', bg: 'palme.jpg' },
   { id: 'radio', num: 11, title: 'Radio', path: '/cultura', icon: 'radio', accent: 'orange', hue: 350, tagline: 'Le stazioni e la colonna sonora', bg: 'molo-album.jpg' },
   { id: 'mondo', num: 12, title: 'Mondo', path: '/mondo', icon: 'globe', accent: 'teal', hue: 190, tagline: 'Marchi, app, gang, polizia, TV', bg: 'stripclub.jpg' },
@@ -65,11 +66,13 @@ export function pesata(parts) {
 }
 /** 0,4% · 3,8% · 12% · 100%: un decimale finché è sotto il 10, poi intero (mai 100 se manca qualcosa) */
 export const pctLabel = (x) => (x >= 100 ? '100' : x >= 10 ? String(Math.min(99, Math.floor(x))) : (Math.floor(x * 10) / 10).toLocaleString('it-IT'));
+/** Le voci delle sfide dentro activities.json: non sono attività da segnare, hanno la loro sezione */
+export const isChallenge = (a) => !!(a.challengeHub || a.challenges);
 export function stats() {
   const st = progress.get();
   const missions = vis(db.missions);
   const cols = vis(db.collectibles);
-  const acts = vis(db.activities);
+  const acts = vis(db.activities).filter((a) => !isChallenge(a));   // le sfide hanno la loro sezione (views/sfide.js)
   const mDone = missions.filter((m) => st.missions[m.id]?.state === 'completata').length;
   const cDone = cols.filter((c) => st.collectibles[c.id]).length;
   const aDone = acts.filter((a) => st.activities[a.id] === 'completata').length;

@@ -25,13 +25,13 @@ export function summary(st) {
   for (const m of main) if (st.missions?.[m.id]?.state) cap = Math.max(cap, acts.find((a) => a.id === m.actId)?.number || 0);
   const trophies = vis(db.trophies || []).filter((t) => st.trophies?.[t.id]);
   const colls = vis(db.collectibles || []).filter((c) => st.collectibles?.[c.id]);
-  const actsDone = vis(db.activities || []).filter((a) => st.activities?.[a.id] === 'completata');
+  const actsDone = vis(db.activities || []).filter((a) => !a.challenges && !a.challengeHub).filter((a) => st.activities?.[a.id] === 'completata');
   const mainDone = main.filter((m) => done(m.id)).length, sideDone = side.filter((m) => done(m.id)).length;
   const nColl = vis(db.collectibles || []).length, nTro = vis(db.trophies || []).length;
-  const lmk = landmarkIds(), lDone = lmk.filter((id) => st.collectibles?.[id]).length, nAtt = vis(db.activities || []).length;
+  const lmk = landmarkIds(), lDone = lmk.filter((id) => st.collectibles?.[id]).length, nAtt = vis(db.activities || []).filter((a) => !a.challenges && !a.challengeHub).length;
   return {
     cap, mainDone, mainTot: main.length, sideDone, sideTot: side.length,
-    tro: trophies.length, troTot: nTro, coll: colls.length, collTot: nColl, att: actsDone.length, attTot: vis(db.activities || []).length,
+    tro: trophies.length, troTot: nTro, coll: colls.length, collTot: nColl, att: actsDone.length, attTot: nAtt,
     pct: pesata({ storia: { done: mainDone, total: main.length }, trofei: { done: trophies.length, total: nTro },
       attivita: { done: actsDone.length + sideDone, total: nAtt + side.length }, collezionabili: { done: colls.length + lDone, total: nColl + lmk.length } }),
   };

@@ -22,6 +22,7 @@ import * as ricerca from './views/ricerca.js';
 import * as veicoli from './views/veicoli.js';
 import * as novita from './views/novita.js';
 import * as trofei from './views/trofei.js';
+import * as sfide from './views/sfide.js';
 import * as armi from './views/armi.js';
 import * as meccaniche from './views/meccaniche.js';
 import * as criminale from './views/criminale.js';
@@ -87,6 +88,7 @@ const views = {
   '/news/:id?': novita.render,
   '/mondo/:id?': (p, q) => editoriale.renderMondo(p, q),
   '/trofei': (p, q) => trofei.render(p, q),
+  '/sfide/:id?': (p) => sfide.render(p),
   '/collezionabili': collezionabili.render,
   '/personaggi/:id?': (p, q) => editoriale.renderPersonaggi(p, q),
   '/cultura/:id?': (p, q) => editoriale.renderCultura(p, q),
@@ -249,6 +251,7 @@ function bindGlobal() {
   ricerca.bind(root);
   veicoli.bind(root, rerender);
   trofei.bind(root, rerender);
+  sfide.bind(root, rerender);
   armi.bind(root, rerender);
   meccaniche.bind(root, rerender);
   benvenuto.bind(root);

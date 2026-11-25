@@ -5,13 +5,14 @@
  * (Proposta di Lollo, 19/11; in anteprima dalla 1.1.)
  */
 import { vehicleCounts } from './veicoli.js';
+import { counts as sfideCounts } from './sfide.js';
 import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { SECTIONS, stats, vis, isMet } from './shared.js';
 
 /** Le sezioni che stanno dentro «Game» (tutto tranne Home, La banda e News) */
-export const GAME_IDS = ['missioni', 'meccaniche', 'mappa', 'personaggi', 'armi', 'garage', 'collezionabili', 'trofei', 'radio', 'mondo', 'diario'];
+export const GAME_IDS = ['missioni', 'meccaniche', 'mappa', 'personaggi', 'armi', 'garage', 'collezionabili', 'trofei', 'sfide', 'radio', 'mondo', 'diario'];
 export const isGamePath = (p) => p === '/game' || p === '/trucchi' || p === '/altro' || SECTIONS.some((s) => GAME_IDS.includes(s.id) && (p === s.path || p.startsWith(s.path + '/')));
 function numbers() {
   const st = progress.get(), s = stats();
@@ -25,6 +26,7 @@ function numbers() {
     garage: (() => { const c = vehicleCounts(); return `${c.found} / ${c.total} scoperti`; })(),
     collezionabili: `${s.collectibles.done} / ${s.collectibles.total} trovati`,
     trofei: `${vis(db.trophies || []).filter((t) => st.trophies?.[t.id]).length} / ${vis(db.trophies || []).length}`,
+    sfide: (() => { const c = sfideCounts(); return `${c.done} / ${c.total} fatte`; })(),
     radio: `${vis(db.radio || []).length} stazioni`,
     mondo: `${vis(db.brands || []).length} voci`,
     diario: (st.notes || []).length ? `${st.notes.length} appunti` : 'Il taccuino da gioco',

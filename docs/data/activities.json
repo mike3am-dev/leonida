@@ -1210,7 +1210,22 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "group": "Svago"
+      "group": "Svago",
+      "challengeHub": true,
+      "goals": [
+        {
+          "at": 50,
+          "text": "il trofeo «Un'ultima cosa…»"
+        },
+        {
+          "at": 70,
+          "text": "il 100% del gioco"
+        },
+        {
+          "at": 80,
+          "text": "il trucco del jet Hauners P-996 Lazer"
+        }
+      ]
     },
     {
       "id": "act-banche",
@@ -1390,16 +1405,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "Speed Kills: uccidi 3 nemici in meno di 30 secondi.",
-        "Melee Combat: uccidi o stendi 5 nemici di fila con armi da mischia, senza morire.",
-        "Explosive Combat: uccidi o ferisci 3 nemici con un solo esplosivo.",
-        "Headshots: 4 colpi alla testa mortali in un'unica attivazione della concentrazione in combattimento.",
-        "Drive-Bys: uccidi 5 nemici sparando dal veicolo in meno di un minuto, senza scendere.",
-        "Stealth Sniping: uccidi 7 nemici che non ti hanno visto con un fucile di precisione con mirino, senza morire né farti arrestare.",
-        "Incendiary: uccidi o ferisci 5 nemici col fuoco in meno di 15 secondi.",
-        "Revolver Headshots: 6 colpi alla testa mortali col revolver, senza ricaricare né cambiare arma.",
-        "Long-Range Sniping: uccidi 3 nemici in meno di 10 secondi col fucile di precisione da almeno 300 piedi (circa 90 m).",
-        "High Explosive: uccidi o ferisci 8 nemici con esplosivi in meno di 20 secondi, senza subire danni.",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1413,7 +1418,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "speed-kills",
+          "name": "Speed Kills",
+          "todo": "uccidi 3 nemici in meno di 30 secondi."
+        },
+        {
+          "id": "melee-combat",
+          "name": "Melee Combat",
+          "todo": "uccidi o stendi 5 nemici di fila con armi da mischia, senza morire."
+        },
+        {
+          "id": "explosive-combat",
+          "name": "Explosive Combat",
+          "todo": "uccidi o ferisci 3 nemici con un solo esplosivo."
+        },
+        {
+          "id": "headshots",
+          "name": "Headshots",
+          "todo": "4 colpi alla testa mortali in un'unica attivazione della concentrazione in combattimento."
+        },
+        {
+          "id": "drive-bys",
+          "name": "Drive-Bys",
+          "todo": "uccidi 5 nemici sparando dal veicolo in meno di un minuto, senza scendere."
+        },
+        {
+          "id": "stealth-sniping",
+          "name": "Stealth Sniping",
+          "todo": "uccidi 7 nemici che non ti hanno visto con un fucile di precisione con mirino, senza morire né farti arrestare."
+        },
+        {
+          "id": "incendiary",
+          "name": "Incendiary",
+          "todo": "uccidi o ferisci 5 nemici col fuoco in meno di 15 secondi."
+        },
+        {
+          "id": "revolver-headshots",
+          "name": "Revolver Headshots",
+          "todo": "6 colpi alla testa mortali col revolver, senza ricaricare né cambiare arma."
+        },
+        {
+          "id": "long-range-sniping",
+          "name": "Long-Range Sniping",
+          "todo": "uccidi 3 nemici in meno di 10 secondi col fucile di precisione da almeno 300 piedi (circa 90 m)."
+        },
+        {
+          "id": "high-explosive",
+          "name": "High Explosive",
+          "todo": "uccidi o ferisci 8 nemici con esplosivi in meno di 20 secondi, senza subire danni."
+        }
+      ],
+      "short": "Combattimento",
+      "emoji": "🔫",
+      "hue": 0,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Speeder 700 GT"
+        },
+        {
+          "at": 10,
+          "text": "Bravado Banshee"
+        }
+      ]
     },
     {
       "id": "act-sfide-crimine",
@@ -1431,16 +1501,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "Mugging: rapina 5 passanti.",
-        "Stick Ups: rapina 3 negozi nello stesso giorno, senza morire né farti arrestare.",
-        "Carjacking: ruba 3 veicoli col conducente a bordo e portali a un Pay 'n' Spray nello stesso giorno, senza morire né farti arrestare.",
-        "Mugging Spree: prendi 500 $ ai passanti nello stesso giorno, senza morire né farti arrestare.",
-        "Cop Car Theft: resta con un livello di sospetto per 5 minuti su un veicolo delle forze dell'ordine rubato.",
-        "Cop Weapon Theft: prendi un'arma dal bagagliaio di 5 veicoli della polizia diversi, senza morire né farti arrestare.",
-        "Stick Up Spree: rapina 2 negozi in ognuna delle 5 contee in meno di 20 minuti, senza morire né farti arrestare.",
-        "Cop Tow: traina per un miglio un veicolo della polizia con gli agenti a bordo, senza fermarti.",
-        "Carjacking Spree: registra o rivernicia a un Pay 'n' Spray veicoli rubati di 10 marche diverse in meno di 30 minuti, senza morire né farti arrestare.",
-        "Carjacking Pro: guadagna 100.000 $ vendendo veicoli rubati a ricettatori o Pay 'n' Spray nello stesso giorno, senza morire né farti arrestare.",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1454,7 +1514,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-20",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "mugging",
+          "name": "Mugging",
+          "todo": "rapina 5 passanti."
+        },
+        {
+          "id": "stick-ups",
+          "name": "Stick Ups",
+          "todo": "rapina 3 negozi nello stesso giorno, senza morire né farti arrestare."
+        },
+        {
+          "id": "carjacking",
+          "name": "Carjacking",
+          "todo": "ruba 3 veicoli col conducente a bordo e portali a un Pay 'n' Spray nello stesso giorno, senza morire né farti arrestare."
+        },
+        {
+          "id": "mugging-spree",
+          "name": "Mugging Spree",
+          "todo": "prendi 500 $ ai passanti nello stesso giorno, senza morire né farti arrestare."
+        },
+        {
+          "id": "cop-car-theft",
+          "name": "Cop Car Theft",
+          "todo": "resta con un livello di sospetto per 5 minuti su un veicolo delle forze dell'ordine rubato."
+        },
+        {
+          "id": "cop-weapon-theft",
+          "name": "Cop Weapon Theft",
+          "todo": "prendi un'arma dal bagagliaio di 5 veicoli della polizia diversi, senza morire né farti arrestare."
+        },
+        {
+          "id": "stick-up-spree",
+          "name": "Stick Up Spree",
+          "todo": "rapina 2 negozi in ognuna delle 5 contee in meno di 20 minuti, senza morire né farti arrestare."
+        },
+        {
+          "id": "cop-tow",
+          "name": "Cop Tow",
+          "todo": "traina per un miglio un veicolo della polizia con gli agenti a bordo, senza fermarti."
+        },
+        {
+          "id": "carjacking-spree",
+          "name": "Carjacking Spree",
+          "todo": "registra o rivernicia a un Pay 'n' Spray veicoli rubati di 10 marche diverse in meno di 30 minuti, senza morire né farti arrestare."
+        },
+        {
+          "id": "carjacking-pro",
+          "name": "Carjacking Pro",
+          "todo": "guadagna 100.000 $ vendendo veicoli rubati a ricettatori o Pay 'n' Spray nello stesso giorno, senza morire né farti arrestare."
+        }
+      ],
+      "short": "Crimine",
+      "emoji": "💰",
+      "hue": 285,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Maibatsu Sanchez"
+        },
+        {
+          "at": 10,
+          "text": "Western Zombie Bobber"
+        }
+      ]
     },
     {
       "id": "act-sfide-esplorazione",
@@ -1472,16 +1597,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "WAiNK Locations: scansiona con WAiNK 4 monumenti, curiosità o sculture qualsiasi.",
-        "Skyscrapers: sali in cima ai 5 grattacieli più alti della contea di Vice-Dale.",
-        "Collectible Cards: trova 3 carte collezionabili in ognuna delle 5 contee.",
-        "Encyclopedia: scopri 100 tra animali, veicoli e armi.",
-        "Underwater Discoveries: trova ed esplora 25 stranezze sul fondale.",
-        "Rail Tour: fai un miglio in treno in ognuna delle 5 contee nello stesso giorno, senza saltare il viaggio.",
-        "Underwater Treasures: trova 85 tesori sott'acqua.",
-        "Black Hole Wrecks: trova tutti e 11 i relitti «black hole» in mare.",
-        "Road Trip: passa da ogni città e paese di Leonida nello stesso giorno senza scendere dal veicolo, se non per fare benzina.",
-        "Helipad Flyovers: sorvola sotto i 100 piedi (circa 30 m) tutti i 41 eliporti di Vice City e Vice Beach in meno di 10 minuti.",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1495,7 +1610,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "waink-locations",
+          "name": "WAiNK Locations",
+          "todo": "scansiona con WAiNK 4 monumenti, curiosità o sculture qualsiasi."
+        },
+        {
+          "id": "skyscrapers",
+          "name": "Skyscrapers",
+          "todo": "sali in cima ai 5 grattacieli più alti della contea di Vice-Dale."
+        },
+        {
+          "id": "collectible-cards",
+          "name": "Collectible Cards",
+          "todo": "trova 3 carte collezionabili in ognuna delle 5 contee."
+        },
+        {
+          "id": "encyclopedia",
+          "name": "Encyclopedia",
+          "todo": "scopri 100 tra animali, veicoli e armi."
+        },
+        {
+          "id": "underwater-discoveries",
+          "name": "Underwater Discoveries",
+          "todo": "trova ed esplora 25 stranezze sul fondale."
+        },
+        {
+          "id": "rail-tour",
+          "name": "Rail Tour",
+          "todo": "fai un miglio in treno in ognuna delle 5 contee nello stesso giorno, senza saltare il viaggio."
+        },
+        {
+          "id": "underwater-treasures",
+          "name": "Underwater Treasures",
+          "todo": "trova 85 tesori sott'acqua."
+        },
+        {
+          "id": "black-hole-wrecks",
+          "name": "Black Hole Wrecks",
+          "todo": "trova tutti e 11 i relitti «black hole» in mare."
+        },
+        {
+          "id": "road-trip",
+          "name": "Road Trip",
+          "todo": "passa da ogni città e paese di Leonida nello stesso giorno senza scendere dal veicolo, se non per fare benzina."
+        },
+        {
+          "id": "helipad-flyovers",
+          "name": "Helipad Flyovers",
+          "todo": "sorvola sotto i 100 piedi (circa 30 m) tutti i 41 eliporti di Vice City e Vice Beach in meno di 10 minuti."
+        }
+      ],
+      "short": "Esplorazione",
+      "emoji": "🧭",
+      "hue": 172,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Nagasaki Sea Sparrow"
+        },
+        {
+          "at": 10,
+          "text": "Nagasaki Carbon RS"
+        }
+      ]
     },
     {
       "id": "act-sfide-fitness",
@@ -1513,16 +1693,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "Gym Member: iscriviti a una palestra qualsiasi.",
-        "Foot Travel: percorri 5 miglia a piedi nello stesso giorno.",
-        "Pro Cyclist: pedala per 15 miglia nello stesso giorno.",
-        "Pro Swimmer: nuota per 3 miglia nello stesso giorno.",
-        "Balanced Workout: allenati su ogni tipo di attrezzo della palestra nello stesso giorno.",
-        "Strength Regime: tieni la forza al livello 4 sia con Jason sia con Lucia per 5 giorni di fila.",
-        "Cardio Regime: tieni la resistenza al livello 4 sia con Jason sia con Lucia per 5 giorni di fila.",
-        "Waning Sands Run: dal cancello del molo di The Tip a Waning Sands a piedi in meno di 13 minuti, senza subire danni.",
-        "Tequesta Swim: a nuoto da Tequesta Retreat a Starfish Island in meno di 15 minuti.",
-        "Southwind Cycle: in bici dalla Williams Guest House di Grayson al Chicky's Tiki Bar di Southwind in meno di 22 minuti, senza cadere.",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1536,7 +1706,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "gym-member",
+          "name": "Gym Member",
+          "todo": "iscriviti a una palestra qualsiasi."
+        },
+        {
+          "id": "foot-travel",
+          "name": "Foot Travel",
+          "todo": "percorri 5 miglia a piedi nello stesso giorno."
+        },
+        {
+          "id": "pro-cyclist",
+          "name": "Pro Cyclist",
+          "todo": "pedala per 15 miglia nello stesso giorno."
+        },
+        {
+          "id": "pro-swimmer",
+          "name": "Pro Swimmer",
+          "todo": "nuota per 3 miglia nello stesso giorno."
+        },
+        {
+          "id": "balanced-workout",
+          "name": "Balanced Workout",
+          "todo": "allenati su ogni tipo di attrezzo della palestra nello stesso giorno."
+        },
+        {
+          "id": "strength-regime",
+          "name": "Strength Regime",
+          "todo": "tieni la forza al livello 4 sia con Jason sia con Lucia per 5 giorni di fila."
+        },
+        {
+          "id": "cardio-regime",
+          "name": "Cardio Regime",
+          "todo": "tieni la resistenza al livello 4 sia con Jason sia con Lucia per 5 giorni di fila."
+        },
+        {
+          "id": "waning-sands-run",
+          "name": "Waning Sands Run",
+          "todo": "dal cancello del molo di The Tip a Waning Sands a piedi in meno di 13 minuti, senza subire danni."
+        },
+        {
+          "id": "tequesta-swim",
+          "name": "Tequesta Swim",
+          "todo": "a nuoto da Tequesta Retreat a Starfish Island in meno di 15 minuti."
+        },
+        {
+          "id": "southwind-cycle",
+          "name": "Southwind Cycle",
+          "todo": "in bici dalla Williams Guest House di Grayson al Chicky's Tiki Bar di Southwind in meno di 22 minuti, senza cadere."
+        }
+      ],
+      "short": "Fitness",
+      "emoji": "💪",
+      "hue": 24,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Tuff BMX"
+        },
+        {
+          "at": 10,
+          "text": "Vapid Dominator '65"
+        }
+      ]
     },
     {
       "id": "act-sfide-shopping",
@@ -1554,16 +1789,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "Vehicle Modder: fai 5 modifiche al veicolo in un'officina.",
-        "Grocery Shopper: spendi più di 250 $ in minimarket o negozi di liquori nello stesso giorno.",
-        "Well Armed: compra 3 armi corte e 3 armi lunghe all'Ammu-Nation.",
-        "Well Groomed: spendi più di 1.000 $ da barbieri, parrucchieri o saloni.",
-        "Stylishly Armed: compra modifiche estetiche per 5 armi corte e 5 armi lunghe all'Ammu-Nation.",
-        "Well Dressed: spendi più di 5.000 $ in vestiti.",
-        "Custom Ride: spendi più di 20.000 $ in una sola visita all'officina.",
-        "Heavily Armed: spendi più di 50.000 $ all'Ammu-Nation.",
-        "Serious Modder: spendi più di 125.000 $ nelle officine.",
-        "Nest Egg: tieni 1.500.000 $ sul conto corrente BuckMe.",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1577,7 +1802,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "vehicle-modder",
+          "name": "Vehicle Modder",
+          "todo": "fai 5 modifiche al veicolo in un'officina."
+        },
+        {
+          "id": "grocery-shopper",
+          "name": "Grocery Shopper",
+          "todo": "spendi più di 250 $ in minimarket o negozi di liquori nello stesso giorno."
+        },
+        {
+          "id": "well-armed",
+          "name": "Well Armed",
+          "todo": "compra 3 armi corte e 3 armi lunghe all'Ammu-Nation."
+        },
+        {
+          "id": "well-groomed",
+          "name": "Well Groomed",
+          "todo": "spendi più di 1.000 $ da barbieri, parrucchieri o saloni."
+        },
+        {
+          "id": "stylishly-armed",
+          "name": "Stylishly Armed",
+          "todo": "compra modifiche estetiche per 5 armi corte e 5 armi lunghe all'Ammu-Nation."
+        },
+        {
+          "id": "well-dressed",
+          "name": "Well Dressed",
+          "todo": "spendi più di 5.000 $ in vestiti."
+        },
+        {
+          "id": "custom-ride",
+          "name": "Custom Ride",
+          "todo": "spendi più di 20.000 $ in una sola visita all'officina."
+        },
+        {
+          "id": "heavily-armed",
+          "name": "Heavily Armed",
+          "todo": "spendi più di 50.000 $ all'Ammu-Nation."
+        },
+        {
+          "id": "serious-modder",
+          "name": "Serious Modder",
+          "todo": "spendi più di 125.000 $ nelle officine."
+        },
+        {
+          "id": "nest-egg",
+          "name": "Nest Egg",
+          "todo": "tieni 1.500.000 $ sul conto corrente BuckMe."
+        }
+      ],
+      "short": "Shopping",
+      "emoji": "🛍️",
+      "hue": 320,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Maibatsu Boomazoom"
+        },
+        {
+          "at": 10,
+          "text": "Truffade Thrax"
+        }
+      ]
     },
     {
       "id": "act-sfide-sport",
@@ -1595,16 +1885,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "Basketball Rookie: fai canestro a 3 canestri diversi nello stesso giorno.",
-        "Golf Rookie: 18 buche al King Gator o al Frontier Adventure Golf in meno di 30 minuti, chiudendo almeno 3 sotto il par.",
-        "Basketball Streak: 10 canestri di fila in meno di 2 minuti.",
-        "Pool Streak: vinci a biliardo in 3 posti diversi nello stesso giorno, senza perdere né ritirarti.",
-        "Basketball Tour: fai canestro in ogni contea.",
-        "Golf Pro: 18 buche sia al King Gator sia al Frontier nello stesso giorno, chiudendo al par o meglio.",
-        "Triple Bank: fai toccare 3 sponde alla bilia bianca prima di mandare in buca.",
-        "Basketball Pro: fai canestro a tutti i 100 canestri di Leonida.",
-        "8-Ball Break: vinci una partita mandando in buca la nera al tiro d'apertura.",
-        "Double Hole In One: due buche in uno di fila nella stessa partita, al King Gator o al Frontier.",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1618,7 +1898,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "basketball-rookie",
+          "name": "Basketball Rookie",
+          "todo": "fai canestro a 3 canestri diversi nello stesso giorno."
+        },
+        {
+          "id": "golf-rookie",
+          "name": "Golf Rookie",
+          "todo": "18 buche al King Gator o al Frontier Adventure Golf in meno di 30 minuti, chiudendo almeno 3 sotto il par."
+        },
+        {
+          "id": "basketball-streak",
+          "name": "Basketball Streak",
+          "todo": "10 canestri di fila in meno di 2 minuti."
+        },
+        {
+          "id": "pool-streak",
+          "name": "Pool Streak",
+          "todo": "vinci a biliardo in 3 posti diversi nello stesso giorno, senza perdere né ritirarti."
+        },
+        {
+          "id": "basketball-tour",
+          "name": "Basketball Tour",
+          "todo": "fai canestro in ogni contea."
+        },
+        {
+          "id": "golf-pro",
+          "name": "Golf Pro",
+          "todo": "18 buche sia al King Gator sia al Frontier nello stesso giorno, chiudendo al par o meglio."
+        },
+        {
+          "id": "triple-bank",
+          "name": "Triple Bank",
+          "todo": "fai toccare 3 sponde alla bilia bianca prima di mandare in buca."
+        },
+        {
+          "id": "basketball-pro",
+          "name": "Basketball Pro",
+          "todo": "fai canestro a tutti i 100 canestri di Leonida."
+        },
+        {
+          "id": "8-ball-break",
+          "name": "8-Ball Break",
+          "todo": "vinci una partita mandando in buca la nera al tiro d'apertura."
+        },
+        {
+          "id": "double-hole-in-one",
+          "name": "Double Hole In One",
+          "todo": "due buche in uno di fila nella stessa partita, al King Gator o al Frontier."
+        }
+      ],
+      "short": "Sport",
+      "emoji": "🏀",
+      "hue": 44,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Vapid Stanier G2 Taxi"
+        },
+        {
+          "at": 10,
+          "text": "Brimstone Golfer"
+        }
+      ]
     },
     {
       "id": "act-sfide-sopravvivenza",
@@ -1636,16 +1981,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "Alligator Kills: uccidi 3 alligatori selvatici.",
-        "Big Fish: pesca un pesce da almeno 20 libbre (circa 9 kg).",
-        "Marksman: prendi una medaglia in tutti e due i poligoni di tiro nello stesso giorno.",
-        "Catch of the Day: pesca 3 pesci con ciascun tipo di esca nello stesso giorno.",
-        "Zoologist: studia 20 specie di animali diverse.",
-        "Angler: pesca 4 specie diverse in meno di 6 minuti.",
-        "Pro Marksman: oro nel livello Master di 3 prove diverse del poligono di fila, senza fallire né ritirarti.",
-        "Hunting Spree: uccidi un cinghiale, un serpente a sonagli e una pantera in meno di 15 minuti, senza farti ferire da nemici o animali.",
-        "Pro Angler: pesca ogni specie di pesce.",
-        "Legendary Hunter: uccidi tutti e 8 gli animali unici. Quali siano non è ancora chiaro: la guida IGN elenca 9 animali «Snapmatic» che Bret segnala con un indizio, più il granchio gigante Karkinos e la Gang Panther (scheda «Caccia: le missioni di Bret»).",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1660,7 +1995,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-22",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "alligator-kills",
+          "name": "Alligator Kills",
+          "todo": "uccidi 3 alligatori selvatici."
+        },
+        {
+          "id": "big-fish",
+          "name": "Big Fish",
+          "todo": "pesca un pesce da almeno 20 libbre (circa 9 kg)."
+        },
+        {
+          "id": "marksman",
+          "name": "Marksman",
+          "todo": "prendi una medaglia in tutti e due i poligoni di tiro nello stesso giorno."
+        },
+        {
+          "id": "catch-of-the-day",
+          "name": "Catch of the Day",
+          "todo": "pesca 3 pesci con ciascun tipo di esca nello stesso giorno."
+        },
+        {
+          "id": "zoologist",
+          "name": "Zoologist",
+          "todo": "studia 20 specie di animali diverse."
+        },
+        {
+          "id": "angler",
+          "name": "Angler",
+          "todo": "pesca 4 specie diverse in meno di 6 minuti."
+        },
+        {
+          "id": "pro-marksman",
+          "name": "Pro Marksman",
+          "todo": "oro nel livello Master di 3 prove diverse del poligono di fila, senza fallire né ritirarti."
+        },
+        {
+          "id": "hunting-spree",
+          "name": "Hunting Spree",
+          "todo": "uccidi un cinghiale, un serpente a sonagli e una pantera in meno di 15 minuti, senza farti ferire da nemici o animali."
+        },
+        {
+          "id": "pro-angler",
+          "name": "Pro Angler",
+          "todo": "pesca ogni specie di pesce."
+        },
+        {
+          "id": "legendary-hunter",
+          "name": "Legendary Hunter",
+          "todo": "uccidi tutti e 8 gli animali unici. Quali siano non è ancora chiaro: la guida IGN elenca 9 animali «Snapmatic» che Bret segnala con un indizio, più il granchio gigante Karkinos e la Gang Panther (scheda «Caccia: le missioni di Bret»)."
+        }
+      ],
+      "short": "Sopravvivenza",
+      "emoji": "🎣",
+      "hue": 130,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Airboat 09"
+        },
+        {
+          "at": 10,
+          "text": "Hauners Rhino Tank"
+        }
+      ]
     },
     {
       "id": "act-sfide-veicoli",
@@ -1678,16 +2078,6 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "Vehicle Discovery: esamina o scopri 6 veicoli diversi.",
-        "Wheelie: impennata per 0,25 miglia (circa 400 m).",
-        "Winning Streak: vinci 3 gare qualsiasi, una con una muscle car, una con una sportiva e una con una supercar.",
-        "Throttled: resta sopra le 100 miglia orarie (160 km/h) con un veicolo a motore per 2 minuti (Insider Gaming scrive 2 miglia).",
-        "Drawbridge Jump: salta per più di 100 piedi sopra un ponte levatoio 3 volte senza scendere dal veicolo.",
-        "Top Speed: tocca le 175 miglia orarie (circa 280 km/h) in auto, camion o moto.",
-        "Train Landing: fai toccare terra a un aereo in volo sopra un treno in corsa, senza distruggerlo.",
-        "Oceanarium Jump: lanciati da un aereo da almeno mezzo miglio di quota (circa 800 m) e atterra col paracadute nella vasca dell'orca o dei delfini del Vice City Oceanarium, senza morire.",
-        "Rally Winner: vinci 3 gare di fila nello stesso giorno al Thrillbilly Mud Club, al Gellhorn International Raceway e al Boone Speedway, senza ritirarti né ricominciare.",
-        "Train Jump: salta con la moto per almeno 75 piedi e atterra su un treno in corsa, due volte in 20 minuti.",
         "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
@@ -1701,7 +2091,72 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-18",
-      "group": "Svago"
+      "group": "Svago",
+      "challenges": [
+        {
+          "id": "vehicle-discovery",
+          "name": "Vehicle Discovery",
+          "todo": "esamina o scopri 6 veicoli diversi."
+        },
+        {
+          "id": "wheelie",
+          "name": "Wheelie",
+          "todo": "impennata per 0,25 miglia (circa 400 m)."
+        },
+        {
+          "id": "winning-streak",
+          "name": "Winning Streak",
+          "todo": "vinci 3 gare qualsiasi, una con una muscle car, una con una sportiva e una con una supercar."
+        },
+        {
+          "id": "throttled",
+          "name": "Throttled",
+          "todo": "resta sopra le 100 miglia orarie (160 km/h) con un veicolo a motore per 2 minuti (Insider Gaming scrive 2 miglia)."
+        },
+        {
+          "id": "drawbridge-jump",
+          "name": "Drawbridge Jump",
+          "todo": "salta per più di 100 piedi sopra un ponte levatoio 3 volte senza scendere dal veicolo."
+        },
+        {
+          "id": "top-speed",
+          "name": "Top Speed",
+          "todo": "tocca le 175 miglia orarie (circa 280 km/h) in auto, camion o moto."
+        },
+        {
+          "id": "train-landing",
+          "name": "Train Landing",
+          "todo": "fai toccare terra a un aereo in volo sopra un treno in corsa, senza distruggerlo."
+        },
+        {
+          "id": "oceanarium-jump",
+          "name": "Oceanarium Jump",
+          "todo": "lanciati da un aereo da almeno mezzo miglio di quota (circa 800 m) e atterra col paracadute nella vasca dell'orca o dei delfini del Vice City Oceanarium, senza morire."
+        },
+        {
+          "id": "rally-winner",
+          "name": "Rally Winner",
+          "todo": "vinci 3 gare di fila nello stesso giorno al Thrillbilly Mud Club, al Gellhorn International Raceway e al Boone Speedway, senza ritirarti né ricominciare."
+        },
+        {
+          "id": "train-jump",
+          "name": "Train Jump",
+          "todo": "salta con la moto per almeno 75 piedi e atterra su un treno in corsa, due volte in 20 minuti."
+        }
+      ],
+      "short": "Veicoli",
+      "emoji": "🏎️",
+      "hue": 205,
+      "milestones": [
+        {
+          "at": 5,
+          "text": "Lapwing Mallard"
+        },
+        {
+          "at": 10,
+          "text": "Progen Emerus"
+        }
+      ]
     },
     {
       "id": "act-eventi-casuali",
