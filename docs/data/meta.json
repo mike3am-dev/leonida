@@ -1,10 +1,23 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "1.4.0",
+  "dataVersion": "2.0.0",
   "updatedAt": "2026-11-25",
   "releaseDate": "2026-11-19",
   "mapImage": null,
   "changelog": [
+    {
+      "version": "2.0.0",
+      "date": "2026-11-25",
+      "changes": [
+        "Progressi: una sezione nuova fatta come il menu del gioco (Missioni, Opzionali, Veicoli, Armi, Animali, Attrezzatura, Collezioni, Attività, Contatti, Bande, Rapine, Sfide, Trofei), con tutto da spuntare.",
+        "Sfide: le 80 sfide del gioco in 8 categorie, con i premi.",
+        "iPhone: barra in basso nuova con Gioca, Guida, Progressi, Banda e Novità.",
+        "Percentuale nuova, uguale per tutti: Missioni 50, Trofei 15, Scoperte 15, Opzionali 10, Attività e sfide 10. La percentuale è stata ricalcolata: qualcuno può scendere di qualche punto, ma niente di quello che hai segnato è andato perso.",
+        "Banda: confronto a cinque righe, tempo di gioco e avvisi «Dalla banda» in cima a Gioca (membri nuovi, sorpassi, foto nuove). Si spengono in Impostazioni › Profilo.",
+        "Profilo criminale: i cinque diavoletti con i colori del gioco. I trofei collegati sono segnati con la coppa.",
+        "Dati: giro di caccia 11 (scoperte subacquee 33/33, capitolo 4 confermato, ottava serie di «Sconosciuti e folli», armi gratis nel capitolo 1), 71 foto nuove dei personaggi, i 6 relitti di Kenton e i poligoni di tiro dal tuo gioco."
+      ]
+    },
     {
       "version": "1.4.0",
       "date": "2026-11-25",
