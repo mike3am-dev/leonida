@@ -13,7 +13,9 @@ const hole = (sezione, cosa, ids, totale) => out.push({ sezione, cosa, n: ids.le
 
 const ch = D('characters').items;
 hole('Personaggi', 'senza foto', ch.filter((c) => !c.image && !c.imageUrl).map((c) => c.id), ch.length);
-hole('Personaggi', 'senza primo incontro (firstMissionId)', ch.filter((c) => !c.firstMissionId && !c.isProtagonist).map((c) => c.id), ch.length);
+// non si incontrano in una missione: voci radio/TV, band, poster, trailer, incontri casuali, solo nominati (seconda passata del 25/11)
+const FUORI = new Set(["chr-apex", "chr-big-fan-brian", "chr-bud", "chr-burna", "chr-camillo", "chr-celine", "chr-chase", "chr-chunkee-the-manatee", "chr-danny", "chr-delta-dawne", "chr-dj-al", "chr-dj-kerry", "chr-dj-tom", "chr-dolls-of-destruction", "chr-dolores", "chr-donnie-profanaldi", "chr-dumpster-man", "chr-el-enigma", "chr-el-martillo", "chr-erin-henshaw", "chr-fede-the-flamingo", "chr-gutless-wonders", "chr-hammer-lady", "chr-jackson-poligono", "chr-kenny-brewster", "chr-kent-paul", "chr-kodak-black", "chr-krever", "chr-leak-names", "chr-leonida-joker", "chr-lil-ricky-sawdust", "chr-macca", "chr-monalisa", "chr-ms-sharleen", "chr-mud-dog-mike", "chr-mw", "chr-officer-buttski", "chr-palmsy", "chr-phil", "chr-pinche-the-crab", "chr-ray-de-angelo-harris", "chr-reagan-carter", "chr-richard-bastion", "chr-rudi", "chr-shanese", "chr-sunny", "chr-the-brick", "chr-the-hummers-the-strummers", "chr-trick-daddy", "chr-wade-hebert"]);
+hole('Personaggi', 'senza primo incontro (firstMissionId)', ch.filter((c) => !c.firstMissionId && !c.isProtagonist && !FUORI.has(c.id)).map((c) => c.id), ch.length);
 hole('Personaggi', 'da verificare', ch.filter((c) => c.status !== 'verificato').map((c) => c.id), ch.length);
 
 const ms = D('missions');

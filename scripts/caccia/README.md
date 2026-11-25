@@ -66,6 +66,46 @@ Come si fa da ora:
 - **Progresso / Veicoli:** sei schede, Auto · Motocicli, quad e bici · Imbarcazioni · Velivoli · Servizio · Speciali. Le Auto hanno 9 classi; ogni classe ha una frase e «Scoperti X / Y»: **Coupé** «Auto per passeggeri, agili e compatte» 18; **Veicoli muscle** «Veicoli rumorosi, potenti e dallo stile aggressivo» 26. Le altre 7 classi e i totali delle altre schede: da chiedere a Mike o cercare.
 - **Scheda del veicolo:** nome col modello prima dell'anno («Vapid Ganado '70»), frase del gioco («Muscle truck potente con profilo aggressivo e pianale lungo»), «Statistiche del modello base»: Velocità, Accelerazione, **Manovrabilità sull'asfalto**, **Manovrabilità fuoristrada**, Robustezza (0-10, un decimale), più «Valutazione» con due numeri (330 e 458 per il Ganado, icone asfalto/fuoristrada?). Le barre del Ganado coincidono con le nostre (4,7 · 5,3 · 3,6 · 4,5 · 3,0): i `stats` che abbiamo sono quelli del gioco.
 
+## Cosa manca alla fine del giro del 25/11 sera (giro 13, il primo «dai buchi»)
+Buchi prima (`buchi.mjs`):
+    Personaggi        30  senza foto (su 217)
+    Personaggi        76  senza primo incontro (firstMissionId) (su 217)
+    Personaggi        41  da verificare (su 217)
+    Missioni          16  con meno di 2 passi (su 184)
+    Missioni         157  senza titolo italiano (su 184)
+    Missioni           8  senza contatto (su 184)
+    Armi              19  senza statistiche (su 72)
+    Armi              11  senza prezzo (su 72)
+    Veicoli          280  senza dove trovarlo (su 547)
+    Veicoli          287  senza foto (su 547)
+    Collezionabili    66  Fenicotteri della cocaina: 59 su 125 (su 125)
+    Collezionabili    27  Stili: 52 su 79 (su 79)
+    Progressi         78  sfide senza nome italiano (su 80)
+    Attività          43  senza righe del menu (menuRows) (su 53)
+    Trofei             1  senza consiglio verificato (su 55)
+    Radio              1  senza scaletta (su 25)
+    Mappa            440  punti senza coordinate (su 650)
+Buchi dopo:
+    Personaggi        34  senza foto (su 224)
+    Personaggi         9  senza primo incontro (firstMissionId) (su 224)
+    Personaggi        31  da verificare (su 224)
+    Missioni         133  senza titolo italiano (su 186)
+    Armi               1  senza statistiche (su 71)
+    Armi               8  senza prezzo (su 71)
+    Veicoli          163  senza dove trovarlo (su 547)
+    Veicoli            1  senza foto (su 547)
+    Collezionabili    65  Fenicotteri della cocaina: 60 su 125 (su 125)
+    Collezionabili    27  Stili: 52 su 79 (su 79)
+    Progressi         78  sfide senza nome italiano (su 80)
+    Trofei             1  senza consiglio verificato (su 55)
+    Mappa            440  punti senza coordinate (su 650)
+- Personaggi: 34 senza foto (voci radio/podcast, solo nominati, e gli 8 nuovi che nelle guide si vedono solo di spalle o in scene osé: Dobbs, Maryam, Sasha e Samantha, Doug, Wax, Dante Fresh, Danica, Cullen) → foto di Mike o ritratti futuri di gta.wiki. `buchi.mjs` ora salta 50 personaggi che non si incontrano in missione (lista FUORI).
+- Missioni: 133 titoli italiani; fonti affidabili = i tre canali YouTube italiani (PANZA MARANZA GAMING, IosonoOtakuman, Jugin Gamer), fermi a metà capitolo 3; YouTube blocca dopo ~40 richieste di fila. Canali da NON usare (traducono da sé): elenco nel rapporto missioni del giro 13 in STATO.
+- Veicoli: 163 senza «dove trovarlo», quasi tutti auto del traffico senza posto fisso, polizia, aerei, barche. 235 foto sono solo su gtabase (blocca il link diretto): si vedono dopo `scarica-immagini.mjs` sul Mac.
+- Armi: prezzi degli accessori non pubblicati; molotov e Flash Grenade non in vendita; tanica da confermare.
+- Sfide 78 nomi italiani, ordine dei droni, bancomat: solo foto di Mike.
+- Fonti nuove del giro: API mappa Dexerto (1337 punti), schede veicolo Dexerto, tabella IGN Vehicles (Playwright, apolloState lz-string), API Game8 896 (armi) e 897 (veicoli), sitemap Game8 game_1500.xml.gz, titoli di coda di Rockstar (indice completo dei personaggi: 46 nomi ancora fuori), PowerPyx «gta-6-all-<classe>».
+
 ## Cosa manca alla fine del giro del 25/11 mattina (giro 11, da ricontrollare per primo)
 - **Fatto** (318 modifiche più quelle a mano, completezza 84,1% → 87,6%): **scoperte subacquee 33/33** (PowerPyx, elenco dei nomi; posizioni ricavate dalle sue mappe, «da verificare»), meteoriti 76 voci; capitolo 4 verificato con IGN (26 missioni e 26 personaggi); 3 facoltative nuove (ultima di Papa Audacity, regalo di Dre'Quan, bancomat di Yasmani); **ottava serie di «Sconosciuti e folli» = Papa Audacity** (PowerPyx); la meditazione del capitolo 1 non conta e torna nel capitolo 2 (tolta dai «Da non perdere», dal trofeo e dalla roadmap); 72 Veicoli di spicco (235/280, Fuoristrada 8/8); 8 personaggi (conduttori radio) e 23 ritratti; UFO con la guida IGN; capriola mirando: non esiste (IGN corretto); armi gratis nel capitolo 1 (`tip-armi-gratis-inizio`); garage (17 posti, 20 coi bonus); Wyman's World a Port Gellhorn (la regione «Da collocare» è vuota e ora si nasconde: `atlante.js`); Sahara; «Da non perdere» del capitolo 4 a 6 voci.
 - **Missioni:** capitolo 5 con una sola fonte (IGN arriverà); Yasmani Payday Loans e furgone portavalori senza passi; titoli italiani 27/184.
