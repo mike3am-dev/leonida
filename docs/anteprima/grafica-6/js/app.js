@@ -35,7 +35,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova grafica-5';
+window.__LEONIDA_VERSION__ = 'prova grafica-6';
 
 const $ = (id) => document.getElementById(id);
 let currentRender = null;
@@ -258,6 +258,7 @@ function bindGlobal() {
   veicoli.bind(root, rerender);
   trofei.bind(root, rerender);
   sfide.bind(root, rerender);
+  progressi.bind(root, rerender);
   armi.bind(root, rerender);
   meccaniche.bind(root, rerender);
   benvenuto.bind(root);

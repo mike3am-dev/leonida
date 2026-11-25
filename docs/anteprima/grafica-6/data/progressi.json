@@ -1,0 +1,1146 @@
+{
+  "schemaVersion": 1,
+  "source": "gioco-mike",
+  "updatedAt": "2026-11-26",
+  "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters).",
+  "tree": [
+    {
+      "id": "missioni",
+      "name": "Missioni",
+      "icon": "missioni",
+      "hue": 172,
+      "href": "#/missioni",
+      "count": {
+        "type": "missions"
+      }
+    },
+    {
+      "id": "opzionali",
+      "name": "Opzionali",
+      "icon": "opzionali",
+      "hue": 150,
+      "href": "#/missioni",
+      "count": {
+        "type": "side"
+      }
+    },
+    {
+      "id": "veicoli",
+      "name": "Veicoli",
+      "icon": "garage",
+      "href": "#/veicoli",
+      "count": {
+        "type": "vehicles"
+      },
+      "hue": 205
+    },
+    {
+      "id": "armi",
+      "name": "Armi",
+      "icon": "armi",
+      "href": "#/armi",
+      "count": {
+        "type": "owned",
+        "of": "weapons"
+      },
+      "hue": 0
+    },
+    {
+      "id": "animali",
+      "name": "Animali",
+      "icon": "animali",
+      "href": "#/collezionabili?cat=cat-fauna",
+      "count": {
+        "type": "collectibles",
+        "cat": "cat-fauna"
+      },
+      "total": 255,
+      "hue": 130
+    },
+    {
+      "id": "attrezzatura",
+      "name": "Attrezzatura",
+      "icon": "attrezzatura",
+      "hue": 30,
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            {
+              "name": "Binocolo",
+              "owned": "wpn-binoculars"
+            },
+            {
+              "name": "Torcia",
+              "owned": "wpn-flashlight"
+            },
+            {
+              "name": "Borsa della refurtiva",
+              "owned": "wpn-duffel"
+            },
+            {
+              "name": "Auricolari",
+              "owned": "wpn-headphones"
+            },
+            {
+              "name": "Piede di porco",
+              "owned": "wpn-crowbar"
+            },
+            {
+              "name": "Maschera",
+              "owned": "wpn-mask"
+            },
+            {
+              "name": "Metal detector",
+              "owned": "wpn-metal-detector"
+            },
+            {
+              "name": "Slim Jim",
+              "owned": "wpn-slim-jim"
+            },
+            {
+              "name": "Snap Gun",
+              "owned": "wpn-snap-gun"
+            },
+            {
+              "name": "Attrezzo da taglio",
+              "owned": "wpn-cutoff-tool"
+            },
+            {
+              "name": "Key Cloner",
+              "owned": "wpn-key-cloner"
+            },
+            {
+              "name": "Disturbatore delle cartucce di inchiostro",
+              "owned": "wpn-dye-pack-jammer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collezioni",
+      "name": "Collezioni",
+      "icon": "collezioni",
+      "groups": [
+        {
+          "name": "I tesori di Kenton",
+          "items": [
+            {
+              "name": "Nuestra Señora del Ocio",
+              "collected": "col-relitti-1"
+            },
+            {
+              "name": "Nuestra Señora de la Ética Laxa",
+              "collected": "col-relitti-3"
+            },
+            {
+              "name": "Nuestra Señora de la Noche",
+              "collected": "col-relitti-2"
+            },
+            {
+              "name": "Nuestra Señora Lujuriosa",
+              "collected": "col-relitti-5"
+            },
+            {
+              "name": "Urca de Cinco Torres",
+              "collected": "col-relitti-4"
+            },
+            {
+              "name": "Urca de Santa Eulalia",
+              "collected": "col-relitti-6"
+            }
+          ]
+        },
+        {
+          "name": "Carte collezionabili",
+          "items": [
+            {
+              "name": "Vice City Flamingos",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Flamingos"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Flamingos"
+            },
+            {
+              "name": "Vice City Narcos",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Narcos"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Narcos"
+            },
+            {
+              "name": "Vice City Manatees",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Manatees"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Manatees"
+            },
+            {
+              "name": "Vice City Club De Fútbol",
+              "total": 30,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Club De Fútbol"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Club De Fútbol"
+            },
+            {
+              "name": "Liberty City Swingers",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Swingers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Swingers"
+            },
+            {
+              "name": "Liberty City Penetrators",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Penetrators"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Penetrators"
+            },
+            {
+              "name": "Liberty City Wrath",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Wrath"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Wrath"
+            },
+            {
+              "name": "Los Santos Corkers",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Corkers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Corkers"
+            },
+            {
+              "name": "Los Santos Panic",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Panic"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Panic"
+            },
+            {
+              "name": "Los Santos Pounders",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Pounders"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Pounders"
+            },
+            {
+              "name": "Backyard Wrestling",
+              "total": 12,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Backyard Wrestling"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Backyard Wrestling"
+            },
+            {
+              "name": "America's Next Top Hooker",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "America's Next Top Hooker"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=America's Next Top Hooker"
+            },
+            {
+              "name": "Delights Dancers",
+              "total": 18,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Delights Dancers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Delights Dancers"
+            },
+            {
+              "name": "Jack of Hearts Dancers",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Jack of Hearts Dancers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Jack of Hearts Dancers"
+            },
+            {
+              "name": "Nine1Nine Dancers",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Nine1Nine Dancers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Nine1Nine Dancers"
+            },
+            {
+              "name": "The Legends of Ratface",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "The Legends of Ratface"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=The Legends of Ratface"
+            },
+            {
+              "name": "Right Wing: America's Hero",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Right Wing: America's Hero"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Right Wing: America's Hero"
+            },
+            {
+              "name": "Ed Comics Universe",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Ed Comics Universe"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Ed Comics Universe"
+            }
+          ]
+        },
+        {
+          "name": "Luoghi di WAiNK",
+          "items": [
+            {
+              "name": "Punti di interesse",
+              "total": 31,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Punto di interesse"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Punto di interesse"
+            },
+            {
+              "name": "Curiosità",
+              "total": 35,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Curiosità"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Curiosità"
+            },
+            {
+              "name": "Sculture",
+              "total": 23,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Scultura"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Scultura"
+            },
+            {
+              "name": "Cartelloni PeeWee",
+              "total": 4,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Cartellone PeeWee"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Cartellone PeeWee"
+            },
+            {
+              "name": "No Flusher",
+              "total": 15,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "No Flusher"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=No Flusher"
+            }
+          ]
+        },
+        {
+          "name": "Esplorazione",
+          "items": [
+            {
+              "name": "Scoperte subacquee",
+              "total": 33,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-relitti"
+              },
+              "href": "#/collezionabili?cat=cat-relitti"
+            },
+            {
+              "name": "Riviste, libri e fumetti",
+              "total": 27,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-riviste"
+              },
+              "href": "#/collezionabili?cat=cat-riviste"
+            },
+            {
+              "name": "Scambi di libri",
+              "total": 7,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-scambio-libri"
+              },
+              "href": "#/collezionabili?cat=cat-scambio-libri"
+            },
+            {
+              "name": "Meditazioni",
+              "total": 18,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-meditazione"
+              },
+              "href": "#/collezionabili?cat=cat-meditazione"
+            },
+            {
+              "name": "Fenicotteri della cocaina",
+              "total": 125,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-fenicotteri"
+              },
+              "href": "#/collezionabili?cat=cat-fenicotteri"
+            },
+            {
+              "name": "Playlist uniche",
+              "total": 2,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-playlist"
+              },
+              "href": "#/collezionabili?cat=cat-playlist"
+            },
+            {
+              "name": "Stili",
+              "total": 79,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-stili"
+              },
+              "href": "#/collezionabili?cat=cat-stili"
+            },
+            {
+              "name": "Le auto di Wyman",
+              "total": 5,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-wyman"
+              },
+              "href": "#/collezionabili?cat=cat-wyman"
+            }
+          ]
+        }
+      ],
+      "hue": 275,
+      "sum": true
+    },
+    {
+      "id": "attivita",
+      "name": "Attività",
+      "icon": "attivita",
+      "groups": [
+        {
+          "name": "Sport",
+          "items": [
+            {
+              "name": "Pesca",
+              "check": "prog:sport:pesca"
+            },
+            {
+              "name": "Caccia",
+              "check": "prog:sport:caccia"
+            },
+            {
+              "name": "King Gator Adventure Golf",
+              "check": "prog:sport:king-gator-adventure-golf"
+            },
+            {
+              "name": "Frontier Adventure Golf",
+              "check": "prog:sport:frontier-adventure-golf"
+            },
+            {
+              "name": "Sfida Dino Golf",
+              "check": "prog:sport:sfida-dino-golf"
+            },
+            {
+              "name": "Sfida golfistica Leaf Links",
+              "check": "prog:sport:sfida-golfistica-leaf-links"
+            },
+            {
+              "name": "Sfida golfistica Mount Hailes",
+              "check": "prog:sport:sfida-golfistica-mount-hailes"
+            },
+            {
+              "name": "Basket",
+              "check": "prog:sport:basket"
+            },
+            {
+              "name": "Biliardo",
+              "check": "prog:sport:biliardo"
+            }
+          ]
+        },
+        {
+          "name": "Gare",
+          "items": [
+            {
+              "name": "Hit 'N Run VC",
+              "check": "prog:gare:hit-n-run-vc"
+            },
+            {
+              "name": "Animal Crackers",
+              "check": "prog:gare:animal-crackers"
+            },
+            {
+              "name": "Gellhorn International Raceway",
+              "check": "prog:gare:gellhorn-international-raceway"
+            },
+            {
+              "name": "Boone Speedway",
+              "check": "prog:gare:boone-speedway"
+            },
+            {
+              "name": "Ambrosia Raceway Track",
+              "check": "prog:gare:ambrosia-raceway-track"
+            },
+            {
+              "name": "Thrillbilly Mud Club",
+              "check": "prog:gare:thrillbilly-mud-club"
+            }
+          ]
+        },
+        {
+          "name": "Sfide in gara",
+          "items": [
+            {
+              "name": "Ambrosia Raceway Trial",
+              "check": "prog:sfide-gara:ambrosia-raceway-trial"
+            },
+            {
+              "name": "Hamlet BMX Stunt Run",
+              "check": "prog:sfide-gara:hamlet-bmx-stunt-run"
+            },
+            {
+              "name": "Boone Speedway Trial",
+              "check": "prog:sfide-gara:boone-speedway-trial"
+            },
+            {
+              "name": "Gellhorn Raceway Trial",
+              "check": "prog:sfide-gara:gellhorn-raceway-trial"
+            },
+            {
+              "name": "Gellhorn Dragway Trial",
+              "check": "prog:sfide-gara:gellhorn-dragway-trial"
+            },
+            {
+              "name": "Kalaga Cycling Trial",
+              "check": "prog:sfide-gara:kalaga-cycling-trial"
+            },
+            {
+              "name": "Mud Club Air Time Stunt Run",
+              "check": "prog:sfide-gara:mud-club-air-time-stunt-run"
+            },
+            {
+              "name": "Mud Club Drag Trial",
+              "check": "prog:sfide-gara:mud-club-drag-trial"
+            },
+            {
+              "name": "Mud Club Hill Climb Trial",
+              "check": "prog:sfide-gara:mud-club-hill-climb-trial"
+            },
+            {
+              "name": "Mud Club Dirt Track Trial",
+              "check": "prog:sfide-gara:mud-club-dirt-track-trial"
+            },
+            {
+              "name": "Mud Club Oval Trial",
+              "check": "prog:sfide-gara:mud-club-oval-trial"
+            },
+            {
+              "name": "Mud Club Swamp Run Trial",
+              "check": "prog:sfide-gara:mud-club-swamp-run-trial"
+            },
+            {
+              "name": "Waning Sands Motocross Stunt Run",
+              "check": "prog:sfide-gara:waning-sands-motocross-stunt-run"
+            }
+          ]
+        },
+        {
+          "name": "Poligoni di tiro",
+          "items": [
+            {
+              "name": "Poligono Ranch Rodgers",
+              "check": "prog:poligoni:poligono-ranch-rodgers"
+            },
+            {
+              "name": "Saloon",
+              "check": "prog:poligoni:saloon"
+            },
+            {
+              "name": "Caccia",
+              "check": "prog:poligoni:caccia"
+            },
+            {
+              "name": "Zombie",
+              "check": "prog:poligoni:zombie"
+            },
+            {
+              "name": "Guardie e ladri",
+              "check": "prog:poligoni:guardie-e-ladri"
+            },
+            {
+              "name": "Mercato",
+              "check": "prog:poligoni:mercato"
+            },
+            {
+              "name": "Alieni",
+              "check": "prog:poligoni:alieni"
+            },
+            {
+              "name": "Poligono di tiro Griffin",
+              "check": "prog:poligoni:poligono-di-tiro-griffin"
+            },
+            {
+              "name": "3 punti",
+              "check": "prog:poligoni:3-punti"
+            },
+            {
+              "name": "Ad angolo",
+              "check": "prog:poligoni:ad-angolo"
+            },
+            {
+              "name": "Anello",
+              "check": "prog:poligoni:anello"
+            },
+            {
+              "name": "Labirinto",
+              "check": "prog:poligoni:labirinto"
+            },
+            {
+              "name": "Covo",
+              "check": "prog:poligoni:covo"
+            },
+            {
+              "name": "Villaggio",
+              "check": "prog:poligoni:villaggio"
+            }
+          ]
+        },
+        {
+          "name": "Giochi",
+          "items": [
+            {
+              "name": "Tenebrae Lux",
+              "check": "prog:giochi:tenebrae-lux"
+            },
+            {
+              "name": "Street Trash III",
+              "check": "prog:giochi:street-trash-iii"
+            },
+            {
+              "name": "Time Jackers: Rewind",
+              "check": "prog:giochi:time-jackers-rewind"
+            },
+            {
+              "name": "Bang For Your Buck",
+              "check": "prog:giochi:bang-for-your-buck"
+            }
+          ]
+        },
+        {
+          "name": "Acrobazie",
+          "items": [
+            {
+              "name": "Salti acrobatici",
+              "total": 130,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-salti"
+              },
+              "href": "#/collezionabili?cat=cat-salti"
+            },
+            {
+              "name": "Sotto i ponti",
+              "total": 202,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-sotto-ponti"
+              },
+              "href": "#/collezionabili?cat=cat-sotto-ponti"
+            },
+            {
+              "name": "Voli tra i palazzi",
+              "total": 40,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-voli-coltello"
+              },
+              "href": "#/collezionabili?cat=cat-voli-coltello"
+            },
+            {
+              "name": "Lanci col paracadute",
+              "total": 25,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-base-jump"
+              },
+              "href": "#/collezionabili?cat=cat-base-jump"
+            }
+          ]
+        },
+        {
+          "name": "Droni Top Fun",
+          "items": [
+            {
+              "name": "Hamlet",
+              "check": "prog:droni:hamlet"
+            },
+            {
+              "name": "Watson Bay",
+              "check": "prog:droni:watson-bay"
+            },
+            {
+              "name": "Capri",
+              "check": "prog:droni:capri"
+            },
+            {
+              "name": "Buckskin Swamp",
+              "check": "prog:droni:buckskin-swamp"
+            },
+            {
+              "name": "Balsero",
+              "check": "prog:droni:balsero"
+            },
+            {
+              "name": "Downtown",
+              "check": "prog:droni:downtown"
+            },
+            {
+              "name": "Dalton Island",
+              "check": "prog:droni:dalton-island"
+            },
+            {
+              "name": "Vice Beach",
+              "check": "prog:droni:vice-beach"
+            },
+            {
+              "name": "Waning Sands",
+              "check": "prog:droni:waning-sands"
+            },
+            {
+              "name": "Ambrosia",
+              "check": "prog:droni:ambrosia"
+            },
+            {
+              "name": "Port Gellhorn",
+              "check": "prog:droni:port-gellhorn"
+            },
+            {
+              "name": "Draper Island",
+              "check": "prog:droni:draper-island"
+            },
+            {
+              "name": "Moreau Sawmill",
+              "check": "prog:droni:moreau-sawmill"
+            },
+            {
+              "name": "Millport",
+              "check": "prog:droni:millport"
+            }
+          ]
+        }
+      ],
+      "hue": 24
+    },
+    {
+      "id": "contatti",
+      "name": "Contatti",
+      "icon": "contatti",
+      "hue": 190,
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            {
+              "name": "Bret Vogel",
+              "met": "chr-bret-vogel",
+              "chapter": 2
+            },
+            {
+              "name": "Brian Heder",
+              "met": "chr-brian",
+              "chapter": 1
+            },
+            {
+              "name": "Donnie Carter",
+              "met": "chr-donnie",
+              "chapter": 1
+            },
+            {
+              "name": "Dunk Porter",
+              "met": "chr-dunk",
+              "chapter": 2
+            },
+            {
+              "name": "Kenton Rees",
+              "met": "chr-kenton-rees",
+              "chapter": 1
+            },
+            {
+              "name": "Moses Watkins",
+              "met": "chr-moses",
+              "chapter": 2
+            },
+            {
+              "name": "Pete Wozniak",
+              "met": "chr-pilot-pete",
+              "chapter": 3
+            },
+            {
+              "name": "Randy Kozlov",
+              "met": "chr-randy",
+              "chapter": 3
+            },
+            {
+              "name": "Tyrone Russo",
+              "met": "chr-tyrone",
+              "chapter": 3
+            },
+            {
+              "name": "Yasmani Cabrera",
+              "met": "chr-yasmani",
+              "chapter": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bande",
+      "name": "Bande",
+      "icon": "bande",
+      "hue": 320,
+      "groups": [
+        {
+          "name": "Kingfishers",
+          "items": [
+            {
+              "name": "Fishing Shacks",
+              "check": "prog:op:poi-gang-fishing-shacks"
+            },
+            {
+              "name": "Sunrise RV Park",
+              "check": "prog:op:poi-gang-sunrise-rv-park"
+            },
+            {
+              "name": "Manatee Motel",
+              "check": "prog:op:poi-gang-manatee-motel"
+            }
+          ]
+        },
+        {
+          "name": "Kolt & Associates",
+          "items": [
+            {
+              "name": "Kingpin Bowling",
+              "check": "prog:op:poi-gang-kingpin-bowling"
+            },
+            {
+              "name": "June Warehouse",
+              "check": "prog:op:poi-gang-june-warehouse"
+            },
+            {
+              "name": "La Cascara Motel",
+              "check": "prog:op:poi-gang-la-cascara-motel"
+            },
+            {
+              "name": "Brooks Boatworks",
+              "check": "prog:op:poi-gang-brooks-boatworks"
+            },
+            {
+              "name": "Stash House",
+              "check": "prog:op:poi-gang-covo-di-port-gellhorn"
+            }
+          ]
+        },
+        {
+          "name": "M7",
+          "items": [
+            {
+              "name": "M7 Compound",
+              "check": "prog:op:poi-gang-m7-compound"
+            },
+            {
+              "name": "Weed Grow",
+              "check": "prog:op:poi-gang-covo-m7-nel-nord"
+            }
+          ]
+        },
+        {
+          "name": "La Polilla Negra",
+          "items": [
+            {
+              "name": "Palmer Fishing Warehouse",
+              "check": "prog:op:poi-gang-palmer-fishing-warehouse"
+            },
+            {
+              "name": "Watson Bay Safehouse",
+              "check": "prog:op:poi-gang-watson-bay-safehouse"
+            }
+          ]
+        },
+        {
+          "name": "Final Chapter",
+          "items": [
+            {
+              "name": "Farm Fix Meth Lab",
+              "check": "prog:op:poi-gang-farm-fix-meth-lab"
+            },
+            {
+              "name": "Biker Hideout",
+              "check": "prog:op:poi-gang-bar-dei-final-chapter"
+            },
+            {
+              "name": "Hog Stars Garage",
+              "check": "prog:op:poi-gang-hog-stars-garage"
+            },
+            {
+              "name": "Irons Building Supply",
+              "check": "prog:op:poi-gang-irons-building-supply"
+            }
+          ]
+        },
+        {
+          "name": "San4San",
+          "items": [
+            {
+              "name": "Sound4Sound Studio",
+              "check": "prog:op:poi-gang-sound4sound-studio"
+            },
+            {
+              "name": "La Perle Trap House",
+              "check": "prog:op:poi-gang-attivit-criminale-san4san"
+            },
+            {
+              "name": "Illegal Sneaker Trade",
+              "check": "prog:op:poi-gang-retro-del-negozio"
+            },
+            {
+              "name": "JanJak's Garage",
+              "check": "prog:op:poi-gang-janjaks-garage"
+            },
+            {
+              "name": "Parlor Apartments",
+              "check": "prog:op:poi-gang-palazzo-dei-san4san"
+            }
+          ]
+        },
+        {
+          "name": "PTT Youngin$",
+          "items": [
+            {
+              "name": "Southside Trap House",
+              "check": "prog:op:poi-gang-magazzino-dei-ptt"
+            },
+            {
+              "name": "Kamar Devon Community Center",
+              "check": "prog:op:poi-gang-centro-sociale-dei-ptt"
+            }
+          ]
+        },
+        {
+          "name": "The Guardia Brothers",
+          "items": [
+            {
+              "name": "Saber Shipping Yard",
+              "check": "prog:op:poi-gang-cantiere-dei-guardia"
+            },
+            {
+              "name": "Casa Guardia",
+              "check": "prog:op:poi-gang-casa-guardia"
+            },
+            {
+              "name": "Saber Shipping Facility",
+              "check": "prog:op:poi-gang-deposito-spedizioni-dei-guardia"
+            }
+          ]
+        },
+        {
+          "name": "Criminali",
+          "items": [
+            {
+              "name": "Exotic Animals Front",
+              "check": "prog:op:poi-gang-exotic-animals-front"
+            },
+            {
+              "name": "Mill Station Radar Base",
+              "check": "prog:op:poi-gang-mill-station-radar-base"
+            },
+            {
+              "name": "Industrial Weed Grow",
+              "check": "prog:op:poi-gang-industrial-weed-grow"
+            },
+            {
+              "name": "Slator Towing Inc",
+              "check": "prog:op:poi-gang-slator-towing-inc"
+            },
+            {
+              "name": "Leonida Carrier Warehouse",
+              "check": "prog:op:poi-gang-leonida-carrier-warehouse"
+            },
+            {
+              "name": "Cigar Import Front",
+              "check": "prog:op:poi-gang-cigar-import-front"
+            },
+            {
+              "name": "Chatfield Storage & Logistics",
+              "check": "prog:op:poi-gang-chatfield-storage-and-logistics"
+            },
+            {
+              "name": "Ocean Beach Lab",
+              "check": "prog:op:poi-gang-ocean-beach-lab"
+            },
+            {
+              "name": "Vespucci Mansion",
+              "check": "prog:op:poi-gang-vespucci-mansion"
+            },
+            {
+              "name": "Gas Station Meth Front",
+              "check": "prog:op:poi-gang-gas-station-meth-front"
+            },
+            {
+              "name": "Walker Farm",
+              "check": "prog:op:poi-gang-walker-farm"
+            },
+            {
+              "name": "Backroom Weed Front",
+              "check": "prog:op:poi-gang-backroom-weed-front"
+            },
+            {
+              "name": "Carter Mining Boathouse",
+              "check": "prog:op:poi-gang-carter-mining-boathouse"
+            }
+          ]
+        }
+      ],
+      "unit": "groups"
+    },
+    {
+      "id": "rapine",
+      "name": "Rapine",
+      "icon": "rapine",
+      "hue": 95,
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            {
+              "name": "Minimarket",
+              "counter": "prog:rapine:minimarket",
+              "total": 72
+            },
+            {
+              "name": "Negozi di liquori",
+              "counter": "prog:rapine:negozi-di-liquori",
+              "total": 14
+            },
+            {
+              "name": "Fast food",
+              "counter": "prog:rapine:fast-food",
+              "total": 23
+            },
+            {
+              "name": "Gioiellerie",
+              "counter": "prog:rapine:gioiellerie",
+              "total": 20
+            },
+            {
+              "name": "Banchi dei pegni",
+              "counter": "prog:rapine:banchi-dei-pegni",
+              "total": 15
+            },
+            {
+              "name": "Bancomat",
+              "counter": "prog:rapine:bancomat"
+            },
+            {
+              "name": "Payday Loans",
+              "counter": "prog:rapine:payday-loans",
+              "total": 7
+            },
+            {
+              "name": "Banche Fleeca",
+              "counter": "prog:rapine:banche-fleeca",
+              "total": 8
+            },
+            {
+              "name": "Banche Shorefront",
+              "counter": "prog:rapine:banche-shorefront",
+              "total": 6
+            },
+            {
+              "name": "Lombank",
+              "counter": "prog:rapine:lombank",
+              "total": 6
+            },
+            {
+              "name": "Banche indipendenti",
+              "counter": "prog:rapine:banche-indipendenti",
+              "total": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sfide",
+      "name": "Sfide",
+      "icon": "sfide",
+      "href": "#/sfide",
+      "count": {
+        "type": "sfide"
+      },
+      "hue": 14
+    }
+  ]
+}
