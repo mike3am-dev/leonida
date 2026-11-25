@@ -2143,7 +2143,7 @@
       "isProtagonist": false,
       "tagline": "Auto d'epoca e affari locali.",
       "bio": "Meccanico, collezionista eccentrico e faccendiere locale, legato allo sfasciacarrozze Wyman's World e alla collezione di auto classiche dell'Ultimate Edition. Nella versione di sviluppo trapelata nel 2022 era un complottista che viveva in un motel vicino a Port Gellhorn, legato a Shanese.",
-      "districtId": "dis-da-collocare",
+      "districtId": "dis-port-gellhorn",
       "firstMissionId": "mis-coffee-break",
       "relations": [
         "chr-billy"
@@ -2684,7 +2684,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-25",
       "id": "chr-leonida-joker",
       "name": "Il Joker di Leonida",
       "role": "Comparsa",
@@ -2701,12 +2701,17 @@
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://www.gtaboom.com/the-florida-joker-really-made-it-into-gta-6-as-a-background-face",
-        "https://www.pcgamer.com/games/grand-theft-auto/florida-joker-gets-his-wish-hes-a-special-voice-actor-in-grand-theft-auto-6/"
+        "https://www.pcgamer.com/games/grand-theft-auto/florida-joker-gets-his-wish-hes-a-special-voice-actor-in-grand-theft-auto-6/",
+        "https://gta.wiki/w/Davy"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Il 20/11 Lawrence Sullivan ha detto in un video su Instagram di essere «voce speciale» del gioco; PC Gamer ha controllato: il suo nome c'è, ma solo tra le voci dei passanti («The Local Population»)."
+        },
+        {
+          "source": "community",
+          "text": "Per gta.wiki (pagina aggiornata il 25/11) nel gioco il personaggio si chiama Davy: è un volto di Snapmatic, e in un video dell'account @have.a.vice.day se la prende con uno che secondo lui gli ha copiato il look; finisce in rissa e lo arrestano. gta.wiki dice che gli dà la voce lo stesso Lawrence Sullivan, citando un suo post su Instagram; nei titoli di coda Sullivan resta solo tra i passanti."
         }
       ]
     },
@@ -3840,7 +3845,7 @@
         "chr-brian",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-pilot-pete.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
@@ -3867,7 +3872,9 @@
           "source": "stampa",
           "text": "Il nome completo, Pete Wozniak, è quello della sua voce tra i Contatti del Progress Database del gioco (PowerPyx); nei titoli di coda è «Pilot Pete», nel telefono «Pete»."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/PilotPete-GTAVI-Portrait.png/600px-PilotPete-GTAVI-Portrait.png?c0b1a",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-linda",
@@ -4192,7 +4199,7 @@
         "chr-boobie",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-yasmani.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
@@ -4214,7 +4221,9 @@
           "source": "stampa",
           "text": "Lo interpreta Hiram Delgado: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio è Yasmani Cabrera."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Yasmani-GTAVI-Portrait.png/600px-Yasmani-GTAVI-Portrait.png?3e0b8",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-karim",
@@ -4230,7 +4239,7 @@
         "chr-jason",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-karim.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
@@ -4252,7 +4261,9 @@
           "source": "stampa",
           "text": "Lo interpreta Rafi Silver: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Karim-GTAVI-Portrait.png/600px-Karim-GTAVI-Portrait.png?85072",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-andrea",
@@ -4267,7 +4278,7 @@
         "chr-raul",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-andrea.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
@@ -4289,7 +4300,9 @@
           "source": "stampa",
           "text": "La interpreta Christine Spang: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Andrea-GTAVI-Portrait.png/600px-Andrea-GTAVI-Portrait.png?4cbdf",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-felipe",
@@ -4303,7 +4316,7 @@
       "relations": [
         "chr-raul"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-felipe.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
@@ -4323,7 +4336,9 @@
         "https://www.ign.com/wikis/gta-6/Credit_Check_Walkthrough",
         "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
         "https://www.powerpyx.com/gta-6-felipe-character/"
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Felipe-GTAVI-Portrait.png/600px-Felipe-GTAVI-Portrait.png?157fe",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-nicole",
@@ -4440,30 +4455,40 @@
     },
     {
       "id": "chr-monty",
-      "name": "Monty",
+      "name": "Monterossa «Monty»",
       "role": "Uomo della Polilla Negra",
       "isProtagonist": false,
       "tagline": "Lo trovi ai combattimenti di galli.",
-      "bio": "Uno degli uomini di peso della Polilla Negra. Andrea e Lucia lo vanno a cercare a un combattimento di galli a Watson Bay, perché sa cose che servono alla squadra di Raul.",
+      "bio": "Uno degli uomini di peso della Polilla Negra, uno che si fa vedere poco in giro. Andrea e Lucia lo vanno a cercare a un combattimento di galli a Watson Bay, perché sa cose che servono alla squadra di Raul.",
       "districtId": null,
       "firstMissionId": "mis-the-missing-link",
       "relations": [
         "chr-andrea",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-monty.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/The_Missing_Link_Walkthrough",
         "https://www.ign.com/wikis/gta-6/The_Cartel_Heist_Walkthrough",
-        "https://www.powerpyx.com/gta-6-monty-monterossa-character/"
-      ]
+        "https://www.powerpyx.com/gta-6-monty-monterossa-character/",
+        "https://www.rockstargames.com/VI/credits",
+        "https://gta.wiki/w/Monterossa"
+      ],
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Raymond Neil Hernandez: nei titoli di coda pubblicati da Rockstar il 19/11 il personaggio è «Monterossa»; «Monty» è il soprannome (gta.wiki, 25/11)."
+        }
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Monterossa-GTAVI-Portrait.png/600px-Monterossa-GTAVI-Portrait.png?fb6ad",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-gil",
@@ -4478,7 +4503,7 @@
         "chr-nicole",
         "chr-rodney"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-gil.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
@@ -4497,7 +4522,9 @@
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.ign.com/wikis/gta-6/Safe_Word_Walkthrough",
         "https://www.powerpyx.com/gta-6-gil-reynolds-character/"
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/GilReynolds-GTAVI-Portrait.png/600px-GilReynolds-GTAVI-Portrait.png?80cd9",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-eddie-acosta",
@@ -4510,13 +4537,16 @@
       "firstMissionId": "mis-pool-day",
       "relations": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-18",
-      "insight": ""
+      "updatedAt": "2026-11-25",
+      "insight": "",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Pool_Day_Walkthrough"
+      ]
     },
     {
       "id": "chr-abe-gonzalez",
@@ -4533,12 +4563,12 @@
         "chr-valentina"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -4549,7 +4579,8 @@
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.powerpyx.com/gta-6-abraham-gonzalez-abe-gonzalez-character/"
+        "https://www.powerpyx.com/gta-6-abraham-gonzalez-abe-gonzalez-character/",
+        "https://www.ign.com/wikis/gta-6/Lawyer_Up_Walkthrough"
       ]
     },
     {
@@ -4564,7 +4595,7 @@
       "relations": [
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-shayna.png",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
@@ -4583,7 +4614,9 @@
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-shayna-character/",
         "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Shayna-GTAVI-Portrait.png/600px-Shayna-GTAVI-Portrait.png?2084b",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-delta-dawne",
@@ -4827,8 +4860,8 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
-      "status": "da verificare",
+      "updatedAt": "2026-11-25",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-raul",
@@ -4846,7 +4879,8 @@
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough"
       ],
       "extras": [
         {
@@ -4861,8 +4895,8 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
-      "status": "da verificare",
+      "updatedAt": "2026-11-25",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-kordell",
@@ -4879,7 +4913,8 @@
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Cash_Injections_Walkthrough"
       ],
       "extras": [
         {
@@ -4894,8 +4929,8 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
-      "status": "da verificare",
+      "updatedAt": "2026-11-25",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-kordell",
@@ -4912,7 +4947,8 @@
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough"
       ],
       "extras": [
         {
@@ -4927,8 +4963,8 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-22",
-      "status": "da verificare",
+      "updatedAt": "2026-11-25",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-kordell",
@@ -4947,7 +4983,8 @@
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
-        "https://www.powerpyx.com/gta-6-francisco-delgado-character/"
+        "https://www.powerpyx.com/gta-6-francisco-delgado-character/",
+        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough"
       ],
       "extras": [
         {
@@ -4962,8 +4999,8 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-22",
-      "status": "da verificare",
+      "updatedAt": "2026-11-25",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-mattia",
@@ -4982,7 +5019,8 @@
         "https://www.rockstargames.com/VI/credits",
         "https://insider-gaming.com/gta-6-voice-actors/",
         "https://www.powerpyx.com/gta-6-giorgio-gallo-character/",
-        "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
+        "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
+        "https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough"
       ],
       "extras": [
         {
@@ -4997,8 +5035,8 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
-      "status": "da verificare",
+      "updatedAt": "2026-11-25",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-drequan"
@@ -5013,7 +5051,8 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://insider-gaming.com/gta-6-voice-actors/"
+        "https://insider-gaming.com/gta-6-voice-actors/",
+        "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough"
       ],
       "extras": [
         {
@@ -5025,11 +5064,11 @@
     {
       "id": "chr-santino",
       "isProtagonist": false,
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-santino.png",
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
-      "status": "da verificare",
+      "updatedAt": "2026-11-25",
+      "status": "verificato",
       "source": "stampa",
       "relations": [
         "chr-valentina"
@@ -5044,14 +5083,17 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Lawyer_Up_Walkthrough"
       ],
       "extras": [
         {
           "source": "stampa",
           "text": "Lo interpreta Samuel Maria Gomez: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Santino-GTAVI-Portrait.png/600px-Santino-GTAVI-Portrait.png?2084b",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-lorena",
@@ -5290,16 +5332,17 @@
         "chr-petra"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -5322,15 +5365,16 @@
         "chr-andrea"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Too_Much_Baggage_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -5353,15 +5397,16 @@
         "chr-jason"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -5955,16 +6000,17 @@
         "chr-petra"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-gustavo-herrera-character/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Child%27s_Play_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -5979,23 +6025,24 @@
       "role": "Uomo della mafia albanese",
       "isProtagonist": false,
       "tagline": "Non perde di vista Giorgio.",
-      "bio": "Fa parte della mafia albanese e vive di fatto nell'attico di Giorgio Gallo a Tequesta, dove lo tiene d'occhio per conto dei suoi capi. È lui a farti strada tra le stanze dell'attico.",
+      "bio": "Fa da guardia del corpo a Giorgio Gallo e vive di fatto nel suo attico di Tequesta; secondo PowerPyx è della mafia albanese e lo tiene d'occhio per conto dei suoi capi. È lui a farti strada tra le stanze dell'attico.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-starting-from-zero",
       "relations": [
         "chr-giorgio-gallo"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dardan-character/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Starting_From_Zero_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -6157,7 +6204,7 @@
         "chr-viper",
         "chr-bones"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-terro.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-terro-character/",
@@ -6178,7 +6225,9 @@
           "source": "stampa",
           "text": "IGN lo chiama solo «il capo della M7»; il nome Terro viene dai titoli di coda e da PowerPyx."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Terro-GTAVI-Portrait.png/600px-Terro-GTAVI-Portrait.png?eae47",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-bones",
@@ -6192,7 +6241,7 @@
       "relations": [
         "chr-terro"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-bones.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bones-character/",
@@ -6209,7 +6258,9 @@
           "source": "stampa",
           "text": "Lo interpreta Sebastián Arroyo: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Bones-GTAVI-Portrait.png/600px-Bones-GTAVI-Portrait.png?5ca93",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-big-mike",
@@ -6223,7 +6274,7 @@
       "relations": [
         "chr-boobie"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-big-mike.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-big-mike-character/",
@@ -6240,7 +6291,9 @@
           "source": "stampa",
           "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 «Big Mike» interpreta sé stesso e compare anche tra i consulenti del gioco."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/BigMike-GTAVI-Portrait.png/600px-BigMike-GTAVI-Portrait.png?62473",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-roscoe",
@@ -6287,7 +6340,7 @@
         "chr-dwnply",
         "chr-drequan"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-bush.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bush-character/",
@@ -6304,7 +6357,9 @@
           "source": "stampa",
           "text": "Lo interpreta David «the OH» Oliver: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Bush-GTAVI-Portrait.png/600px-Bush-GTAVI-Portrait.png?ca655",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-santiago",
@@ -6319,7 +6374,7 @@
         "chr-yago",
         "chr-manuel"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-santiago.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-santiago-character/",
@@ -6330,7 +6385,9 @@
       "example": false,
       "updatedAt": "2026-11-22",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://gta.wiki/images/thumb/Santiago-GTAVI-Portrait.png/600px-Santiago-GTAVI-Portrait.png?32ce1",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-charles",
@@ -6371,7 +6428,7 @@
         "chr-andy",
         "chr-cecilia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-bailey.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bailey-character/",
@@ -6388,7 +6445,9 @@
           "source": "stampa",
           "text": "La interpreta Tess Marshall: titoli di coda pubblicati da Rockstar il 19/11, dove il personaggio è «Bailey the Pillar»."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Bailey-GTAVI-Portrait.png/600px-Bailey-GTAVI-Portrait.png?2bce8",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-pete-galeki",
@@ -6537,15 +6596,16 @@
         "chr-briana"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-royce-jones-character/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Watch_It_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -6567,15 +6627,16 @@
         "chr-royce-jones"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-briana-character/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Fresh_Evidence_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -6598,20 +6659,25 @@
         "chr-jason"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-sexyy-red-character/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Chapter_4_Walkthrough_and_Guide"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 Sexyy Red compare come «Herself», cioè nel ruolo di sé stessa."
+        },
+        {
+          "source": "stampa",
+          "text": "La conferma anche la guida ufficiale IGN del capitolo 4 (25/11): arriva in auto davanti al locale e Dre'Quan la accoglie come ospite speciale."
         }
       ]
     },
@@ -6660,15 +6726,16 @@
         "chr-andres"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-donatello-character/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -6680,25 +6747,26 @@
     {
       "id": "chr-jalen-wang",
       "name": "Jalen «J-Wang» Wang",
-      "role": "Gestore dell'Ajax Gym",
+      "role": "All'ingresso dell'Ajax Gym",
       "isProtagonist": false,
       "tagline": "Ti fa fare il giro della palestra.",
-      "bio": "Il gestore dell'Ajax Gym, la palestra dei culturisti di Kordell Grant: è lui a far fare a Jason il giro della sala la prima volta.",
+      "bio": "Lo trovi al banco dell'Ajax Gym, la palestra dei culturisti di Kordell Grant: è lui a far fare a Jason il giro della sala la prima volta. PowerPyx lo chiama gestore, IGN lo mette alla reception.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-heavy-lifting",
       "relations": [
         "chr-kordell"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-j-wang-jalen-character/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Heavy_Lifting_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -6721,15 +6789,16 @@
         "chr-cisco"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-judd-beavan-character/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Amateur_Hour_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -6753,16 +6822,17 @@
         "chr-lucia"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-janice-character/",
       "moreSources": [
         "https://gta.wiki/w/Janice",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/VCIA_Takedown_Walkthrough"
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -7613,7 +7683,7 @@
         "chr-jason",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-jaylah-marv.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jaylah-marv-characters/",
@@ -7629,7 +7699,9 @@
           "source": "stampa",
           "text": "Li interpretano Heather Alicia Simms (Jaylah) e Mandal Man (Marv): titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Jaylah-GTAVI-Portrait.png/600px-Jaylah-GTAVI-Portrait.png?85072",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-nico",
@@ -7721,13 +7793,15 @@
         "chr-kordell"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dice-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Team_Building_Walkthrough"
+      ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": []
     },
@@ -7744,7 +7818,7 @@
         "chr-roxy",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-kamal.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-kamal-character/",
@@ -7760,7 +7834,9 @@
           "source": "stampa",
           "text": "Lo interpreta Arron Lloyd: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Kamal-GTAVI-Portrait.png/600px-Kamal-GTAVI-Portrait.png?d7e35",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-jackie",
@@ -7799,7 +7875,7 @@
         "chr-real-dimez",
         "chr-drequan"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-pooch.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-pooch-character/",
@@ -7815,7 +7891,9 @@
           "source": "stampa",
           "text": "Lo interpreta Ralph Adriel Johnson: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Pooch-GTAVI-Portrait.png/600px-Pooch-GTAVI-Portrait.png?2737e",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-levi",
@@ -7829,7 +7907,7 @@
       "relations": [
         "chr-real-dimez"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-levi.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-levi-character/",
@@ -7845,7 +7923,9 @@
           "source": "stampa",
           "text": "Lo interpreta Matt Van Orden: titoli di coda pubblicati da Rockstar il 19/11."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Levi-GTAVI-Portrait.png/600px-Levi-GTAVI-Portrait.png?0e756",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-jenna",
@@ -7860,7 +7940,7 @@
         "chr-andy",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-jenna.png",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jenna-character/",
@@ -7876,7 +7956,9 @@
           "source": "stampa",
           "text": "Nei titoli di coda di Rockstar c'è «Jenna the Whisper», interpretata da Emily Dayton Evans: il titolo è quello dei gradi della Cellerica. Che sia la stessa Jenna è probabile ma non detto."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/Jenna-GTAVI-Portrait.png/600px-Jenna-GTAVI-Portrait.png?1fc1f",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-pedro",
@@ -7991,7 +8073,7 @@
       "role": "Gestore del night club",
       "isProtagonist": false,
       "tagline": "Il tavolo migliore non si chiede per telefono.",
-      "bio": "Colombiano, giacca blu, manda avanti il night club dove porti Andrés: Andrés lo chiama per avere un tavolo migliore e lui gli attacca il telefono in faccia. Lo incontri nel retro, coi suoi uomini.",
+      "bio": "Colombiano, giacca blu, manda avanti The Vault, il night club dove porti Andrés: Andrés lo chiama per avere un tavolo migliore e lui gli attacca il telefono in faccia. Lo incontri nel retro, coi suoi uomini.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-adventures-in-babysitting",
       "relations": [
@@ -7999,13 +8081,15 @@
         "chr-marti"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-hector-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
+      ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": []
     },
@@ -8022,13 +8106,15 @@
         "chr-hector"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-marti-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
+      ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": []
     },
@@ -8045,13 +8131,15 @@
         "chr-andres"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-rocco-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Adventures_in_Babysitting_Walkthrough"
+      ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": [
         {
@@ -8103,7 +8191,7 @@
         "chr-dwnply",
         "chr-real-dimez"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-lavaughn.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-levaughn-character/",
@@ -8119,7 +8207,9 @@
           "source": "stampa",
           "text": "Lo interpreta Will Cobbs: titoli di coda pubblicati da Rockstar il 19/11, dove il nome è scritto «Lavaughn» (PowerPyx scrive «LeVaughn»)."
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/LaVaughan-GTAVI-Portrait.png/600px-LaVaughan-GTAVI-Portrait.png?1ce20",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-raph",
@@ -8134,7 +8224,7 @@
         "chr-shayna",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-raph.png",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-raph-character/",
@@ -8143,7 +8233,9 @@
       "example": false,
       "updatedAt": "2026-11-24",
       "insight": "",
-      "extras": []
+      "extras": [],
+      "imageUrl": "https://gta.wiki/images/thumb/Raph-GTAVI-Portrait.png/600px-Raph-GTAVI-Portrait.png?ce86b",
+      "imageCredit": "gta.wiki (CC BY-SA)"
     },
     {
       "id": "chr-rob",
@@ -8151,7 +8243,7 @@
       "role": "Concessionario di supercar",
       "isProtagonist": false,
       "tagline": "Due auto a scelta, offre Valentina.",
-      "bio": "Il venditore della concessionaria di auto di lusso da cui ti manda Santino: ti fa scegliere tra sei macchine e, grazie a Valentina, due le prendi gratis, una per Jason e una per Lucia. Dopo aver preso il Key Cloner puoi tornare e rubare le supercar esposte.",
+      "bio": "Il venditore della concessionaria di auto di lusso da cui ti manda Santino: ti porta in fondo al salone a scegliere tra le auto esposte e, grazie a Valentina, due le prendi gratis, una per Jason e una per Lucia. Dopo aver preso il Key Cloner puoi tornare e rubare le supercar esposte.",
       "districtId": "dis-vice-city",
       "firstMissionId": "mis-company-cars",
       "relations": [
@@ -8159,13 +8251,15 @@
         "chr-valentina"
       ],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-rob-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Company_Cars_Walkthrough"
+      ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "insight": "",
       "extras": []
     },
@@ -8292,6 +8386,239 @@
       "updatedAt": "2026-11-24",
       "insight": "",
       "extras": []
+    },
+    {
+      "isProtagonist": false,
+      "districtId": "dis-port-gellhorn",
+      "firstMissionId": null,
+      "relations": [
+        "chr-linda"
+      ],
+      "image": "assets/img/vice/personaggi/chr-danny.png",
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Adrián Alvarado: nei titoli di coda pubblicati da Rockstar il 19/11 è «Danny the Night Manager». In che missione compare nessuna guida lo dice ancora."
+        }
+      ],
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "id": "chr-danny",
+      "name": "Danny",
+      "role": "Direttore di notte dello Starlet Motel",
+      "tagline": "Il turno di notte alla reception.",
+      "bio": "Fa il turno di notte alla reception dello Starlet Motel, nella contea di Kelly: quando Linda non c'è, al banco trovi lui.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gta.wiki/w/Danny_(GTA_VI)",
+      "spoilerLevel": 2,
+      "imageUrl": "https://gta.wiki/images/thumb/Danny-GTAVI-Portrait.png/600px-Danny-GTAVI-Portrait.png?e8921",
+      "imageCredit": "gta.wiki (CC BY-SA)"
+    },
+    {
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-boobie-time",
+      "relations": [
+        "chr-boobie"
+      ],
+      "image": null,
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [],
+      "moreSources": [],
+      "id": "chr-ducky",
+      "name": "William «Ducky» Brown",
+      "role": "Il maestro di Boobie, solo nominato",
+      "tagline": "Boobie ne parla come del suo maestro.",
+      "bio": "Non lo vedi mai: è Boobie Ike a raccontartene, nel capitolo 3, come dell'uomo da cui ha imparato il mestiere ai vecchi tempi. Era uno dei più grossi distributori di cocaina di Vice City, grazie ai legami con i cubani.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gta.wiki/w/William_Ducky_Brown",
+      "spoilerLevel": 3
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [],
+      "image": null,
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta di nuovo Jason Sudeikis, come in GTA IV: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "moreSources": [
+        "https://gta.wiki/w/Richard_Bastion",
+        "https://gta.wiki/w/WKTT_Talk_Radio"
+      ],
+      "id": "chr-richard-bastion",
+      "name": "Richard Bastion",
+      "role": "Conduttore di WKTT",
+      "tagline": "Il talk show conservatore di WKTT.",
+      "bio": "Conduce The Richard Bastion Show su WKTT, la radio parlata conservatrice: telefonate in diretta e opinioni urlate, come ai tempi di GTA IV.",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
+      "spoilerLevel": 0
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [
+        "chr-richard-bastion"
+      ],
+      "image": null,
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta il comico Stavros Halkias: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "moreSources": [
+        "https://gta.wiki/w/WKTT_Talk_Radio"
+      ],
+      "id": "chr-the-brick",
+      "name": "Dominic «The Brick» Brizzolato",
+      "role": "Conduttore di WKTT",
+      "tagline": "Hit the Bricks, su WKTT.",
+      "bio": "Conduce Hit the Bricks, l'altro programma di WKTT, con le telefonate degli ascoltatori.",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
+      "spoilerLevel": 0
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [],
+      "image": null,
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta la cantante Anitta, che firma anche la sigla: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "moreSources": [
+        "https://gta.wiki/w/The_Wipe"
+      ],
+      "id": "chr-dr-nita",
+      "name": "Dr. Nita",
+      "role": "Conduttrice di The Wipe",
+      "tagline": "Ask Dr. Nita: le domande degli ascoltatori.",
+      "bio": "Conduce Ask Dr. Nita su The Wipe: risponde in diretta alle telefonate degli ascoltatori. La sigla è «Touch & Go».",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
+      "spoilerLevel": 0
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [
+        "chr-dr-nita"
+      ],
+      "image": null,
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta John Leguizamo: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "moreSources": [
+        "https://gta.wiki/w/The_Wipe"
+      ],
+      "id": "chr-el-enigma",
+      "name": "Enrique «El Enigma» Romero",
+      "role": "Conduttore di The Wipe",
+      "tagline": "El Otro Lado, su The Wipe.",
+      "bio": "Conduce El Otro Lado su The Wipe, con telefonate strampalate e personaggi fissi.",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
+      "spoilerLevel": 0
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [
+        "chr-dr-nita"
+      ],
+      "image": null,
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta la comica Janelle James: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ],
+      "moreSources": [
+        "https://gta.wiki/w/The_Wipe"
+      ],
+      "id": "chr-tish",
+      "name": "Tish",
+      "role": "Conduttrice di The Wipe",
+      "tagline": "She Got Assets, su The Wipe.",
+      "bio": "Conduce She Got Assets su The Wipe, il programma sui soldi e su come farli.",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
+      "spoilerLevel": 0
+    },
+    {
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [
+        "chr-wade-hebert"
+      ],
+      "image": null,
+      "insight": "",
+      "example": false,
+      "updatedAt": "2026-11-25",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Renée Felice Smith: titoli di coda pubblicati da Rockstar il 19/11, sezione podcast Final Act."
+        }
+      ],
+      "moreSources": [
+        "https://gta.wiki/w/Dave_Norton",
+        "https://www.thegamer.com/gta-6-true-crime-podcast-trevor-michael-franklin/"
+      ],
+      "id": "chr-reagan-carter",
+      "name": "Reagan Carter",
+      "role": "Conduttrice del podcast Final Act",
+      "tagline": "Il true crime che riapre un caso di GTA V.",
+      "bio": "Conduce Final Act, il podcast true crime che si ascolta in On Demand: indaga su un vecchio caso di Los Santos e intervista in carcere Wade Hebert di GTA V.",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
+      "spoilerLevel": 0
     }
   ],
   "schemaVersion": 1

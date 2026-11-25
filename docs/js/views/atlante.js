@@ -196,7 +196,7 @@ function index(zona, q) {
   const order = new Map(vis(db.missions).map((m, i) => [m.id, i]));
   const firstM = (d) => order.get(vis(db.missions).find((m) => m.districtId === d.id)?.id) ?? 999;
   const ds = vis(db.districts).filter((d) => d.id !== 'dis-da-collocare').sort((a, b) => firstM(a) - firstM(b));
-  const extra = vis(db.districts).find((d) => d.id === 'dis-da-collocare');
+  const extra = vis(db.districts).find((d) => d.id === 'dis-da-collocare' && (d.pois || []).length);   // nascosta quando è vuota (25/11)
   if (zona && zona !== scrolledZona) { scrolledZona = zona; setTimeout(() => document.getElementById('zona-' + zona)?.scrollIntoView({ block: 'start' }), 30); }
   const all = luoghi();
   const needle = (q || '').toLowerCase();
