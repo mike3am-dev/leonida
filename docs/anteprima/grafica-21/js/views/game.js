@@ -13,7 +13,7 @@ import { SECTIONS, stats, vis, isMet } from './shared.js';
 
 /** Le sezioni che stanno dentro «Game» (tutto tranne Home, La banda e News) */
 /** Missioni, Veicoli e Armi sui telefoni stanno in Progressi, come nel gioco (25/11) */
-export const GAME_IDS = ['meccaniche', 'mappa', 'personaggi', 'trofei', 'radio', 'mondo', 'diario'];
+export const GAME_IDS = ['meccaniche', 'mappa', 'personaggi', 'radio', 'mondo', 'diario'];
 export const isGamePath = (p) => p === '/game' || p === '/trucchi' || p === '/altro' || SECTIONS.some((s) => GAME_IDS.includes(s.id) && (p === s.path || p.startsWith(s.path + '/')));
 function numbers() {
   const st = progress.get(), s = stats();
@@ -40,7 +40,7 @@ export function render() {
   const tile = (s) => `<a class="gtile" href="#${s.path}" style="--h:${s.hue}">
       <span class="gtile__icon" aria-hidden="true"><svg><use href="#n-${s.id}"/></svg></span>
       <span class="gtile__text"><span class="gtile__name">${esc(s.title)}</span><span class="gtile__num">${esc(n[s.id] || s.tagline || '')}</span></span></a>`;
-  const left = `<header class="ghead"><h1>Guida</h1><p class="ghead__sub">Mappa, personaggi, trofei, radio, segreti: Leonida è tutta qui.</p></header>
+  const left = `<header class="ghead"><h1>Guida</h1><p class="ghead__sub">Come si gioca, dove andare, chi incontri.</p></header>
     <div class="ggrid">${secs.map(tile).join('')}</div>
     <div class="glinks"><a class="btn btn--ghost" href="#/trucchi">Trucchi</a><a class="btn btn--ghost" href="#/ricerca"><svg aria-hidden="true"><use href="#i-search"/></svg>Cerca nella guida</a></div>`;
   return { left, right: '', show: 'left', accent: 'teal', title: 'Guida' };
