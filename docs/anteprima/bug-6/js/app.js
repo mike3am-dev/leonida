@@ -36,7 +36,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova bug-5';
+window.__LEONIDA_VERSION__ = 'prova bug-6';
 
 const $ = (id) => document.getElementById(id);
 let currentRender = null;
@@ -80,14 +80,16 @@ function renderAltro() {
   return { left, right: '', show: 'left', accent: 'magenta', title: 'Altro' };
 }
 
+/** In cima alla Banda, gli avvisi che il pallino annunciava */
+const conAvvisi = (out) => ({ ...out, left: avvisi.bannerHtml(true) + (out.left || '') });
 const views = {
   '/': sessione.render,
   '/missioni/:id?': missioni.render,
   '/meccaniche/:id?': (p, q) => meccaniche.render(p, q),
   '/trucchi': () => meccaniche.renderTrucchi(),
   '/game': () => game.render(),
-  '/banda': () => banda.render(),
-  '/scatti': () => { setTimeout(() => document.getElementById('scatti')?.scrollIntoView({ block: 'start' }), 120); return banda.render(); },
+  '/banda': () => conAvvisi(banda.render()),
+  '/scatti': () => { setTimeout(() => document.getElementById('scatti')?.scrollIntoView({ block: 'start' }), 120); return conAvvisi(banda.render()); },
   '/mappa/:id?/:poi?': atlante.render,
   '/veicoli/:id?': veicoli.render,
   '/armi/:id?': armi.render,
@@ -162,7 +164,9 @@ function render(match, { dir, refresh } = {}) {
   }
   // Primo avvio (amici): una volta sola la pagina di benvenuto
   if (match.path === '/' && !progress.settings().welcomeSeen) { router.go('/benvenuto', { replace: true }); return; }
-  if (match.path === '/banda' || match.path === '/scatti') avvisi.seen();
+  // Il pallino porta alla Banda: lì si vedono gli avvisi (prima si cancellavano senza mostrarli, Mike 28/11) e diventano «visti»;
+  // restano sulla pagina finché non vai altrove o li chiudi
+  if (match.path === '/banda' || match.path === '/scatti') avvisi.seen(); else avvisi.forget();
   if (match.path === '/collezionabili') { router.go(progressi.routeForCategory(match.query?.cat), { replace: true }); return; }
   if (!refresh) { trackPos(); closeSheet(); }
   currentRender = () => render(router.parse() || match, { refresh: true });
@@ -364,7 +368,7 @@ async function checkUpdate() {
   bindGlobal();
   router.start(render);
   registerSW();
-  avvisi.check(() => { if ((router.parse()?.path || '/') === '/') currentRender?.(); });   // novità dalla banda dall'ultima volta
+  avvisi.check(() => { if (['/', '/banda', '/scatti'].includes(router.parse()?.path || '/')) currentRender?.(); });   // novità dalla banda dall'ultima volta
 })();
 
 /* Legenda delle etichette: toccando un'etichetta (fuori dai link) si spiega cosa significa */

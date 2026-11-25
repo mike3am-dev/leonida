@@ -14,6 +14,7 @@ const KEY = 'leonida:avvisi';
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch { return null; } };
 const write = (s) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
 let pending = null;   // { items: [{ kind, text, href }], snap }
+let shown = null;     // avvisi appena visti nella pagina Banda: restano lì finché non vai altrove
 
 const on = () => progress.settings().avvisi !== false;   // si spengono da Impostazioni › Profilo
 export const count = () => (on() ? pending?.items.length || 0 : 0);
@@ -54,14 +55,18 @@ export async function check(onReady) {
 }
 
 /** Visti: si salva la fotografia nuova e il riquadro sparisce */
-export function seen() { if (!pending) return; write(pending.snap); pending = null; paint(); }
+export function seen() { if (!pending) return; write(pending.snap); shown = pending.items; pending = null; paint(); }
+/** Uscito dalla Banda (o riquadro chiuso): gli avvisi già visti non si mostrano più */
+export function forget() { shown = null; }
 
 const ICON = { nuovo: 'n-banda', su: 'i-arrow', foto: 'i-photo' };
-export function bannerHtml() {
-  if (!count()) return '';
+/** keep: nella pagina Banda si mostrano anche quelli appena segnati come visti */
+export function bannerHtml(keep = false) {
+  const items = count() ? pending.items : keep && on() ? shown : null;
+  if (!items?.length) return '';
   return `<section class="avvisi" aria-label="Novità dalla banda"><div class="avvisi__head"><span class="kicker kicker--accent">Dalla banda</span><button type="button" class="avvisi__x" data-avvisi-x aria-label="Chiudi">×</button></div>
-    ${pending.items.map((i) => `<a class="avvisi__row avvisi__row--${i.kind}" href="${i.href}"><span class="avvisi__ico" aria-hidden="true"><svg><use href="#${ICON[i.kind]}"/></svg></span><span>${i.text}</span><svg class="avvisi__go" aria-hidden="true"><use href="#i-arrow"/></svg></a>`).join('')}</section>`;
+    ${items.map((i) => `<a class="avvisi__row avvisi__row--${i.kind}" href="${i.href}"><span class="avvisi__ico" aria-hidden="true"><svg><use href="#${ICON[i.kind]}"/></svg></span><span>${i.text}</span><svg class="avvisi__go" aria-hidden="true"><use href="#i-arrow"/></svg></a>`).join('')}</section>`;
 }
 export function bind(root, rerender) {
-  root.addEventListener('click', (e) => { if (e.target.closest('[data-avvisi-x]')) { seen(); rerender(); } });
+  root.addEventListener('click', (e) => { if (e.target.closest('[data-avvisi-x]')) { seen(); forget(); rerender(); } });
 }
