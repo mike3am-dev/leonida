@@ -2917,3 +2917,7 @@ html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absol
 .shot__ink { display: block; min-height: 150px; background: var(--bg-2); }
 .shot__ink .ink__body { display: block; }
 .shot__sp { position: absolute; left: 8px; top: 8px; padding: 2px 9px; border-radius: 999px; background: rgba(10, 8, 16, .6); color: #fff; font-size: 11px; font-weight: 700; pointer-events: none; }
+/* Scelte a pastiglie nei fogli degli Scatti (zona, spoiler) al posto delle tendine */
+.picks { display: flex; flex-wrap: wrap; gap: 8px; }
+.pick { min-height: 40px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--rule-strong); background: var(--paper); color: var(--ink-2); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
+.pick[aria-pressed="true"] { background: var(--magenta); border-color: var(--magenta); color: #fff; }
