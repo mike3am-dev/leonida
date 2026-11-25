@@ -69,10 +69,10 @@ function sections(n) {
   if (n.catsFrom) { const f = n.catsFrom, keys = Object.keys(f.labels);
     return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], desc: f.descs?.[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
   const gs = n.groups || [];
-  if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, single: i })) }];
+  if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
-    ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, desc: g.desc, items: g.items }] }
-    : { name: g.name, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, total: i.total, list: i.count })) }))
+    ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, desc: g.desc, trophies: g.trophies, items: g.items }] }
+    : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count })) }))
     .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
 }
 /** L'immagine di copertina di una categoria: una foto vera quando la guida ce l'ha (il personaggio, il primo animale del gruppo, l'oggetto), altrimenti null (sfondo della voce) */
@@ -83,6 +83,10 @@ function cover(c) {
   return null;
 }
 const whereOpen = new Set();
+/** Trofei collegati: la coppa sul tassello (accesa se l'hai preso) e una riga sola che dice cosa serve */
+const cupMark = (ids, st, cls = '') => ((ids || []).length ? `<span class="ptile3__cup ${cls} ${ids.every((id) => st.trophies?.[id]) ? 'is-on' : ''}" aria-label="Trofeo collegato">🏆</span>` : '');
+const cupLine = (ids, st) => (ids || []).map((id) => byId(id)).filter(Boolean).map((t) => { const on = !!st.trophies?.[t.id], hid = spoiler.isHidden(t) && !on;
+  return `<p class="pcup ${on ? 'is-on' : ''}"><span aria-hidden="true">🏆</span><span><b>${hid ? 'Un trofeo nascosto' : esc(t.name)}</b>${hid ? '' : ` · ${esc(t.description || '')}`}</span></p>`; }).join('');
 /** Colori dei tasselli: la tavolozza dell'app, a rotazione, partendo dal colore della voce (niente muri di un colore solo) */
 const PAL = [335, 24, 44, 130, 172, 205, 265, 300, 0, 95];
 const hueOf = (n, k) => PAL[(Math.max(0, PAL.indexOf(n.hue)) + k) % PAL.length];
@@ -113,19 +117,20 @@ function page(n) {
       const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto';
       return `<div class="scat ptile3 ptile3--act ${done ? 'is-full' : ''}" style="--h:${hueOf(n, kk)}">
         ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
-        ${(i.trophies || []).length ? '<span class="ptile3__cup" title="C\'è un trofeo collegato" aria-label="Trofeo collegato">🏆</span>' : ''}
+        ${cupMark(i.trophies, st)}
         ${covered || !c.desc ? '' : `<button type="button" class="ptile3__i" data-prog-info="${esc(n.id)}/${esc(c.id)}" aria-label="Che cos'è">i</button>`}
         <span class="scat__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
         ${i.counter ? `<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(i.counter)}" data-d="-1" data-max="${i.total || ''}" aria-label="Uno in meno">−</button><b>${l.n}${i.total ? `<span> / ${i.total}</span>` : ''}</b><button type="button" data-prog-step="${esc(i.counter)}" data-d="1" data-max="${i.total || ''}" aria-label="Uno in più">+</button></span>`
           : `<button type="button" class="ptile3__have ${l.on ? 'is-on' : ''}" role="checkbox" aria-checked="${l.on}" data-prog-${dk}="${esc(dv)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>${label}</button>`}</div>`; }
     return `<a class="scat ptile3 ${done ? 'is-full' : ''}" href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
         ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
+        ${cupMark(c.trophies, st, 'ptile3__cup--l')}
         <b class="scat__n">${r.single ? (r.on ? '✓' : '—') : `${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}`}</b>
         <span class="scat__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
         ${r.single || !r.total ? '<span class="sbar sbar--off"></span>' : `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>`}</a>`; };
   return `<a class="vback pback" href="#/progressi">‹ Progressi</a>
-    <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>
-    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>` : ''}<div class="scats ptls3">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
+    <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>${cupLine(n.trophies, st)}
+    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>${cupLine(s.trophies, st)}` : ''}<div class="scats ptls3">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
 }
 
 /** La scheda di un contatto: chi è, se l'hai incontrato (da solo, dalla storia), gli incarichi che ti dà con quanti ne hai fatti, e i suoi contatori */
@@ -145,6 +150,7 @@ function contactSheet(n, c, st) {
       ${c.desc ? `<p class="shead__lore">${esc(c.desc)}</p>` : ''}
       <div class="cmeta">${auto ? `<span class="cpill is-on"><svg aria-hidden="true"><use href="#i-check"/></svg>Incontrato</span>` : `<button type="button" class="cpill ${met ? 'is-on' : ''}" role="checkbox" aria-checked="${met}" data-prog-met="${esc(i.met)}"><svg aria-hidden="true"><use href="#i-check"/></svg>${met ? 'Incontrato' : 'Non ancora incontrato'}</button>`}
         <a class="cpill cpill--link" href="#/personaggi/${esc(i.met)}">Scheda completa ›</a></div></header>
+    ${cupLine(c.trophies, st)}
     ${jobs.length ? `<section class="pgroup"><h2 class="pgroup__h">Incarichi<span>${done} / ${jobs.length}</span></h2><span class="sbar"><i style="width:${(done / jobs.length) * 100}%;background:hsl(${hue} 78% 56%)"></i></span>
       <ul class="slist cjobs">${jobs.map((m) => { const on = st.missions[m.id]?.state === 'completata', named = spoiler.missionNamed(m) || !!st.missions[m.id]?.state;
         return `<li class="sitem ${on ? 'is-done' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" data-prog-mission="${esc(m.id)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${named ? esc(m.title) : 'Da scoprire'}</span><span class="srow__todo">${m.optional || m.kind ? 'Opzionale' : 'Missione'}</span></span></button>${named ? `<a class="sitem__pin" href="#/missioni/${esc(m.id)}" aria-label="Apri la missione"><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>` : ''}</li>`; }).join('')}</ul></section>` : ''}
@@ -171,6 +177,7 @@ function sheet(n, c) {
     <header class="shead" style="--h:${hue}">${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="">` : `<span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '⭐')}</span>`}
       <div class="shead__text"><h1>${esc(c.name)}</h1></div>${c.desc && !(c.single?.met && !leaf(c.single, st).on && c.single.chapter > spoiler.reachedAct()) ? `<p class="shead__lore">${esc(c.desc)}</p>` : ''}
       ${r.single ? '' : `<b class="scat__n">${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}</b>${r.total ? `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>` : ''}`}</header>
+    ${cupLine(c.trophies, st)}
     ${body}`;
 }
 
