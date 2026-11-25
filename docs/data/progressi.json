@@ -66,6 +66,15 @@
           "pesci": "Pesci",
           "marini": "Animali marini",
           "altri": "Altri"
+        },
+        "emojis": {
+          "domestici": "🐕",
+          "foresta": "🦌",
+          "paludi": "🐊",
+          "uccelli": "🦜",
+          "pesci": "🐟",
+          "marini": "🐬",
+          "altri": "🦎"
         }
       }
     },
@@ -80,51 +89,63 @@
           "items": [
             {
               "name": "Binocolo",
-              "owned": "wpn-binoculars"
+              "owned": "wpn-binoculars",
+              "emoji": "🔭"
             },
             {
               "name": "Torcia",
-              "owned": "wpn-flashlight"
+              "owned": "wpn-flashlight",
+              "emoji": "🔦"
             },
             {
               "name": "Borsa della refurtiva",
-              "owned": "wpn-duffel"
+              "owned": "wpn-duffel",
+              "emoji": "👜"
             },
             {
               "name": "Auricolari",
-              "owned": "wpn-headphones"
+              "owned": "wpn-headphones",
+              "emoji": "🎧"
             },
             {
               "name": "Piede di porco",
-              "owned": "wpn-crowbar"
+              "owned": "wpn-crowbar",
+              "emoji": "🛠️"
             },
             {
               "name": "Maschera",
-              "owned": "wpn-mask"
+              "owned": "wpn-mask",
+              "emoji": "🎭"
             },
             {
               "name": "Metal detector",
-              "owned": "wpn-metal-detector"
+              "owned": "wpn-metal-detector",
+              "emoji": "📡"
             },
             {
               "name": "Slim Jim",
-              "owned": "wpn-slim-jim"
+              "owned": "wpn-slim-jim",
+              "emoji": "🗝️"
             },
             {
               "name": "Snap Gun",
-              "owned": "wpn-snap-gun"
+              "owned": "wpn-snap-gun",
+              "emoji": "🔓"
             },
             {
               "name": "Attrezzo da taglio",
-              "owned": "wpn-cutoff-tool"
+              "owned": "wpn-cutoff-tool",
+              "emoji": "✂️"
             },
             {
               "name": "Key Cloner",
-              "owned": "wpn-key-cloner"
+              "owned": "wpn-key-cloner",
+              "emoji": "🔑"
             },
             {
               "name": "Disturbatore delle cartucce di inchiostro",
-              "owned": "wpn-dye-pack-jammer"
+              "owned": "wpn-dye-pack-jammer",
+              "emoji": "📟"
             }
           ]
         }
@@ -162,7 +183,8 @@
               "name": "Urca de Santa Eulalia",
               "collected": "col-relitti-6"
             }
-          ]
+          ],
+          "emoji": "💎"
         },
         {
           "name": "Carte collezionabili",
@@ -174,7 +196,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Flamingos"
-              }
+              },
+              "emoji": "⚾"
             },
             {
               "name": "Vice City Narcos",
@@ -183,7 +206,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Narcos"
-              }
+              },
+              "emoji": "🏀"
             },
             {
               "name": "Vice City Manatees",
@@ -192,7 +216,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Manatees"
-              }
+              },
+              "emoji": "🏈"
             },
             {
               "name": "Vice City Club De Fútbol",
@@ -201,7 +226,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Vice City Club De Fútbol"
-              }
+              },
+              "emoji": "⚽"
             },
             {
               "name": "Liberty City Swingers",
@@ -210,7 +236,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Liberty City Swingers"
-              }
+              },
+              "emoji": "⚾"
             },
             {
               "name": "Liberty City Penetrators",
@@ -219,7 +246,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Liberty City Penetrators"
-              }
+              },
+              "emoji": "🏀"
             },
             {
               "name": "Liberty City Wrath",
@@ -228,7 +256,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Liberty City Wrath"
-              }
+              },
+              "emoji": "🏈"
             },
             {
               "name": "Los Santos Corkers",
@@ -237,7 +266,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Los Santos Corkers"
-              }
+              },
+              "emoji": "⚾"
             },
             {
               "name": "Los Santos Panic",
@@ -246,7 +276,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Los Santos Panic"
-              }
+              },
+              "emoji": "🏀"
             },
             {
               "name": "Los Santos Pounders",
@@ -255,7 +286,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Los Santos Pounders"
-              }
+              },
+              "emoji": "🏈"
             },
             {
               "name": "Backyard Wrestling",
@@ -264,7 +296,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Backyard Wrestling"
-              }
+              },
+              "emoji": "🤼"
             },
             {
               "name": "America's Next Top Hooker",
@@ -273,7 +306,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "America's Next Top Hooker"
-              }
+              },
+              "emoji": "👠"
             },
             {
               "name": "Delights Dancers",
@@ -282,7 +316,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Delights Dancers"
-              }
+              },
+              "emoji": "💃"
             },
             {
               "name": "Jack of Hearts Dancers",
@@ -291,7 +326,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Jack of Hearts Dancers"
-              }
+              },
+              "emoji": "♥️"
             },
             {
               "name": "Nine1Nine Dancers",
@@ -300,7 +336,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Nine1Nine Dancers"
-              }
+              },
+              "emoji": "🪩"
             },
             {
               "name": "The Legends of Ratface",
@@ -309,7 +346,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "The Legends of Ratface"
-              }
+              },
+              "emoji": "🐀"
             },
             {
               "name": "Right Wing: America's Hero",
@@ -318,7 +356,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Right Wing: America's Hero"
-              }
+              },
+              "emoji": "🦅"
             },
             {
               "name": "Ed Comics Universe",
@@ -327,7 +366,8 @@
                 "type": "collectibles",
                 "cat": "cat-carte",
                 "prefix": "Ed Comics Universe"
-              }
+              },
+              "emoji": "💥"
             }
           ]
         },
@@ -341,7 +381,8 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Punto di interesse"
-              }
+              },
+              "emoji": "📍"
             },
             {
               "name": "Curiosità",
@@ -350,7 +391,8 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Curiosità"
-              }
+              },
+              "emoji": "🧐"
             },
             {
               "name": "Sculture",
@@ -359,7 +401,8 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Scultura"
-              }
+              },
+              "emoji": "🗿"
             },
             {
               "name": "Cartelloni PeeWee",
@@ -368,7 +411,8 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "Cartellone PeeWee"
-              }
+              },
+              "emoji": "🪧"
             },
             {
               "name": "No Flusher",
@@ -377,7 +421,8 @@
                 "type": "collectibles",
                 "cat": "cat-waink",
                 "prefix": "No Flusher"
-              }
+              },
+              "emoji": "🚽"
             }
           ]
         },
@@ -390,7 +435,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-relitti"
-              }
+              },
+              "emoji": "🤿"
             },
             {
               "name": "Riviste, libri e fumetti",
@@ -398,7 +444,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-riviste"
-              }
+              },
+              "emoji": "📚"
             },
             {
               "name": "Scambi di libri",
@@ -406,7 +453,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-scambio-libri"
-              }
+              },
+              "emoji": "📖"
             },
             {
               "name": "Meditazioni",
@@ -414,7 +462,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-meditazione"
-              }
+              },
+              "emoji": "🧘"
             },
             {
               "name": "Fenicotteri della cocaina",
@@ -422,7 +471,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-fenicotteri"
-              }
+              },
+              "emoji": "🦩"
             },
             {
               "name": "Playlist uniche",
@@ -430,7 +480,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-playlist"
-              }
+              },
+              "emoji": "📻"
             },
             {
               "name": "Stili",
@@ -438,7 +489,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-stili"
-              }
+              },
+              "emoji": "🕶️"
             },
             {
               "name": "Le auto di Wyman",
@@ -446,7 +498,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-wyman"
-              }
+              },
+              "emoji": "🚗"
             }
           ]
         }
@@ -498,7 +551,8 @@
               "name": "Biliardo",
               "check": "prog:sport:biliardo"
             }
-          ]
+          ],
+          "emoji": "🏅"
         },
         {
           "name": "Gare",
@@ -527,7 +581,8 @@
               "name": "Thrillbilly Mud Club",
               "check": "prog:gare:thrillbilly-mud-club"
             }
-          ]
+          ],
+          "emoji": "🏁"
         },
         {
           "name": "Sfide in gara",
@@ -584,7 +639,8 @@
               "name": "Waning Sands Motocross Stunt Run",
               "check": "prog:sfide-gara:waning-sands-motocross-stunt-run"
             }
-          ]
+          ],
+          "emoji": "⏱️"
         },
         {
           "name": "Poligoni di tiro",
@@ -645,7 +701,8 @@
               "name": "Villaggio",
               "check": "prog:poligoni:villaggio"
             }
-          ]
+          ],
+          "emoji": "🎯"
         },
         {
           "name": "Giochi",
@@ -666,7 +723,8 @@
               "name": "Bang For Your Buck",
               "check": "prog:giochi:bang-for-your-buck"
             }
-          ]
+          ],
+          "emoji": "🕹️"
         },
         {
           "name": "Acrobazie",
@@ -677,7 +735,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-salti"
-              }
+              },
+              "emoji": "🏍️"
             },
             {
               "name": "Sotto i ponti",
@@ -685,7 +744,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-sotto-ponti"
-              }
+              },
+              "emoji": "🌉"
             },
             {
               "name": "Voli tra i palazzi",
@@ -693,7 +753,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-voli-coltello"
-              }
+              },
+              "emoji": "🛩️"
             },
             {
               "name": "Lanci col paracadute",
@@ -701,7 +762,8 @@
               "count": {
                 "type": "collectibles",
                 "cat": "cat-base-jump"
-              }
+              },
+              "emoji": "🪂"
             }
           ]
         },
@@ -764,7 +826,8 @@
               "name": "Millport",
               "check": "prog:droni:millport"
             }
-          ]
+          ],
+          "emoji": "🛸"
         }
       ],
       "hue": 24
@@ -853,7 +916,8 @@
               "name": "Manatee Motel",
               "check": "prog:op:poi-gang-manatee-motel"
             }
-          ]
+          ],
+          "emoji": "🐦"
         },
         {
           "name": "Kolt & Associates",
@@ -878,7 +942,8 @@
               "name": "Stash House",
               "check": "prog:op:poi-gang-covo-di-port-gellhorn"
             }
-          ]
+          ],
+          "emoji": "🎳"
         },
         {
           "name": "M7",
@@ -891,7 +956,8 @@
               "name": "Weed Grow",
               "check": "prog:op:poi-gang-covo-m7-nel-nord"
             }
-          ]
+          ],
+          "emoji": "🔧"
         },
         {
           "name": "La Polilla Negra",
@@ -904,7 +970,8 @@
               "name": "Watson Bay Safehouse",
               "check": "prog:op:poi-gang-watson-bay-safehouse"
             }
-          ]
+          ],
+          "emoji": "🦋"
         },
         {
           "name": "Final Chapter",
@@ -925,7 +992,8 @@
               "name": "Irons Building Supply",
               "check": "prog:op:poi-gang-irons-building-supply"
             }
-          ]
+          ],
+          "emoji": "💀"
         },
         {
           "name": "San4San",
@@ -950,7 +1018,8 @@
               "name": "Parlor Apartments",
               "check": "prog:op:poi-gang-palazzo-dei-san4san"
             }
-          ]
+          ],
+          "emoji": "🎤"
         },
         {
           "name": "PTT Youngin$",
@@ -963,7 +1032,8 @@
               "name": "Kamar Devon Community Center",
               "check": "prog:op:poi-gang-centro-sociale-dei-ptt"
             }
-          ]
+          ],
+          "emoji": "💸"
         },
         {
           "name": "The Guardia Brothers",
@@ -980,7 +1050,8 @@
               "name": "Saber Shipping Facility",
               "check": "prog:op:poi-gang-deposito-spedizioni-dei-guardia"
             }
-          ]
+          ],
+          "emoji": "⚓"
         },
         {
           "name": "Criminali",
@@ -1037,7 +1108,8 @@
               "name": "Carter Mining Boathouse",
               "check": "prog:op:poi-gang-carter-mining-boathouse"
             }
-          ]
+          ],
+          "emoji": "🥷"
         }
       ],
       "unit": "groups"
@@ -1054,56 +1126,67 @@
             {
               "name": "Minimarket",
               "counter": "prog:rapine:minimarket",
-              "total": 72
+              "total": 72,
+              "emoji": "🏪"
             },
             {
               "name": "Negozi di liquori",
               "counter": "prog:rapine:negozi-di-liquori",
-              "total": 14
+              "total": 14,
+              "emoji": "🍾"
             },
             {
               "name": "Fast food",
               "counter": "prog:rapine:fast-food",
-              "total": 23
+              "total": 23,
+              "emoji": "🍔"
             },
             {
               "name": "Gioiellerie",
               "counter": "prog:rapine:gioiellerie",
-              "total": 20
+              "total": 20,
+              "emoji": "💍"
             },
             {
               "name": "Banchi dei pegni",
               "counter": "prog:rapine:banchi-dei-pegni",
-              "total": 15
+              "total": 15,
+              "emoji": "🎸"
             },
             {
               "name": "Bancomat",
-              "counter": "prog:rapine:bancomat"
+              "counter": "prog:rapine:bancomat",
+              "emoji": "🏧"
             },
             {
               "name": "Payday Loans",
               "counter": "prog:rapine:payday-loans",
-              "total": 7
+              "total": 7,
+              "emoji": "💵"
             },
             {
               "name": "Banche Fleeca",
               "counter": "prog:rapine:banche-fleeca",
-              "total": 8
+              "total": 8,
+              "emoji": "🏦"
             },
             {
               "name": "Banche Shorefront",
               "counter": "prog:rapine:banche-shorefront",
-              "total": 6
+              "total": 6,
+              "emoji": "🌊"
             },
             {
               "name": "Lombank",
               "counter": "prog:rapine:lombank",
-              "total": 6
+              "total": 6,
+              "emoji": "🏛️"
             },
             {
               "name": "Banche indipendenti",
               "counter": "prog:rapine:banche-indipendenti",
-              "total": 2
+              "total": 2,
+              "emoji": "💰"
             }
           ]
         }

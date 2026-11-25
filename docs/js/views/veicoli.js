@@ -71,7 +71,7 @@ export function render(params, query) {
   const { per, cap, total, found } = vehicleCounts();
   const q = fold(query.q).trim();
   const tools = `<div class="wtools wtools--one"><input class="input" type="search" placeholder="Cerca un veicolo da mettere nel garage…" value="${esc(query.q || '')}" data-vehicle-q aria-label="Cerca un veicolo" autocomplete="off" autocorrect="off" enterkeyhint="search"></div>`;
-  const head = sectionHead(section, `${found} / ${total} scoperti`);
+  const head = '<a class="vback pback" href="#/progressi">‹ Progressi</a>' + sectionHead(section, `${found} / ${total} scoperti`);
 
   if (q) {
     const hits = all.filter((v) => fold(`${v.name} ${v.manufacturer || ''} ${v.realModel || ''} ${classLabel(v.class)}`).includes(q));

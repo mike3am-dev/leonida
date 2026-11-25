@@ -194,7 +194,7 @@ export function render(params, query) {
   const found = q ? all.filter((w) => fold(`${w.name} ${w.manufacturer || ''} ${w.realModel || ''} ${classLabel(w)}`).includes(q)) : [];
   const tools = `<div class="wtools"><input class="input" type="search" placeholder="Cerca un'arma…" value="${esc(query.q || '')}" data-weapon-q aria-label="Cerca un'arma" autocomplete="off" autocorrect="off" enterkeyhint="search">
       <button class="btn btn--solid" type="button" data-cmp-open="" data-cmp-cat="${esc(cat)}"><svg aria-hidden="true"><use href="#i-compare"/></svg>Confronta</button></div>`;
-  const left = `${sectionHead(section, `${nOwn} / ${all.length} nello zaino`)}
+  const left = `<a class="vback pback" href="#/progressi">‹ Progressi</a>${sectionHead(section, `${nOwn} / ${all.length} nello zaino`)}
     ${tools}
     ${q ? `<div class="wheel-panel wresults"><span class="kicker kicker--accent">${found.length === 1 ? '1 arma trovata' : `${found.length} armi trovate`}</span>
         ${list(found) || `<p class="muted small">Niente con «${esc(query.q)}». Si cerca nel nome, nel produttore e nella categoria.</p>`}</div>`

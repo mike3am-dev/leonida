@@ -8,7 +8,7 @@ import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { byId } from '../data.js';
-import { vis, isMet } from './shared.js';
+import { vis, isMet, mini } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
@@ -66,14 +66,25 @@ const lower = (t) => String(t).charAt(0).toUpperCase() + String(t).slice(1);
  *  un gruppo di categorie di collezionabili → un titolo con una categoria per riga (Carte, WAiNK, Esplorazione, Acrobazie). */
 function sections(n) {
   if (n.catsFrom) { const f = n.catsFrom, keys = Object.keys(f.labels);
-    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
+    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
   const gs = n.groups || [];
-  if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, single: i })) }];
+  if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
-    ? { name: '', cats: [{ id: slug(g.name), name: g.name, items: g.items }] }
-    : { name: g.name, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, total: i.total, list: i.count })) }))
+    ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, items: g.items }] }
+    : { name: g.name, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, total: i.total, list: i.count })) }))
     .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
 }
+/** L'immagine di copertina di una categoria: una foto vera quando la guida ce l'ha (il personaggio, il primo animale del gruppo, l'oggetto), altrimenti null (sfondo della voce) */
+function cover(c) {
+  if (c.single?.met) { const x = byId(c.single.met); return x?.image ? { image: x.image, imageUrl: x.imageUrl, face: true } : null; }
+  if (c.single?.owned) { const x = byId(c.single.owned); return x?.image ? x : null; }
+  if (c.list) return listOf(c.list).find((x) => x.image) || null;
+  return null;
+}
+const whereOpen = new Set();
+/** Colori dei tasselli: la tavolozza dell'app, a rotazione, partendo dal colore della voce (niente muri di un colore solo) */
+const PAL = [335, 24, 44, 130, 172, 205, 265, 300, 0, 95];
+const hueOf = (n, k) => PAL[(Math.max(0, PAL.indexOf(n.hue)) + k) % PAL.length];
 /** I collezionabili di una categoria-elenco */
 const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value));
 /** { done, total, on, n } di una categoria */
@@ -88,19 +99,25 @@ const i18n = (l, i) => (i.counter ? { done: l.n, total: i.total || 0, counter: t
 function page(n) {
   const st = progress.get(), tot = count(n, st) || (() => { const all = sections(n).flatMap((s) => s.cats).map((c) => catCount(c, st)); return { done: all.reduce((a, r) => a + r.done, 0), total: all.reduce((a, r) => a + r.total, 0) }; })();
   const reached = spoiler.reachedAct();
+  let k = 0;
+  // Stesso tassello delle Sfide (.scat): ogni categoria ha il suo disegno e il suo colore. I Contatti hanno il ritratto.
   const tile = (c) => { const r = catCount(c, st); const covered = c.single?.met && !r.on && c.single.chapter > reached;
-    const num = r.single ? '' : `<b class="ptl__n">${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}</b>`;
-    return `<a class="ptl ${r.on || (!r.single && !r.counter && r.total && r.done >= r.total) ? 'is-full' : ''}" href="#/progressi/${esc(n.id)}/${esc(c.id)}"><span class="ptl__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
-        ${r.single ? `<span class="ptl__dot ${r.on ? 'is-on' : ''}" aria-hidden="true"><svg><use href="#i-check"/></svg></span>` : `${num}${r.total ? bar(r) : ''}`}</a>`; };
+    const done = r.on || (!r.single && !r.counter && r.total && r.done >= r.total);
+    const face = c.single?.met && !covered ? byId(c.single.met) : null;
+    return `<a class="scat ptile3 ${done ? 'is-full' : ''}" href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
+        ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
+        <b class="scat__n">${r.single ? (r.on ? '✓' : '—') : `${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}`}</b>
+        <span class="scat__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
+        ${r.single || !r.total ? '<span class="sbar sbar--off"></span>' : `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>`}</a>`; };
   return `<a class="vback pback" href="#/progressi">‹ Progressi</a>
     <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>
-    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>` : ''}<div class="ptls" style="--h:${n.hue ?? 172}">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
+    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>` : ''}<div class="scats ptls3">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
 }
 
 /** Terzo livello: la scheda che entra da destra, con le cose da spuntare. Solo nomi: niente muri di parole. */
 function sheet(n, c) {
   const st = progress.get(), r = catCount(c, st);
-  const tick = (on, attr, name, extra = '') => `<li><button type="button" class="srow ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}</li>`;
+  const tick = (on, attr, name, where = '', id = '') => `<li class="sitem ${on ? 'is-done' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${esc(where)}</p>` : ''}</li>`;
   let body;
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
     body = `<div class="pbig"><button type="button" data-prog-step="${k}" data-d="-1" data-max="${max}" aria-label="Uno in meno">−</button><b>${l.n}${max ? `<span> / ${max}</span>` : ''}</b><button type="button" data-prog-step="${k}" data-d="1" data-max="${max}" aria-label="Uno in più">+</button></div>`; }
@@ -109,9 +126,13 @@ function sheet(n, c) {
     body = `<ul class="slist">${tick(l.on, `data-prog-${k}="${esc(v)}"`, label)}</ul>${to ? `<a class="pcf__link" href="${to}">Apri la scheda ›</a>` : ''}`; }
   else if (c.items) body = `<ul class="slist">${c.items.map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met]; return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name)); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
-    body = `<ul class="slist">${listOf(c.list).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), x.directions ? `<details class="pwhere"><summary>Dove</summary><p>${esc(x.directions)}</p></details>` : '')).join('')}</ul>`; }
+    body = `<ul class="slist">${listOf(c.list).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), x.directions || '', x.id)).join('')}</ul>`; }
+  const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
+  const face = c.single?.met ? byId(c.single.met) : null;
   return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a>
-    <header class="ghead phead2"><h1>${esc(c.name)}</h1>${r.single ? '' : `<span class="phead2__n"><b>${r.done}</b>${r.total ? ` / ${r.total}` : ''}</span>`}</header>
+    <header class="shead" style="--h:${hue}">${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="">` : `<span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '⭐')}</span>`}
+      <div class="shead__text"><h1>${esc(c.name)}</h1></div>
+      ${r.single ? '' : `<b class="scat__n">${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}</b>${r.total ? `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>` : ''}`}</header>
     ${body}`;
 }
 
@@ -124,6 +145,8 @@ export function render(params) {
 
 export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
+    const w = e.target.closest('[data-prog-where]');
+    if (w) { const id = w.dataset.progWhere; if (whereOpen.has(id)) whereOpen.delete(id); else whereOpen.add(id); w.closest('.sitem')?.classList.toggle('is-open'); return; }
     const b = e.target.closest('[data-prog-check],[data-prog-owned],[data-prog-coll],[data-prog-met],[data-prog-step]'); if (!b) return;
     const d = b.dataset;
     if (d.progCheck) progress.toggleCheck(d.progCheck);
