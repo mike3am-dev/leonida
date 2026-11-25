@@ -35,6 +35,7 @@ export async function loadAll() {
   db.cento = raw.collectibles.cento || [];
   db.activities = raw.activities.items || [];
   db.progressi = raw.progressi?.tree || [];
+  db.punteggio = raw.progressi?.score || [];
   db.characters = raw.characters.items || [];
   db.radio = raw.radio.items || [];
   db.brands = raw.brands.items || [];

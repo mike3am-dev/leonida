@@ -10,6 +10,8 @@ import { cup } from './trofei.js';
 import * as spoiler from '../spoiler.js';
 import * as criminale from './criminale.js';
 import { nodeCount } from './progressi.js';
+import { score } from './punteggio.js';
+import { pctLabel } from './shared.js';
 
 const section = sectionOf('home');
 const HERO = '../../assets/img/sfondi/keyart.jpg';
@@ -36,6 +38,7 @@ function firstMissionOfDistrict(d) { return vis(db.missions).find((m) => m.distr
 
 export function render() {
   const s = stats();
+  { const sc = score(progress.get()); s.raw = sc.pct; s.pct = pctLabel(sc.pct); }   // la percentuale nuova a cinque righe (punteggio.js)
   const cur = currentMission();
   const next = nextMission();
   const st = progress.get();

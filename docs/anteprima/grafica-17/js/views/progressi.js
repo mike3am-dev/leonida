@@ -8,7 +8,8 @@ import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { byId } from '../data.js';
-import { vis, isMet, mini, sectionHead, sectionOf, stats } from './shared.js';
+import { vis, isMet, mini, sectionHead, sectionOf, pctLabel } from './shared.js';
+import { score } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
 import { showSheet } from '../ui/sheet.js';
 import { vehicleCounts } from './veicoli.js';
@@ -68,7 +69,7 @@ function index() {
     return `<${to ? `a href="${to}"` : 'div'} class="gtile ptile ${tracked ? '' : 'ptile--off'} ${tracked && r.total && r.done >= r.total ? 'is-full' : ''}" style="--h:${n.hue ?? 172}">
         <span class="gtile__icon" aria-hidden="true"><svg><use href="#n-${esc(n.icon || 'progressi')}"/></svg></span>
         <span class="gtile__text"><span class="gtile__name">${esc(n.name)}</span><span class="gtile__num">${tracked ? `<b>${r.done}</b> / ${r.total}` : (n.total || r?.total || '')}</span>${tracked ? bar(r) : ''}</span></${to ? 'a' : 'div'}>`; };
-  return `${sectionHead(sectionOf('progressi'), `${stats().pct}% di GTA VI`)}
+  return `${sectionHead(sectionOf('progressi'), `${pctLabel(score(st).pct)}% di GTA VI`)}
     <div class="ggrid ggrid--prog">${(db.progressi || []).map(tile).join('')}</div>`;
 }
 

@@ -8,7 +8,8 @@ import * as progress from '../store/progress.js';
 import * as cloud from '../store/cloud.js';
 import { esc, toast } from '../ui/dom.js';
 import { showSheet } from '../ui/sheet.js';
-import { sectionHead, sectionOf, vis, landmarkIds, pesata, pctLabel, PESI } from './shared.js';
+import { sectionHead, sectionOf, vis, landmarkIds, pctLabel } from './shared.js';
+import { score } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
 import { galleryBlock } from './scatti.js';
 import * as criminale from './criminale.js';
@@ -32,8 +33,7 @@ export function summary(st) {
   return {
     cap, mainDone, mainTot: main.length, sideDone, sideTot: side.length,
     tro: trophies.length, troTot: nTro, coll: colls.length, collTot: nColl, att: actsDone.length, attTot: nAtt,
-    pct: pesata({ storia: { done: mainDone, total: main.length }, trofei: { done: trophies.length, total: nTro },
-      attivita: { done: actsDone.length + sideDone, total: nAtt + side.length }, collezionabili: { done: colls.length + lDone, total: nColl + lmk.length } }),
+    ...(() => { const sc = score(st); return { pct: sc.pct, rows: sc.rows }; })(),
   };
 }
 
@@ -73,7 +73,7 @@ export function render() {
     ${error ? `<p class="callout callout--warn small">${esc(error)}</p>` : ''}
     ${!cache && !error ? '<p class="muted">Carico la banda…</p>' : ''}
     ${rows.length ? `<div class="banda">${list}</div>` : (cache ? '<p class="muted">Per ora ci sei solo tu. Passa il link della guida agli amici.</p>' : '')}
-    <p class="small muted" style="margin-top:var(--s-4)">La percentuale è la stessa della Home: ${PESI.map(([, p, l]) => `${l} ${p}%`).join(' · ')}. 100% vuol dire tutto fatto. Delle missioni degli altri vedi solo i numeri, mai i nomi: niente spoiler.</p>
+    <p class="small muted" style="margin-top:var(--s-4)">La percentuale è la stessa della Home: ${(db.punteggio || []).map((r) => `${r.name} ${r.weight}%`).join(' · ')}. 100% vuol dire tutto fatto. Delle missioni degli altri vedi solo i numeri, mai i nomi: niente spoiler.</p>
     <div class="btn-row"><button class="btn btn--ghost" type="button" data-banda-reload>Aggiorna</button></div>
     ${galleryBlock()}`;
   return { left, right: '', show: 'left', accent: section.accent, title: 'La banda' };
@@ -81,7 +81,8 @@ export function render() {
 
 function compare(r) {
   const me = progress.get(), mine = summary(me), his = r.s, o = r.progressi;
-  const rowsCmp = [['Missioni', mine.mainDone, his.mainDone, mine.mainTot], ['Opzionali', mine.sideDone, his.sideDone, mine.sideTot], ['Trofei', mine.tro, his.tro, mine.troTot], ['Collezionabili', mine.coll, his.coll, mine.collTot], ['Attività completate', mine.att, his.att, mine.attTot]];
+  // le stesse cinque righe della percentuale: numeri veri dove c'è un elenco solo, percentuale per le righe accorpate
+  const rowsCmp = mine.rows.map((x, i) => { const y = his.rows[i]; return x.total ? [x.name, x.done, y.done, x.total, ''] : [x.name, x.pct, y.pct, 100, '%']; });
   const colls = vis(db.collectibles || []).filter((c) => o.collectibles?.[c.id] && !me.collectibles?.[c.id]);
   const catName = (id) => (db.collectibleCategories || []).find((k) => k.id === id)?.name || '';
   const tros = vis(db.trophies || []).filter((t) => o.trophies?.[t.id] && !me.trophies?.[t.id]);
@@ -90,7 +91,7 @@ function compare(r) {
   const body = document.createElement('div');
   const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tag(me.crime) || '<span class="small muted">non scelto</span>'}</span><span class="small muted">Profilo criminale</span><span>${criminale.tag(o.crime) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
   body.innerHTML = `<div class="cmpb"><div class="cmpb__head"><span>Tu</span><span></span><span>${esc(r.nick)}</span></div>${crimes}
-      ${rowsCmp.map(([l, a, b, t]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}</span></div>`).join('')}
+      ${rowsCmp.map(([l, a, b, t, u]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}${u}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}${u}</span></div>`).join('')}
       <p class="small muted">${his.cap > mine.cap ? `È più avanti di te nella storia: capitolo ${his.cap} contro il tuo ${mine.cap || 'iniziale'}.` : his.cap < mine.cap ? `Sei più avanti tu nella storia: capitolo ${mine.cap} contro il suo ${his.cap || 'iniziale'}.` : 'Siete allo stesso capitolo.'}</p></div>
     ${colls.length ? `<h3 class="fsec__t">Ha trovato e a te manca · ${colls.length}</h3><ul class="banda-miss">${colls.slice(0, 40).map((c) => `<li><a href="#/collezionabili?cat=${esc(c.categoryId)}">${esc(c.name)}</a><span class="small muted">${esc(catName(c.categoryId))}${c.directions ? ' · ' + esc(c.directions) : ''}</span></li>`).join('')}</ul>${colls.length > 40 ? `<p class="small muted">E altri ${colls.length - 40}.</p>` : ''}` : ''}
     ${tros.length ? `<h3 class="fsec__t">Trofei suoi che non hai · ${tros.length}</h3><ul class="banda-miss">${tros.map((t) => `<li>${spoiler.isHidden(t) ? '<span class="muted">Trofeo nascosto</span>' : `<b>${esc(t.name)}</b>`}<span class="small muted">${spoiler.isHidden(t) ? '' : esc(t.description || '')}</span></li>`).join('')}</ul>` : ''}
