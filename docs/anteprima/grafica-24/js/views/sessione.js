@@ -62,7 +62,7 @@ export function render() {
     ${storyHero(st)}
 
     <section class="profile">
-      <div class="profile__head"><span class="kicker kicker--accent">I tuoi progressi</span><span class="small muted">${s.pct}% di GTA VI</span></div>
+      <div class="profile__head"><span class="kicker kicker--accent">I tuoi progressi</span></div>
       <div class="profile__grid">
         <div class="ring">
           <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -72,6 +72,9 @@ export function render() {
           </svg>
           <div class="ring__label"><b>${s.pct}%</b><small>Totale</small></div>
         </div>
+        <div class="pside">${sideInfo(st)}</div>
+      </div>
+      <div class="profile__tiles">
         <div class="tiles tiles--neon">
           <a class="tile tile--teal" href="#/missioni"><svg aria-hidden="true"><use href="#i-flag"/></svg><b>${s.missions.done}<span>/${s.missions.total}</span></b><small>Missioni</small><i class="progress"><i style="--p:${s.missions.total ? s.missions.done / s.missions.total * 100 : 0}%"></i></i></a>
           <a class="tile tile--orange" href="#/progressi/collezioni"><svg aria-hidden="true"><use href="#i-star"/></svg><b>${pc.done}<span>/${pc.total}</span></b><small>Collezioni</small><i class="progress"><i style="--p:${pc.total ? pc.done / pc.total * 100 : 0}%"></i></i></a>
@@ -79,12 +82,6 @@ export function render() {
           <a class="tile tile--magenta" href="#/progressi/attivita"><svg aria-hidden="true"><use href="#i-map"/></svg><b>${pa.done}<span>/${pa.total}</span></b><small>Attività</small><i class="progress"><i style="--p:${pa.total ? pa.done / pa.total * 100 : 0}%"></i></i></a>
         </div>
       </div>
-      <dl class="facts facts--row">
-        <dt>Zona attuale</dt><dd>${(() => { const zid = (st.current.districtId && byId(st.current.districtId)) ? st.current.districtId : currentMission()?.districtId; return zid && byId(zid) ? esc(byId(zid).name) : '—'; })()}</dd>
-        <dt>Prossima missione</dt><dd>${next ? `<a href="#/missioni/${esc(next.id)}">${progress.settings().spoilerShield ? esc(`${(() => { const a = db.acts.find((x) => x.id === next.actId); return a ? (a.number === 0 ? 'Prologo' : 'Capitolo ' + a.number) : ''; })()} · bloccata`) : esc(next.title)}</a>` : '—'}</dd>
-        <dt>Giorni di gioco</dt><dd>${Date.now() < rel ? 'dal 19 novembre' : `${playDays}${playSessions[0] ? ` · ultima volta ${esc(relTime(playSessions[0].end || playSessions[0].start))}` : ''}`}</dd>
-        <dt>Appunti</dt><dd>${st.notes.length ? `<a href="#/diario">${st.notes.length}${st.notes.filter((n) => !n.exported).length ? `, ${st.notes.filter((n) => !n.exported).length} da passare` : ''}</a>` : '<a href="#/diario">scrivi il primo</a>'}</dd>
-      </dl>
     </section>
 
     ${criminale.homeCard()}
@@ -104,6 +101,20 @@ export function render() {
     <div class="actions actions--home"><a class="btn btn--ghost" href="#/ricerca"><svg aria-hidden="true"><use href="#i-search"/></svg>Cerca nella guida</a></div>`;
 
   return { left, right: '', show: 'left', accent: section.accent, title: 'Gioca' };
+}
+
+/** Le tre righe accanto all'anello (27/11): l'ultima cosa segnata per trofei e collezioni, e dove sei. Niente «prossima missione»: Mike non va in ordine. */
+function sideInfo(st) {
+  const last = (map, ok) => { let best = null; for (const [id, v] of Object.entries(map || {})) { const it = byId(id); if (!it || (ok && !ok(it))) continue; const t = Date.parse(v) || 0; if (!best || t >= best.t) best = { it, t }; } return best; };
+  const tro = last(st.trophies, (x) => x._type === 'trophy'), col = last(st.collectibles, (x) => x._type === 'collectible');
+  const zid = (st.current.districtId && byId(st.current.districtId)) ? st.current.districtId : currentMission()?.districtId; const zone = zid && byId(zid);
+  const when = (b) => (b.t ? esc(relTime(new Date(b.t).toISOString())) : '');
+  const row = (icon, label, main, sub, href) => `<${href ? `a href="${href}"` : 'div'} class="pside__row"><svg aria-hidden="true"><use href="#${icon}"/></svg><span class="pside__t"><small>${label}</small><b>${main}</b>${sub ? `<i>${sub}</i>` : ''}</span></${href ? 'a' : 'div'}>`;
+  return [
+    row('i-trophy', 'Ultimo trofeo', tro ? esc(tro.it.name) : 'Ancora nessuno', tro ? when(tro) : '', '#/trofei'),
+    row('i-star', 'Ultima scoperta', col ? esc(col.it.name.split(' · ').pop()) : 'Ancora niente', col ? when(col) : '', '#/progressi/collezioni'),
+    row('i-pin', 'Dove sei', zone ? esc(zone.name) : 'Leonida', '', zone ? `#/mappa?zona=${esc(zone.id)}` : '#/mappa'),
+  ].join('');
 }
 
 /** La copertina della Home: un banner solo con dove sei nella storia (missione, capitolo, «N di X») e i suoi pulsanti.
