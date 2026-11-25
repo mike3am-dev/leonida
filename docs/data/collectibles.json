@@ -193,10 +193,10 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "description": "Sono 10 punti di meditazione, che valgono 18 meditazioni. Otto punti valgono 2, se ci mediti sia con Jason sia con Lucia (entrambi giocabili da metà capitolo 2). La prima, a casa di Jason, vale 1: non conta per il trofeo né per il 100%, e se la salti nel capitolo 2 ne arriva un'altra da fare insieme; l'ultima, in vetta al Mount Kalaga, vale 1 e compare dopo tutte le altre. Sulla mappa hanno l'icona viola. Per il 100% ne servono 15; per il trofeo Mentalità positiva servono tutti i punti.",
-      "updatedAt": "2026-11-22",
+      "description": "Sono 18 meditazioni in 10 posti. Otto posti valgono 2: ci mediti una volta con Jason e una con Lucia (tutti e due giocabili da metà capitolo 2), per questo qui sotto ognuno ha anche la voce «(con Lucia)». La prima, a casa di Jason nel capitolo 1, vale 1: non conta per il trofeo né per il 100%, e se la salti nel capitolo 2 ne arriva un'altra da fare insieme; l'ultima, in vetta al Mount Kalaga, vale 1 e compare dopo tutte le altre. Sulla mappa hanno l'icona viola. Per il 100% ne servono 15; per il trofeo Mentalità positiva servono tutti i posti. Nel gioco: Progressi > Collezioni > Esplorazione > Meditazioni («Luoghi di meditazione trovati»).",
+      "updatedAt": "2026-11-26",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
-      "total": 10
+      "total": 18
     },
     {
       "id": "cat-fenicotteri",
@@ -345,7 +345,8 @@
           "name": "Alligatore albino (Albino American Alligator)",
           "note": "Variante rara e bianca delle paludi: pericoloso, si caccia da lontano con lo Shrewsbury SM-69"
         }
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-iguana",
@@ -410,7 +411,8 @@
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
         "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/super-red-iguana/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-cervo",
@@ -477,7 +479,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-puma",
@@ -535,7 +538,8 @@
           "name": "Pantera nera (Leonida Black Panther)",
           "note": "Variante rara col manto più scuro e maculato: si caccia da lontano"
         }
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-volpe",
@@ -604,7 +608,8 @@
         "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/black-fox/",
         "https://gta.wiki/w/Animals_in_GTA_VI",
         "https://gta.wiki/w/Map:GTA_VI:_Hunting_Locations"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-orso-nero",
@@ -651,7 +656,8 @@
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
         "https://gta.wiki/w/Map:GTA_VI:_Hunting_Locations"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-cinghiale",
@@ -705,7 +711,8 @@
           "name": "Cinghiale maculato (Spotted Wild Boar)",
           "note": "Variante rara a macchie, nei boschi e nelle zone umide: meglio da lontano"
         }
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-lince",
@@ -759,7 +766,8 @@
           "name": "Lince nera (Leonida Black Bobcat)",
           "note": "Variante rara nera, nei boschi: pericolosa da vicino, cacciala da lontano"
         }
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-armadillo",
@@ -791,7 +799,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-lontra",
@@ -829,7 +838,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-procione",
@@ -884,7 +894,8 @@
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/northern-albino-raccoon/",
         "https://gta.wiki/w/Animals_in_GTA_VI"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-opossum",
@@ -910,7 +921,8 @@
       "actions": [
         "Studiare",
         "Cacciare"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-moffetta",
@@ -942,7 +954,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-macaco",
@@ -970,7 +983,8 @@
       "protectedReal": "no (invasivo)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-rospo",
@@ -1002,7 +1016,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-serpente",
@@ -1097,7 +1112,8 @@
         "https://mashable.com/entertainment/gta-6-animals-wildlife-guide",
         "https://kotaku.com/grand-theft-auto-6-gta6-cats-dogs-snake-pet-alligator-2000758120",
         "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/corn-snake/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-tartaruga",
@@ -1119,7 +1135,8 @@
       "scientificName": "Gopherus polyphemus",
       "temperament": "innocuo",
       "habitat": "Colline sabbiose e coste",
-      "protectedReal": "sì (minacciata in Florida, non si tocca)"
+      "protectedReal": "sì (minacciata in Florida, non si tocca)",
+      "gameGroup": "rettili-anfibi"
     },
     {
       "id": "col-fauna-scoiattolo",
@@ -1157,7 +1174,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-ratto",
@@ -1191,7 +1209,8 @@
       "protectedReal": "no",
       "trivia": [
         "Nel gioco si chiama Brown Rat (ratto bruno), tra i mammiferi."
-      ]
+      ],
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-mucca",
@@ -1223,7 +1242,8 @@
       ],
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/mammals/holstein-cattle/"
-      ]
+      ],
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-cani",
@@ -1404,7 +1424,8 @@
         "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/gloriana-dog/",
         "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/",
         "https://gta.wiki/w/Animals_in_GTA_VI"
-      ]
+      ],
+      "gameGroup": "cani-gatti"
     },
     {
       "id": "col-fauna-gatto",
@@ -1536,7 +1557,8 @@
           "name": "Persiano (Persian)",
           "note": "Pelo lungo e folto, carattere tranquillo: il gatto dei padroni con gusti di lusso"
         }
-      ]
+      ],
+      "gameGroup": "cani-gatti"
     },
     {
       "id": "col-fauna-fenicottero",
@@ -1574,7 +1596,8 @@
       "districtIds": [
         "dis-grassrivers"
       ],
-      "protectedReal": "sì (uccello migratore protetto)"
+      "protectedReal": "sì (uccello migratore protetto)",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-pellicano",
@@ -1632,7 +1655,8 @@
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/birds/eastern-brown-pelican/",
         "https://www.dexerto.com/wikis/gta-6/animals/birds/american-white-pelican/"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-airone",
@@ -1671,7 +1695,8 @@
       ],
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/birds/great-blue-heron/"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-spatola",
@@ -1706,7 +1731,8 @@
       "protectedReal": "sì (minacciata in Florida)",
       "trivia": [
         "Nel gioco si chiama Roseate Spoonbill."
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-gru",
@@ -1743,7 +1769,8 @@
       "protectedReal": "sì (in pericolo)",
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/birds/whooping-crane/"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-picchio",
@@ -1781,7 +1808,8 @@
       ],
       "moreSources": [
         "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-anatra",
@@ -1845,7 +1873,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-gabbiano",
@@ -1885,7 +1914,8 @@
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/birds/herring-gull/",
         "https://www.dexerto.com/wikis/gta-6/animals/birds/laughing-gull/"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-piccione",
@@ -1923,7 +1953,8 @@
       "protectedReal": "no",
       "trivia": [
         "Nel gioco si chiama Rock Pigeon."
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-delfino",
@@ -1982,7 +2013,8 @@
       ],
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/mammals/short-beaked-common-dolphin/"
-      ]
+      ],
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-lamantino",
@@ -2026,7 +2058,8 @@
       "districtIds": [
         "dis-grassrivers"
       ],
-      "protectedReal": "sì (minacciato, protetto)"
+      "protectedReal": "sì (minacciato, protetto)",
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-squalo",
@@ -2099,7 +2132,8 @@
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/aquatic-animals/blacktip-shark/",
         "https://www.dexerto.com/wikis/gta-6/animals/aquatic-animals/tiger-shark/"
-      ]
+      ],
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-manta",
@@ -2136,7 +2170,8 @@
       "districtIds": [
         "dis-keys"
       ],
-      "protectedReal": "no (la manta gigante è minacciata)"
+      "protectedReal": "no (la manta gigante è minacciata)",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-tartaruga-marina",
@@ -2186,7 +2221,8 @@
       ],
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/reptiles-amphibians/green-sea-turtle/"
-      ]
+      ],
+      "gameGroup": "rettili-anfibi"
     },
     {
       "id": "col-fauna-medusa",
@@ -2221,7 +2257,8 @@
       ],
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/aquatic-animals/moon-jellyfish/"
-      ]
+      ],
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-anguilla",
@@ -2267,7 +2304,8 @@
       ],
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing"
-      ]
+      ],
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-balena",
@@ -2292,7 +2330,8 @@
       "protectedReal": "sì (mammifero marino protetto)",
       "trivia": [
         "Al Vice City Oceanarium c'è un'orca, Makenzi: compare sul camion pubblicitario dell'acquario."
-      ]
+      ],
+      "gameGroup": "mammiferi"
     },
     {
       "image": null,
@@ -2320,7 +2359,8 @@
       "protectedReal": "no (specie introdotta)",
       "trivia": [
         "Nel gioco si chiama Indian Peacock."
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "image": null,
@@ -2357,7 +2397,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "image": null,
@@ -2466,7 +2507,8 @@
       "protectedReal": "sì (uccello migratore protetto)",
       "trivia": [
         "Nel gioco si chiama American Anhinga."
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-cormorano",
@@ -2507,7 +2549,8 @@
       "protectedReal": "sì (uccello migratore protetto)",
       "trivia": [
         "Nel gioco si chiama Double-crested Cormorant."
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-corvo",
@@ -2542,7 +2585,8 @@
       ],
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/birds/american-crow/"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-oca",
@@ -2573,7 +2617,8 @@
       "protectedReal": "regolamentato (cacciabili a stagione)",
       "trivia": [
         "Nel gioco si chiama Canada Goose ed è tra le prede di caccia."
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-pesci-esotici",
@@ -2610,7 +2655,8 @@
       "districtIds": [
         "dis-keys"
       ],
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-conigli",
@@ -2664,7 +2710,8 @@
           "name": "Minilepre macchiata (Soot-Spotted Cottontail Rabbit)",
           "note": "Variante rara bianca e nera, in più zone"
         }
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-pesce-leone",
@@ -2693,7 +2740,8 @@
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing"
       ],
-      "directions": "In immersione nelle grotte sommerse delle Leonida Keys. Per pescarlo (nel gioco: Red Lionfish) il punto migliore secondo IGN è il Golfo di Leonida, poco a ovest di Bobcat Bight, Bobcat Key e Tola Bay. Esca: Medium Saltwater Lure (50 $)."
+      "directions": "In immersione nelle grotte sommerse delle Leonida Keys. Per pescarlo (nel gioco: Red Lionfish) il punto migliore secondo IGN è il Golfo di Leonida, poco a ovest di Bobcat Bight, Bobcat Key e Tola Bay. Esca: Medium Saltwater Lure (50 $).",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-varano",
@@ -2720,7 +2768,8 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-cicogna",
@@ -2745,7 +2794,8 @@
       ],
       "moreSources": [
         "https://www.dexerto.com/wikis/gta-6/animals/birds/wood-stork/"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-falco-pescatore",
@@ -2767,7 +2817,8 @@
       "updatedAt": "2026-11-23",
       "trivia": [
         "Nel gioco si chiama Western Osprey."
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-carte-1",
@@ -7223,7 +7274,8 @@
       ],
       "moreSources": [
         "https://gta.wiki/w/Animals_in_GTA_VI"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-nutria",
@@ -7249,7 +7301,8 @@
       ],
       "trivia": [
         "Il gioco consiglia il Wortham W-22: un'arma leggera non rovina la carcassa."
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-tacchino",
@@ -7289,7 +7342,8 @@
       ],
       "moreSources": [
         "https://gta.wiki/w/Map:GTA_VI:_Hunting_Locations"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-tartaruga-scatola",
@@ -7328,7 +7382,8 @@
       ],
       "moreSources": [
         "https://gta.wiki/w/Animals_in_GTA_VI"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-tartaruga-azzannatrice",
@@ -7354,7 +7409,8 @@
       ],
       "trivia": [
         "Il gioco consiglia il Wortham W-22: un'arma leggera non rovina la carcassa."
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-topo-muschiato",
@@ -7380,7 +7436,8 @@
       ],
       "trivia": [
         "Il gioco consiglia il Wortham W-22: un'arma leggera non rovina la carcassa."
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-snook",
@@ -7411,7 +7468,8 @@
       "moreSources": [
         "https://gta.wiki/w/Common_Snook"
       ],
-      "directions": "Nelle acque tra Vice City e Vice Beach, a nord di Waxman Island e Starfish Island e a sud di Catalan, Vespucci e Rialto Islands: il punto migliore secondo IGN. Esca: Medium Saltwater Lure (50 $)."
+      "directions": "Nelle acque tra Vice City e Vice Beach, a nord di Waxman Island e Starfish Island e a sud di Catalan, Vespucci e Rialto Islands: il punto migliore secondo IGN. Esca: Medium Saltwater Lure (50 $).",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-carte-130",
@@ -18349,11 +18407,20 @@
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
         "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
         "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+      ],
+      "treasures": [
+        "Antique Candlestick",
+        "Dragon Pipe",
+        "Ivory Saint",
+        "Pewter Gauntlet",
+        "Purple Gemstone",
+        "Serpentine Statue",
+        "Stained Doubloon"
       ]
     },
     {
@@ -18367,11 +18434,18 @@
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
         "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
         "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+      ],
+      "treasures": [
+        "Ancient Snuff Box",
+        "Battered Doubloon",
+        "Ceremonial Spoon",
+        "Golden Chalice",
+        "Golden Pendant"
       ]
     },
     {
@@ -18385,12 +18459,20 @@
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
         "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
         "https://gta.wiki/w/Map:GTA_VI:_Treasures",
         "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+      ],
+      "treasures": [
+        "Ancient Ceremonial Mask",
+        "Ceremonial Plate",
+        "Golden Glove",
+        "Jade-Eye Cup",
+        "Rusty Doubloon",
+        "Sacred Necklace"
       ]
     },
     {
@@ -18404,12 +18486,20 @@
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
         "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
         "https://gta.wiki/w/Map:GTA_VI:_Treasures",
         "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+      ],
+      "treasures": [
+        "Ceremonial Bowl",
+        "Ceremonial Knife",
+        "Golden Llama",
+        "Golden Statuette",
+        "Jade-Lobe Tankard",
+        "Shiny Doubloon"
       ]
     },
     {
@@ -18423,12 +18513,20 @@
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-treasure-hunting-2b73",
         "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
         "https://gta.wiki/w/Map:GTA_VI:_Treasures",
         "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/"
+      ],
+      "treasures": [
+        "Brass Spyglass",
+        "Dividing Compass",
+        "Ornate Pocket Watch",
+        "Santa Eulalia Bell",
+        "Silver Hip Flask",
+        "Worn Doubloon"
       ]
     },
     {
@@ -20732,7 +20830,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è anguilla americana. Si pesca con la Medium Freshwater Lure.",
-      "scientificName": "Anguilla rostrata"
+      "scientificName": "Anguilla rostrata",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-atlantic-spadefish",
@@ -20755,7 +20854,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Medium Saltwater Lure. È uno dei pesci delle sfide di pesca con Cal.",
-      "scientificName": "Chaetodipterus faber"
+      "scientificName": "Chaetodipterus faber",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-spanish-mackerel",
@@ -20778,7 +20878,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con un'esca da acqua salata.",
-      "scientificName": "Scomberomorus maculatus"
+      "scientificName": "Scomberomorus maculatus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-tarpone",
@@ -20801,7 +20902,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è tarpone. Si pesca con la Large Saltwater Lure.",
-      "scientificName": "Megalops atlanticus"
+      "scientificName": "Megalops atlanticus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-thread-herring",
@@ -20824,7 +20926,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Large Saltwater Lure.",
-      "scientificName": "Opisthonema oglinum"
+      "scientificName": "Opisthonema oglinum",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-bluegill",
@@ -20847,7 +20950,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Freshwater Lure.",
-      "scientificName": "Lepomis macrochirus"
+      "scientificName": "Lepomis macrochirus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-candy-fish",
@@ -20869,7 +20973,8 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-19",
-      "short": "Si pesca con la Candy Cane Lure. L'esca speciale non si compra: la trovi nel garage di una casa ad Ambrosia."
+      "short": "Si pesca con la Candy Cane Lure. L'esca speciale non si compra: la trovi nel garage di una casa ad Ambrosia.",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-pesce-gatto",
@@ -20892,7 +20997,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è pesce gatto punteggiato. Si pesca con la Medium Freshwater Lure. È uno dei pesci delle sfide di pesca con Cal.",
-      "scientificName": "Ictalurus punctatus"
+      "scientificName": "Ictalurus punctatus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-lake-chubsucker",
@@ -20915,7 +21021,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Freshwater Lure.",
-      "scientificName": "Erimyzon sucetta"
+      "scientificName": "Erimyzon sucetta",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-ricciola",
@@ -20938,7 +21045,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è ricciola. Si pesca con la Small Saltwater Lure.",
-      "scientificName": "Seriola dumerili"
+      "scientificName": "Seriola dumerili",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-barracuda",
@@ -20961,7 +21069,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è barracuda. Si pesca con la Large Saltwater Lure.",
-      "scientificName": "Sphyraena barracuda"
+      "scientificName": "Sphyraena barracuda",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-persico-trota",
@@ -20984,7 +21093,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è persico trota. Si pesca con la Small Freshwater Lure.",
-      "scientificName": "Micropterus salmoides"
+      "scientificName": "Micropterus salmoides",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-rock-sea-bass",
@@ -21007,7 +21117,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Saltwater Lure.",
-      "scientificName": "Centropristis philadelphica"
+      "scientificName": "Centropristis philadelphica",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-spigola-striata",
@@ -21030,7 +21141,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è spigola striata. Si pesca con la Medium Saltwater Lure.",
-      "scientificName": "Morone saxatilis"
+      "scientificName": "Morone saxatilis",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-cobia",
@@ -21053,7 +21165,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è cobia. Si pesca con la Large Saltwater Lure. È uno dei pesci delle sfide di pesca con Cal.",
-      "scientificName": "Rachycentron canadum"
+      "scientificName": "Rachycentron canadum",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-black-drum",
@@ -21076,7 +21189,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Uno dei 35 pesci della collezione Animali.",
-      "scientificName": "Pogonias cromis"
+      "scientificName": "Pogonias cromis",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-murena-maculata",
@@ -21099,7 +21213,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è murena maculata. Si pesca con la Medium Saltwater Lure.",
-      "scientificName": "Gymnothorax moringa"
+      "scientificName": "Gymnothorax moringa",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-leonida-gar",
@@ -21121,7 +21236,8 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-19",
-      "short": "Si pesca con la Medium Freshwater Lure."
+      "short": "Si pesca con la Medium Freshwater Lure.",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-cernia-nera",
@@ -21144,7 +21260,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è cernia nera. Si pesca con la Medium Saltwater Lure.",
-      "scientificName": "Mycteroperca bonaci"
+      "scientificName": "Mycteroperca bonaci",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-cernia-tigre",
@@ -21167,7 +21284,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è cernia tigre. Si pesca con la Medium Saltwater Lure.",
-      "scientificName": "Mycteroperca tigris"
+      "scientificName": "Mycteroperca tigris",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-bluestriped-grunt",
@@ -21190,7 +21308,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Saltwater Lure.",
-      "scientificName": "Haemulon sciurus"
+      "scientificName": "Haemulon sciurus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-hogfish",
@@ -21213,7 +21332,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Medium Saltwater Lure.",
-      "scientificName": "Lachnolaimus maximus"
+      "scientificName": "Lachnolaimus maximus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-lampuga",
@@ -21236,7 +21356,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è lampuga. Si pesca con la Large Saltwater Lure.",
-      "scientificName": "Coryphaena hippurus"
+      "scientificName": "Coryphaena hippurus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-pesce-pappagallo",
@@ -21259,7 +21380,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è pesce pappagallo. Si pesca con la Small Saltwater Lure. È il pesce della prima sfida di Cal, nel capitolo 1: devi prenderne uno sopra le 2 libbre.",
-      "scientificName": "Sparisoma viride"
+      "scientificName": "Sparisoma viride",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-permit",
@@ -21282,7 +21404,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Large Saltwater Lure. È uno dei pesci delle sfide di pesca con Cal.",
-      "scientificName": "Trachinotus falcatus"
+      "scientificName": "Trachinotus falcatus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-redfin-pickerel",
@@ -21305,7 +21428,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Freshwater Lure.",
-      "scientificName": "Esox americanus americanus"
+      "scientificName": "Esox americanus americanus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-littlehead-porgy",
@@ -21328,7 +21452,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Saltwater Lure.",
-      "scientificName": "Calamus proridens"
+      "scientificName": "Calamus proridens",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-salt-fish",
@@ -21350,7 +21475,8 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-19",
-      "short": "Si pesca con la Medium Freshwater Lure."
+      "short": "Si pesca con la Medium Freshwater Lure.",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-red-snapper",
@@ -21373,7 +21499,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è lutiano rosso. Si pesca con la Medium Saltwater Lure.",
-      "scientificName": "Lutjanus campechanus"
+      "scientificName": "Lutjanus campechanus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-yellowtail-snapper",
@@ -21396,7 +21523,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Saltwater Lure.",
-      "scientificName": "Ocyurus chrysurus"
+      "scientificName": "Ocyurus chrysurus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-redbreast-sunfish",
@@ -21419,7 +21547,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Si pesca con la Small Freshwater Lure.",
-      "scientificName": "Lepomis auritus"
+      "scientificName": "Lepomis auritus",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-fauna-tonno-pinna-gialla",
@@ -21442,7 +21571,8 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "short": "Il nome comune italiano è tonno pinna gialla. Si pesca con la Large Saltwater Lure.",
-      "scientificName": "Thunnus albacares"
+      "scientificName": "Thunnus albacares",
+      "gameGroup": "pesci"
     },
     {
       "id": "col-carte-480",
@@ -21698,7 +21828,8 @@
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/bald-eagle/",
       "moreSources": [
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -21720,7 +21851,8 @@
       "actions": [
         "Studiare"
       ],
-      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/great-egret/"
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/great-egret/",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -21742,7 +21874,8 @@
       "actions": [
         "Studiare"
       ],
-      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/tricolored-heron/"
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/tricolored-heron/",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -21773,7 +21906,8 @@
       ],
       "moreSources": [
         "https://gta.wiki/w/Animals_in_GTA_VI"
-      ]
+      ],
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -21805,7 +21939,8 @@
           "name": "Caimano albino (Albino Spectacled Caiman)",
           "note": "Variante rara e bianca, nelle zone umide: un fucile leggero non rovina la carcassa"
         }
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "categoryId": "cat-fauna",
@@ -21839,7 +21974,8 @@
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/bengal-tiger/",
       "moreSources": [
         "https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c"
-      ]
+      ],
+      "gameGroup": "mammiferi"
     },
     {
       "categoryId": "cat-fauna",
@@ -21861,7 +21997,8 @@
       "actions": [
         "Studiare"
       ],
-      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/other-animals/polar-bear/"
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/other-animals/polar-bear/",
+      "gameGroup": "altri"
     },
     {
       "categoryId": "cat-fauna",
@@ -21886,7 +22023,8 @@
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/reptiles-amphibians/american-bullfrog/",
       "moreSources": [
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-animals/"
-      ]
+      ],
+      "gameGroup": "rettili-anfibi"
     },
     {
       "categoryId": "cat-fauna",
@@ -21908,7 +22046,8 @@
       "actions": [
         "Studiare"
       ],
-      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/aquatic-animals/atlantic-goliath-grouper/"
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/aquatic-animals/atlantic-goliath-grouper/",
+      "gameGroup": "acquatici"
     },
     {
       "categoryId": "cat-fauna",
@@ -21930,7 +22069,8 @@
       "actions": [
         "Studiare"
       ],
-      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/aquatic-animals/spotted-eagle-ray/"
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/aquatic-animals/spotted-eagle-ray/",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-garage-gta-plus",
@@ -22039,7 +22179,14 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-11-26",
+      "treasures": [
+        "Ancient Bracelet",
+        "Ancient Ingot",
+        "Avian Plate",
+        "Golden Fish",
+        "Lover's Grail"
+      ]
     },
     {
       "categoryId": "cat-relitti",
@@ -22055,7 +22202,15 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-11-26",
+      "treasures": [
+        "Astrolabe",
+        "Captain's Whistle",
+        "Ceramic Pirate",
+        "Ivory Sundial",
+        "Naval Hourglass",
+        "Pirate's Buckle"
+      ]
     },
     {
       "categoryId": "cat-fauna",
@@ -22076,7 +22231,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-11-21",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22097,7 +22253,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-11-21",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22118,7 +22275,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-11-21",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22140,7 +22298,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/common-loon/",
       "habitat": "Zone umide, laghi e stagni d'acqua dolce",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22162,7 +22321,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/purple-gallinule/",
       "habitat": "Zone umide",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22184,7 +22344,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/birds/trumpeter-swan/",
       "habitat": "Laghetti ornamentali e laghi",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22209,7 +22370,8 @@
         "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
       ],
       "habitat": "Tutta la Leonida, più spesso al nord",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22231,7 +22393,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Coste e mare aperto",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22256,7 +22419,8 @@
         "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
       ],
       "habitat": "Giardini e città del sud",
-      "protectedReal": "no (specie introdotta)"
+      "protectedReal": "no (specie introdotta)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22278,7 +22442,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Boschi e città",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22300,7 +22465,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Mare aperto e coste",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22325,7 +22491,8 @@
         "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
       ],
       "habitat": "Spiagge, acque basse e paludi del sud",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22347,7 +22514,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Zone umide e coste",
-      "protectedReal": "sì (specie minacciata)"
+      "protectedReal": "sì (specie minacciata)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22372,7 +22540,8 @@
         "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
       ],
       "habitat": "Quartieri residenziali di Vice City",
-      "protectedReal": "no (specie introdotta)"
+      "protectedReal": "no (specie introdotta)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22397,7 +22566,8 @@
         "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"
       ],
       "habitat": "Paludi e rive",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22419,7 +22589,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Case, giardini e città",
-      "protectedReal": "no (specie introdotta)"
+      "protectedReal": "no (specie introdotta)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22441,7 +22612,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Paludi e acque basse",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22463,7 +22635,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Montagne di Mount Kalaga",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22485,7 +22658,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Boschi del nord",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22507,7 +22681,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Boschi e campagne del nord",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22529,7 +22704,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Boschi e paesi del nord",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22551,7 +22727,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Sud di Leonida",
-      "protectedReal": "no (specie introdotta)"
+      "protectedReal": "no (specie introdotta)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22573,7 +22750,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Paesi e campagne del nord, di notte",
-      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)"
+      "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22595,7 +22773,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Molti ambienti, di notte",
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "mammiferi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22617,7 +22796,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/american-quarter-horse/",
       "habitat": "Ranch delle campagne",
-      "protectedReal": "no (domestico)"
+      "protectedReal": "no (domestico)",
+      "gameGroup": "mammiferi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22639,7 +22819,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/gulf-coast-sheep/",
       "habitat": "Fattorie",
-      "protectedReal": "no (domestica)"
+      "protectedReal": "no (domestica)",
+      "gameGroup": "mammiferi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22661,7 +22842,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/chimpanzee/",
       "habitat": "Centri di ricerca e zoo",
-      "protectedReal": "sì (specie in pericolo)"
+      "protectedReal": "sì (specie in pericolo)",
+      "gameGroup": "mammiferi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22683,7 +22865,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/mammals/white-headed-capuchin/",
       "habitat": "In cattività",
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "mammiferi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22705,7 +22888,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Zone umide, di notte",
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "rettili-anfibi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22727,7 +22911,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Zone umide, di notte",
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "rettili-anfibi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22749,7 +22934,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Zone umide e campi, di notte",
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "rettili-anfibi"
     },
     {
       "categoryId": "cat-fauna",
@@ -22772,7 +22958,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/softshell-turtle/",
       "habitat": "Zone umide",
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "caccia"
     },
     {
       "categoryId": "cat-fauna",
@@ -22794,7 +22981,8 @@
       "temperament": "innocuo",
       "sourceUrl": "https://gta.wiki/w/Animals_in_GTA_VI",
       "habitat": "Coste",
-      "protectedReal": "no"
+      "protectedReal": "no",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-salti-130",
@@ -22974,7 +23162,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -22995,7 +23184,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -23016,7 +23206,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -23037,7 +23228,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -23058,7 +23250,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -23079,7 +23272,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -23100,7 +23294,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -23121,7 +23316,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "uccelli"
     },
     {
       "categoryId": "cat-fauna",
@@ -23142,7 +23338,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "altri"
     },
     {
       "categoryId": "cat-fauna",
@@ -23162,7 +23359,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "altri"
     },
     {
       "categoryId": "cat-fauna",
@@ -23182,7 +23380,8 @@
       "status": "da verificare",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-11-23",
+      "gameGroup": "altri"
     },
     {
       "categoryId": "cat-fenicotteri",
@@ -23717,7 +23916,8 @@
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-maiale",
@@ -23739,7 +23939,8 @@
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-cardellino-americano",
@@ -23761,7 +23962,8 @@
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fenicotteri-51",
@@ -24236,7 +24438,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-unico-orso",
@@ -24259,7 +24462,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-unico-cinghiale",
@@ -24282,7 +24486,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-unico-coyote",
@@ -24305,7 +24510,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-unico-coccodrillo",
@@ -24328,7 +24534,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-unico-cervo",
@@ -24351,7 +24558,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-unico-volpe-bianca",
@@ -24373,7 +24581,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-unica-pantera",
@@ -24396,7 +24605,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "caccia"
     },
     {
       "id": "col-fauna-capra-alpina",
@@ -24417,7 +24627,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-megattera",
@@ -24438,7 +24649,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-capodoglio",
@@ -24459,7 +24671,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "mammiferi"
     },
     {
       "id": "col-fauna-anatra-pechino",
@@ -24479,7 +24692,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-gufo-virginia",
@@ -24500,7 +24714,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-ciuffolotto-messicano",
@@ -24521,7 +24736,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-falco-pellegrino",
@@ -24542,7 +24758,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-poiana-spallerosse",
@@ -24563,7 +24780,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-ara-macao",
@@ -24584,7 +24802,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-cacatua",
@@ -24605,7 +24824,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "uccelli"
     },
     {
       "id": "col-fauna-tonno-rosso",
@@ -24626,7 +24846,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-pesce-vela",
@@ -24647,7 +24868,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-manta-gigante",
@@ -24668,7 +24890,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-koi",
@@ -24689,7 +24912,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-granchio-pietra",
@@ -24709,7 +24933,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-pesce-spada",
@@ -24730,7 +24955,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-damigella-codagialla",
@@ -24751,7 +24977,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "acquatici"
     },
     {
       "id": "col-fauna-patriot-cat",
@@ -24769,7 +24996,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-pitone-birmano",
@@ -24787,7 +25015,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-alien-frenchie",
@@ -24805,7 +25034,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-rainbow-poodle",
@@ -24823,7 +25053,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-gertrude",
@@ -24841,7 +25072,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-karkinos",
@@ -24863,7 +25095,8 @@
       "updatedAt": "2026-11-24",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Animals"
-      ]
+      ],
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-snowbird-raccoon",
@@ -24881,7 +25114,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-pretty-pig",
@@ -24899,7 +25133,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-gomez",
@@ -24917,7 +25152,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-baby-bonnet-cat",
@@ -24935,7 +25171,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-coccodrillo-mutante",
@@ -24953,7 +25190,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-pellicano-mutante",
@@ -24971,7 +25209,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-gabbiano-mutante",
@@ -24989,7 +25228,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-anatra-mutante",
@@ -25007,7 +25247,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-police-poodle",
@@ -25025,7 +25266,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-bob-cut-maltese",
@@ -25043,7 +25285,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-fauna-star-spangled-raccoon",
@@ -25061,7 +25304,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24"
+      "updatedAt": "2026-11-24",
+      "gameGroup": "altri"
     },
     {
       "id": "col-relitti-9",
@@ -26116,6 +26360,1774 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "col-meditazione-11",
+      "categoryId": "cat-meditazione",
+      "name": "Smooth Sand (con Lucia)",
+      "districtId": "dis-capri",
+      "directions": "Contea di Mariana, banco di sabbia al largo della costa ovest di Capri: lo stesso punto di «Smooth Sand», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-meditazione-12",
+      "categoryId": "cat-meditazione",
+      "name": "Swamp (con Lucia)",
+      "districtId": "dis-grassrivers",
+      "directions": "Buckskin Swamp, pontile di legno accanto alla torre di avvistamento: lo stesso punto di «Swamp», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-meditazione-13",
+      "categoryId": "cat-meditazione",
+      "name": "Worn Stone (con Lucia)",
+      "districtId": "dis-port-gellhorn",
+      "directions": "Contea di Kelly, riva dell'Emerald River a Camp Moonflower: lo stesso punto di «Worn Stone», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-meditazione-14",
+      "categoryId": "cat-meditazione",
+      "name": "Red Rocks (con Lucia)",
+      "districtId": "dis-port-gellhorn",
+      "directions": "Manifest Canyon, dove i binari attraversano la superstrada: lo stesso punto di «Red Rocks», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-meditazione-15",
+      "categoryId": "cat-meditazione",
+      "name": "Water Wheel (con Lucia)",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Moreau sud, ruota ad acqua della cartiera in rovina: lo stesso punto di «Water Wheel», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-meditazione-16",
+      "categoryId": "cat-meditazione",
+      "name": "Jutting Cliff (con Lucia)",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Mount Kalaga, rupe ai piedi della torre che guarda la miniera: lo stesso punto di «Jutting Cliff», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-meditazione-17",
+      "categoryId": "cat-meditazione",
+      "name": "Waterfall (con Lucia)",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Lummox County, sopra la cascata a nord-ovest di Tallaloko: lo stesso punto di «Waterfall», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-meditazione-18",
+      "categoryId": "cat-meditazione",
+      "name": "Seaside (con Lucia)",
+      "districtId": "dis-waning-sands",
+      "directions": "Contea di Leonard, sperone di roccia sulla spiaggia a est di Waning Sands: lo stesso punto di «Seaside», rifatto con l'altro personaggio. Ogni posto doppio vale una meditazione per Jason e una per Lucia: se la prima volta eri Lucia, questa falla con Jason. Si può fare da metà capitolo 2, quando giochi con tutti e due.",
+      "chapter": 2,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-fauna-alligatore-albino",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Alligatore albino",
+      "group": "paludi",
+      "emoji": "🐊",
+      "short": "Nel gioco: Albino American Alligator. Variante bianca e non comune dell'alligatore, nelle zone umide. Pericoloso: cacciala da lontano.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-caimano-albino",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Caimano albino",
+      "group": "paludi",
+      "emoji": "🐊",
+      "short": "Nel gioco: Albino Spectacled Caiman. Variante bianca e rara del caimano dagli occhiali, nelle zone umide. Un fucile leggero non rovina la carcassa.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-volpe-grigia",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Volpe grigia",
+      "group": "foresta",
+      "emoji": "🦊",
+      "short": "Nel gioco: Gray Fox. Pelo grigio e fulvo a chiazze: vive in tutta la Leonida. Meglio un fucile leggero.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-volpe-nera",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Volpe nera",
+      "group": "foresta",
+      "emoji": "🦊",
+      "short": "Nel gioco: Black Fox. Rara, col pelo nero: compare in più zone della Leonida. Meglio un fucile leggero per non rovinare la carcassa.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-volpe-dorata",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Volpe dorata",
+      "group": "foresta",
+      "emoji": "🦊",
+      "short": "Nel gioco: Golden Fox. Variante non comune della volpe rossa, col pelo dorato: nei boschi del nord. Abbattila senza rovinare la carcassa.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-iguana-blu",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Iguana blu axantica",
+      "group": "domestici",
+      "emoji": "🦎",
+      "short": "Nel gioco: Blue Axanthic Iguana. Rara e azzurro elettrico (senza rosso né giallo nelle squame): al sud, anche in città, vicino all'acqua dolce.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-iguana-rossa",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Iguana rossa",
+      "group": "domestici",
+      "emoji": "🦎",
+      "short": "Nel gioco: Super Red Iguana. Rara, a squame rosse: nelle zone calde, anche in città, vicino all'acqua dolce. Un fucile leggero basta.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-serpente-corallo",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Serpente corallo orientale",
+      "group": "paludi",
+      "emoji": "🐍",
+      "short": "Nel gioco: Eastern Coral Snake. Parente dei cobra, molto velenoso: coste e boschi. Si caccia con un fucile leggero.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-crotalo-diamantino",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Crotalo diamantino orientale",
+      "group": "paludi",
+      "emoji": "🐍",
+      "short": "Nel gioco: Eastern Diamondback Rattlesnake. Il serpente a sonagli: lo senti nei boschi prima di vederlo. Veleno mortale, avvicinati con prudenza.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-mocassino-acquatico",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Mocassino acquatico",
+      "group": "paludi",
+      "emoji": "🐍",
+      "short": "Nel gioco: Leonida Cottonmouth. Velenosissimo, con bande scure sul corpo tozzo: vive nelle zone umide.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-serpente-reale",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Serpente reale",
+      "group": "paludi",
+      "emoji": "🐍",
+      "short": "Nel gioco: Leonida Kingsnake. Costrittore a bande gialle su squame marroni: boschi e pianure erbose. Con armi troppo potenti rovini la carcassa.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-tartaruga-scatola-gulf",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Gulf Coast Box Turtle",
+      "group": "foresta",
+      "emoji": "🐢",
+      "short": "L'altra tartaruga scatola, col guscio arancione acceso: ama l'acqua e sta soprattutto nelle zone umide.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-lince-nera",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Lince nera",
+      "group": "foresta",
+      "emoji": "🐈‍⬛",
+      "short": "Nel gioco: Leonida Black Bobcat. Variante rara e nera della lince rossa, nei boschi: pericolosa da vicino, cacciala da lontano.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-pantera-nera",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pantera nera",
+      "group": "foresta",
+      "emoji": "🐆",
+      "short": "Nel gioco: Leonida Black Panther. Variante rara della pantera, col manto più scuro e maculato: cacciala da una distanza sicura.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-tacchino-bianco",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Tacchino bianco",
+      "group": "foresta",
+      "emoji": "🦃",
+      "short": "Nel gioco: Leonida Wild White Tom. Variante non comune dalle piume bianche, nei boschi e nelle radure erbose. Meglio un fucile leggero.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-coniglio-palude",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Coniglio di palude",
+      "group": "foresta",
+      "emoji": "🐇",
+      "short": "Nel gioco: Marsh Rabbit. Più piccolo del silvilago e con le orecchie più corte: paludi e coste del sud.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-coniglio-macchiato",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Silvilago macchiato",
+      "group": "foresta",
+      "emoji": "🐇",
+      "short": "Nel gioco: Soot-Spotted Cottontail Rabbit. Variante insolita, bianca e nera, del silvilago: in più zone della Leonida. Poca potenza di fuoco.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-anatra-mosaico",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Anatra marmorizzata «mosaico»",
+      "group": "uccelli",
+      "emoji": "🦆",
+      "short": "Nel gioco: Mosaic Mottled Duck. Variante rara e colorata dell'anatra marmorizzata, sugli specchi d'acqua dolce.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-procione-albino",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Procione albino",
+      "group": "foresta",
+      "emoji": "🦝",
+      "short": "Nel gioco: Northern Albino Raccoon. Variante bianca e non comune del procione: boschi, zone umide e posti abitati. Esce di notte.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-coyote-nero",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Coyote nero",
+      "group": "foresta",
+      "emoji": "🐺",
+      "short": "Nel gioco: Northern Black Coyote. Variante rara dal pelo nero, nei boschi e nelle zone umide: meglio da lontano.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-coyote-argentato",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Coyote argentato",
+      "group": "foresta",
+      "emoji": "🐺",
+      "short": "Nel gioco: Northern Silver Coyote. Variante rara dal pelo argento, nei boschi e nelle zone umide: meglio da lontano.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-cervo-pezzato",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Cervo pezzato",
+      "group": "foresta",
+      "emoji": "🦌",
+      "short": "Nel gioco: Piebald Whitetail Buck. Variante rara a macchie del cervo dalla coda bianca, nei boschi e nelle zone umide. Scappa subito: cacciala da lontano.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-cinghiale-maculato",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Cinghiale maculato",
+      "group": "foresta",
+      "emoji": "🐗",
+      "short": "Nel gioco: Spotted Wild Boar. Variante rara a macchie, nei boschi e nelle zone umide: meglio da lontano.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-lontra-bianca",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Lontra bianca",
+      "group": "foresta",
+      "emoji": "🦦",
+      "short": "Nel gioco: White River Otter. Variante non comune dal pelo bianco della lontra di fiume: zone umide e fiumi. Abbattila senza rovinare la carcassa.",
+      "actions": [
+        "Cacciare",
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "caccia"
+    },
+    {
+      "id": "col-fauna-delfino-comune",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Delfino comune",
+      "group": "marini",
+      "emoji": "🐬",
+      "short": "Nel gioco: Short-Beaked Common Dolphin. Molto più piccolo del tursiope, con un disegno a clessidra sul fianco: al largo della costa.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "mammiferi"
+    },
+    {
+      "id": "col-fauna-american-foxhound",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "American Foxhound",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Segugio da caccia atletico e socievole, sempre pieno di energia.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-pitbull",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pitbull",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: American Pit Bull Terrier. Tozzo e potente, testa liscia: cane di casa o da guardia.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-pastore-australiano",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pastore australiano",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: Australian Shepherd. Cane da pastore dal pelo folto e multicolore, giocherellone e sveglio. Uno passeggia nelle Keys al guinzaglio di un ciclista.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-malinois",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Malinois belga",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: Belgian Malinois. Pastore muscoloso a pelo corto, usato anche dalle forze dell'ordine.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-border-collie",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Border Collie",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Cane da pastore agilissimo e obbediente, molto diffuso come cane di casa.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-boxer",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Boxer",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Molosso a pelo corto con la mascella squadrata, protettivo col padrone.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-catahoula",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Catahoula Cur",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Grosso e muscoloso, nato per caccia e bestiame: spesso fa il cane da guardia.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-chihuahua",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Chihuahua",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "La razza più piccola del mondo: cerca le coccole ma a volte morde. Uno fa jogging sulla spiaggia di Vice City.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-dobermann",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Dobermann",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: Doberman Pinscher. Atletico e con fama di cane feroce: spesso da guardia. Più snello del Rottweiler.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-bulldog-francese",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Bulldog francese",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: French Bulldog. Muso corto, orecchie grandi e pelle a pieghe: piace soprattutto in città.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-pastore-tedesco",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pastore tedesco",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: German Shepherd. Cane da guardia e cane poliziotto (K-9): veloce, forte e intelligentissimo.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-gloriana-dog",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Gloriana Dog",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Cane da guardia che ricorda il dingo: orecchie grandi, muso lungo, corpo slanciato.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-labrador",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Labrador",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: Labrador Retriever. Giocherellone e sempre contento: uno dei cani più diffusi, e nuota benissimo.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-maltese",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Maltese",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Nel gioco: Maltese Dog. Pelo setoso e carattere amichevole: molto diffuso tra i padroni di Leonida.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-rottweiler",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Rottweiler",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Il cugino più massiccio del Dobermann, nero e focato: cane da guardia. Lo trovi a Vice City.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-barboncino",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Barboncino",
+      "group": "domestici",
+      "emoji": "🐩",
+      "short": "Nel gioco: Standard Poodle. Il barboncino dal pelo lanoso, cane da compagnia sveglio e amichevole.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-yorkshire",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Yorkshire Terrier",
+      "group": "domestici",
+      "emoji": "🐕",
+      "short": "Uno dei cani più piccoli, vivace e dal pelo lungo. Uno abbaia nella lavanderia abbandonata a nord-ovest di Belville.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-american-shorthair",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "American Shorthair",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Il gatto di casa preferito d'America: lo vedi ovunque.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-balinese",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Balinese",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Pelo lungo e occhi azzurri.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-bengal",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Bengal",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Nato da incroci esotici, col manto maculato da leopardo.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-blotched-tabby",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Blotched Tabby",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Soriano a chiazze, in casa o randagio ovunque.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-bombay",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Bombay",
+      "group": "domestici",
+      "emoji": "🐈‍⬛",
+      "short": "Nero lucido con gli occhi dorati: sembra una piccola pantera.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-bullworth-longhair",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Bullworth Longhair",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "A pelo lungo, con una criniera arruffata: molto ricercato.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-calico",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Calico",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Tricolore nero, bianco e arancio: in casa e per strada.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-chocolate-longhair",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Chocolate Longhair",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Pelo lungo color cioccolato, dove c'è gente.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-cream-longhair",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Cream Longhair",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Pelo lungo color crema: gira per strade e vicoli.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-ginger-longhair",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Ginger Longhair",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Rosso a pelo lungo, in città e fuori.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-ginger-tabby",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Ginger Tabby",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Soriano rosso, comunissimo in tutta la Leonida.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-mackerel-tabby",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Mackerel Tabby",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Soriano a righe sottili a lisca di pesce, dove c'è gente.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-persiano",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Persiano",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Nel gioco: Persian. Pelo lungo e folto, carattere tranquillo: il gatto dei padroni con gusti di lusso.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-ragdoll",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Ragdoll",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Grande, dolce e setoso: dove c'è gente.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-red-tabby",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Red Tabby",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Soriano rosso dal carattere socievole.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-blu-di-russia",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Blu di Russia",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Nel gioco: Russian Blue. Pelo corto grigio-azzurro, intelligente e tranquillo.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-striped-tabby",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Striped Tabby",
+      "group": "domestici",
+      "emoji": "🐈",
+      "short": "Soriano tigrato con la «M» scura sulla fronte, per strade e vicoli.",
+      "actions": [
+        "Accarezzare (tieni R1)",
+        "Sgridare (tieni R1)",
+        "Studiare (tieni R1)"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Cats_and_Dogs",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "cani-gatti"
+    },
+    {
+      "id": "col-fauna-pellicano-bianco",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Pellicano bianco americano",
+      "group": "uccelli",
+      "emoji": "🪶",
+      "short": "Nel gioco: American White Pelican. Il più grande dei due pellicani: zone umide, fiumi e coste.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Birds",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "uccelli"
+    },
+    {
+      "id": "col-fauna-cubalaya",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Cubalaya Chicken",
+      "group": "uccelli",
+      "emoji": "🐓",
+      "short": "Gallina di razza cubana, più grossa e più scura della livornese: in alcune città, soprattutto al sud.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Birds",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "uccelli"
+    },
+    {
+      "id": "col-fauna-gabbiano-sghignazzante",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Gabbiano sghignazzante",
+      "group": "uccelli",
+      "emoji": "🪶",
+      "short": "Nel gioco: Laughing Gull. Testa nera e verso che sembra una risata: coste e città.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Birds",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "uccelli"
+    },
+    {
+      "id": "col-fauna-picchio-coccarda",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Red-Cockaded Woodpecker",
+      "group": "uccelli",
+      "emoji": "🪶",
+      "short": "Picchio col cappuccio nero e una macchiolina rossa ai lati della testa: in tutta la Leonida, sui grandi alberi.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Birds",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "uccelli"
+    },
+    {
+      "id": "col-fauna-squalo-pinna-nera",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Squalo pinna nera",
+      "group": "marini",
+      "emoji": "🦈",
+      "short": "Nel gioco: Blacktip Shark. Uno degli squali più piccoli, con le punte delle pinne nere: nell'oceano a ovest della Leonida.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "acquatici"
+    },
+    {
+      "id": "col-fauna-squalo-leuca",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Squalo leuca",
+      "group": "marini",
+      "emoji": "🦈",
+      "short": "Nel gioco: Bull Shark. Tozzo e molto aggressivo con le persone: in tutte le acque intorno alla Leonida.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "acquatici"
+    },
+    {
+      "id": "col-fauna-squalo-martello",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Squalo martello maggiore",
+      "group": "marini",
+      "emoji": "🦈",
+      "short": "Nel gioco: Great Hammerhead Shark. Il più grande degli squali martello: nelle acque intorno alla Leonida, ma delle persone si interessa poco.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "acquatici"
+    },
+    {
+      "id": "col-fauna-squalo-nutrice",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Squalo nutrice",
+      "group": "marini",
+      "emoji": "🦈",
+      "short": "Nel gioco: Nurse Shark. Timido e tranquillo, coi barbigli sopra la bocca: sta sulle barriere coralline e di notte si raduna vicino alla costa.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "acquatici"
+    },
+    {
+      "id": "col-fauna-caravella-portoghese",
+      "categoryId": "cat-fauna",
+      "districtId": null,
+      "name": "Caravella portoghese",
+      "group": "marini",
+      "emoji": "🪼",
+      "short": "Nel gioco: Portuguese Man O' War. Galleggia in superficie, da sud-est a nord-ovest: la sua puntura può essere mortale, studiala da lontano.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "acquatici"
+    },
+    {
+      "id": "col-fauna-cartoon-labrador",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-keys",
+      "name": "Cartoon Labrador",
+      "group": "altri",
+      "emoji": "🐕",
+      "short": "Esemplare unico: un labrador tutto disegnato col pennarello. È a Key Lento, nella casa delle feste all'angolo sud-est.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "altri"
+    },
+    {
+      "id": "col-fauna-festive-poodle",
+      "categoryId": "cat-fauna",
+      "districtId": "dis-keys",
+      "name": "Festive Poodle",
+      "group": "altri",
+      "emoji": "🐩",
+      "short": "Esemplare unico: un barboncino tosato e tinto a tema natalizio, col collare a campanelli. È a Key Lento, nel giardino della casa addobbata per Natale.",
+      "actions": [
+        "Studiare"
+      ],
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Animals"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "gameGroup": "altri"
     }
   ],
   "cento": [
