@@ -2,8 +2,28 @@
   "schemaVersion": 1,
   "source": "gioco-mike",
   "updatedAt": "2026-11-25",
-  "note": "L'albero del menu Progressi del gioco, dettato da Mike il 25/11 (scripts/caccia/gioco-mike.md). Nomi, ordine e totali sono quelli del gioco.",
+  "note": "L'albero del menu Progressi del gioco, dettato da Mike il 25/11 (scripts/caccia/gioco-mike.md). Nomi, ordine e totali sono quelli del gioco. In testa Missioni e Opzionali (il «riassunto della storia»).",
   "tree": [
+    {
+      "id": "missioni",
+      "name": "Missioni",
+      "icon": "missioni",
+      "hue": 172,
+      "href": "#/missioni",
+      "count": {
+        "type": "missions"
+      }
+    },
+    {
+      "id": "opzionali",
+      "name": "Opzionali",
+      "icon": "opzionali",
+      "hue": 150,
+      "href": "#/missioni",
+      "count": {
+        "type": "side"
+      }
+    },
     {
       "id": "veicoli",
       "name": "Veicoli",
@@ -11,7 +31,8 @@
       "href": "#/veicoli",
       "count": {
         "type": "vehicles"
-      }
+      },
+      "hue": 205
     },
     {
       "id": "armi",
@@ -21,30 +42,32 @@
       "count": {
         "type": "owned",
         "of": "weapons"
-      }
+      },
+      "hue": 0
     },
     {
       "id": "animali",
       "name": "Animali",
-      "icon": "progressi",
+      "icon": "animali",
       "href": "#/collezionabili?cat=cat-fauna",
       "count": {
         "type": "collectibles",
         "cat": "cat-fauna"
       },
-      "total": 255
+      "total": 255,
+      "hue": 130
     },
     {
       "id": "attrezzatura",
       "name": "Attrezzatura",
-      "icon": "diario",
+      "icon": "attrezzatura",
       "total": 12,
-      "todo": "Nel gioco sono 12: nella guida l'elenco non c'è ancora."
+      "hue": 30
     },
     {
       "id": "collezioni",
       "name": "Collezioni",
-      "icon": "progressi",
+      "icon": "collezioni",
       "groups": [
         {
           "name": "I tesori di Kenton",
@@ -281,8 +304,7 @@
                 "cat": "cat-waink",
                 "prefix": "No Flusher"
               },
-              "href": "#/collezionabili?cat=cat-waink&q=No Flusher",
-              "unseen": true
+              "href": "#/collezionabili?cat=cat-waink&q=No Flusher"
             },
             {
               "name": "Cartelloni PeeWee",
@@ -292,14 +314,12 @@
                 "cat": "cat-waink",
                 "prefix": "Cartellone PeeWee"
               },
-              "href": "#/collezionabili?cat=cat-waink&q=Cartellone PeeWee",
-              "unseen": true
+              "href": "#/collezionabili?cat=cat-waink&q=Cartellone PeeWee"
             }
           ]
         },
         {
           "name": "Esplorazione",
-          "note": "Nel gioco sono 8 categorie: 3 viste da Mike, le altre 5 ancora da scoprire.",
           "items": [
             {
               "name": "Scoperte subacquee",
@@ -330,12 +350,13 @@
             }
           ]
         }
-      ]
+      ],
+      "hue": 275
     },
     {
       "id": "attivita",
       "name": "Attività",
-      "icon": "meccaniche",
+      "icon": "attivita",
       "groups": [
         {
           "name": "",
@@ -370,28 +391,29 @@
             }
           ]
         }
-      ]
+      ],
+      "hue": 24
     },
     {
       "id": "contatti",
       "name": "Contatti",
-      "icon": "personaggi",
+      "icon": "contatti",
       "total": 10,
-      "todo": "Nel gioco sono 10 e si scoprono giocando: gli incarichi di ognuno non sono ancora nella guida."
+      "hue": 190
     },
     {
       "id": "bande",
       "name": "Bande",
-      "icon": "banda",
+      "icon": "bande",
       "total": 9,
-      "todo": "Nove bande, ognuna con operazioni da scoprire e smantellare: l'elenco per banda non è ancora nella guida."
+      "hue": 320
     },
     {
       "id": "rapine",
       "name": "Rapine",
-      "icon": "mondo",
+      "icon": "rapine",
       "total": 11,
-      "todo": "Nel gioco sono 11: l'elenco non è ancora nella guida."
+      "hue": 95
     },
     {
       "id": "sfide",
@@ -400,7 +422,8 @@
       "href": "#/sfide",
       "count": {
         "type": "sfide"
-      }
+      },
+      "hue": 14
     }
   ]
 }
