@@ -23,6 +23,7 @@ import * as veicoli from './views/veicoli.js';
 import * as novita from './views/novita.js';
 import * as trofei from './views/trofei.js';
 import * as sfide from './views/sfide.js';
+import * as progressi from './views/progressi.js';
 import * as armi from './views/armi.js';
 import * as meccaniche from './views/meccaniche.js';
 import * as criminale from './views/criminale.js';
@@ -34,7 +35,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova grafica-3';
+window.__LEONIDA_VERSION__ = 'prova grafica-4';
 
 const $ = (id) => document.getElementById(id);
 let currentRender = null;
@@ -50,17 +51,19 @@ function applyTheme() {
 function navHtml(activePath, forRail) {
   const items = SECTIONS.filter((s) => !s.hidden);
   const tabs = items.map((s) => {
-    const active = activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
+    const active = s.id === 'progressi' ? progressi.isProgressPath(activePath) : activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
     const label = s.title;
     const home = s.path === '/';
     return `<a class="tab ${home ? 'tab--home' : ''} ${s.disabled ? 'is-disabled' : ''}" href="#${s.path}" ${active ? 'aria-current="page"' : ''} ${s.disabled ? 'aria-disabled="true"' : ''}>
       <svg aria-hidden="true"><use href="#n-${s.id}"/></svg><span>${esc(label)}</span></a>`;
   });
   if (!forRail) {
-    // Telefono: quattro voci fisse. «Game» raccoglie tutte le sezioni del gioco (pagina a tasselli), «Social» è La banda con gli Scatti
+    // Telefono: cinque voci fisse (dal 25/11). «Game» raccoglie le sezioni del gioco (pagina a tasselli), «Progressi» sta in mezzo:
+    // è dove si compila quello che si è fatto, con il gioco aperto davanti; «Social» è La banda con gli Scatti
     const four = [['/', 'home', 'Home', activePath === '/'], ['/game', 'meccaniche', 'Game', game.isGamePath(activePath)],
+      ['/progressi', 'progressi', 'Progressi', progressi.isProgressPath(activePath)],
       ['/banda', 'banda', 'Social', activePath.startsWith('/banda') || activePath.startsWith('/scatti')], ['/news', 'news', 'News', activePath.startsWith('/news')]];
-    return four.map(([path, icon, label, on]) => `<a class="tab tab--four ${path === '/' ? 'tab--home' : ''}" href="#${path}" ${on ? 'aria-current="page"' : ''}><span class="tab__pill"><svg aria-hidden="true"><use href="#n-${icon}"/></svg></span><span>${label}</span></a>`).join('');
+    return four.map(([path, icon, label, on]) => `<a class="tab tab--four ${path === '/' ? 'tab--home' : ''} ${path === '/progressi' ? 'tab--mid' : ''}" href="#${path}" ${on ? 'aria-current="page"' : ''}><span class="tab__pill"><svg aria-hidden="true"><use href="#n-${icon}"/></svg></span><span>${label}</span></a>`).join('');
   }
   return tabs.join('');
 }
@@ -89,6 +92,7 @@ const views = {
   '/mondo/:id?': (p, q) => editoriale.renderMondo(p, q),
   '/trofei': (p, q) => trofei.render(p, q),
   '/sfide/:id?': (p) => sfide.render(p),
+  '/progressi/:id?': (p) => progressi.render(p),
   '/collezionabili': collezionabili.render,
   '/personaggi/:id?': (p, q) => editoriale.renderPersonaggi(p, q),
   '/cultura/:id?': (p, q) => editoriale.renderCultura(p, q),
@@ -103,8 +107,10 @@ for (const [pattern, fn] of Object.entries(views)) router.register(pattern, fn);
 /** Sui telefoni, dentro una sezione di gioco: al posto di «GTA VI» c'è «‹ Game», che riporta sempre ai tasselli */
 function gameBack(path) {
   const mh = $('masthead'); let b = mh.querySelector('.mh-back');
-  const show = !isOpen() && path !== '/game' && game.isGamePath(path);
-  if (show && !b) { b = document.createElement('a'); b.className = 'mh-back'; b.href = '#/game'; b.innerHTML = '<svg aria-hidden="true"><use href="#i-back"/></svg><span>Game</span>'; mh.prepend(b); }
+  const prog = progressi.isProgressPath(path) && path !== '/progressi';
+  const show = !isOpen() && (prog || (path !== '/game' && game.isGamePath(path)));
+  if (show && !b) { b = document.createElement('a'); b.className = 'mh-back'; mh.prepend(b); }
+  if (b && show) { b.href = prog ? '#/progressi' : '#/game'; b.innerHTML = `<svg aria-hidden="true"><use href="#i-back"/></svg><span>${prog ? 'Progressi' : 'Game'}</span>`; }
   if (b) b.hidden = !show;
   mh.classList.toggle('has-back', show);
 }
