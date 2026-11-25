@@ -11,6 +11,7 @@ import * as spoiler from '../spoiler.js';
 import * as criminale from './criminale.js';
 import { nodeCount } from './progressi.js';
 import { score } from './punteggio.js';
+import * as avvisi from './avvisi.js';
 import { pctLabel } from './shared.js';
 
 const section = sectionOf('home');
@@ -59,6 +60,7 @@ export function render() {
   const metCount = chars.filter(met).length, foundCount = zones.filter((z) => z.found).length;
 
   const left = `
+    ${avvisi.bannerHtml()}
     ${storyHero(st)}
 
     <section class="profile">

@@ -2899,3 +2899,16 @@ html[data-posture="closed"] .profile .ring svg { width: 100%; height: 100%; }
 .pside__t small { font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 @media (max-width: 410px) { html[data-posture="closed"] .crim .crim__opt b { font-size: .58rem; } }
 .crim__opt .devil { filter: none; opacity: .7; } .crim__opt.is-on .devil { opacity: 1; }
+/* Avvisi della banda in cima a Gioca, e pallino sulla voce Banda (27/11) */
+.avvisi { margin-bottom: var(--s-4); padding: var(--s-3) var(--s-4); border-radius: var(--radius); background: linear-gradient(135deg, color-mix(in srgb, var(--magenta) 16%, var(--paper)), var(--paper) 70%); border: 1px solid color-mix(in srgb, var(--magenta) 45%, var(--rule)); box-shadow: var(--shadow); }
+.avvisi__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.avvisi__x { width: 32px; height: 32px; margin-right: -8px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.avvisi__row { display: grid; grid-template-columns: 32px minmax(0, 1fr) 16px; gap: 10px; align-items: center; padding: 8px 0; color: var(--ink); text-decoration: none; line-height: 1.3; }
+.avvisi__row + .avvisi__row { border-top: var(--hair) solid var(--rule); }
+.avvisi__ico { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: color-mix(in srgb, var(--magenta) 18%, transparent); color: var(--magenta); }
+.avvisi__ico svg { width: 17px; height: 17px; }
+.avvisi__row--su .avvisi__ico { background: color-mix(in srgb, var(--teal) 18%, transparent); color: var(--teal); } .avvisi__row--su .avvisi__ico svg { transform: rotate(-90deg); }
+.avvisi__row--foto .avvisi__ico { background: color-mix(in srgb, var(--orange) 18%, transparent); color: var(--orange); }
+.avvisi__go { width: 14px; height: 14px; color: var(--ink-3); }
+html[data-avvisi="1"] .tab[href="#/banda"] { position: relative; }
+html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absolute; top: 6px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: var(--magenta); box-shadow: 0 0 0 2px var(--bg), 0 0 8px var(--magenta); }
