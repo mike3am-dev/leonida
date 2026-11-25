@@ -2764,3 +2764,29 @@ html[data-posture="closed"] .ptls { grid-template-columns: 1fr 1fr; }
 .pwhere summary { cursor: pointer; color: var(--ink-3); font-weight: 600; list-style: none; } .pwhere summary::-webkit-details-marker { display: none; }
 .pwhere summary::after { content: " ›"; } .pwhere[open] summary::after { content: " ⌄"; }
 .pwhere p { margin: 4px 0 0; line-height: 1.4; }
+/* Progressi: categorie con l'immagine (come i tasselli dei Veicoli) e «dove» dentro la riga (26/11 sera) */
+.ptls2 { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.ptile2 { aspect-ratio: 5 / 4; border-color: color-mix(in srgb, hsl(var(--h) 78% 56%) 45%, var(--rule)); }
+.ptile2 .vclass__name { font-size: 1.1rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ptile2 .vbar i { background: hsl(var(--h) 78% 58%); box-shadow: 0 0 8px hsl(var(--h) 78% 58%); }
+.ptile2--bg .vclass__veil { background: linear-gradient(180deg, hsl(var(--h) 70% 30% / .55) 0%, hsl(var(--h) 60% 16% / .7) 45%, rgba(10, 8, 16, .92) 100%); }
+.ptile2--bg .vclass__ico { z-index: -1; right: 6%; top: 22%; width: 44%; height: 44%; opacity: .22; transform: none; }
+html[data-posture="closed"] .ptls2 { grid-template-columns: 1fr 1fr; gap: 10px; }
+html[data-posture="closed"] .ptile2 { aspect-ratio: 5 / 4; }
+.sitem { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-radius: 14px; border: var(--hair) solid var(--rule); background: var(--paper); overflow: hidden; }
+.sitem .srow { border: 0; border-radius: 0; background: transparent; }
+.sitem.is-done { background: color-mix(in srgb, var(--teal) 9%, var(--paper)); border-color: color-mix(in srgb, var(--teal) 40%, var(--rule)); }
+.sitem__pin { display: grid; place-items: center; width: 44px; height: 44px; margin-right: 6px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); cursor: pointer; }
+.sitem__pin svg { width: 20px; height: 20px; }
+.sitem.is-open .sitem__pin { color: var(--orange); background: color-mix(in srgb, var(--orange) 14%, transparent); }
+.sitem__where { display: none; grid-column: 1 / -1; margin: 0; padding: 0 var(--s-3) var(--s-3) calc(var(--s-3) + 30px + var(--s-3)); font-size: .9rem; line-height: 1.4; color: var(--ink-2); }
+.sitem.is-open .sitem__where { display: block; }
+/* Progressi: le categorie hanno lo stesso tassello delle Sfide (disegno + colore propri) */
+.ptls3 { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.ptile3 { min-height: 150px; }
+.ptile3 .scat__name { font-size: 1.15rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding-bottom: 1px; }
+.ptile3__face { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; border: 2px solid rgba(255, 255, 255, .55); box-shadow: 0 3px 10px rgba(0, 0, 0, .45); }
+.sbar--off { visibility: hidden; }
+.shead .ptile3__face { width: 64px; height: 64px; }
+html[data-posture="closed"] .ptls3 { grid-template-columns: 1fr 1fr; }
+html[data-posture="closed"] .ptile3 { min-height: 140px; }
