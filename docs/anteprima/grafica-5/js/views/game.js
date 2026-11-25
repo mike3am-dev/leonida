@@ -12,7 +12,8 @@ import { esc } from '../ui/dom.js';
 import { SECTIONS, stats, vis, isMet } from './shared.js';
 
 /** Le sezioni che stanno dentro «Game» (tutto tranne Home, La banda e News) */
-export const GAME_IDS = ['missioni', 'meccaniche', 'mappa', 'personaggi', 'armi', 'garage', 'trofei', 'radio', 'mondo', 'diario'];
+/** Missioni, Veicoli e Armi sui telefoni stanno in Progressi, come nel gioco (25/11) */
+export const GAME_IDS = ['meccaniche', 'mappa', 'personaggi', 'trofei', 'radio', 'mondo', 'diario'];
 export const isGamePath = (p) => p === '/game' || p === '/trucchi' || p === '/altro' || SECTIONS.some((s) => GAME_IDS.includes(s.id) && (p === s.path || p.startsWith(s.path + '/')));
 function numbers() {
   const st = progress.get(), s = stats();
