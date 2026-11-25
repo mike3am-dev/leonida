@@ -30,9 +30,9 @@ const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler del c
 /** Scelta a pastiglie al posto delle tendine di sistema (Mike non le vuole): un campo nascosto più i pulsanti */
 const picks = (name, label, opts, cur) => `<div class="field"><span>${label}</span><input type="hidden" name="${name}" value="${esc(cur)}"><div class="picks" data-picks="${name}">${opts.map(([v, l]) => `<button type="button" class="pick" data-pick="${esc(v)}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join('')}</div></div>`;
 const wirePicks = (body) => body.addEventListener('click', (e) => { const b = e.target.closest('[data-pick]'); if (!b) return; const box = b.closest('[data-picks]'); box.previousElementSibling.value = b.dataset.pick; box.querySelectorAll('[data-pick]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
+/** «Contiene spoiler?» No · Capitolo 1…5 (Mike, 28/11: semplice, chi carica sa se è spoiler). «Per tutti» resta solo per le foto già coperte così */
 const spPicks = (cur = 0) => { const c = Number(cur) || 0; const b = (v, l) => `<button type="button" class="pick" data-pick="${v}" aria-pressed="${v === c}">${l}</button>`;
-  return `<div class="field"><span>È uno spoiler?</span><input type="hidden" name="sp" value="${c}"><div class="picks" data-picks="sp">${b(0, 'No')}${b(COVER, 'Sì, coprila per tutti')}
-    <span class="picks__or">Oppure: è del capitolo… (resta sfocata per chi non l'ha ancora finito)</span>${[1, 2, 3, 4, 5].map((n) => b(n, String(n))).join('')}</div></div>`; };
+  return `<div class="field"><span>Contiene spoiler?</span><input type="hidden" name="sp" value="${c}"><div class="picks" data-picks="sp">${b(0, 'No')}${[1, 2, 3, 4, 5].map((n) => b(n, `Capitolo ${n}`)).join('')}${c === COVER ? b(COVER, 'Per tutti') : ''}</div></div>`; };
 const zonaPicks = (zones, cur = '') => picks('zona', 'Zona', [['', 'Non lo dico'], ...zones.map((d) => [d.name, d.name])], cur || '');
 // Foto con spoiler: sfocata (Mike, 25/11: meglio della polvere). Il primo tocco la mette a fuoco e non apre la foto;
 // qui si ricorda quale è stata scoperta, così resta scoperta
@@ -95,7 +95,7 @@ function uploadSheet(prep) {
       ${zonaPicks(zones)}
       ${spPicks()}
       <button class="btn btn--accent btn--block" type="submit">Pubblica</button>
-      <p class="small muted">La vedono tutti quelli della banda. Le foto con spoiler restano sfocate: un tocco e si scoprono.</p>
+      <p class="small muted">La vedono tutti quelli della banda. Se contiene spoiler resta sfocata per chi non ha ancora finito quel capitolo.</p>
     </form>`;
   body.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault(); const f = e.target, btn = f.querySelector('button'); btn.disabled = true; btn.textContent = 'Carico…';
