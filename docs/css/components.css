@@ -2859,3 +2859,14 @@ span.cpill { cursor: default; }
 .pcup.is-on b::after { content: " ✓"; color: var(--teal); }
 .phead2 + .pcup { margin-top: calc(-1 * var(--s-2)); }
 .section-head + .pcup { margin-top: var(--s-3); } .pcup + .pcup { margin-top: calc(-1 * var(--s-2)); }
+/* Tempo di gioco, nel riquadro del Profilo criminale (27/11) */
+.crim__time { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-3); align-items: center; margin-top: var(--s-3); padding-top: var(--s-3); border-top: var(--hair) solid var(--rule); }
+.crim__timel { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.crim__timel svg { width: 20px; height: 20px; color: var(--accent); }
+.pstep--time { grid-template-columns: 36px minmax(84px, auto) 36px; gap: 6px; }
+.pstep--time > button:not(.crim__hours) { width: 36px; height: 36px; }
+.crim__hours { border: 0; background: transparent; color: var(--ink-3); font: inherit; font-size: var(--fs-sm); cursor: pointer; white-space: nowrap; }
+.crim__hours b { font: italic 600 1.5rem var(--font-display); color: var(--ink); }
+.crim__form { display: grid; gap: var(--s-3); }
+.cmpb__row--plain { border-bottom: 0; }
+.pstep .crim__hours { width: auto; height: auto; min-height: 36px; padding: 0 6px; border: 0; border-radius: 8px; background: transparent; font-size: var(--fs-sm); }

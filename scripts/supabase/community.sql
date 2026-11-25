@@ -24,6 +24,7 @@ language sql security definer set search_path = public as $$
       'owned',        coalesce(p.dati->'state'->'owned', '{}'::jsonb),
       'myVehicles',   coalesce(p.dati->'state'->'myVehicles', '{}'::jsonb),
       'discovered',   coalesce(p.dati->'state'->'discovered', '{}'::jsonb),
+      'playHours',    coalesce(p.dati->'state'->'playHours', '0'::jsonb),
       'crime',        coalesce(p.dati->'state'->>'crime', ''))
   from profili p
   where coalesce(p.dati->'state'->'settings'->>'banda', 'true') <> 'false'

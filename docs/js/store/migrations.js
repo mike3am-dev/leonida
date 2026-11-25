@@ -14,6 +14,7 @@ export function emptyState() {
     notes: [],         // { id, ts, text, districtId, missionId }
     owned: {},         // id -> ISO date (armi nello zaino, veicoli nel garage)
     // crime: id del profilo criminale dichiarato in Home (facoltativo, vedi views/criminale.js)
+    // playHours: ore di gioco dichiarate in Home (facoltativo, views/criminale.js)
     // counters: chiave -> numero (contatori dei Progressi, es. rapine fatte: views/progressi.js; facoltativo)
     myVehicles: {},    // id -> { name, cls, at }: veicoli aggiunti a mano al garage (non ancora nella guida)
     trophies: {},      // id -> ISO date
