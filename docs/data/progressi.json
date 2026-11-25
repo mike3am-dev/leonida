@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "source": "gioco-mike",
+  "updatedAt": "2026-11-25",
+  "note": "L'albero del menu Progressi del gioco, dettato da Mike il 25/11 (scripts/caccia/gioco-mike.md). Nomi, ordine e totali sono quelli del gioco.",
+  "tree": [
+    {
+      "id": "veicoli",
+      "name": "Veicoli",
+      "icon": "garage",
+      "href": "#/veicoli",
+      "count": {
+        "type": "vehicles"
+      }
+    },
+    {
+      "id": "armi",
+      "name": "Armi",
+      "icon": "armi",
+      "href": "#/armi",
+      "count": {
+        "type": "owned",
+        "of": "weapons"
+      }
+    },
+    {
+      "id": "animali",
+      "name": "Animali",
+      "icon": "collezionabili",
+      "href": "#/collezionabili?cat=cat-fauna",
+      "count": {
+        "type": "collectibles",
+        "cat": "cat-fauna"
+      },
+      "total": 255
+    },
+    {
+      "id": "attrezzatura",
+      "name": "Attrezzatura",
+      "icon": "diario",
+      "total": 12,
+      "todo": "Nel gioco sono 12: nella guida l'elenco non c'è ancora."
+    },
+    {
+      "id": "collezioni",
+      "name": "Collezioni",
+      "icon": "collezionabili",
+      "groups": [
+        {
+          "name": "I tesori di Kenton",
+          "items": [
+            {
+              "name": "I tesori di Kenton",
+              "total": 6
+            }
+          ]
+        },
+        {
+          "name": "Carte collezionabili",
+          "items": [
+            {
+              "name": "America's Next Top Hooker",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "America's Next Top Hooker"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=America's Next Top Hooker"
+            },
+            {
+              "name": "Backyard Wrestling",
+              "total": 12,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Backyard Wrestling"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Backyard Wrestling"
+            },
+            {
+              "name": "Delights Dancers",
+              "total": 18,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Delights Dancers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Delights Dancers"
+            },
+            {
+              "name": "Ed Comics Universe",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Ed Comics Universe"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Ed Comics Universe"
+            },
+            {
+              "name": "Jack of Hearts Dancers",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Jack of Hearts Dancers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Jack of Hearts Dancers"
+            },
+            {
+              "name": "Liberty City Penetrators",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Penetrators"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Penetrators"
+            },
+            {
+              "name": "Liberty City Swingers",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Swingers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Swingers"
+            },
+            {
+              "name": "Liberty City Wrath",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Wrath"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Liberty City Wrath"
+            },
+            {
+              "name": "Los Santos Corkers",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Corkers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Corkers"
+            },
+            {
+              "name": "Los Santos Panic",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Panic"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Panic"
+            },
+            {
+              "name": "Los Santos Pounders",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Pounders"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Los Santos Pounders"
+            },
+            {
+              "name": "Nine1Nine Dancers",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Nine1Nine Dancers"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Nine1Nine Dancers"
+            },
+            {
+              "name": "Right Wing: America's Hero",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Right Wing: America's Hero"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Right Wing: America's Hero"
+            },
+            {
+              "name": "The Legends of Ratface",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "The Legends of Ratface"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=The Legends of Ratface"
+            },
+            {
+              "name": "Vice City Club De Fútbol",
+              "total": 30,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Club De Fútbol"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Club De Fútbol"
+            },
+            {
+              "name": "Vice City Flamingos",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Flamingos"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Flamingos"
+            },
+            {
+              "name": "Vice City Manatees",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Manatees"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Manatees"
+            },
+            {
+              "name": "Vice City Narcos",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Narcos"
+              },
+              "href": "#/collezionabili?cat=cat-carte&q=Vice City Narcos"
+            }
+          ]
+        },
+        {
+          "name": "Luoghi di WAiNK",
+          "items": [
+            {
+              "name": "Punti di interesse",
+              "total": 31,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Monumento"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Monumento"
+            },
+            {
+              "name": "Curiosità",
+              "total": 35,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Curiosità"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Curiosità"
+            },
+            {
+              "name": "Sculture",
+              "total": 23,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Scultura"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Scultura"
+            },
+            {
+              "name": "No Flusher",
+              "total": 15,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "No Flusher"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=No Flusher",
+              "unseen": true
+            },
+            {
+              "name": "Cartelloni PeeWee",
+              "total": 4,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Cartellone PeeWee"
+              },
+              "href": "#/collezionabili?cat=cat-waink&q=Cartellone PeeWee",
+              "unseen": true
+            }
+          ]
+        },
+        {
+          "name": "Esplorazione",
+          "note": "Nel gioco sono 8 categorie: 3 viste da Mike, le altre 5 ancora da scoprire.",
+          "items": [
+            {
+              "name": "Scoperte subacquee",
+              "total": 33,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-relitti"
+              },
+              "href": "#/collezionabili?cat=cat-relitti"
+            },
+            {
+              "name": "Riviste, libri e fumetti",
+              "total": 27,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-riviste"
+              },
+              "href": "#/collezionabili?cat=cat-riviste"
+            },
+            {
+              "name": "Meditazioni",
+              "total": 18,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-meditazione"
+              },
+              "href": "#/collezionabili?cat=cat-meditazione"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attivita",
+      "name": "Attività",
+      "icon": "meccaniche",
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            {
+              "name": "Sport",
+              "total": 9
+            },
+            {
+              "name": "Gare",
+              "total": 6
+            },
+            {
+              "name": "Sfide in gara",
+              "total": 13
+            },
+            {
+              "name": "Poligoni di tiro",
+              "total": 14
+            },
+            {
+              "name": "Giochi",
+              "total": 4
+            },
+            {
+              "name": "Acrobazie",
+              "total": 4
+            },
+            {
+              "name": "Droni Top Fun",
+              "total": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contatti",
+      "name": "Contatti",
+      "icon": "personaggi",
+      "total": 10,
+      "todo": "Nel gioco sono 10 e si scoprono giocando: gli incarichi di ognuno non sono ancora nella guida."
+    },
+    {
+      "id": "bande",
+      "name": "Bande",
+      "icon": "banda",
+      "total": 9,
+      "todo": "Nove bande, ognuna con operazioni da scoprire e smantellare: l'elenco per banda non è ancora nella guida."
+    },
+    {
+      "id": "rapine",
+      "name": "Rapine",
+      "icon": "mondo",
+      "total": 11,
+      "todo": "Nel gioco sono 11: l'elenco non è ancora nella guida."
+    },
+    {
+      "id": "sfide",
+      "name": "Sfide",
+      "icon": "sfide",
+      "href": "#/sfide",
+      "count": {
+        "type": "sfide"
+      }
+    }
+  ]
+}

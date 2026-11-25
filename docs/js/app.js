@@ -23,6 +23,7 @@ import * as veicoli from './views/veicoli.js';
 import * as novita from './views/novita.js';
 import * as trofei from './views/trofei.js';
 import * as sfide from './views/sfide.js';
+import * as progressi from './views/progressi.js';
 import * as armi from './views/armi.js';
 import * as meccaniche from './views/meccaniche.js';
 import * as criminale from './views/criminale.js';
@@ -89,6 +90,7 @@ const views = {
   '/mondo/:id?': (p, q) => editoriale.renderMondo(p, q),
   '/trofei': (p, q) => trofei.render(p, q),
   '/sfide/:id?': (p) => sfide.render(p),
+  '/progressi/:id?': (p) => progressi.render(p),
   '/collezionabili': collezionabili.render,
   '/personaggi/:id?': (p, q) => editoriale.renderPersonaggi(p, q),
   '/cultura/:id?': (p, q) => editoriale.renderCultura(p, q),
