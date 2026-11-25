@@ -18,14 +18,14 @@ const setHours = (v) => progress.update((s) => { const n = Math.max(0, Math.min(
 
 /** Il diavoletto del gioco, ricalcato dal menu (foto di Mike, 27/11): ogni profilo ha il suo colore e la sua faccia.
  *  Professionale giallo chiaro e impassibile, Senza scrupoli arancione e accigliato, Violento viola a denti stretti,
- *  Folle azzurro con gli occhi chiusi e il ghigno, Oltre ogni redenzione blu e crepato. */
+ *  Folle azzurro chiaro, senza bocca, con gli occhi stretti e maligni color magenta; Oltre ogni redenzione blu a placche crepate, occhi scuri a fessura. */
 const INK = '#2a1d2e';
 const FACES = {
   professionale: `<path d="M7.3 11.300h3.200M13.5 11.300h3.2" stroke="${INK}" stroke-width="1.3" stroke-linecap="round"/><circle cx="9" cy="13" r=".9" fill="${INK}"/><circle cx="15" cy="13" r=".9" fill="${INK}"/><path d="M9.6 16.800h4.8" stroke="${INK}" stroke-width="1.4" stroke-linecap="round"/>`,
   'senza-scrupoli': `<path d="M7 10.400l3.4 1.500M17 10.400l-3.4 1.5" stroke="${INK}" stroke-width="1.4" stroke-linecap="round"/><circle cx="9.2" cy="13.2" r=".95" fill="${INK}"/><circle cx="14.8" cy="13.2" r=".95" fill="${INK}"/><path d="M9.3 17.300q2.7-1.7 5.4 0" fill="none" stroke="${INK}" stroke-width="1.4" stroke-linecap="round"/>`,
   violento: `<path d="M6.8 10.200l3.7 1.900M17.2 10.200l-3.7 1.9" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/><path d="M8 13.300l2.4.5M16 13.300l-2.4.5" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/><rect x="8.3" y="15.3" width="7.4" height="2.7" rx=".7" fill="#fff" stroke="${INK}" stroke-width=".9"/><path d="M10.150 15.300v2.700M12 15.300v2.700M13.850 15.300v2.7" stroke="${INK}" stroke-width=".7"/>`,
-  folle: `<path d="M7.2 12.300q1.7 1.5 3.4 0M13.4 12.300q1.7 1.5 3.4 0" fill="none" stroke="${INK}" stroke-width="1.3" stroke-linecap="round"/><path d="M9.8 16.300q2.6 1.6 4.8-.5" fill="none" stroke="${INK}" stroke-width="1.3" stroke-linecap="round"/>`,
-  'oltre-ogni-redenzione': `<path d="M12 6.200v3.300l-1.5 1.700M5.6 15.200l2.3.9M18.4 15.200l-2.3.9M12 19.800v-1.6" fill="none" stroke="${INK}" stroke-width=".9" stroke-linecap="round" opacity=".75"/><ellipse cx="9.1" cy="12.9" rx="1.5" ry="1.2" fill="${INK}"/><ellipse cx="14.9" cy="12.9" rx="1.5" ry="1.2" fill="${INK}"/><path d="M8.8 16.900l1.6-1 1.6 1 1.6-1 1.6 1" fill="none" stroke="${INK}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>`,
+  folle: `<path d="M6.6 11.2q2.6.1 4.2 2.5q-2.8.6-4.2-2.5zM17.4 11.2q-2.6.1-4.2 2.5q2.8.6 4.2-2.5z" fill="#c2188f"/><path d="M6.6 11.2q2.6.1 4.2 2.5M17.4 11.2q-2.6.1-4.2 2.5" fill="none" stroke="${INK}" stroke-width=".8" stroke-linecap="round"/>`,
+  'oltre-ogni-redenzione': `<path d="M12 5.9v4.2M12 10.1q-2.6.3-4.9-1.900M12 10.100q2.6.300 4.9-1.900M12 10.100v3.200M5 15.200q2.3.500 4 2.600M19 15.200q-2.3.500-4 2.600M9 17.800q3 1.5 6 0M12 18.500v2.4" fill="none" stroke="#1d4868" stroke-width=".85" stroke-linecap="round"/><path d="M6.7 11.700q2.3.200 3.8 2.200q-2.6.700-3.8-2.200zM17.3 11.700q-2.3.200-3.8 2.200q2.6.700 3.8-2.200z" fill="${INK}"/><path d="M8.3 12.700l1.3.9M15.7 12.700l-1.3.9" stroke="#bfe6ff" stroke-width=".6" stroke-linecap="round"/>`,
 };
 export function devil(t, size = 22) {
   const horns = esc(t.horns || t.color);
