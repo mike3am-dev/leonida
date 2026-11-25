@@ -71,3 +71,8 @@ Differenze già note con la guida: Meditazioni 18 (guida: 10); «Collezionabili�
 - **Esplorazione**: 8 categorie in tutto. Viste: Scoperte subacquee (33), Riviste, libri e fumetti (27), Meditazioni («Luoghi di meditazione trovati 1/18»). Le altre 5 non le ha ancora scoperte: nomi e totali da trovare.
 - **Carte collezionabili**: delle categorie non scoperte il gioco non mostra il totale: nomi e numeri delle 18 categorie da trovare (la lista delle carte c'è già, manca la divisione).
 - **Contatti**: dentro Brian «Lavori completati 9», «Contanti ricavati 2.440 $»; dentro **Kenton Rees** «Relitti ripuliti 2/7», «Dobloni venduti 0/99». A Mike interessano gli incarichi di ogni contatto (quanti sono, a che punto è); si scoprono man mano che si aprono i contatti.
+
+### Aggiunte di Mike, 25/11 sera (risposte al giro mirato sul menu Progressi)
+- **I tesori di Kenton (6)**: Nuestra Señora del Ocio, Nuestra Señora de la Ética Laxa, Nuestra Señora de la Noche, Nuestra Señora Lujuriosa, Urca de Cinco Torres, **Urca de Santa Eulalia** (le guide la chiamavano «Santa Sierra»: corretto in `col-relitti-6`).
+- **Poligoni di tiro (14)** = i 2 poligoni + 12 sfide (forse il poligono si spunta appena ci arrivi). **Poligono Ranch Rodgers**: Saloon, Caccia, Zombie, Guardie e ladri, Mercato, Alieni. **Poligono di tiro Griffin**: 3 punti, Ad angolo, Anello, Labirinto, Covo, Villaggio. In `act-poligono`.
+- **Bancomat**: totale non visto.
