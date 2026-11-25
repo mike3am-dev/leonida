@@ -361,34 +361,38 @@
         {
           "id": "professionale",
           "name": "Professionale",
-          "color": "#f2c230",
-          "halo": true,
-          "short": "Crimini puliti: nessun ferito, prove distrutte."
+          "color": "#f3d77e",
+          "short": "Crimini puliti: nessun ferito, prove distrutte.",
+          "horns": "#f0a35c"
         },
         {
           "id": "senza-scrupoli",
           "name": "Senza scrupoli",
-          "color": "#ff8a3d",
-          "short": "Metti fuori combattimento senza uccidere."
+          "color": "#f7a868",
+          "short": "Metti fuori combattimento senza uccidere.",
+          "horns": "#e36f3a"
         },
         {
           "id": "violento",
           "name": "Violento",
-          "color": "#a66bf2",
-          "short": "Uccidi nemici, agenti e passanti."
+          "color": "#9a63e6",
+          "short": "Uccidi nemici, agenti e passanti.",
+          "horns": "#5b2fae"
         },
         {
           "id": "folle",
           "name": "Folle",
-          "color": "#8f9be0",
-          "short": "Violenza gratuita, anche sugli animali."
+          "color": "#a4bdf0",
+          "short": "Violenza gratuita, anche sugli animali.",
+          "horns": "#7b93d9"
         },
         {
           "id": "oltre-ogni-redenzione",
           "name": "Oltre ogni redenzione",
-          "color": "#3f55d6",
+          "color": "#56a3d4",
           "permanent": true,
-          "short": "Sei rimasto «Folle» troppo a lungo: nel gioco non si torna più indietro."
+          "short": "Sei rimasto «Folle» troppo a lungo: nel gioco non si torna più indietro.",
+          "horns": "#2c6c9c"
         }
       ]
     },

@@ -16,15 +16,22 @@ export const mine = () => typeOf(progress.get().crime);
 export const hours = (st = progress.get()) => Math.max(0, Math.round(Number(st.playHours) || 0));
 const setHours = (v) => progress.update((s) => { const n = Math.max(0, Math.min(9999, Math.round(Number(v) || 0))); if (n) s.playHours = n; else delete s.playHours; });
 
-/** Il diavoletto del gioco: con l'aureola per il profilo più pulito, col ghigno per gli altri */
+/** Il diavoletto del gioco, ricalcato dal menu (foto di Mike, 27/11): ogni profilo ha il suo colore e la sua faccia.
+ *  Professionale giallo chiaro e impassibile, Senza scrupoli arancione e accigliato, Violento viola a denti stretti,
+ *  Folle azzurro con gli occhi chiusi e il ghigno, Oltre ogni redenzione blu e crepato. */
+const INK = '#2a1d2e';
+const FACES = {
+  professionale: `<path d="M7.3 11.300h3.200M13.5 11.300h3.2" stroke="${INK}" stroke-width="1.3" stroke-linecap="round"/><circle cx="9" cy="13" r=".9" fill="${INK}"/><circle cx="15" cy="13" r=".9" fill="${INK}"/><path d="M9.6 16.800h4.8" stroke="${INK}" stroke-width="1.4" stroke-linecap="round"/>`,
+  'senza-scrupoli': `<path d="M7 10.400l3.4 1.500M17 10.400l-3.4 1.5" stroke="${INK}" stroke-width="1.4" stroke-linecap="round"/><circle cx="9.2" cy="13.2" r=".95" fill="${INK}"/><circle cx="14.8" cy="13.2" r=".95" fill="${INK}"/><path d="M9.3 17.300q2.7-1.7 5.4 0" fill="none" stroke="${INK}" stroke-width="1.4" stroke-linecap="round"/>`,
+  violento: `<path d="M6.8 10.200l3.7 1.900M17.2 10.200l-3.7 1.9" stroke="${INK}" stroke-width="1.6" stroke-linecap="round"/><path d="M8 13.300l2.4.5M16 13.300l-2.4.5" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/><rect x="8.3" y="15.3" width="7.4" height="2.7" rx=".7" fill="#fff" stroke="${INK}" stroke-width=".9"/><path d="M10.150 15.300v2.700M12 15.300v2.700M13.850 15.300v2.7" stroke="${INK}" stroke-width=".7"/>`,
+  folle: `<path d="M7.2 12.300q1.7 1.5 3.4 0M13.4 12.300q1.7 1.5 3.4 0" fill="none" stroke="${INK}" stroke-width="1.3" stroke-linecap="round"/><path d="M9.8 16.300q2.6 1.6 4.8-.5" fill="none" stroke="${INK}" stroke-width="1.3" stroke-linecap="round"/>`,
+  'oltre-ogni-redenzione': `<path d="M12 6.200v3.300l-1.5 1.700M5.6 15.200l2.3.9M18.4 15.200l-2.3.9M12 19.800v-1.6" fill="none" stroke="${INK}" stroke-width=".9" stroke-linecap="round" opacity=".75"/><ellipse cx="9.1" cy="12.9" rx="1.5" ry="1.2" fill="${INK}"/><ellipse cx="14.9" cy="12.9" rx="1.5" ry="1.2" fill="${INK}"/><path d="M8.8 16.900l1.6-1 1.6 1 1.6-1 1.6 1" fill="none" stroke="${INK}" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>`,
+};
 export function devil(t, size = 22) {
-  const halo = t.halo ? '<ellipse cx="12" cy="3.4" rx="5.2" ry="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/>' : '';
-  const mouth = t.halo ? '<path d="M8.6 15.6q3.4 2.6 6.8 0" fill="none" stroke="#17131f" stroke-width="1.5" stroke-linecap="round"/>' : '<path d="M7.8 15.2q4.2 4.2 8.4 0z" fill="#17131f"/>';
-  const brows = t.halo ? '' : '<path d="M7.4 10.2l3.2 1.4M16.6 10.2l-3.2 1.4" stroke="#17131f" stroke-width="1.4" stroke-linecap="round"/>';
-  return `<svg class="devil" width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true" style="color:${esc(t.color)}">${halo}
-    <path d="M4.6 10.6C3 8.6 2.6 6.4 3.2 4.6c1.6.6 3.2 1.8 4.2 3.4zM19.4 10.6c1.6-2 2-4.2 1.4-6-1.6.6-3.2 1.8-4.2 3.4z" fill="currentColor"/>
-    <circle cx="12" cy="13.4" r="7.6" fill="currentColor"/>${brows}
-    <circle cx="9.3" cy="12.6" r="1.15" fill="#17131f"/><circle cx="14.7" cy="12.6" r="1.15" fill="#17131f"/>${mouth}</svg>`;
+  const horns = esc(t.horns || t.color);
+  return `<svg class="devil" width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M4.7 10.800C3 8.7 2.6 6.4 3.2 4.500c1.7.6 3.3 1.9 4.3 3.500zM19.3 10.800c1.7-2.1 2.1-4.4 1.5-6.3-1.7.6-3.3 1.9-4.3 3.500z" fill="${horns}"/>
+    <circle cx="12" cy="13.4" r="7.6" fill="${esc(t.color)}" stroke="${horns}" stroke-width=".8"/>${FACES[t.id] || FACES.professionale}</svg>`;
 }
 
 /** Etichetta piccola (classifica della banda, confronto): diavoletto + nome */
