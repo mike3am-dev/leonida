@@ -216,7 +216,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-26",
       "name": "San4San",
       "category": "Gang",
       "description": "Una delle gang più radicate di Vice City, attiva da decenni, con base a La Perle: è dentro la vita del quartiere, nella scena musicale e nello spaccio. È la gang di Raymond ed Ernesto; le sue cinque operazioni da rapinare (Sound4Sound Studio, La Perle Trap House, Illegal Sneaker Trade, JanJak's Garage e Parlor Apartments) sono tutte nel nord di Vice City. Si riconosce dalla catena «S4S» e dal graffito «SAN 4 SAN» sui muri.",
@@ -230,7 +230,17 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
-      ]
+      ],
+      "emblem": "Una grande S nera in stile gotico che finisce in alto con una testa di serpente.",
+      "gameText": {
+        "lang": "en",
+        "text": "One of the best-established criminal presences in Vice City, San4San has been on the front lines of organized crime in the city for decades. Based out of La Perle, they're deeply integrated into the local community, and key players in Vice City's music scene and drug trade.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+          "https://gta.wiki/w/San4San"
+        ]
+      }
     },
     {
       "id": "brd-noose",
@@ -635,7 +645,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-26",
       "name": "Final Chapter MC",
       "category": "Gang",
       "description": "Il club motociclistico di Ambrosia, vestito di nero e armato di revolver Mustang .357: sono i biker che inseguono Jason dal Thirsty Wolf. Le toppe sui gilet indicano che il club è nato nel 1982; un membro barbuto con il cappellino Liberty City Cycles porta la toppa di grado «Enforcer». L'emblema è un teschio incappucciato sopra un libro aperto con le lettere M e C e mani scheletriche sulle pagine, in nero, bianco e oro. Anche una donna del club porta un revolver.\n\nNella scheda di gioco: in pubblico è un club patriottico e per famiglie che organizza beneficenza per i veterani; dietro le porte spaccia metanfetamina, fa estorsioni e racket. Le sue quattro operazioni da rapinare (Farm Fix Meth Lab, Biker Hideout, Hog Stars Garage e Irons Building Supply) sono quasi tutte intorno ad Ambrosia.",
@@ -650,7 +660,17 @@
       ],
       "moreSources": [
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
-      ]
+      ],
+      "emblem": "Un teschio dentro un cappuccio nero, come quello della morte.",
+      "gameText": {
+        "lang": "en",
+        "text": "Final Chapter's public image is an upstanding, family-friendly motorcycle club: deeply patriotic and law-abiding, they run charity events for veterans and the needy. Behind closed doors, they're a crew of brutally violent meth-dealers, extortionists, and racketeers.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+          "https://gta.wiki/w/Final_Chapter_MC"
+        ]
+      }
     },
     {
       "id": "brd-ptt-youngins",
@@ -659,7 +679,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-26",
       "name": "PTT Youngin$",
       "category": "Gang",
       "description": "La nuova generazione di gangster di Vice City, con base a Southside: famosi per i video virali quanto per la strada, giovani e imprevedibili. Hanno due operazioni da rapinare a Southside, il Kamar Devon Community Center e la Southside Trap House; una terza, il loro negozio di merce illegale, arriva con l'Ultimate Edition e non conta per il 100%.",
@@ -668,7 +688,17 @@
       "imageCredit": "Immagine dei PTT Youngin$ (negozio di merce illegale), da GTA Wiki: verificare la provenienza",
       "moreSources": [
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
-      ]
+      ],
+      "emblem": "La scritta «PTT» in stampatello nero, con sopra due bastoncini incrociati a punta ovale (forse lecca-lecca: forma da confermare con una foto).",
+      "gameText": {
+        "lang": "en",
+        "text": "A new generation of clout-chasing Vice City gangsters based out of Southside, PTT Youngin$ are as recognizable from their chaotic viral content as their street presence. What they lack in years, they make up for with sheer recklessness and an instinct for demeaning, unpredictable violence.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+          "https://gta.wiki/w/PTT_Youngin%24"
+        ]
+      }
     },
     {
       "id": "brd-forze-ordine",
@@ -2591,18 +2621,27 @@
       "id": "brd-kingfishers",
       "name": "Kingfisher",
       "category": "Gang",
-      "description": "Gang delle paludi e delle Keys, nella contea di Mariana: traffica cocaina e animali esotici. Ha tre operazioni da rapinare: le Fishing Shacks di Wetman Bay, il Sunrise RV Park sulla Cottonmouth Bay e il Manatee Motel a nord-est del Cottonmouth Lake.\n\nNella scheda di gioco: nati e cresciuti nelle Grassrivers, ne escono di rado; conoscono le paludi meglio di chiunque e le usano per portare droga e contrabbando dalla costa al sud di Leonida.",
+      "description": "Gang delle paludi e delle Keys, nella contea di Mariana: traffica cocaina e animali esotici. Ha tre operazioni da rapinare: le Fishing Shacks di Wetman Bay, il Sunrise RV Park sulla Cottonmouth Bay e il Manatee Motel a nord-est del Cottonmouth Lake.\n\nNella scheda di gioco: nati e cresciuti nei Grassrivers, ne escono di rado; conoscono le paludi meglio di chiunque e le usano per portare droga e contrabbando dalla costa al sud di Leonida.",
       "image": null,
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
         "https://www.ign.com/wikis/gta-6/Illegal_Operations"
-      ]
+      ],
+      "emblem": "La testa di un coccodrillo a fauci aperte con una corona sopra, in nero su un riquadro giallo.",
+      "gameText": {
+        "lang": "it",
+        "text": "Nati e cresciuti nei Grassrivers, i Kingfisher se ne allontanano malvolentieri. Il riferimento al martin pescatore, in inglese “kingfisher”, e la loro reputazione derivano dalla loro profonda conoscenza delle paludi, che sfruttano per contrabbandare droghe e altre merci dalla costa al cuore della Leonida del sud.",
+        "note": "foto della TV di Mike, 26/11",
+        "sources": [
+          "gioco-mike"
+        ]
+      }
     },
     {
       "id": "brd-kolts-associates",
@@ -2615,11 +2654,21 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
         "https://www.ign.com/wikis/gta-6/Illegal_Operations"
-      ]
+      ],
+      "emblem": "Un cerchio nero con dentro una K bianca in stile antico, intrecciata con una x più piccola.",
+      "gameText": {
+        "lang": "en",
+        "text": "A criminal clan of thugs and degenerates based out of Port Gellhorn. They're responsible for most of the illegal trade in painkillers up and down Leonida's Gulf Coast, as well as half the reports of public intoxication, indecency, and random violence in Kelly County.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+          "https://gta.wiki/w/Kolt_%26_Associates"
+        ]
+      }
     },
     {
       "id": "brd-m7",
@@ -2632,12 +2681,21 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
       ],
       "imageUrl": "https://gta.wiki/images/OfficialScreenshots-GTAVI-EdgeMagazine04.jpg",
-      "imageCredit": "GTA Wiki (gta.wiki), screenshot ufficiale Rockstar da Edge (membri M7)"
+      "imageCredit": "GTA Wiki (gta.wiki), screenshot ufficiale Rockstar da Edge (membri M7)",
+      "emblem": "La scritta «M7» in grandi lettere nere con le grazie.",
+      "gameText": {
+        "lang": "en",
+        "text": "A Salvadoran gang based in Hamlet, recognizable from the distinctive tattoos covering their faces and a dozen headlines on Weazel News. Their reputation is based on a proclivity for acts of extreme violence and brutal extortion. What money they have, they make dealing meth.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
+        ]
+      }
     },
     {
       "id": "brd-la-polilla-negra",
@@ -2650,10 +2708,20 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
-      ]
+      ],
+      "emblem": "Una falena nera ad ali aperte, vista dall'alto («polilla» vuol dire falena).",
+      "gameText": {
+        "lang": "en",
+        "text": "La Polilla Negra is Colombia's largest and most dangerous drug cartel. Made up of ex-paramilitaries, they act as major distributors and enforcers in the global drug trafficking network. Leonida is one of their key entry points into the United States.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+          "https://gta.wiki/w/La_Polilla_Negra"
+        ]
+      }
     },
     {
       "id": "brd-guardia-brothers",
@@ -2666,11 +2734,21 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-26",
       "moreSources": [
         "https://gta.wiki/w/Guardia_Brothers",
         "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
-      ]
+      ],
+      "emblem": "Un gallo nero di profilo, con la cresta e la coda alzate.",
+      "gameText": {
+        "lang": "en",
+        "text": "A multigenerational brotherhood of Cuban mobsters, the Guardia Brothers have a finger in every pie in Vice City: drugs, robberies, hijacking, extortion, kidnapping, murder, and politics – all while peacocking on every street corner in Little Cuba. If someone runs this town, it's them.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
+          "https://gta.wiki/w/Guardia_Brothers"
+        ]
+      }
     },
     {
       "id": "brd-vice-city-real-estate",
@@ -3066,7 +3144,7 @@
     },
     {
       "id": "brd-altri-criminali",
-      "name": "Altri criminali (Other Criminals)",
+      "name": "Criminali (Other Criminals)",
       "category": "Gang",
       "description": "La nona voce delle bande nel menu Progressi: non è una gang ma i piccoli criminali sparsi per tutta Leonida. Hanno 13 operazioni da rapinare, dai finti negozi che coprono traffici (sigari, animali esotici, erba, metanfetamina) ai magazzini di auto rubate e armi; ci sono anche una vecchia base radar nella contea di Mariana (Mill Station Radar Base), un laboratorio in un garage di Ocean Beach, una villa sulle isole della baia (Vespucci Mansion) e una fattoria nella contea di Kelly (Walker Farm).",
       "status": "da verificare",
@@ -3074,11 +3152,20 @@
       "sourceUrl": "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-26",
       "image": null,
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
-      ]
+      ],
+      "emblem": "Un passamontagna nero con i buchi per gli occhi e la bocca.",
+      "gameText": {
+        "lang": "en",
+        "text": "Criminal activity isn't limited to well-established gangers. Turn over any rock in Leonida and you'll find thugs, crooks, and hoodlums trying to make their mark. Keep an eye out for their operations and be ready to take what's theirs.",
+        "note": "testo inglese del gioco, italiano da confermare",
+        "sources": [
+          "https://playday.one/2026/11/18/all-the-gangs-and-criminals-in-gta-6/"
+        ]
+      }
     },
     {
       "id": "brd-kaufman-cabs",

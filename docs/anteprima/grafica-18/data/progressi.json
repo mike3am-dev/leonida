@@ -108,32 +108,45 @@
       "hue": 130,
       "catsFrom": {
         "cat": "cat-fauna",
-        "by": "group",
+        "by": "gameGroup",
         "labels": {
-          "domestici": "Cani, gatti e animali domestici",
-          "foresta": "Foresta e campagna",
-          "paludi": "Paludi",
+          "caccia": "Caccia",
+          "pesci": "Pesca",
+          "mammiferi": "Mammiferi",
+          "cani-gatti": "Cani e gatti",
+          "rettili-anfibi": "Rettili e anfibi",
           "uccelli": "Uccelli",
-          "pesci": "Pesci",
-          "marini": "Animali marini",
-          "altri": "Altri"
+          "acquatici": "Acquatici",
+          "altri": "Altri animali"
+        },
+        "totals": {
+          "caccia": 61,
+          "pesci": 35,
+          "mammiferi": 18,
+          "cani-gatti": 34,
+          "rettili-anfibi": 6,
+          "uccelli": 60,
+          "acquatici": 18,
+          "altri": 23
         },
         "emojis": {
-          "domestici": "🐕",
-          "foresta": "🦌",
-          "paludi": "🐊",
-          "uccelli": "🦜",
+          "caccia": "🦌",
           "pesci": "🐟",
-          "marini": "🐬",
+          "mammiferi": "🐄",
+          "cani-gatti": "🐕",
+          "rettili-anfibi": "🐊",
+          "uccelli": "🦜",
+          "acquatici": "🐬",
           "altri": "🦎"
         },
         "descs": {
-          "domestici": "Cani e gatti di ogni razza, e gli animali di casa e di fattoria: ognuno conta per conto suo. Li studi col binocolo, e i cani si possono anche accarezzare.",
-          "foresta": "Cervi, orsi, cinghiali e tutto quello che si muove nei boschi e nelle campagne del nord, tra il Mount Kalaga e Ambrosia.",
-          "paludi": "Alligatori, serpenti e tartarughe: la fauna delle Grassrivers, dove l'acqua è bassa e niente è mai fermo davvero.",
-          "uccelli": "Fenicotteri, pellicani, aironi e rapaci. Si trovano tutti da subito; i notturni escono solo col buio.",
+          "caccia": "Le prede: cervi, cinghiali, alligatori e tutto quello che Bret ti chiede di inseguire.",
           "pesci": "Quelli che abboccano all'amo, in acqua dolce e salata. Ogni specie presa lascia sulla mappa il suo punto di pesca.",
-          "marini": "Delfini, squali, lamantini e tartarughe marine: la vita al largo delle Keys e lungo la costa.",
+          "mammiferi": "Gli animali di fattoria e di città, e quelli che attraversano la strada quando meno te lo aspetti.",
+          "cani-gatti": "Ogni razza conta per conto suo. Si studiano col binocolo, e i cani si possono anche accarezzare.",
+          "rettili-anfibi": "Pochi, e quasi tutti nelle paludi delle Grassrivers.",
+          "uccelli": "Fenicotteri, pellicani, aironi e rapaci. Si trovano tutti da subito; i notturni escono solo col buio.",
+          "acquatici": "Delfini, squali, lamantini e tartarughe: la vita al largo delle Keys e lungo la costa.",
           "altri": "Gli esemplari che non stanno in nessun'altra pagina: animali unici, vestiti, tinti o decisamente fuori posto."
         }
       },

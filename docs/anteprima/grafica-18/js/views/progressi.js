@@ -82,7 +82,7 @@ const lower = (t) => String(t).charAt(0).toUpperCase() + String(t).slice(1);
  *  un gruppo di categorie di collezionabili → un titolo con una categoria per riga (Carte, WAiNK, Esplorazione, Acrobazie). */
 function sections(n) {
   if (n.catsFrom) { const f = n.catsFrom, keys = Object.keys(f.labels);
-    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], desc: f.descs?.[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
+    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], desc: f.descs?.[k], total: f.totals?.[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
   const gs = n.groups || [];
   if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
