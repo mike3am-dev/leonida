@@ -503,13 +503,15 @@
       "sourceUrl": "https://www.eurogamer.net/how-to-unlock-ultimate-edition-ganado-retro-build-gta-6",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/60/GTAVI-Vapid-Ganado-Safehouse.jpg/revision/latest/scale-to-width-down/1000",
       "imageCredit": "GTA Wiki (gta.fandom.com) / Rockstar Games",
       "moreSources": [
         "https://www.radiotimes.com/technology/gaming/gta-6-ultimate-edition-bonuses-rewards/",
-        "https://gamerant.com/gta-6-ultimate-edition-bonuses-unlock-time/"
-      ]
+        "https://gamerant.com/gta-6-ultimate-edition-bonuses-unlock-time/",
+        "https://www.ign.com/wikis/gta-6/How_to_Unlock_the_Ultimate_Edition_Vapid_%E2%80%9870_Ganado_Retro_Build"
+      ],
+      "whereToFind": "Non si trova in giro: è un kit dell'officina Coastal Auto Care di Key Lento. Portaci il Ganado di Jason e scegli Pro Builds → Full Kits → «Retro Build: Ultimate Edition» (solo con l'Ultimate Edition)."
     },
     {
       "id": "veh-classic-collection",
@@ -3649,7 +3651,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-annis-hellion",
       "name": "Annis Hellion '95",
       "manufacturer": "Annis",
@@ -3665,7 +3667,8 @@
       "moreSources": [
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
         "https://gta.wiki/w/Hellion",
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/95-annis-hellion/"
       ],
       "stats": {
         "speed": 3.1,
@@ -3675,7 +3678,8 @@
         "strength": 3.0
       },
       "price": "Registrazione 4.400 $ · venduta rende circa 1.320 $",
-      "rating": "506/326"
+      "rating": "506/326",
+      "whereToFind": "Port Gellhorn: è una delle auto che Moses ti chiede di rubare nel capitolo 2. Ne compare anche una nella Lummox County, vicino a Millport."
     },
     {
       "image": "assets/img/veicoli/veh-canis-kamacho.jpg",
@@ -3967,7 +3971,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-dinka-verus",
       "name": "Dinka Verus",
       "manufacturer": "Dinka",
@@ -3982,7 +3986,8 @@
       "drivetrain": "AWD",
       "moreSources": [
         "https://playday.one/2026/11/18/every-bike-in-gta-6/",
-        "https://gta.wiki/w/Verus"
+        "https://gta.wiki/w/Verus",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/dinka-verus/"
       ],
       "stats": {
         "speed": 2.8,
@@ -3991,7 +3996,8 @@
         "offroad": 7.1,
         "strength": 4.0
       },
-      "rating": "620/379"
+      "rating": "620/379",
+      "whereToFind": "Mount Kalaga National Park (Lummox County): vicino a Lovers Lookout."
     },
     {
       "image": "assets/img/veicoli/veh-declasse-walton-l35.png",
@@ -4049,7 +4055,9 @@
       "moreSources": [
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
         "https://gta.wiki/w/Yosemite_1500",
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://game8.co/games/GTA-6/archives/639315",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/declasse-yosemite-1500/"
       ],
       "stats": {
         "speed": 4.3,
@@ -4059,7 +4067,8 @@
         "strength": 3.0
       },
       "rating": "323/423",
-      "price": "Registrazione 5.750 $ · venduta rende circa 1.705 $"
+      "price": "Registrazione 5.750 $ · venduta rende circa 1.705 $",
+      "whereToFind": "Port Gellhorn, in una zona residenziale: è una delle auto che Moses ti chiede di rubare nel capitolo 2. La trovi agganciata a un carro attrezzi, con l'autista lì vicino che prova a fermarti."
     },
     {
       "image": "assets/img/veicoli/veh-lcc-avarus.png",
@@ -4315,7 +4324,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-scorcher",
       "name": "Del Perro Scorcher",
       "manufacturer": "Del Perro",
@@ -4326,8 +4335,10 @@
       "imageUrl": "https://gta.wiki/images/Scorcher-GTAVI-Trailer1.png?6422d",
       "imageCredit": "gta.wiki / Rockstar Games",
       "moreSources": [
-        "https://playday.one/2026/11/18/every-bike-in-gta-6/"
-      ]
+        "https://playday.one/2026/11/18/every-bike-in-gta-6/",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/del-perro-scorcher/"
+      ],
+      "whereToFind": "Lummox County: vicino alla cascata (punto di meditazione Waterfall)."
     },
     {
       "image": "assets/img/veicoli/veh-clarion.png",
@@ -4497,7 +4508,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-nave-da-crociera",
       "name": "Nave da crociera",
       "manufacturer": null,
@@ -4506,7 +4517,12 @@
       "howToGet": "Da verificare.",
       "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/",
       "imageUrl": "https://gta.wiki/images/thumb/UnnamedCruiseShip-GTAVI-OfficialScreenshot-ViceCity08.png/600px-UnnamedCruiseShip-GTAVI-OfficialScreenshot-ViceCity08.png?d537f",
-      "imageCredit": "gta.wiki / Rockstar Games"
+      "imageCredit": "gta.wiki / Rockstar Games",
+      "whereToFind": "Port of Vice City, molo nord: è la Reef Clipper II. Non si guida (la plancia è chiusa), ma si possono girare i ponti superiori; a prua c'è un elicottero sull'eliporto, che invece si può prendere.",
+      "moreSources": [
+        "https://gta.wiki/w/Cruise_ship",
+        "https://www.cruisehive.com/what-its-like-onboard-the-cruise-ship-in-grand-theft-auto-vi/224020"
+      ]
     },
     {
       "image": "assets/img/veicoli/veh-dirigibile.png",
@@ -4531,7 +4547,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-mammoth-dodo",
       "name": "Mammoth Dodo",
       "manufacturer": "Mammoth",
@@ -4546,8 +4562,10 @@
       "drivetrain": null,
       "moreSources": [
         "https://playday.one/2026/11/18/every-aircraft-in-gta-6/",
-        "https://gta.wiki/w/Dodo"
-      ]
+        "https://gta.wiki/w/Dodo",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+      ],
+      "whereToFind": "Southwind, vicino alla Mile Zero Air Station: entra nel parcheggio con l'insegna di Sherwin Boatworks e del Chicki's Tiki Bar; nel piccolo hangar a sud di solito ce ne sono alcuni, altri ormeggiati al pontile. Non c'è nessuno di guardia."
     },
     {
       "image": "assets/img/veicoli/veh-western-company-duster.png",
@@ -4698,7 +4716,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "id": "veh-mammoth-streamer216",
       "name": "Lapwing Streamer 216-C",
       "manufacturer": "Lapwing",
@@ -4709,8 +4727,11 @@
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/streamer216.jpg",
       "imageCredit": "gtabase.com",
       "moreSources": [
-        "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/lapwing-streamer-216-c/"
-      ]
+        "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/lapwing-streamer-216-c/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/",
+        "https://gamerblurb.com/articles/gta-6-airport-location-map"
+      ],
+      "whereToFind": "VCIA, l'aeroporto internazionale di Vice City (Vice-Dale County), tra gli aerei parcheggiati."
     },
     {
       "image": "assets/img/veicoli/veh-nagasaki-buzzard.png",
@@ -4741,7 +4762,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-buckingham-maverick",
       "name": "Buckingham Maverick",
       "manufacturer": "Buckingham",
@@ -4753,8 +4774,10 @@
       "imageCredit": "gta.wiki / Rockstar Games",
       "moreSources": [
         "https://playday.one/2026/11/18/every-aircraft-in-gta-6/",
-        "https://gta.wiki/w/Maverick"
-      ]
+        "https://gta.wiki/w/Maverick",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/"
+      ],
+      "whereToFind": "Southwind, nello stesso parcheggio di Sherwin Boatworks e del Chicki's Tiki Bar: guardando a est, oltre il cancello aperto, ce n'è uno sul pontile. Ignora il cartello di divieto d'accesso."
     },
     {
       "image": "assets/img/veicoli/veh-sea-sparrow.png",
@@ -5044,7 +5067,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-treno-merci",
       "name": "Treno merci",
       "manufacturer": null,
@@ -5053,7 +5076,11 @@
       "howToGet": "Da verificare.",
       "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/",
       "imageUrl": "https://gta.wiki/images/FreightTrain-GTAVI-OfficialScreenshot-MountKalagaNationalPark06.png?0aa6b",
-      "imageCredit": "gta.wiki / Rockstar Games"
+      "imageCredit": "gta.wiki / Rockstar Games",
+      "whereToFind": "Corre sulla ferrovia che attraversa tutta Leonida: è il servizio merci della Boxtrax.",
+      "moreSources": [
+        "https://gta.wiki/w/Trains"
+      ]
     },
     {
       "image": "assets/img/veicoli/veh-treno-passeggeri-amloco.png",
@@ -5061,7 +5088,7 @@
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-treno-passeggeri-amloco",
       "name": "Treno passeggeri Amloco",
       "manufacturer": null,
@@ -5070,7 +5097,11 @@
       "howToGet": "Da verificare.",
       "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/",
       "imageUrl": "https://gta.wiki/images/UnnamedGEGenesisLocomotive-GTAVI-Postcard-PortGellhorn.png?4d54e",
-      "imageCredit": "gta.wiki / Rockstar Games"
+      "imageCredit": "gta.wiki / Rockstar Games",
+      "whereToFind": "Corre sulla ferrovia che attraversa tutta Leonida: è il servizio passeggeri dell'Amloco.",
+      "moreSources": [
+        "https://gta.wiki/w/Trains"
+      ]
     },
     {
       "image": "assets/img/veicoli/veh-vice-city-metro.png",
@@ -5078,7 +5109,7 @@
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "id": "veh-vice-city-metro",
       "name": "Vice City Metro",
       "manufacturer": null,
@@ -5087,7 +5118,12 @@
       "howToGet": "Da verificare.",
       "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/",
       "imageUrl": "https://gta.wiki/images/thumb/UnnamedVCMMTrain-GTAVI-Trailer2.png/600px-UnnamedVCMMTrain-GTAVI-Trailer2.png?7089a",
-      "imageCredit": "gta.wiki / Rockstar Games"
+      "imageCredit": "gta.wiki / Rockstar Games",
+      "whereToFind": "In servizio come treno per pendolari della Vice City Metro, attraverso la Vice-Dale County.",
+      "moreSources": [
+        "https://gta.wiki/w/Trains",
+        "https://gta.wiki/w/Vice_City_Metro"
+      ]
     },
     {
       "image": "assets/img/veicoli/veh-vice-city-metro-mule.png",
@@ -5095,7 +5131,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-05",
+      "updatedAt": "2026-11-25",
       "id": "veh-vice-city-metro-mule",
       "name": "Vice City Metro Mule",
       "manufacturer": null,
@@ -5104,7 +5140,12 @@
       "howToGet": "Da verificare.",
       "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/unknown/metromule.png",
-      "imageCredit": "gtabase.com"
+      "imageCredit": "gtabase.com",
+      "whereToFind": "Gira intorno a Downtown Vice City sulla City Mule Line; tra le fermate ci sono Crosstown Station e Vice City Arts Center Station.",
+      "moreSources": [
+        "https://gta.wiki/w/Trains",
+        "https://gta.wiki/w/Vice_City_Metro_Mule"
+      ]
     },
     {
       "image": "assets/img/veicoli/veh-brute-rental-shuttle-bus.png",
@@ -5162,7 +5203,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-05",
+      "updatedAt": "2026-11-25",
       "id": "veh-hvy-airtug",
       "name": "HVY Airtug",
       "manufacturer": "HVY",
@@ -5171,7 +5212,11 @@
       "howToGet": "Da verificare.",
       "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/airtug.jpg",
-      "imageCredit": "gtabase.com"
+      "imageCredit": "gtabase.com",
+      "whereToFind": "VCIA, l'aeroporto internazionale di Vice City: tra i mezzi di servizio sulle piste.",
+      "moreSources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/"
+      ]
     },
     {
       "image": "assets/img/veicoli/veh-hvy-forklift.png",
@@ -6167,15 +6212,17 @@
       "sourceUrl": "https://gta.wiki/w/Reclaimer_(tow_truck)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/unknown/f-series-tow-truck.jpg",
       "realModel": "Ford F-Series",
       "moreSources": [
-        "https://www.gtabase.com/vehicles/gta-6/ford-f-series-tow-truck"
+        "https://www.gtabase.com/vehicles/gta-6/ford-f-series-tow-truck",
+        "https://gta.wiki/w/Reclaimer_(tow_truck)"
       ],
       "facts": [
         "Il nome del gioco viene da gta.wiki; nessuna guida lo conferma ancora."
-      ]
+      ],
+      "whereToFind": "Pelican Valley (Grassrivers): a volte davanti a Thorpe's Adventures, in fondo a Stillwater Path · Frogswater (Kelly County): a volte davanti al piccolo hangar dell'Ambrosia Aviators Flying Club. Può anche passare caricato su un camion con pianale."
     },
     {
       "id": "veh-catamarano-a-motore-stile-horizon-pc60",
@@ -7230,7 +7277,8 @@
         "strength": 3.0
       },
       "rating": "283/631",
-      "price": "Registrazione 10.750 $ · venduta rende circa 3.245 $"
+      "price": "Registrazione 10.750 $ · venduta rende circa 3.245 $",
+      "whereToFind": "Key Lento: compare nel traffico."
     },
     {
       "id": "veh-vapid-dominator-gtx",
@@ -8010,7 +8058,9 @@
       "source": "stampa",
       "sourceUrl": "https://playday.one/2026/11/18/every-car-in-gta-6/",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://game8.co/games/GTA-6/archives/639359",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/"
       ],
       "spoilerLevel": 0,
       "stats": {
@@ -8022,11 +8072,12 @@
       },
       "price": "Registrazione 4.750 $ · venduta rende circa 1.430 $",
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-25",
       "rating": "714/459",
       "image": "assets/img/veicoli/veh-bf-bandito-77.jpg",
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-cars-off-road-1-768x432.jpg",
-      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)"
+      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)",
+      "whereToFind": "Buckskin Swamp, bordo nord (Kelly County): su una pista circolare dove un uomo ci gira in tondo. È una delle auto che Moses ti chiede di rubare nel capitolo 2."
     },
     {
       "id": "veh-obey-animus",
@@ -8621,10 +8672,12 @@
         "https://game8.co/games/GTA-6/archives/637075",
         "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
         "https://game8.co/games/GTA-6/archives/638707",
-        "https://www.powerpyx.com/gta-6-all-watercraft-boats/"
+        "https://www.powerpyx.com/gta-6-all-watercraft-boats/",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/seashark-hydroblast/"
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-watercraft-11-768x432.jpg",
-      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)"
+      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)",
+      "whereToFind": "Pelican Valley (Grassrivers), a sud-ovest: vicino all'isolotto della stazione di ricerca."
     },
     {
       "status": "verificato",
@@ -12503,7 +12556,8 @@
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/bravado-swamp-blaster/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Vehicles",
-        "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+        "https://www.powerpyx.com/gta-6-all-off-road-vehicles/",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/bravado-swamp-blaster/"
       ],
       "stats": {
         "speed": 1.7,
@@ -12514,7 +12568,8 @@
       },
       "rating": "459/240",
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-cars-off-road-7-768x432.jpg",
-      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)"
+      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)",
+      "whereToFind": "Grassrivers: nella palude appena a nord di Watson Bay."
     },
     {
       "id": "veh-rugger-cretacean",
@@ -12569,10 +12624,12 @@
       "moreSources": [
         "https://www.gtabase.com/gta-6/vehicles/ripley",
         "https://www.ign.com/wikis/gta-6/Vehicles",
-        "https://www.powerpyx.com/gta-6-all-utility-vehicles/"
+        "https://www.powerpyx.com/gta-6-all-utility-vehicles/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/"
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-service-utility-5-768x432.jpg",
-      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)"
+      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)",
+      "whereToFind": "VCIA, l'aeroporto internazionale di Vice City: tra i mezzi di servizio sulle piste."
     },
     {
       "id": "veh-th42-telehandler",
@@ -13571,14 +13628,16 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-25",
       "image": "assets/img/veicoli/veh-buckingham-volatus.jpg",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/buckingham-volatus/",
       "moreSources": [
-        "https://www.dexerto.com/wikis/gta-6/vehicles"
+        "https://www.dexerto.com/wikis/gta-6/vehicles",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/buckingham-volatus/"
       ],
       "imageUrl": "https://gta.wiki/images/thumb/Volatus-GTAVI-Artwork-JasonAndLuciaRooftop.jpg/600px-Volatus-GTAVI-Artwork-JasonAndLuciaRooftop.jpg?994ce",
-      "imageCredit": "gta.wiki (CC BY-SA)"
+      "imageCredit": "gta.wiki (CC BY-SA)",
+      "whereToFind": "Lummox County, vicino a Millport."
     },
     {
       "id": "veh-sp-declasse-trippin-picador",
@@ -13933,7 +13992,9 @@
       "image": "assets/img/veicoli/veh-sp-emperor-moses-sultan.jpg",
       "sourceUrl": "https://github.com/fbritoferreira/gta6",
       "moreSources": [
-        "https://www.gtabase.com/gta-6/vehicles/moses-sultan"
+        "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+        "https://game8.co/games/GTA-6/archives/639774",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/"
       ],
       "stats": {
         "speed": 4.9,
@@ -13944,7 +14005,8 @@
       },
       "rating": "352/533",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/moses-sultan.jpg",
-      "imageCredit": "Rockstar Games via gtabase.com"
+      "imageCredit": "Rockstar Games via gtabase.com",
+      "whereToFind": "Port Gellhorn, estremità sud: quando gli hai portato tutte e cinque le auto che chiede, Moses ti segna sulla mappa il garage dove ti aspetta."
     },
     {
       "id": "veh-sp-annis-chameleon-elegy",
@@ -14980,7 +15042,8 @@
       "image": "assets/img/veicoli/veh-sp-imponte-blazin-phoenix.jpg",
       "sourceUrl": "https://github.com/fbritoferreira/gta6",
       "moreSources": [
-        "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix"
+        "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/"
       ],
       "stats": {
         "speed": 5.0,
@@ -14991,7 +15054,8 @@
       },
       "rating": "259/464",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/blazin-phoenix.jpg",
-      "imageCredit": "Rockstar Games via gtabase.com"
+      "imageCredit": "Rockstar Games via gtabase.com",
+      "whereToFind": "Key Lento: davanti all'officina Coastal Auto Care."
     },
     {
       "id": "veh-sp-declasse-marthas-vamos",
@@ -15055,7 +15119,8 @@
       "image": "assets/img/veicoli/veh-sp-dundreary-sals-chino.jpg",
       "sourceUrl": "https://github.com/fbritoferreira/gta6",
       "moreSources": [
-        "https://www.gtabase.com/gta-6/vehicles/sals-chino"
+        "https://www.gtabase.com/gta-6/vehicles/sals-chino",
+        "https://www.dexerto.com/wikis/gta-6/vehicles/"
       ],
       "stats": {
         "speed": 6.0,
@@ -15066,7 +15131,8 @@
       },
       "rating": "208/544",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sals-chino.jpg",
-      "imageCredit": "Rockstar Games via gtabase.com"
+      "imageCredit": "Rockstar Games via gtabase.com",
+      "whereToFind": "Port Gellhorn: al campo roulotte Scattered Pines."
     },
     {
       "id": "veh-sp-declasse-endurance-mamba-gt",
