@@ -1,0 +1,51 @@
+#!/usr/bin/env node
+/**
+ * Elenco dei BUCHI della guida, voce per voce: si lancia all'INIZIO di ogni giro di caccia
+ * e ogni squadra riceve la sua parte come lista di cose da chiudere (lezione del 25/11).
+ * Uso:  node scripts/caccia/buchi.mjs            (riassunto)
+ *       node scripts/caccia/buchi.mjs --tutto    (con gli id, da dare alle squadre)
+ */
+import { readFileSync } from 'node:fs';
+const D = (f) => JSON.parse(readFileSync(new URL(`../../docs/data/${f}.json`, import.meta.url), 'utf8'));
+const all = process.argv.includes('--tutto');
+const out = [];
+const hole = (sezione, cosa, ids, totale) => out.push({ sezione, cosa, n: ids.length, totale, ids });
+
+const ch = D('characters').items;
+hole('Personaggi', 'senza foto', ch.filter((c) => !c.image && !c.imageUrl).map((c) => c.id), ch.length);
+hole('Personaggi', 'senza primo incontro (firstMissionId)', ch.filter((c) => !c.firstMissionId && !c.isProtagonist).map((c) => c.id), ch.length);
+hole('Personaggi', 'da verificare', ch.filter((c) => c.status !== 'verificato').map((c) => c.id), ch.length);
+
+const ms = D('missions');
+hole('Missioni', 'con meno di 2 passi', ms.items.filter((m) => (m.objectives || []).length < 2).map((m) => m.id), ms.items.length);
+hole('Missioni', 'senza titolo italiano', ms.items.filter((m) => !m.titleEn).map((m) => m.id), ms.items.length);
+hole('Missioni', 'senza contatto', ms.items.filter((m) => !m.contact).map((m) => m.id), ms.items.length);
+
+const w = D('weapons').items.filter((x) => x.class !== 'equipaggiamento');
+hole('Armi', 'senza statistiche', w.filter((x) => !x.stats || !Object.keys(x.stats).length).map((x) => x.id), w.length);
+hole('Armi', 'senza prezzo', w.filter((x) => x.price == null).map((x) => x.id), w.length);
+const v = D('vehicles').items;
+hole('Veicoli', 'senza dove trovarlo', v.filter((x) => !x.whereToFind).map((x) => x.id), v.length);
+hole('Veicoli', 'senza foto', v.filter((x) => !x.image && !x.imageUrl).map((x) => x.id), v.length);
+
+const co = D('collectibles');
+for (const c of co.categories) {
+  if (!c.total) continue;
+  const n = co.items.filter((i) => i.categoryId === c.id).length;
+  if (n < c.total) out.push({ sezione: 'Collezionabili', cosa: `${c.name}: ${n} su ${c.total}`, n: c.total - n, totale: c.total, ids: [] });
+}
+const ac = D('activities').items;
+const sf = ac.flatMap((a) => a.challenges || []);
+hole('Progressi', 'sfide senza nome italiano', sf.filter((s) => !s.nameEn).map((s) => s.id), sf.length);
+hole('Attività', 'senza righe del menu (menuRows)', ac.filter((a) => !(a.menuRows || []).length).map((a) => a.id), ac.length);
+const tr = D('trophies').items;
+hole('Trofei', 'senza consiglio verificato', tr.filter((t) => !(t.guide && t.status === 'verificato')).map((t) => t.id), tr.length);
+const ra = D('radio').items;
+hole('Radio', 'senza scaletta', ra.filter((r) => !(r.highlights || r.tracks || []).length).map((r) => r.id), ra.length);
+const pois = D('districts').items.flatMap((d) => d.pois || []);
+hole('Mappa', 'punti senza coordinate', pois.filter((p) => !Array.isArray(p.xy)).map((p) => p.id), pois.length);
+
+for (const h of out.filter((h) => h.n)) {
+  console.log(`${h.sezione.padEnd(15)} ${String(h.n).padStart(4)}  ${h.cosa}${h.totale ? ` (su ${h.totale})` : ''}`);
+  if (all && h.ids.length) console.log('   ' + h.ids.join(' '));
+}

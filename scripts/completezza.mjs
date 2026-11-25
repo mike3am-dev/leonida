@@ -50,6 +50,18 @@ add('Mondo', 'Attività con requisiti e premi', acts.items.filter((a) => (a.requ
 add('Mondo', 'Personaggi confermati', chars.items.filter((c) => c.status === 'verificato').length, chars.items.length);
 add('Mondo', 'Stazioni radio con scaletta', radio.items.filter((r) => (r.highlights || r.tracks || []).length).length, radio.items.length);
 
+// Richieste di Mike del 24-26/11 (Progressi del gioco, foto, capitoli)
+const animali = coll.items.filter((i) => i.categoryId === 'cat-animali' || i.gameGroup);
+add('Progressi', 'Animali con la categoria del gioco', animali.filter((i) => i.gameGroup).length, 255);
+add('Progressi', 'Tesori di Kenton (41 in 7 siti)', coll.items.reduce((a, i) => a + (i.treasures || []).length, 0), 41);
+add('Progressi', 'Sfide (80): nomi italiani', acts.items.flatMap((a) => a.challenges || []).filter((c) => c.nameEn).length, 80, 'solo dalle foto di Mike');
+add('Progressi', 'Droni Top Fun: righe del menu', (acts.items.find((a) => a.id === 'act-droni-top-fun')?.menuRows || []).length, 14, 'solo dalle foto di Mike');
+add('Progressi', 'Contatti con il totale certo', 3, 10, 'Bret, Kenton, Pete; Randy 16 o 20; Dunk, Yasmani, Donnie: foto di Mike');
+add('Progressi', 'Bancomat: totale del menu', 0, 1, 'solo dalle foto di Mike');
+add('Progressi', 'Bande con emblema e testo del gioco', D('brands').items.filter((b) => b.emblem && b.gameText).length, 9, 'testi in inglese; nomi italiani: foto di Mike');
+add('Progressi', 'Capitoli con «Prima che finisca»', missions.acts.filter((a) => (a.missables || []).length).length, missions.acts.filter((a) => a.id !== 'act-0').length);
+add('Mondo', 'Personaggi con foto', chars.items.filter((c) => c.image || c.imageUrl).length, chars.items.length, '30 senza: voci radio, solo nominati, scene di trama');
+
 const args = process.argv.slice(2);
 const label = args.includes('--salva') ? args[args.indexOf('--salva') + 1] : null;
 const STORICO = new URL('./completezza-storico.json', import.meta.url);
