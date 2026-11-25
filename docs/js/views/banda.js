@@ -68,13 +68,12 @@ export function render() {
       <span class="brow__who"><span class="brow__name"><b>${esc(r.nick)}</b>${r.sei_tu ? '<span class="chip chip--tu">tu</span>' : ''}${criminale.tag(crimeOf(r))}${fin(r.s) ? '<span class="chip chip--fine">🏁 Storia finita</span>' : ''}</span><span class="small muted">${fin(r.s) ? '' : r.s.cap ? `Capitolo ${r.s.cap} · ` : 'Non ha ancora iniziato · '}🏆 ${r.s.tro}/${r.s.troTot}${hoursOf(r) ? ` · ${hoursOf(r)} h di gioco` : ''} · aggiornato ${esc(when(r.aggiornato))}</span>${bar(r.s.pct, 100)}</span>
       <span class="brow__pct">${pctLabel(r.s.pct)}%</span></button>`).join('');
   const left = `${head}
-    <p class="lede">Chi è più avanti? Tocca un amico per confrontarti con lui e scoprire cosa ha trovato che a te manca.</p>
+    <div class="binfo"><p class="lede">Chi è più avanti? Tocca un amico per confrontarti.</p><button type="button" class="info-btn" data-banda-info aria-label="Come si calcola la percentuale">i</button></div>
     ${!nick ? `<p class="callout small">Scegli un nick in <a href="#/impostazioni">Impostazioni › Profilo</a>, così gli altri ti riconoscono.</p>` : ''}
     ${off ? `<p class="callout small">Non sei visibile nella banda: lo cambi in <a href="#/impostazioni">Impostazioni › Profilo</a>.</p>` : ''}
     ${error ? `<p class="callout callout--warn small">${esc(error)}</p>` : ''}
     ${!cache && !error ? '<p class="muted">Carico la banda…</p>' : ''}
     ${rows.length ? `<div class="banda">${list}</div>` : (cache ? '<p class="muted">Per ora ci sei solo tu. Passa il link della guida agli amici.</p>' : '')}
-    <p class="small muted" style="margin-top:var(--s-4)">La percentuale è la stessa della Home: ${(db.punteggio || []).map((r) => `${r.name} ${r.weight}%`).join(' · ')}. 100% vuol dire tutto fatto. Delle missioni degli altri vedi solo i numeri, mai i nomi: niente spoiler.</p>
     <div class="btn-row"><button class="btn btn--ghost" type="button" data-banda-reload>Aggiorna</button></div>
     ${galleryBlock()}`;
   return { left, right: '', show: 'left', accent: section.accent, title: 'La banda' };
@@ -95,15 +94,17 @@ function compare(r) {
       ${rowsCmp.map(([l, a, b, t, u]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}${u}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}${u}</span></div>`).join('')}
       ${criminale.hours(me) || criminale.hours(o) ? `<div class="cmpb__row cmpb__row--plain"><span class="cmpb__n">${criminale.hours(me) ? criminale.hours(me) + ' h' : '—'}</span><span class="cmpb__mid"><span class="small">Tempo di gioco</span></span><span class="cmpb__n">${criminale.hours(o) ? criminale.hours(o) + ' h' : '—'}</span></div>` : ''}
       <p class="small muted">${his.cap > mine.cap ? `È più avanti di te nella storia: capitolo ${his.cap} contro il tuo ${mine.cap || 'iniziale'}.` : his.cap < mine.cap ? `Sei più avanti tu nella storia: capitolo ${mine.cap} contro il suo ${his.cap || 'iniziale'}.` : 'Siete allo stesso capitolo.'}</p></div>
-    ${colls.length ? `<h3 class="fsec__t">Ha trovato e a te manca · ${colls.length}</h3><ul class="banda-miss">${colls.slice(0, 40).map((c) => `<li><a href="#/collezionabili?cat=${esc(c.categoryId)}">${esc(c.name)}</a><span class="small muted">${esc(catName(c.categoryId))}${c.directions ? ' · ' + esc(c.directions) : ''}</span></li>`).join('')}</ul>${colls.length > 40 ? `<p class="small muted">E altri ${colls.length - 40}.</p>` : ''}` : ''}
     ${tros.length ? `<h3 class="fsec__t">Trofei suoi che non hai · ${tros.length}</h3><ul class="banda-miss">${tros.map((t) => `<li>${spoiler.isHidden(t) ? '<span class="muted">Trofeo nascosto</span>' : `<b>${esc(t.name)}</b>`}<span class="small muted">${spoiler.isHidden(t) ? '' : esc(t.description || '')}</span></li>`).join('')}</ul>` : ''}
     ${Object.keys(byAct).length ? `<h3 class="fsec__t">Missioni facoltative fatte da lui e non da te</h3><p class="small">${Object.entries(byAct).map(([n, k]) => `${n === '0' ? 'Prologo' : `Capitolo ${n}`}: ${k}`).join(' · ')}</p><p class="small muted">Senza nomi, per non rovinarti niente: le trovi nella pagina Missioni, capitolo per capitolo.</p>` : ''}
-    ${!colls.length && !tros.length && !Object.keys(byAct).length ? '<p>Non ha niente che tu non abbia già. Ottimo lavoro.</p>' : ''}`;
+    ${!tros.length && !Object.keys(byAct).length ? '<p>Non ha niente che tu non abbia già. Ottimo lavoro.</p>' : ''}`;
   showSheet({ title: r.sei_tu ? 'Tu' : r.nick, body });
 }
 
 export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
+    if (e.target.closest('[data-banda-info]')) { const body = document.createElement('div');
+      body.innerHTML = `<p>La percentuale è la stessa della pagina Gioca: quanto hai fatto di GTA VI, su 100.</p><ul class="binfo__list">${(db.punteggio || []).map((r) => `<li><b>${r.weight}%</b><span>${esc(r.name)}</span></li>`).join('')}</ul><p class="small muted">«Scoperte» mette insieme collezioni, veicoli, animali, armi e attrezzatura; «Attività e sfide» attività, sfide, bande, rapine e contatti. Delle missioni degli altri vedi solo i numeri, mai i nomi.</p>`;
+      showSheet({ title: 'Come si calcola', body }); return; }
     if (e.target.closest('[data-banda-reload]')) { cache = null; load(rerender); toast('Aggiorno la banda'); return; }
     const b = e.target.closest('[data-banda]'); if (!b || !cache) return;
     const rows = cache.rows.slice().sort((x, y) => y.s.pct - x.s.pct || y.s.tro - x.s.tro);

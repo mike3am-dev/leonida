@@ -38,7 +38,7 @@ export function homeCard() {
   const list = types(); if (!list.length) return '';
   const cur = mine();
   return `<section class="crim">
-      <div class="profile__head"><span class="kicker kicker--accent">Profilo criminale</span><a class="small" href="#/meccaniche/${MEC}">Come funziona</a></div>
+      <div class="profile__head"><span class="kicker kicker--accent">Profilo criminale</span><a class="info-btn" href="#/meccaniche/${MEC}" aria-label="Come funziona il profilo criminale">i</a></div>
       <div class="crim__grid" role="radiogroup" aria-label="Il tuo profilo criminale">${list.map((t) => `<button type="button" class="crim__opt ${cur?.id === t.id ? 'is-on' : ''}" role="radio" aria-checked="${cur?.id === t.id}" data-crime="${esc(t.id)}" style="--c:${esc(t.color)}">${devil(t, 34)}<b>${esc(t.name)}</b></button>`).join('')}</div>
       <p class="small crim__say">${cur ? `<b>${esc(cur.name)}.</b> ${esc(cur.short)} La banda lo vede accanto al tuo nome.` : 'Qual è il tuo nel gioco? Toccalo: la banda lo vede accanto al tuo nome.'}</p>
       <div class="crim__time"><span class="crim__timel"><svg aria-hidden="true"><use href="#i-clock"/></svg>Tempo di gioco</span>

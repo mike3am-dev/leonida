@@ -2870,3 +2870,16 @@ span.cpill { cursor: default; }
 .crim__form { display: grid; gap: var(--s-3); }
 .cmpb__row--plain { border-bottom: 0; }
 .pstep .crim__hours { width: auto; height: auto; min-height: 36px; padding: 0 6px; border: 0; border-radius: 8px; background: transparent; font-size: var(--fs-sm); }
+/* 27/11: la «i» al posto delle spiegazioni scritte; i cinque profili criminali tutti uguali, in fila */
+a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
+.binfo { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-3); align-items: start; }
+.binfo .lede { margin: 0 0 var(--s-3); }
+.binfo__list { list-style: none; margin: var(--s-3) 0; padding: 0; display: grid; gap: 6px; }
+.binfo__list li { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: baseline; }
+.binfo__list b { font: italic 600 1.2rem var(--font-display); color: var(--accent); }
+.crim .crim__grid, html[data-posture="closed"] .crim .crim__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.crim .crim__opt, html[data-posture="closed"] .crim .crim__opt, .crim .crim__opt:nth-child(5), html[data-posture="closed"] .crim .crim__opt:nth-child(5) { grid-column: auto; grid-template-columns: 1fr; justify-items: center; justify-content: stretch; align-content: start; align-items: start; gap: 6px; padding: 10px 2px; text-align: center; }
+html[data-posture="closed"] .crim .crim__opt b { font-size: .68rem; line-height: 1.15; font-weight: 600; overflow-wrap: anywhere; hyphens: auto; }
+html[data-posture="closed"] .crim .crim__opt .devil { width: 30px; height: 30px; }
+html[data-posture="closed"] .crim .crim__opt b { font-size: .66rem; letter-spacing: -.02em; hyphens: manual; overflow-wrap: normal; }
+html[data-posture="closed"] .crim .crim__grid { gap: 4px; }
