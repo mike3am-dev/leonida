@@ -205,7 +205,7 @@
               "collected": "col-relitti-6"
             }
           ],
-          "emoji": "💎",
+          "emoji": "🤿",
           "desc": "I galeoni affondati al largo di Leonida, che Kenton Rees insegue da una vita. Ogni relitto ha i suoi pezzi unici da riportare a galla."
         },
         {
@@ -481,7 +481,7 @@
                 "type": "collectibles",
                 "cat": "cat-relitti"
               },
-              "emoji": "🤿",
+              "emoji": "🚢",
               "desc": "Relitti, veicoli e luoghi finiti sott'acqua: il fondale di Leonida nasconde più cose della superficie."
             },
             {
@@ -1036,7 +1036,7 @@
               "check": "prog:op:poi-gang-manatee-motel"
             }
           ],
-          "emoji": "🐦",
+          "emoji": "🐊",
           "desc": "Nati e cresciuti nei Grassrivers, i Kingfisher se ne allontanano malvolentieri. Il nome viene dal martin pescatore: conoscono le paludi come nessuno e le usano per contrabbandare droga e altre merci dalla costa al cuore della Leonida del sud."
         },
         {
@@ -1256,28 +1256,40 @@
               "counter": "prog:rapine:minimarket",
               "total": 72,
               "emoji": "🏪",
-              "desc": "Pistola al cassiere e via con l'incasso. Il colpo più semplice che c'è, in ogni angolo di Leonida."
+              "desc": "Pistola al cassiere e via con l'incasso. Il colpo più semplice che c'è, in ogni angolo di Leonida.",
+              "trophies": [
+                "tro-retail-therapy"
+              ]
             },
             {
               "name": "Negozi di liquori",
               "counter": "prog:rapine:negozi-di-liquori",
               "total": 14,
               "emoji": "🍾",
-              "desc": "Stesso copione dei minimarket, con più bottiglie dietro il bancone."
+              "desc": "Stesso copione dei minimarket, con più bottiglie dietro il bancone.",
+              "trophies": [
+                "tro-retail-therapy"
+              ]
             },
             {
               "name": "Fast food",
               "counter": "prog:rapine:fast-food",
               "total": 23,
               "emoji": "🍔",
-              "desc": "Cluckin' Bell e compagnia: la cassa è piccola, la fuga è corta."
+              "desc": "Cluckin' Bell e compagnia: la cassa è piccola, la fuga è corta.",
+              "trophies": [
+                "tro-retail-therapy"
+              ]
             },
             {
               "name": "Gioiellerie",
               "counter": "prog:rapine:gioiellerie",
               "total": 20,
               "emoji": "💍",
-              "desc": "Si rompono le vetrine e si svuota il retro. Con la Snap Gun si entra in silenzio."
+              "desc": "Si rompono le vetrine e si svuota il retro. Con la Snap Gun si entra in silenzio.",
+              "trophies": [
+                "tro-sneakthief"
+              ]
             },
             {
               "name": "Banchi dei pegni",
@@ -1304,28 +1316,40 @@
               "counter": "prog:rapine:banche-fleeca",
               "total": 8,
               "emoji": "🏦",
-              "desc": "Le filiali verdi che conosci da Los Santos. Qui si fa sul serio."
+              "desc": "Le filiali verdi che conosci da Los Santos. Qui si fa sul serio.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
             },
             {
               "name": "Banche Shorefront",
               "counter": "prog:rapine:banche-shorefront",
               "total": 6,
               "emoji": "🌊",
-              "desc": "La banca della costa: sportelli eleganti, casseforti ancora di più."
+              "desc": "La banca della costa: sportelli eleganti, casseforti ancora di più.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
             },
             {
               "name": "Lombank",
               "counter": "prog:rapine:lombank",
               "total": 6,
               "emoji": "🏛️",
-              "desc": "Un nome storico, e un caveau all'altezza."
+              "desc": "Un nome storico, e un caveau all'altezza.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
             },
             {
               "name": "Banche indipendenti",
               "counter": "prog:rapine:banche-indipendenti",
               "total": 2,
               "emoji": "💰",
-              "desc": "Poche, piccole, e proprio per questo meno prevedibili."
+              "desc": "Poche, piccole, e proprio per questo meno prevedibili.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
             }
           ]
         }
