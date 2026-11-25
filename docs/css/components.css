@@ -2883,3 +2883,18 @@ html[data-posture="closed"] .crim .crim__opt b { font-size: .68rem; line-height:
 html[data-posture="closed"] .crim .crim__opt .devil { width: 30px; height: 30px; }
 html[data-posture="closed"] .crim .crim__opt b { font-size: .66rem; letter-spacing: -.02em; hyphens: manual; overflow-wrap: normal; }
 html[data-posture="closed"] .crim .crim__grid { gap: 4px; }
+/* Home › I tuoi progressi (27/11): anello a sinistra, tre informazioni a destra, i quattro riquadri sotto */
+.profile .profile__grid, .profile .profile__grid { grid-template-columns: auto minmax(0, 1fr); justify-items: stretch; align-items: center; gap: var(--s-4); }
+.profile__tiles { margin-top: var(--s-4); }
+.profile__tiles .tiles { width: 100%; }
+.pside { display: grid; gap: 10px; min-width: 0; }
+.pside__row { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; color: var(--ink); text-decoration: none; }
+.pside__row svg { width: 20px; height: 20px; margin-top: 2px; color: var(--accent); }
+.pside__t { display: grid; min-width: 0; line-height: 1.25; }
+.pside__t small { font: 700 .68rem var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.pside__t b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pside__t i { font-style: normal; font-size: var(--fs-sm); color: var(--ink-3); }
+html[data-posture="closed"] .profile .ring { width: 132px; height: 132px; }
+html[data-posture="closed"] .profile .ring svg { width: 100%; height: 100%; }
+.pside__t small { font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+@media (max-width: 410px) { html[data-posture="closed"] .crim .crim__opt b { font-size: .58rem; } }
