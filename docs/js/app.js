@@ -258,6 +258,7 @@ function bindGlobal() {
   veicoli.bind(root, rerender);
   trofei.bind(root, rerender);
   sfide.bind(root, rerender);
+  progressi.bind(root, rerender);
   armi.bind(root, rerender);
   meccaniche.bind(root, rerender);
   benvenuto.bind(root);

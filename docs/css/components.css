@@ -2734,3 +2734,13 @@ html[data-posture="closed"] .tabbar .tab--four span:last-child { font-size: .72r
 .pcat__name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: .95rem; }
 .pcat--off { opacity: .62; border-style: solid; }
 html[data-posture="open"] .ggrid--prog { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* Progressi: voci che si spuntano o si contano dalla pagina (26/11) */
+.pcat--tick { grid-template-columns: minmax(0, 1fr) auto; align-items: center; align-content: center; min-height: 64px; text-align: left; font: inherit; cursor: pointer; }
+.pcat__dot { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--rule-strong, var(--ink-3)); color: #0b0a0f; }
+.pcat__dot svg { width: 15px; height: 15px; opacity: 0; }
+.pcat--tick.is-on { background: color-mix(in srgb, var(--teal) 10%, var(--paper)); border-color: color-mix(in srgb, var(--teal) 45%, var(--rule)); }
+.pcat--tick.is-on .pcat__dot { background: var(--teal); border-color: var(--teal); } .pcat--tick.is-on .pcat__dot svg { opacity: 1; }
+.pcat--count { align-content: space-between; }
+.pstep { display: grid; grid-template-columns: 34px minmax(0, 1fr) 34px; align-items: center; text-align: center; }
+.pstep button { width: 34px; height: 34px; border-radius: 50%; border: var(--hair) solid var(--rule-strong, var(--ink-3)); background: transparent; color: var(--ink); font: 600 1.2rem var(--font-ui, inherit); line-height: 1; cursor: pointer; }
+.pgroup__h span { font: italic 600 1rem var(--font-display); color: var(--ink-2); }
