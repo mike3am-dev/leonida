@@ -54,10 +54,12 @@ add('Mondo', 'Stazioni radio con scaletta', radio.items.filter((r) => (r.highlig
 const animali = coll.items.filter((i) => i.categoryId === 'cat-animali' || i.gameGroup);
 add('Progressi', 'Animali con la categoria del gioco', animali.filter((i) => i.gameGroup).length, 255);
 add('Progressi', 'Tesori di Kenton (41 in 7 siti)', coll.items.reduce((a, i) => a + (i.treasures || []).length, 0), 41);
-add('Progressi', 'Sfide (80): nomi italiani', acts.items.flatMap((a) => a.challenges || []).filter((c) => c.nameEn).length, 80, 'solo dalle foto di Mike');
-add('Progressi', 'Droni Top Fun: righe del menu', (acts.items.find((a) => a.id === 'act-droni-top-fun')?.menuRows || []).length, 14, 'solo dalle foto di Mike');
+add('Progressi', 'Sfide (80): nomi italiani', acts.items.flatMap((a) => a.challenges || []).filter((c) => c.nameEn).length, 80, 'dal gioco di Mike (111 foto, 25/11)');
+add('Progressi', 'Droni Top Fun: nomi e ordine certi', 0, 14, 'da cercare fuori: nel gioco di Mike sono ancora bloccati');
 add('Progressi', 'Contatti con il totale certo', 3, 10, 'Bret, Kenton, Pete; Randy 16 o 20; Dunk, Yasmani, Donnie: foto di Mike');
-add('Progressi', 'Bancomat: totale del menu', 0, 1, 'solo dalle foto di Mike');
+add('Progressi', 'Bancomat: totale del menu', 0, 1, 'da cercare fuori');
+add('Progressi', 'Bande con il testo del gioco italiano', 3, 9, 'Kingfisher, Final Chapter, Criminali dal gioco di Mike; 6 bloccate: da cercare fuori');
+add('Progressi', 'Sfide in gara: prove a tempo coi nomi', 1, 13, 'Boone Speedway dal gioco di Mike; 12 da cercare fuori');
 add('Progressi', 'Bande con emblema e testo del gioco', D('brands').items.filter((b) => b.emblem && b.gameText).length, 9, 'testi in inglese; nomi italiani: foto di Mike');
 add('Progressi', 'Capitoli con «Prima che finisca»', missions.acts.filter((a) => (a.missables || []).length).length, missions.acts.filter((a) => a.id !== 'act-0').length);
 add('Mondo', 'Personaggi con foto', chars.items.filter((c) => c.image || c.imageUrl).length, chars.items.length, '30 senza: voci radio, solo nominati, scene di trama');

@@ -7,6 +7,10 @@ Leggi PRIMA: /home/user/leonida/CLAUDE.md («Regole fisse», «Fai un giro guide
 Leggi SUBITO /home/user/leonida/scripts/caccia/gioco-mike.md: sono le schermate del gioco di Mike (in italiano). Quello che c'è lì è giusto per definizione: nomi, numeri, totali, termini. Se una fonte dice altro, ha torto (segnalalo nel rapporto). Usa SEMPRE i termini italiani del gioco elencati lì (es. «livello di sospetto» e «stelle di sospetto», non «ricercato»; «ricettatori»; «borse della refurtiva»; «Veicoli di spicco»; «Varianti uniche di armi»). Se nel tuo ambito trovi testi con i termini vecchi, correggili (update del campo intero).
 I veicoli ora hanno le classi del gioco: `class` è un id di `docs/data/vehicles.json → groups` (es. `coupe`, `muscle`, `pickup`, `emergenza`, `sp-lowrider`), oppure `fuori-elenco`.
 
+## Menu Progresso: dati DAL GIOCO di Mike, intoccabili (Mike, 25/11 notte)
+Mike ha fotografato 111 schermate del menu Progresso (trascrizione: /home/user/leonida/scripts/caccia/foto-progressi.md; riepilogo in gioco-mike.md, «secondo invio»). Questi campi vengono dal SUO gioco e NON si sostituiscono con le guide: nomi e testi delle 80 sfide (`activities.json → act-sfide-* → challenges`: `name`, `todo`), righe delle attività (`menuRows`), nomi e ordine dei tesori di Kenton, testi e righe delle bande. Nelle ricerche usa i nomi italiani che trovi lì. Se una guida dice altro, ha torto: segnalalo nel rapporto, non toccare il dato.
+Restano da cercare FUORI solo: le altre 12 prove a tempo delle «Sfide in gara» (nome probabile «Prova a tempo - <posto>», da confermare), i 14 droni Top Fun (nomi, ordine, righe), le 6 bande ancora bloccate nel menu di Mike (testi e righe), il totale dei bancomat.
+
 ## Dove va quello che scopri (Mike, 20/11)
 Quello che scopri sui sistemi di gioco (polizia, soldi, fisico, veicoli, aspetto…) arricchisce, corregge o conferma le schede di «Come si gioca» (`docs/data/meccaniche.json`), scritto come spiegazione utile. Niente elenchi di contatori, niente strutture nuove da compilare.
 

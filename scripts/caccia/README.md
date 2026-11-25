@@ -4,6 +4,9 @@
 
 **Quando.** Ogni 12 ore finché la guida non è esaustiva (Mike, 18/11). Dal 20/11 non c'è più il promemoria programmato: il giro parte solo quando Mike lo chiede. Momenti in cui le fonti esplodono: l'uscita in America (sera del 18/11 ora italiana) e il primo weekend (21-23/11).
 
+## MENU PROGRESSO DAL GIOCO DI MIKE (25/11 notte) — intoccabile
+111 foto trascritte in `scripts/caccia/foto-progressi.md` (riepilogo in `gioco-mike.md`, «secondo invio»): nomi e testi delle 80 sfide, righe delle attività, ordine dei tesori di Kenton e testi delle bande vengono dal gioco di Mike e non si sostituiscono con le guide; nelle ricerche si usano i nomi italiani di lì. Da cercare fuori restano solo: 12 prove a tempo, droni Top Fun, 6 bande bloccate, bancomat (righe «solo dalle foto di Mike» di `completezza.mjs`). Ogni squadra riceve questa regola da `BRIEF.md`.
+
 ## LEZIONI DEL 25/11 (Mike: «cacce superficiali, ho dovuto lanciarne di mirate a mano») — valgono prima di tutto il resto
 Cosa è andato storto: le squadre partivano da un TEMA («personaggi») e cercavano voci nuove; nessuno guardava i CAMPI vuoti delle voci che c'erano già. Così 99 personaggi senza foto (Kirk compreso), 287 veicoli senza foto, 78 sfide senza nome italiano e i buchi del menu Progressi sono rimasti lì finché Mike non li ha visti. E finivano in fretta: una fonte, «non trovato», avanti.
 Come si fa da ora:
