@@ -1521,6 +1521,16 @@
       "trophies": [
         "tro-one-last-thing"
       ]
+    },
+    {
+      "id": "trofei",
+      "name": "Trofei",
+      "icon": "trofei",
+      "hue": 44,
+      "href": "#/trofei",
+      "count": {
+        "type": "trophies"
+      }
     }
   ]
 }

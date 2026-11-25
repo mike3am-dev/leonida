@@ -17,7 +17,7 @@ import { counts as sfideCounts } from './sfide.js';
 
 /** Le pagine che stanno dentro «Progressi» (barra dei telefoni, pulsante «‹ Progressi», fila del Duo) */
 /** Veicoli e Armi stanno dentro Progressi ovunque; `wide`: sui telefoni anche Missioni (sul Duo ha la sua voce nella fila, Mike ci va sempre da lì) */
-export const isProgressPath = (p, wide = false) => ['/progressi', '/collezionabili', '/sfide', '/veicoli', '/armi', ...(wide ? ['/missioni'] : [])].some((x) => p === x || p.startsWith(x + '/'));
+export const isProgressPath = (p, wide = false) => ['/progressi', '/collezionabili', '/sfide', '/veicoli', '/armi', '/trofei', ...(wide ? ['/missioni'] : [])].some((x) => p === x || p.startsWith(x + '/'));
 
 /** Stato di una voce-foglia che si spunta o si conta da qui: { on } oppure { n, total } */
 function leaf(i, st) {
@@ -47,6 +47,7 @@ function count(n, st = progress.get()) {
   const c = n.count; let r = null;
   if (c?.type === 'vehicles') { const v = vehicleCounts(); r = { done: v.found, total: v.total }; }
   else if (c?.type === 'sfide') r = sfideCounts();
+  else if (c?.type === 'trophies') { const l = vis(db.trophies || []); r = { done: l.filter((t) => st.trophies?.[t.id]).length, total: l.length }; }
   else if (c?.type === 'missions' || c?.type === 'side') { const l = vis((c.type === 'side' ? db.sideMissions : db.missions) || []); r = { done: l.filter((m) => st.missions[m.id]?.state === 'completata').length, total: l.length }; }
   else if (c?.type === 'owned') { const l = vis(db[c.of] || []); r = { done: l.filter((x) => st.owned?.[x.id]).length, total: l.length }; }
   else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = { done: l.filter((x) => st.collectibles?.[x.id]).length, total: l.length }; }
