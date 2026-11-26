@@ -3036,3 +3036,6 @@ html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400;
 .crimtag--duo .crimface { font-size: 11px; }
 .crimface, .crimface--jason, .crimface--lucia, .crim__who .crimface, .crimtag--duo .crimface { padding: 0 0 .12em; }
 .crimface { font-size: 17px; } .crim__who .crimface { font-size: 23px; } .crimduo .crimface { font-size: 18px; } .crimtag--duo .crimface { font-size: 13px; }
+/* Jason e Lucia (quinta versione, 26/11): cerchio pieno chiaro, lettera nel carattere normale in grassetto. Il carattere dei titoloni a questa misura non si leggeva. */
+.crimface, .crimface--jason, .crimface--lucia, .crim__who .crimface, .crimtag--duo .crimface { font-family: var(--font-text, inherit); font-weight: 800; padding: 0; letter-spacing: 0; }
+.crimface { font-size: 13px; } .crim__who .crimface { font-size: 16px; } .crimduo .crimface { font-size: 14px; } .crimtag--duo .crimface { font-size: 10px; }
