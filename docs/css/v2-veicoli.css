@@ -10,9 +10,9 @@
 .vclass--noimg { background: radial-gradient(120% 90% at 100% 0%, hsl(var(--h) 85% 45% / .55), transparent 60%), linear-gradient(160deg, hsl(var(--h) 60% 22%), #14111b 85%); border-color: hsl(var(--h) 80% 55% / .5); }
 .vclass__ico { position: absolute; right: -8%; top: 8%; width: 62%; height: 62%; z-index: -2; color: #fff; opacity: .13; transform: rotate(-8deg); }
 .vclass__text { display: grid; gap: 2px; min-width: 0; }
-.vclass__name { font-size: 1.2rem; color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
-.vclass .vclass__note { color: rgba(255, 255, 255, .78); font-size: .8rem; -webkit-line-clamp: 2; }
-.vclass__n { position: absolute; top: 10px; right: 10px; padding: 2px 10px; border-radius: 999px; background: rgba(10, 8, 16, .62); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); border: var(--hair) solid rgba(255, 255, 255, .22); font: italic 600 1.05rem var(--font-display); color: #fff; }
+.vclass__name { font-size: var(--fs-lg); color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+.vclass .vclass__note { color: rgba(255, 255, 255, .78); font-size: var(--fs-xs); -webkit-line-clamp: 2; }
+.vclass__n { position: absolute; top: 10px; right: 10px; padding: 2px 10px; border-radius: 999px; background: rgba(10, 8, 16, .62); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); border: var(--hair) solid rgba(255, 255, 255, .22); font: italic 600 var(--fs-md) var(--font-display); color: #fff; }
 .vclass__n span { font-size: .85em; opacity: .7; }
 .vclass .vbar { height: 4px; background: rgba(255, 255, 255, .2); }
 .vclass .vbar i { box-shadow: 0 0 8px var(--accent); }
@@ -26,8 +26,8 @@
 .vhead--img .vclass__count, .vhead--img .vclass__count b { color: #fff; }
 .vhead--img .vbar { background: rgba(255, 255, 255, .2); }
 html[data-posture="closed"] .vclass { aspect-ratio: 1 / 1; padding: 10px; }
-html[data-posture="closed"] .vclass__name { font-size: 1.1rem; }
-html[data-posture="closed"] .vclass .vclass__note { font-size: .74rem; }
+html[data-posture="closed"] .vclass__name { font-size: var(--fs-lg); }
+html[data-posture="closed"] .vclass .vclass__note { font-size: var(--fs-xs); }
 .vgarage .keys { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--s-1)); padding: 2px var(--s-1); }
 .vgarage .keys::-webkit-scrollbar { display: none; }
 .vgarage .key { flex: 0 0 auto; white-space: nowrap; }

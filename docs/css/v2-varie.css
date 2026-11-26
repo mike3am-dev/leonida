@@ -8,27 +8,27 @@
 .reward[data-tone="orange"] { --tone: var(--orange); }
 .reward[data-tone="gold"] { --tone: #e2a93b; }
 .reward .dnp__badge { flex: none; }
-.reward__t { line-height: 1.35; font-size: .95rem; }
+.reward__t { line-height: 1.35; font-size: var(--fs-md); }
 .notebook__rewards { padding-top: var(--s-3); border-top: var(--hair) dashed var(--rule-strong); }
 /* Varianti uniche nella scheda dell'arma (21/11, chat Caccia) */
 .uvar-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .uvar { display: grid; gap: 3px; padding: 10px 12px; border-radius: 14px; background: var(--bg-2); border-left: 3px solid var(--accent); }
-.uvar__name { font-family: var(--font-display); font-style: italic; font-weight: 600; font-size: 1.05rem; }
+.uvar__name { font-family: var(--font-display); font-style: italic; font-weight: 600; font-size: var(--fs-md); }
 .uvar__how { color: var(--ink-2); font-size: var(--fs-sm); line-height: 1.4; }
 .uvar__stats { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 2px; font-size: var(--fs-xs); color: var(--ink-2); }
 .uvar__stat b { color: var(--ink); font-weight: 600; }
-.uvar__stat i { font-style: normal; margin-left: 2px; font-size: .7rem; }
+.uvar__stat i { font-style: normal; margin-left: 2px; font-size: var(--fs-2xs); }
 .uvar__stat.is-up i { color: var(--teal); }
 .uvar__stat.is-down i { color: #ff5a5a; }
 .uvars__sum { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; cursor: pointer; list-style: none; padding: 2px 0; }
 .uvars__sum::-webkit-details-marker { display: none; }
-.uvars__sum::after { content: "›"; color: var(--accent); font-size: 1.3rem; line-height: 1; transition: transform .2s; }
+.uvars__sum::after { content: "›"; color: var(--accent); font-size: var(--fs-tl); line-height: 1; transition: transform .2s; }
 .uvars[open] .uvars__sum::after { transform: rotate(90deg); }
 .uvars__sum .fsec__t { margin: 0; }
 .uvars__sum .small { margin-left: auto; }
 .uvars[open] .uvar-list { margin-top: var(--s-2); }
 /* La banda: chi ha finito la storia (chat Bug, 21/11) */
-.chip--fine { flex: none; background: #f4c542; color: #1d1726; border-color: #f4c542; font-size: 11px; font-weight: 700; padding: 1px 8px; vertical-align: 2px; }
+.chip--fine { flex: none; background: #f4c542; color: #1d1726; border-color: #f4c542; font-size: var(--fs-2xs); font-weight: 700; padding: 1px 8px; vertical-align: 2px; }
 /* Pubblicazione 21/11: parole lunghe nei titoli delle notizie («dell'intrattenimento») vanno a capo col trattino invece di uscire dalla card */
 .cardx__title, .hero__text h1 { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
 .cmeta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }

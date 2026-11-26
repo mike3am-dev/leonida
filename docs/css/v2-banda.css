@@ -9,11 +9,11 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .binfo .lede { margin: 0 0 var(--s-3); }
 .binfo__list { list-style: none; margin: var(--s-3) 0; padding: 0; display: grid; gap: 6px; }
 .binfo__list li { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: baseline; }
-.binfo__list b { font: italic 600 1.2rem var(--font-display); color: var(--accent); }
+.binfo__list b { font: italic 600 var(--fs-lg) var(--font-display); color: var(--accent); }
 /* Avvisi della banda in cima a Gioca, e pallino sulla voce Banda (27/11) */
 .avvisi { margin-bottom: var(--s-4); padding: var(--s-3) var(--s-4); border-radius: var(--radius); background: linear-gradient(135deg, color-mix(in srgb, var(--magenta) 16%, var(--paper)), var(--paper) 70%); border: 1px solid color-mix(in srgb, var(--magenta) 45%, var(--rule)); box-shadow: var(--shadow); }
 .avvisi__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-.avvisi__x { width: 32px; height: 32px; margin-right: -8px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.avvisi__x { width: 32px; height: 32px; margin-right: -8px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); font-size: var(--fs-tl); line-height: 1; cursor: pointer; }
 .avvisi__row { display: grid; grid-template-columns: 32px minmax(0, 1fr) 16px; gap: 10px; align-items: center; padding: 8px 0; color: var(--ink); text-decoration: none; line-height: 1.3; }
 .avvisi__row + .avvisi__row { border-top: var(--hair) solid var(--rule); }
 .avvisi__ico { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: color-mix(in srgb, var(--magenta) 18%, transparent); color: var(--magenta); }
@@ -24,7 +24,7 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .avvisi__go { width: 14px; height: 14px; color: var(--ink-3); }
 /* Scatti: le foto con spoiler stanno sotto la polvere magica, non più sfocate (27/11) */
 .shot.is-spoiler img { filter: none; transform: none; }
-.shot__sp { position: absolute; left: 8px; top: 8px; padding: 2px 9px; border-radius: 999px; background: rgba(10, 8, 16, .6); color: #fff; font-size: 11px; font-weight: 700; pointer-events: none; }
+.shot__sp { position: absolute; left: 8px; top: 8px; padding: 2px 9px; border-radius: 999px; background: rgba(10, 8, 16, .6); color: #fff; font-size: var(--fs-2xs); font-weight: 700; pointer-events: none; }
 /* Scelte a pastiglie nei fogli degli Scatti (zona, spoiler) al posto delle tendine */
 .picks { display: flex; flex-wrap: wrap; gap: 8px; }
 .pick { min-height: 40px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--rule-strong); background: var(--paper); color: var(--ink-2); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
@@ -43,16 +43,16 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .memo__stars i.is-on svg { fill: var(--ink); stroke: var(--ink); opacity: 1; animation: memo-blink 1.2s steps(2, jump-none) 2; }
 .memo__stars.is-hot i.is-on svg { fill: #ff4d5e; stroke: #ff4d5e; filter: drop-shadow(0 0 4px rgba(255, 77, 94, .6)); }
 @media (prefers-reduced-motion: reduce) { .memo__stars i.is-on svg { animation: none; } }
-.memo__x { grid-row: 1; grid-column: 2; width: 30px; height: 30px; margin: -6px -2px -6px 0; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); font-size: 1.25rem; line-height: 1; cursor: pointer; }
-.memo__t { grid-column: 1 / -1; margin: 4px 0 2px; padding-right: 6px; font-family: var(--font-display); font-style: italic; font-size: .98rem; line-height: 1.3; color: var(--ink); }
-.memo__go { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 0; border: 0; background: transparent; color: var(--magenta); font: inherit; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; cursor: pointer; }
+.memo__x { grid-row: 1; grid-column: 2; width: 30px; height: 30px; margin: -6px -2px -6px 0; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); font-size: var(--fs-lg); line-height: 1; cursor: pointer; }
+.memo__t { grid-column: 1 / -1; margin: 4px 0 2px; padding-right: 6px; font-family: var(--font-display); font-style: italic; font-size: var(--fs-md); line-height: 1.3; color: var(--ink); }
+.memo__go { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 0; border: 0; background: transparent; color: var(--magenta); font: inherit; font-size: var(--fs-xs); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; cursor: pointer; }
 .memo__go svg { width: 13px; height: 13px; }
 /* Stesso carattere degli avvisi «Dalla banda»: la personalità sta nella frase e nelle stelle, non nel font (Mike, 26/11) */
-.memo__t { font-family: inherit; font-style: normal; font-size: 1rem; line-height: 1.35; }
+.memo__t { font-family: inherit; font-style: normal; font-size: var(--fs-md); line-height: 1.35; }
 .cmpb__crime > span:last-child .crimduo > span { justify-content: flex-end; }
 /* Confronto della banda (26/11): barre più spesse, la tua rosa e la sua verde acqua, col pallino accanto ai nomi */
 .cmpb { margin-bottom: 0; }
-.cmpb__head { align-items: center; font-size: 1rem; }
+.cmpb__head { align-items: center; font-size: var(--fs-md); }
 .cmpb__head > span { display: inline-flex; align-items: center; gap: 7px; }
 .cmpb__head > span:last-child { justify-content: flex-end; }
 .cmpb__dot { width: 11px; height: 11px; border-radius: 50%; flex: none; }
@@ -64,7 +64,7 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .cmpb__bars .bbar { height: 9px; border-radius: 5px; background: color-mix(in srgb, var(--ink) 9%, transparent); }
 .cmpb__bars .bbar i { min-width: 9px; border-radius: 5px; }
 .cmpb__bars .bbar:last-child i { background: var(--teal); }
-.cmpb__n { font-size: 1.05rem; }
+.cmpb__n { font-size: var(--fs-md); }
 .cmpb__lab { display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
 .cmpb__lab svg { width: 14px; height: 14px; color: var(--ink-3); }
 .cmpb__crime { padding: 4px 0 12px; }
