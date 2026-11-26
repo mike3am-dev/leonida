@@ -4,7 +4,7 @@
  */
 import { db } from '../data.js';
 import { esc, statusChip } from '../ui/dom.js';
-import { vis } from './shared.js';
+import { vis, thumbImg } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { allSongs, songRow } from './playlist.js';
 
@@ -19,7 +19,8 @@ const COLORS = {
 };
 const colorOf = (r) => (/^#[0-9a-f]{6}$/i.test(r.color || '') ? r.color : COLORS[r.id] || '#ff3d8b');
 const initials = (name) => name.replace(/\b(FM|Radio|The)\b/gi, '').trim().split(/\s+/).map((w) => w[0]).join('').slice(0, 3).toUpperCase() || name.slice(0, 2).toUpperCase();
-const logo = (r) => (r.image ? `<img src="${esc(r.image)}" ${r.imageUrl ? `data-fallback="${esc(r.imageUrl)}"` : ''} alt="" loading="lazy">` : '');
+// loghi piccoli: la miniatura trasparente (mini-a), mai il PNG intero (29/11)
+const logo = (r) => (r.image ? thumbImg(r.image, r.imageUrl, 'mini-a') : '');
 
 /** Le stazioni vere (la voce di riepilogo «Altre stazioni e podcast» sta a parte) */
 export const stations = () => vis(db.radio).filter((r) => r.id !== 'rad-altre');

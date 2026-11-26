@@ -3,7 +3,7 @@ import { db, byId, actNum } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc, fmtDate, relTime, statusChip } from '../ui/dom.js';
 import { showSheet } from '../ui/sheet.js';
-import { stats, districtStats, currentMission, nextMission, vis, sectionOf, missionActLabel, isMet, isFound, face } from './shared.js';
+import { stats, districtStats, currentMission, nextMission, vis, sectionOf, missionActLabel, isMet, isFound, face, thumbImg } from './shared.js';
 import { currentAct } from './missioni.js';
 import { newsImgTag } from './novita.js';
 import { cup } from './trofei.js';
@@ -97,7 +97,7 @@ export function render() {
 
     <section class="block">
       <div class="block__head"><span class="kicker">Regioni scoperte · ${foundCount} / ${zones.length}</span></div>
-      <div class="zonestrip">${zones.map(({ d, s: z, found }) => `<button type="button" class="zcard ${found ? 'is-found' : 'is-locked'}" data-home-zone="${esc(d.id)}">${d.image ? `<img src="${esc(d.image)}" alt="" loading="lazy">` : ''}<span class="zcard__veil"></span><span class="zcard__text"><b>${esc(d.name.replace(' National Park', ''))}</b><small>${found ? (z.total ? `${z.done} / ${z.total} fatti` : 'scoperto') : 'da scoprire'}</small>${found ? `<i class="progress"><i style="--p:${z.pct}%"></i></i>` : ''}</span></button>`).join('')}</div>
+      <div class="zonestrip">${zones.map(({ d, s: z, found }) => `<button type="button" class="zcard ${found ? 'is-found' : 'is-locked'}" data-home-zone="${esc(d.id)}">${d.image ? thumbImg(d.image, null, 'mini-m') : ''}<span class="zcard__veil"></span><span class="zcard__text"><b>${esc(d.name.replace(' National Park', ''))}</b><small>${found ? (z.total ? `${z.done} / ${z.total} fatti` : 'scoperto') : 'da scoprire'}</small>${found ? `<i class="progress"><i style="--p:${z.pct}%"></i></i>` : ''}</span></button>`).join('')}</div>
     </section>
 
     ${notesCard(st)}

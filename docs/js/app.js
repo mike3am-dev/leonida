@@ -42,6 +42,8 @@ import * as cloud from './store/cloud.js';
 window.__LEONIDA_VERSION__ = 'v2.1.0';
 
 const $ = (id) => document.getElementById(id);
+// iPhone/iPad: classe «ios» sulla pagina, per togliere gli effetti che su Safari costano centinaia di MB (29/11)
+if (/iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) document.documentElement.classList.add('ios');
 let currentRender = null;
 let lastKey = '';
 
@@ -231,9 +233,32 @@ function render(match, { dir, refresh } = {}) {
 /* Safari su iPhone a volte non carica le immagini «lazy» dentro riquadri che scorrono (pagina, fascicolo, strisce orizzontali):
    quando entrano nello schermo (con un margine) le carichiamo noi. */
 let kickT = null;
+/** Nitidezza garantita (Mike, 29/11: «mai sgranate»). Le miniature servono a non riempire la memoria dell'iPhone, ma se su questo
+ *  schermo (densità ×3 iPhone, ×2 Mac, Duo aperto…) la miniatura è più piccola del riquadro in cui si vede, si passa da soli alla
+ *  foto originale (la prima della catena data-fallback che non è una miniatura). Fuori la mappa, che ha regole sue. */
+const LADDER = [['mini', 160], ['mini-m', 480], ['mini-l', 1138]];   // mini-l: lato corto 640
+function sharpen(im) {
+  const src = im.currentSrc || im.src || '';
+  const m = /^(.*\/assets\/img\/)(mini(?:-[mla])?)\/(.+)$/.exec(src);
+  if (!m || !im.naturalWidth || im.closest('.mapboard')) return;
+  const r = im.getBoundingClientRect(); if (!r.width || !r.height) return;
+  const fit = getComputedStyle(im).objectFit, sx = r.width / im.naturalWidth, sy = r.height / im.naturalHeight;
+  const need = (fit === 'contain' || fit === 'scale-down' ? Math.min(sx, sy) : Math.max(sx, sy)) * (devicePixelRatio || 1);
+  if (need <= 1.1) return;   // la miniatura basta: nitida
+  // un gradino alla volta: la miniatura più piccola che basta (se manca, il 404 passa alla catena data-fallback = originale)
+  // si sale di un gradino; al caricamento si ricontrolla, e se non basta ancora si sale di nuovo
+  const cur = LADDER.findIndex(([f]) => f === m[2]), want = Math.max(im.naturalWidth, im.naturalHeight) * need;
+  const step = cur >= 0 && LADDER.slice(cur + 1).find(([f, side], k, all) => f === 'mini-l' || side >= want * 0.95);
+  if (step) { im.src = `${m[1]}${step[0]}/${m[3].replace(/\.png$/, '.jpg')}`; return; }
+  // nessuna miniatura basta: la foto originale (la prima della catena che non è una miniatura)
+  const chain = (im.dataset.fallback || '').split('|').filter(Boolean);
+  const i = chain.findIndex((u) => !/\/assets\/img\/mini(-[mla])?\//.test(u)); if (i < 0) return;
+  im.dataset.fallback = chain.slice(i + 1).join('|'); if (!im.dataset.fallback) delete im.dataset.fallback;
+  im.src = chain[i];
+}
 function kickImages() {
   clearTimeout(kickT); kickT = setTimeout(() => {
-    for (const im of document.querySelectorAll('img:not(.is-loaded)')) if (im.complete && im.naturalWidth) im.classList.add('is-loaded');
+    for (const im of document.querySelectorAll('img:not(.is-loaded)')) if (im.complete && im.naturalWidth) { im.classList.add('is-loaded'); sharpen(im); }
     const H = innerHeight, W = innerWidth;
     for (const im of document.querySelectorAll('img[loading="lazy"]')) {
       // la mappa intera sta tutta «sullo schermo» rimpicciolita: forzarle faceva partire centinaia di foto insieme (29/11)
@@ -251,7 +276,9 @@ function bindGlobal() {
   // Immagini mancanti: spariscono senza icona rotta
   // (se ha un'alternativa online in data-fallback, prima prova quella)
   // Le foto compaiono solo quando sono arrivate per intero (Safari altrimenti ne lascia disegnata solo una parte)
-  document.addEventListener('load', (e) => { if (e.target?.tagName === 'IMG') e.target.classList.add('is-loaded'); }, true);
+  document.addEventListener('load', (e) => { if (e.target?.tagName === 'IMG') { e.target.classList.add('is-loaded'); sharpen(e.target); } }, true);
+  // Il Duo che si apre, la finestra del Mac che si allarga: le foto già caricate si ricontrollano
+  let sharpT = null; addEventListener('resize', () => { clearTimeout(sharpT); sharpT = setTimeout(() => document.querySelectorAll('img.is-loaded').forEach(sharpen), 300); });
   document.addEventListener('error', (e) => {
     const im = e.target; if (im?.tagName !== 'IMG') return;
     // data-fallback può avere più indirizzi separati da «|»: si provano in ordine (miniatura → foto locale → copia online)

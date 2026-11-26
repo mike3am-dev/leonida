@@ -37,15 +37,63 @@ for x in L('districts.json'):
 for x in L('vehicles.json'):
     if x.get('image'): small.add(x['image']); medium.add(x['image'])
 
+# Schede grandi (personaggi, 200-400 px sullo schermo): mini-l 720 px, nitide su iPhone e un quarto del peso (29/11)
+large = set()
+for x in L('characters.json'):
+    if x.get('image'): large.add(x['image'])
+# Armi: righe e confronto (64 px): mini
+for x in L('weapons.json'):
+    if x.get('image'): small.add(x['image'])
+
+# Novità: le foto delle notizie e delle guide sono prese dai dati collegati (personaggi, regioni, luoghi) o da foto fisse in novita.js:
+# schede piccole mini-m, apertura grande mini-l (29/11: la pagina arrivava a ~190 MB di foto intere)
+import re
+def walk(v):
+    if isinstance(v, dict):
+        for x in v.values(): yield from walk(x)
+    elif isinstance(v, list):
+        for x in v: yield from walk(x)
+    elif isinstance(v, str) and v.startswith(IMG): yield v
+news = set()
+for f in ('news.json', 'tips.json', 'teorie.json'):
+    try: news.update(walk(json.load(open(D + 'data/' + f))))
+    except FileNotFoundError: pass
+for f in ('characters.json', 'districts.json'):
+    for x in L(f):
+        if x.get('image'): news.add(x['image'])
+for x in L('luoghi.json'):
+    if (x.get('hero') or {}).get('local'): news.add(x['hero']['local'])
+news.update(re.findall(r"assets/img/[^'\"`)]+", open(D + 'js/views/novita.js').read()))
+medium |= news; large |= news
+# Radio: loghi (PNG trasparenti) in mini-a, PNG 360 px con la trasparenza
+alpha = set()
+for x in L('radio.json'):
+    if x.get('image'): alpha.add(x['image'])
+
 def make(src, folder, side, q):
     if not src.startswith(IMG): return 0
     f = D + src
     if not os.path.exists(f): return 0
-    out = D + IMG + folder + '/' + os.path.splitext(src[len(IMG):])[0] + '.jpg'
+    out = D + IMG + folder + '/' + os.path.splitext(src[len(IMG):])[0] + ('.png' if folder == 'mini-a' else '.jpg')
     if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(f): return 0
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    im = Image.open(f).convert('RGB'); im.thumbnail((side, side), Image.LANCZOS); im.save(out, 'JPEG', quality=q, optimize=True)
+    if folder == 'mini-l':
+        im = Image.open(f).convert('RGB'); k = 640 / min(im.size)
+        if k < 1: im = im.resize((round(im.size[0] * k), round(im.size[1] * k)), Image.LANCZOS)
+        im.save(out, 'JPEG', quality=q, optimize=True)
+    elif folder == 'mini-a':
+        im = Image.open(f).convert('RGBA'); im.thumbnail((side, side), Image.LANCZOS); im.save(out, 'PNG', optimize=True)
+    else:
+        im = Image.open(f).convert('RGB'); im.thumbnail((side, side), Image.LANCZOS); im.save(out, 'JPEG', quality=q, optimize=True)
     return 1
-n = sum(make(s, 'mini', 160, 72) for s in sorted(small)) + sum(make(s, 'mini-m', 480, 76) for s in sorted(medium))
-tot = sum(os.path.getsize(os.path.join(r, f)) for folder in ('mini', 'mini-m') for r, _, fs in os.walk(D + IMG + folder) for f in fs)
+# Ogni foto con una miniatura ha anche le taglie più grandi: l'app sale di un gradino alla volta finché è nitida
+# su quello schermo (iPhone ×3, Duo, Mac ×2), e passa all'originale solo se nemmeno 720 px bastano (29/11)
+medium |= small
+# mini-l solo dove servono schede grandi (personaggi, veicoli, notizie, regioni e luoghi): lato CORTO 640 px,
+# così anche una foto verticale ritagliata in un riquadro largo resta nitida su iPhone (×3)
+for x in L('vehicles.json'):
+    if x.get('image'): large.add(x['image'])
+large |= news
+n = sum(make(s, 'mini', 160, 72) for s in sorted(small)) + sum(make(s, 'mini-m', 480, 76) for s in sorted(medium)) + sum(make(s, 'mini-l', 720, 80) for s in sorted(large)) + sum(make(s, 'mini-a', 360, 0) for s in sorted(alpha))
+tot = sum(os.path.getsize(os.path.join(r, f)) for folder in ('mini', 'mini-m', 'mini-l', 'mini-a') for r, _, fs in os.walk(D + IMG + folder) for f in fs)
 print(f'miniature nuove: {n} · in tutto {tot / 1e6:.1f} MB')

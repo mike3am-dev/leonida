@@ -58,7 +58,7 @@ export function renderPersonaggi(params, query = {}) {
     return { left: '', right, show: 'right', accent: secP.accent, title: c.name };
   }
   const card = (x) => `<a class="cardx cardx--person" href="#/personaggi/${esc(x.id)}">
-    <div class="cardx__img cardx__img--face">${face(x)}</div>
+    <div class="cardx__img cardx__img--face">${face(x, { size: 'mini-l' })}</div>
     <div class="cardx__body"><div class="cardx__title">${esc(x.name)}</div><div class="cardx__meta">${esc(x.role || '')}${srcNote(x)}</div></div></a>`;
   const used = new Set();
   const groupHtml = GROUPS.map(([emoji, title, sub, ids]) => {
@@ -73,7 +73,7 @@ export function renderPersonaggi(params, query = {}) {
     <input class="input" type="search" placeholder="Cerca un personaggio…" value="${esc(q)}" data-char-q aria-label="Cerca un personaggio" style="margin-bottom:var(--s-3)">
     ${haveFilter(have, (v) => `#/personaggi${v ? '?have=' + v : ''}`, { yes: 'Incontrati', no: 'Da incontrare' })}
     ${q ? `<div class="cards">${chars.map(card).join('') || '<p class="muted small">Nessuno.</p>'}</div>` : `<div class="group-head"><span class="group-head__emoji" aria-hidden="true">⭐</span><div><h2>Protagonisti</h2><p>Jason e Lucia: due vite legate da un colpo andato storto.</p></div></div>
-    <div class="castboard">${chars.filter((x) => x.isProtagonist).map((x, i) => `<a class="castboard__panel castboard__panel--static" href="#/personaggi/${esc(x.id)}">${face(x, { lazy: false })}<span class="castboard__veil"></span><span class="castboard__text"><span class="castboard__name">${esc(x.name)}</span><span class="castboard__role">${esc(x.role || '')}</span></span></a>`).join('')}</div>
+    <div class="castboard">${chars.filter((x) => x.isProtagonist).map((x, i) => `<a class="castboard__panel castboard__panel--static" href="#/personaggi/${esc(x.id)}">${face(x, { lazy: false, size: 'mini-l' })}<span class="castboard__veil"></span><span class="castboard__text"><span class="castboard__name">${esc(x.name)}</span><span class="castboard__role">${esc(x.role || '')}</span></span></a>`).join('')}</div>
     ${groupHtml}
     ${rest.length ? `<div class="group-head"><span class="group-head__emoji" aria-hidden="true">👥</span><div><h2>Altri</h2></div></div><div class="cards">${rest.map(card).join('')}</div>` : ''}`}`;
   return { left, right: '', show: 'left', accent: secP.accent, title: 'Personaggi' };
