@@ -69,6 +69,40 @@ Come si fa da ora:
 - **Progresso / Veicoli:** sei schede, Auto · Motocicli, quad e bici · Imbarcazioni · Velivoli · Servizio · Speciali. Le Auto hanno 9 classi; ogni classe ha una frase e «Scoperti X / Y»: **Coupé** «Auto per passeggeri, agili e compatte» 18; **Veicoli muscle** «Veicoli rumorosi, potenti e dallo stile aggressivo» 26. Le altre 7 classi e i totali delle altre schede: da chiedere a Mike o cercare.
 - **Scheda del veicolo:** nome col modello prima dell'anno («Vapid Ganado '70»), frase del gioco («Muscle truck potente con profilo aggressivo e pianale lungo»), «Statistiche del modello base»: Velocità, Accelerazione, **Manovrabilità sull'asfalto**, **Manovrabilità fuoristrada**, Robustezza (0-10, un decimale), più «Valutazione» con due numeri (330 e 458 per il Ganado, icone asfalto/fuoristrada?). Le barre del Ganado coincidono con le nostre (4,7 · 5,3 · 3,6 · 4,5 · 3,0): i `stats` che abbiamo sono quelli del gioco.
 
+## Cosa manca alla fine del giro del 26/11 mattina (giro 14, dai buchi + seconda passata)
+Buchi prima:
+    Personaggi        34  senza foto (su 224)
+    Personaggi         9  senza primo incontro (firstMissionId) (su 224)
+    Personaggi        31  da verificare (su 224)
+    Missioni         133  senza titolo italiano (su 186)
+    Armi               1  senza statistiche (su 71)
+    Armi               8  senza prezzo (su 71)
+    Veicoli          163  senza dove trovarlo (su 547)
+    Veicoli            1  senza foto (su 547)
+    Collezionabili    65  Fenicotteri della cocaina: 60 su 125 (su 125)
+    Collezionabili    27  Stili: 52 su 79 (su 79)
+    Trofei             1  senza consiglio verificato (su 55)
+    Mappa            440  punti senza coordinate (su 650)
+Buchi dopo:
+    Personaggi        47  senza foto (su 238)
+    Personaggi         3  senza primo incontro (firstMissionId) (su 238)
+    Personaggi        35  da verificare (su 238)
+    Missioni         133  senza titolo italiano (su 191)
+    Armi               1  senza statistiche (su 71)
+    Armi               7  senza prezzo (su 71)
+    Veicoli          143  senza dove trovarlo (su 558)
+    Veicoli            1  senza foto (su 558)
+    Collezionabili    47  Fenicotteri della cocaina: 78 su 125 (su 125)
+    Collezionabili     9  Stili: 70 su 79 (su 79)
+    Mappa            440  punti senza coordinate (su 650)
+- Primo controllo del prossimo giro: registro caricamenti di gta.wiki (`list=logevents&letype=upload`, file «-GTAVI-Portrait») per le foto dei personaggi; sitemap IGN con date (pagine per veicolo di spicco pubblicate di notte); confronto della Open GTA 6 Map (`raw.githubusercontent.com/fbritoferreira/gta6/main/public/data/locations.json`) con la copia del giro prima (ieri +1000 punti: fenicotteri, orologi, riviste, meteoriti 111 contro i nostri 76).
+- Personaggi: 47 senza foto (i 16 nuovi dai titoli di coda nelle guide si vedono solo di sfuggita); ~36 nomi dei titoli di coda ancora senza ruolo noto (capitoli 4-5, incontri casuali).
+- Missioni: 133 titoli italiani; i tre canali italiani sono fermi al capitolo 3 (ID per i feed RSS nel rapporto di STATO); YouTube blocca dopo ~10 richieste.
+- Veicoli: 143 senza posto (traffico, polizia, aerei, barche); 178 veicoli di spicco senza prezzo (l'hub IGN ne copre 84). IGN Standout_Vehicles: `__NEXT_DATA__` con lz-string, basta curl. 12 voci IGN che non corrispondono a nostri veicoli di spicco: forse spicco mancanti (abbiamo 243, il gioco 280).
+- Armi: 7 «senza prezzo» non si vendono (si raccolgono/regali): non sono buchi veri; accessori con prezzo solo per la SM-69 (Nerd's Chalk).
+- Menu Progresso fuori dal gioco di Mike: prove a tempo e droni coi nomi inglesi del gioco (schermate PowerPyx), 6 bande con righe; nomi italiani e ordine dei droni solo dal gioco di Mike; bancomat probabilmente senza totale.
+- Trucchi: 34 sequenze non pubblicate da nessuno; 5 nuove solo da GTA BOOM («da provare»).
+
 ## Cosa manca alla fine del giro del 25/11 sera (giro 13, il primo «dai buchi»)
 Buchi prima (`buchi.mjs`):
     Personaggi        30  senza foto (su 217)
