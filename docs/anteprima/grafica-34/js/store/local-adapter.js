@@ -1,6 +1,7 @@
 import { StorageAdapter } from './adapter.js';
 
-export const STORAGE_KEY = 'leonida:progress:v1';
+import { key } from './prova.js';
+export const STORAGE_KEY = key('leonida:progress:v1');   // in modalità di prova (?prova) è una chiave a parte
 
 /** Salva tutto in localStorage, sotto una chiave versionata. */
 export class LocalAdapter extends StorageAdapter {

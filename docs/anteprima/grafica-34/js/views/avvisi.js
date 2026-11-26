@@ -10,7 +10,8 @@ import { esc } from '../ui/dom.js';
 import { summary } from './banda.js';
 import * as progress from '../store/progress.js';
 
-const KEY = 'leonida:avvisi';
+import { key } from '../store/prova.js';
+const KEY = key('leonida:avvisi');
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch { return null; } };
 const write = (s) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {} };
 let pending = null;   // { items: [{ kind, text, href }], snap }

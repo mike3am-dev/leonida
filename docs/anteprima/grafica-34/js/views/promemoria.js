@@ -12,7 +12,8 @@ import { esc } from '../ui/dom.js';
 import { vis } from './shared.js';
 import { typeOf } from './criminale.js';
 
-const KEY = 'leonida:promemoria', DAY = 86400000;
+import { key } from '../store/prova.js';
+const KEY = key('leonida:promemoria'), DAY = 86400000;
 const mem = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
 const save = (m) => { try { localStorage.setItem(KEY, JSON.stringify(m)); } catch {} };
 const on = () => progress.settings().promemoria !== false;

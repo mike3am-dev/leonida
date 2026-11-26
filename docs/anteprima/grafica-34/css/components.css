@@ -2943,3 +2943,4 @@ html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absol
 .memo__t { grid-column: 1 / -1; margin: 4px 0 2px; padding-right: 6px; font-family: var(--font-display); font-style: italic; font-size: .98rem; line-height: 1.3; color: var(--ink); }
 .memo__go { grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 0; border: 0; background: transparent; color: var(--magenta); font: inherit; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; cursor: pointer; }
 .memo__go svg { width: 13px; height: 13px; }
+html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400; opacity: .7; }
