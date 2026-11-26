@@ -60,7 +60,7 @@ export function panelHtml({ compact = false } = {}) {
         <button class="switch" role="switch" aria-checked="${progress.settings().avvisi !== false}" data-switch="avvisi" aria-label="Avvisi dalla banda"></button></div>`}
       ${compact ? '' : `<div class="btn-row"><button class="btn btn--solid" type="button" data-cloud-now>Salva progressi</button>
       <button class="btn btn--ghost" type="button" data-cloud-out>Esci</button></div>`}
-      ${compact ? '' : `<p class="small muted acct__admin">${cloud.isAdmin() ? 'Su questo telefono sei <b>admin</b>: puoi cancellare qualsiasi foto e commento degli Scatti. <button type="button" class="linkbtn small" data-admin-out>Smetti di essere admin</button>' : '<button type="button" class="linkbtn small" data-admin-in>Ho un codice admin</button>'}</p>`}
+      ${compact ? '' : `<p class="small muted acct__admin">${cloud.isAdmin() ? 'Su questo telefono sei <b>admin</b>: puoi cancellare qualsiasi foto e commento degli Scatti e segnare una foto come spoiler. <button type="button" class="linkbtn small" data-admin-out>Smetti di essere admin</button>' : '<button type="button" class="linkbtn small" data-admin-in>Ho un codice admin</button>'}</p>`}
     </div>`;
   }
   return `<form class="acct" data-login-form novalidate>

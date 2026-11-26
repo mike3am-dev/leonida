@@ -58,13 +58,13 @@ const shots = () => [
   { id: 'p4', nick: 'Mike', percorso: 'prova/4.jpg', didascalia: 'La mia prima notte a Vice Beach', zona: 'Vice Beach', spoiler: 0, creato: ago(90), mio: true, likes: 2, piace: false, commenti: 0 }];
 
 /** Le risposte finte al posto di Supabase */
-export async function rpc(fn) {
+export async function rpc(fn, args) {
   await new Promise((r) => setTimeout(r, 150));
   if (fn === 'banda') return [{ nick: 'Mike', sei_tu: true, aggiornato: ago(0), progressi: {} }, ...NOMI.map(([nick, o], i) => ({ nick, sei_tu: false, aggiornato: ago(2 + i * 9), progressi: make(o) }))];
   if (fn === 'scatti_lista') return shots();
   if (fn === 'scatto_commenti') return [{ id: 'c1', nick: 'Lollo', testo: 'Che luce!', creato: ago(4), mio: false }, { id: 'c2', nick: 'Mike', testo: 'Dove l’hai fatta?', creato: ago(3), mio: true }];
   if (fn === 'scatto_piace') return true;
   if (fn === 'scatto_nuovo') return 'p-nuova';
-  if (fn === 'leonida_admin_ok') return false;
+  if (fn === 'leonida_admin_ok') return args?.p_codice === 'provaprova';   // nel link di prova il codice admin è «provaprova»
   return null;   // salvataggi, modifiche, cancellazioni: in prova non succede niente
 }

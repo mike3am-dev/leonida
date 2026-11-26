@@ -77,6 +77,11 @@ Mike vuole provare le anteprime «come un giocatore vero già loggato». `docs/j
 - **Tasti disegnati anche nelle schede di Come si gioca** (Mike, 26/11: «sì, falla»): passi, dettagli e consigli passano da `comandi.keysProse()`, che riconosce anche «Quadrato», «Triangolo», «Cerchio» scritti a parole.
 - **Profilo criminale in Home**: la linguetta di Jason selezionata è verde acqua come la sua J (Lucia resta rosa).
 
+## 0-novies. Poteri admin sugli Scatti (chat Grafica, 26/11, per la 2.2.1) — **sul ramo di sessione `claude/great-turing-94rkcc`, in attesa dell'OK di Mike**
+- L'admin cancellava già foto e commenti di chiunque (attivo in Supabase). **Nuovo**: nella scheda di una foto altrui il pulsante «Spoiler (admin)» apre la scelta No · Capitolo 1–5 · Per tutti (`coverSheet` in `views/scatti.js`, funzione `scatto_copri`).
+- **Supabase: `scatto_copri` NON è ancora attiva** (controllato il 26/11: la funzione non esiste). Mike deve lanciare `scripts/supabase/scatti-spoiler-admin.sql` (11 righe). Finché non lo fa, il pulsante risponde «manca un passaggio in Supabase».
+- Nel link `?prova` il codice admin è «provaprova» (Impostazioni › «Ho un codice admin»).
+
 ## 1. Cos'è, in una riga
 Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Edition), web app installata sull'iPhone Duo di Mike (usata aperta, verticale), pubblicata da GitHub Pages: https://mike3am-dev.github.io/leonida/ . Vanilla HTML/CSS/JS, dati in `docs/data/*.json`, zero build.
 

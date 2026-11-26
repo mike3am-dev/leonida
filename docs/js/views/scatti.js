@@ -133,6 +133,24 @@ function editSheet(s) {
   wirePicks(body); showSheet({ title: 'Modifica la foto', body });
 }
 
+/** Admin: segna la foto di chiunque come spoiler di un capitolo (o per tutti), oppure toglie la sfocatura (Mike, 26/11) */
+function coverSheet(s) {
+  const body = document.createElement('div'); const c = Number(s.spoiler) || 0;
+  const b = (v, l) => `<button type="button" class="pick" data-pick="${v}" aria-pressed="${v === c}">${l}</button>`;
+  body.innerHTML = `<img class="shot-prev" src="${esc(cloud.photoUrl(s.percorso))}" alt="">
+    <form data-shot-cover-form>
+      <div class="field"><span>Foto di ${esc(s.nick)}: contiene spoiler?</span><input type="hidden" name="sp" value="${c}"><div class="picks" data-picks="sp">${b(0, 'No')}${[1, 2, 3, 4, 5].map((n) => b(n, `Capitolo ${n}`)).join('')}${b(COVER, 'Per tutti')}</div></div>
+      <p class="small muted">Capitolo: resta sfocata per chi non l'ha ancora finito. Per tutti: sfocata per chiunque.</p>
+      <button class="btn btn--accent btn--block" type="submit">Salva</button>
+    </form>`;
+  body.querySelector('form').addEventListener('submit', async (e) => {
+    e.preventDefault(); const v = Number(e.currentTarget.sp.value); const btn = e.currentTarget.querySelector('[type=submit]'); btn.disabled = true;
+    try { await cloud.call('scatto_copri', { p_id: s.id, p_spoiler: v, p_codice: cloud.adminCode() || null }); s.spoiler = v; closeSheet(); toast(v === COVER ? 'Foto sfocata per tutti' : v ? `Segnata come spoiler del capitolo ${v}` : 'Sfocatura tolta'); cache = null; load(); }
+    catch (err) { btn.disabled = false; toast(OLD_SERVER.test(String(err?.message)) ? 'Non è ancora attivo: manca un passaggio in Supabase.' : errMsg(err), { ms: 5000 }); }
+  });
+  wirePicks(body); showSheet({ title: 'Spoiler (admin)', body });
+}
+
 async function shotSheet(s) {
   const body = document.createElement('div'); body.className = 'shotview';
   const paint = (comments) => {
@@ -142,7 +160,7 @@ async function shotSheet(s) {
       <div class="btn-row"><button class="btn ${s.piace ? 'btn--accent' : ''} shot-like" type="button" data-like>${heart(s.piace)} ${s.likes}</button>
         <a class="btn btn--ghost" href="${esc(cloud.photoUrl(s.percorso))}" target="_blank" rel="noopener">Apri la foto</a>
         ${s.mio ? '<button class="btn btn--ghost" type="button" data-shot-edit>Modifica</button>' : ''}
-        ${!s.mio && cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-cover>${Number(s.spoiler) ? 'Togli la sfocatura (admin)' : 'Sfoca per tutti (admin)'}</button>` : ''}
+        ${!s.mio && cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-cover>Spoiler (admin)</button>` : ''}
         ${s.mio || cloud.isAdmin() ? `<button class="btn btn--ghost" type="button" data-shot-del style="color:var(--orange)">Cancella${s.mio ? '' : ' (admin)'}</button>` : ''}</div>
       <h3 class="fsec__t">Commenti</h3>
       ${comments === null ? '<p class="muted small">Carico…</p>' : comments.length ? `<ul class="cmts">${comments.map((c) => `<li><b>${esc(c.nick)}</b> <span class="small muted">${esc(when(c.creato))}</span>${c.mio || cloud.isAdmin() ? ` <button type="button" class="linkbtn small" data-cmt-del="${esc(c.id)}">cancella</button>` : ''}<p>${esc(c.testo)}</p></li>`).join('')}</ul>` : '<p class="muted small">Nessun commento: scrivi il primo.</p>'}
@@ -157,10 +175,7 @@ async function shotSheet(s) {
     }
     if (e.target.closest('[data-shot-edit]')) { editSheet(s); return; }
     if (e.target.closest('[data-shot-cover]')) {
-      const v = Number(s.spoiler) ? 0 : COVER;
-      try { await cloud.call('scatto_copri', { p_id: s.id, p_spoiler: v, p_codice: cloud.adminCode() || null }); s.spoiler = v; revealed.add(s.id); reload(); toast(v ? 'Foto coperta per tutti' : 'Sfocatura tolta'); document.dispatchEvent(new CustomEvent('leonida:rerender')); }
-      catch (err) { toast(errMsg(err)); }
-      return;
+      coverSheet(s); return;
     }
     if (e.target.closest('[data-shot-del]')) {
       if (!confirm(s.mio ? 'Sei sicuro? La foto sparisce per tutti, con i suoi commenti, e non si può recuperare.' : `Sei sicuro di cancellare la foto di ${s.nick}? Sparisce per tutti e non si può recuperare.`)) return;
