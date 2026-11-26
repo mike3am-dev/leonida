@@ -1,7 +1,7 @@
 /** News: notiziario editoriale (notizie con foto) + guide (articoli), in formato rivista */
 import { db, byId, TYPE_ROUTE } from '../data.js';
 import { esc, statusChip, fmtDate } from '../ui/dom.js';
-import { sectionHead, backLink, hero, acc, vis, sectionOf, extrasHtml } from './shared.js';
+import { sectionHead, backLink, hero, acc, vis, sectionOf, extrasHtml, mini } from './shared.js';
 import { img } from './atlante.js';
 import * as spoiler from '../spoiler.js';
 
@@ -82,13 +82,15 @@ function paras(body = '') {
   }).join('');
 }
 /** <img> con ripiego online per le guide le cui foto non sono ancora state scaricate */
-export function newsImgTag(x) {
+/** size: 'mini-m' nelle schede piccole, 'mini-l' nelle aperture grandi (29/11: con le foto intere la pagina arrivava a ~190 MB) */
+export function newsImgTag(x, size = 'mini-m') {
   const src = newsImage(x); const fb = x._type === 'guida' ? (x.blocks || []).find((b) => b.t === 'img')?.src : null;
-  return `<img src="${esc(src)}" ${fb && fb !== src ? `data-fallback="${esc(fb)}"` : ''} alt="" loading="lazy">`;
+  const chain = [mini(src, size), src, fb].filter((u, i, a) => u && a.indexOf(u) === i);
+  return `<img src="${esc(chain[0])}" ${chain.length > 1 ? `data-fallback="${esc(chain.slice(1).join('|'))}"` : ''} alt="" loading="lazy" decoding="async">`;
 }
 /** Apertura da prima pagina: foto grande, titolo enorme, timbro inclinato */
 const frontpage = (x) => `<a class="frontpage" href="#/news/${esc(x.id)}">
-    ${newsImgTag(x)}<span class="frontpage__veil"></span>
+    ${newsImgTag(x, 'mini-l')}<span class="frontpage__veil"></span>
     <span class="stamp">${(statusChip(x).match(/>([^<]+)</) || [])[1] || ''}</span>
     <span class="frontpage__text"><span class="frontpage__kicker">${x._type === 'news' ? esc(fmtDate(x.date, { weekday: 'long', day: 'numeric', month: 'long' })) : 'Guida'}${x.outlet ? ' · ' + esc(x.outlet) : ''}</span><span class="frontpage__title">${spoiler.isHidden(x) ? '⚠ Contiene spoiler' : esc(x.title)}</span><span class="frontpage__excerpt">${spoiler.isHidden(x) ? '' : esc((x.body || x.lead || '').slice(0, 180))}…</span></span></a>`;
 const card = (x, wide = false) => `<a class="cardx ${wide ? 'cardx--wide' : ''}" href="#/news/${esc(x.id)}">

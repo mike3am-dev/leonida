@@ -2463,4 +2463,10 @@ html[data-posture="closed"] .dealer--v .vown { width: 34px; height: 34px; right:
 .mapboard img, #app .mapboard img:not(.is-loaded), #app .mapboard img.is-loaded { opacity: 1 !important; animation: none !important; transition: none !important; }
 .mb-here__pulse { left: 50%; top: 50%; transform: translate(-50%, -50%); animation: here-ring 1.8s ease-out infinite; }
 @keyframes here-ring { from { width: 16px; height: 16px; border-color: rgba(46, 196, 182, .9); } to { width: 64px; height: 64px; border-color: rgba(46, 196, 182, 0); } }
+/* iPhone/iPad (classe .ios da app.js, 29/11): due effetti che Safari paga su ogni pagina.
+   1) Il «giro di pagina» animava tutta la pagina: su una pagina lunga (Personaggi è alta 75.000 px) Safari ne fa un unico
+      livello grafico a ×3 per un quarto di secondo, centinaia di MB proprio quando tocchi una voce della barra.
+   2) La grana fissa sopra tutto, con mix-blend-mode, obbliga Safari a ricomporre lo schermo intero a ogni ridisegno. */
+.ios .turn-in, .ios .turn-back { animation: none !important; }
+.ios .grain { display: none; }
 

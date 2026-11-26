@@ -3,7 +3,7 @@ import { db, byId } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc, statusChip, srcBadge } from '../ui/dom.js';
 import { showSheet } from '../ui/sheet.js';
-import { sectionHead, backLink, hero, galleryHtml, vis, sectionOf, extrasHtml, haveFilter, passHave } from './shared.js';
+import { sectionHead, backLink, hero, galleryHtml, vis, sectionOf, extrasHtml, haveFilter, passHave, thumbImg } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { specSheet, WEAPON_AXES } from './specs.js';
 
@@ -89,7 +89,7 @@ function compareSheet(start, { cat = '' } = {}) {
     const groups = [['Nel tuo zaino', cand.filter((w) => o[w.id]).sort((a, b) => (b.class === ref) - (a.class === ref) || byDamage(a, b))],
       [ref ? 'Stessa categoria' : 'Tutte le armi', cand.filter((w) => !o[w.id] && (!ref || w.class === ref))],
       ['Le altre', cand.filter((w) => !o[w.id] && ref && w.class !== ref)]];
-    const item = (w) => `<button type="button" class="cmp__opt" data-cmp-add="${esc(w.id)}"><span class="cmp__optimg">${w.image ? `<img src="${esc(w.image)}" ${w.imageUrl ? `data-fallback="${esc(w.imageUrl)}"` : ''} alt="" loading="lazy">` : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span><span><b>${esc(w.name)}</b><span class="small muted">${esc(classLabel(w))} · danno ${num(w.stats.damage)}</span></span><svg class="cmp__plus" aria-hidden="true"><use href="#i-plus"/></svg></button>`;
+    const item = (w) => `<button type="button" class="cmp__opt" data-cmp-add="${esc(w.id)}"><span class="cmp__optimg">${w.image ? thumbImg(w.image, w.imageUrl, 'mini') : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span><span><b>${esc(w.name)}</b><span class="small muted">${esc(classLabel(w))} · danno ${num(w.stats.damage)}</span></span><svg class="cmp__plus" aria-hidden="true"><use href="#i-plus"/></svg></button>`;
     return `<div class="cmp__picker"><input class="input" type="search" placeholder="Cerca un'arma da aggiungere…" value="${esc(q)}" data-cmp-q aria-label="Cerca un'arma da aggiungere" autocomplete="off" autocorrect="off">
       <div class="cmp__opts">${groups.filter(([, l]) => l.length).map(([t, l]) => `<div class="cmp__label">${esc(t)}</div>${l.map(item).join('')}`).join('') || '<p class="muted small">Nessun\'arma con questo nome tra quelle che hanno le barre del gioco.</p>'}</div></div>`;
   };
@@ -187,7 +187,7 @@ export function render(params, query) {
   const label = cat ? (SLICES.find(([k]) => k === cat) || [])[1] : 'Tutte le armi';
   // Riga di un'arma: la scheda a sinistra, «Confronta» a destra (solo se ha le barre del gioco)
   const item = (w) => `<div class="row wrow"><a class="wrow__main" href="#/armi/${esc(w.id)}">
-      <span class="row__thumb">${w.image ? `<img src="${esc(w.image)}" ${w.imageUrl ? `data-fallback="${esc(w.imageUrl)}"` : ''} alt="" loading="lazy">` : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span>
+      <span class="row__thumb">${w.image ? thumbImg(w.image, w.imageUrl, 'mini') : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span>
       <span><span class="row__title">${esc(w.name)}${favs[w.id] ? ' <svg class="wrow__own" aria-label="nello zaino"><use href="#i-pack"/></svg>' : ''}</span><span class="row__meta">${esc(q ? classLabel(w) : (w.manufacturer || classLabel(w)))}${w.realModel ? ' · ' + esc(w.realModel) : ''}${srcBadge(w)}</span></span></a>
       ${hasStats(w) ? `<button type="button" class="wrow__cmp" data-cmp-open="${esc(w.id)}" aria-label="Confronta ${esc(w.name)}"><svg aria-hidden="true"><use href="#i-compare"/></svg><span>Confronta</span></button>` : `<a class="wrow__go" href="#/armi/${esc(w.id)}" aria-hidden="true" tabindex="-1"><svg><use href="#i-arrow"/></svg></a>`}</div>`;
   const list = (arr) => arr.map(item).join('');
