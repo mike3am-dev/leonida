@@ -111,7 +111,9 @@ export function render() {
 function sideInfo(st) {
   const last = (map, ok) => { let best = null; for (const [id, v] of Object.entries(map || {})) { const it = byId(id); if (!it || (ok && !ok(it))) continue; const t = Date.parse(v) || 0; if (!best || t >= best.t) best = { it, t }; } return best; };
   const tro = last(st.trophies, (x) => x._type === 'trophy'), col = last(st.collectibles, (x) => x._type === 'collectible');
-  const zid = (st.current.districtId && byId(st.current.districtId)) ? st.current.districtId : currentMission()?.districtId; const zone = zid && byId(zid);
+  // Dove sei = la regione della missione in corso, come «Tu sei qui» della mappa. L'ultima regione aperta nella Mappa
+  // (current.districtId) vale solo se non hai una missione in corso: prima vinceva lei e diceva Grassrivers mentre giocavi a Port Gellhorn (Mike, 29/11)
+  const mz = currentMission()?.districtId; const zid = mz && byId(mz) ? mz : (st.current.districtId && byId(st.current.districtId) ? st.current.districtId : null); const zone = zid && byId(zid);
   const when = (b) => (b.t ? esc(relTime(new Date(b.t).toISOString())) : '');
   const row = (icon, label, main, sub, href) => `<${href ? `a href="${href}"` : 'div'} class="pside__row"><svg aria-hidden="true"><use href="#${icon}"/></svg><span class="pside__t"><small>${label}</small><b>${main}</b>${sub ? `<i>${sub}</i>` : ''}</span></${href ? 'a' : 'div'}>`;
   return [
