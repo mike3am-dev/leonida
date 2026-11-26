@@ -85,19 +85,13 @@ function compare(r) {
   const rowsCmp = mine.rows.map((x, i) => { const y = his.rows[i]; return x.total ? [x.name, x.done, y.done, x.total, ''] : [x.name, x.pct, y.pct, 100, '%']; });
   const colls = vis(db.collectibles || []).filter((c) => o.collectibles?.[c.id] && !me.collectibles?.[c.id]);
   const catName = (id) => (db.collectibleCategories || []).find((k) => k.id === id)?.name || '';
-  const tros = vis(db.trophies || []).filter((t) => o.trophies?.[t.id] && !me.trophies?.[t.id]);
-  const byAct = {};
-  for (const m of vis(db.sideMissions || [])) if (o.missions?.[m.id]?.state === 'completata' && me.missions?.[m.id]?.state !== 'completata') { const n = (db.acts || []).find((a) => a.id === m.actId)?.number ?? 0; byAct[n] = (byAct[n] || 0) + 1; }
   const body = document.createElement('div');
-  const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tagLong(me.crime) || '<span class="small muted">non scelto</span>'}</span><span class="small muted">Profilo criminale</span><span>${criminale.tagLong(o.crime) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
+  const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tagLong(me.crime) || '<span class="small muted">non scelto</span>'}</span><span class="small muted">Profilo criminale</span><span>${criminale.tagLong(o.crime, true) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
   body.innerHTML = `<div class="cmpb"><div class="cmpb__head"><span>Tu</span><span></span><span>${esc(r.nick)}</span></div>${crimes}
       ${rowsCmp.map(([l, a, b, t, u]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}${u}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}${u}</span></div>`).join('')}
       ${criminale.hours(me) || criminale.hours(o) ? `<div class="cmpb__row cmpb__row--plain"><span class="cmpb__n">${criminale.hours(me) ? criminale.hours(me) + ' h' : '—'}</span><span class="cmpb__mid"><span class="small">Tempo di gioco</span></span><span class="cmpb__n">${criminale.hours(o) ? criminale.hours(o) + ' h' : '—'}</span></div>` : ''}
-      <p class="small muted">${his.cap > mine.cap ? `È più avanti di te nella storia: capitolo ${his.cap} contro il tuo ${mine.cap || 'iniziale'}.` : his.cap < mine.cap ? `Sei più avanti tu nella storia: capitolo ${mine.cap} contro il suo ${his.cap || 'iniziale'}.` : 'Siete allo stesso capitolo.'}</p></div>
-    ${tros.length ? `<h3 class="fsec__t">Trofei suoi che non hai · ${tros.length}</h3><ul class="banda-miss">${tros.map((t) => `<li>${spoiler.isHidden(t) ? '<span class="muted">Trofeo nascosto</span>' : `<b>${esc(t.name)}</b>`}<span class="small muted">${spoiler.isHidden(t) ? '' : esc(t.description || '')}</span></li>`).join('')}</ul>` : ''}
-    ${Object.keys(byAct).length ? `<h3 class="fsec__t">Missioni facoltative fatte da lui e non da te</h3><p class="small">${Object.entries(byAct).map(([n, k]) => `${n === '0' ? 'Prologo' : `Capitolo ${n}`}: ${k}`).join(' · ')}</p><p class="small muted">Senza nomi, per non rovinarti niente: le trovi nella pagina Missioni, capitolo per capitolo.</p>` : ''}
-    ${!tros.length && !Object.keys(byAct).length ? '<p>Non ha niente che tu non abbia già. Ottimo lavoro.</p>' : ''}`;
-  showSheet({ title: r.sei_tu ? 'Tu' : r.nick, body });
+      <p class="small muted">${his.cap > mine.cap ? `È più avanti di te nella storia: capitolo ${his.cap} contro il tuo ${mine.cap || 'iniziale'}.` : his.cap < mine.cap ? `Sei più avanti tu nella storia: capitolo ${mine.cap} contro il suo ${his.cap || 'iniziale'}.` : 'Siete allo stesso capitolo.'}</p></div>`;
+  showSheet({ title: 'Confronto', body });
 }
 
 export function bind(root, rerender) {

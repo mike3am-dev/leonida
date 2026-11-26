@@ -18,10 +18,10 @@ export const pair = (v) => { const [j, l] = String(v || '').split('|'); return {
 const join = (j, l) => (j === l ? j : `${j}|${l}`);
 export const isSplit = (v) => { const p = pair(v); return !!p.jason && !!p.lucia && p.jason !== p.lucia; };
 export const mine = () => typeOf(pair(progress.get().crime).jason);
-const WHO = [['both', 'Tutti e due'], ['jason', 'Jason'], ['lucia', 'Lucia']];
+const WHO = [['jason', 'Jason'], ['lucia', 'Lucia']];
 // A 20 pixel le due foto non si distinguono: una lettera nel cerchio, J verde acqua e L rosa, si legge subito
 const face = (w, cls = '') => `<span class="crimface crimface--${w} ${cls}" role="img" aria-label="${w === 'jason' ? 'Jason' : 'Lucia'}">${w === 'jason' ? 'J' : 'L'}</span>`;
-let who = 'both', seenSplit = false;
+let who = 'jason', seenSplit = false;
 /** Ore di gioco dichiarate (state.playHours): le legge dal menu Statistiche del gioco e le scrive qui; la banda le vede */
 export const hours = (st = progress.get()) => Math.max(0, Math.round(Number(st.playHours) || 0));
 const setHours = (v) => progress.update((s) => { const n = Math.max(0, Math.min(9999, Math.round(Number(v) || 0))); if (n) s.playHours = n; else delete s.playHours; s.playHoursAt = new Date().toISOString(); });
@@ -52,10 +52,11 @@ export function tag(v) {
   return `<span class="crimtag" style="--c:${esc(t.color)}">${devil(t, 16)}<span class="crimtag__t">${esc(t.name)}</span></span>`;
 }
 /** Per il confronto della banda: per esteso */
-export function tagLong(v) {
+export function tagLong(v, mirror = false) {
   const p = pair(v), a = typeOf(p.jason), b = typeOf(p.lucia);
-  if (a && b && a.id !== b.id) return `<span class="crimduo"><span>${face('jason')}${tag(a.id)}</span><span>${face('lucia')}${tag(b.id)}</span></span>`;
-  return tag(v);
+  // sempre tutti e due, uno sotto l'altro; `mirror` = colonna di destra, speculare (profilo a sinistra, lettera a destra)
+  const row = (w, t) => (t ? `<span>${mirror ? tag(t.id) + face(w) : face(w) + tag(t.id)}</span>` : '');
+  return a || b ? `<span class="crimduo ${mirror ? 'crimduo--r' : ''}">${row('jason', a)}${row('lucia', b)}</span>` : '';
 }
 
 /** Riquadro della Home */
@@ -64,18 +65,17 @@ export function homeCard() {
   const st = progress.get(), p = pair(st.crime), split = isSplit(st.crime);
   if (split) seenSplit = true;
   const canSplit = seenSplit || spoiler.reachedAct() >= 2;   // nel capitolo 1 c'è un profilo solo: niente scelta in più
-  if (!canSplit) who = 'both';
-  const on = (id) => (who === 'jason' ? p.jason === id : who === 'lucia' ? p.lucia === id : p.jason === id || p.lucia === id);
-  const marks = (id) => (split && who === 'both' ? `${p.jason === id ? face('jason', 'crimface--mark') : ''}${p.lucia === id ? face('lucia', 'crimface--mark crimface--r') : ''}` : '');
+  // Dal capitolo 2 si scelgono separatamente, uno e poi l'altro (Mike, 26/11); nel capitolo 1 il profilo è uno solo
+  const w = canSplit ? who : 'both';
+  const on = (id) => p.jason === id || p.lucia === id;
+  const marks = (id) => (canSplit ? `${p.jason === id ? face('jason', 'crimface--mark') : ''}${p.lucia === id ? face('lucia', 'crimface--mark crimface--r') : ''}` : '');
   const a = typeOf(p.jason), b = typeOf(p.lucia);
-  const say = !a && !b ? 'Qual è il tuo nel gioco? Toccalo: la banda lo vede accanto al tuo nome.'
-    : split ? `<span class="crim__two">${face('jason')}<b>${esc(a.name)}</b></span><span class="crim__two">${face('lucia')}<b>${esc(b.name)}</b></span>`
-    : `<b>${esc((a || b).name)}.</b> ${esc((a || b).short)}`;
-  return `<section class="crim" id="profilo-criminale">
+  const say = canSplit ? '' : (!a ? 'Qual è il tuo nel gioco? Toccalo: la banda lo vede accanto al tuo nome.' : '');
+  return `<section class="crim" id="profilo-criminale" data-crim-w="${w}">
       <div class="profile__head"><span class="kicker kicker--accent">Profilo criminale</span><button type="button" class="info-btn" data-crim-info aria-label="Come funzionano profilo criminale e tempo di gioco">i</button></div>
-      ${canSplit ? `<div class="crim__who" role="tablist" aria-label="Di chi è il profilo">${WHO.map(([k, l]) => `<button type="button" role="tab" aria-selected="${who === k}" data-crim-who="${k}">${k === 'both' ? '' : face(k)}${l}</button>`).join('')}</div>` : ''}
+      ${canSplit ? `<div class="crim__who" role="tablist" aria-label="Di chi è il profilo">${WHO.map(([k, l]) => { const t = typeOf(p[k]); return `<button type="button" role="tab" aria-selected="${w === k}" data-crim-who="${k}">${face(k)}<span>${l}<small>${t ? esc(t.name) : 'da scegliere'}</small></span></button>`; }).join('')}</div>` : ''}
       <div class="crim__grid" role="radiogroup" aria-label="Il profilo criminale">${list.map((t) => `<button type="button" class="crim__opt ${on(t.id) ? 'is-on' : ''}" role="radio" aria-checked="${on(t.id)}" data-crime="${esc(t.id)}" style="--c:${esc(t.color)}">${marks(t.id)}${devil(t, 34)}<b>${esc(t.name)}</b></button>`).join('')}</div>
-      <p class="small crim__say">${say}</p>
+      ${say ? `<p class="small crim__say">${say}</p>` : ''}
       <div class="crim__time"><span class="crim__timel"><svg aria-hidden="true"><use href="#i-clock"/></svg>Tempo di gioco</span>
         <span class="pstep pstep--time"><button type="button" data-hours="-1" aria-label="Un'ora in meno">−</button><button type="button" class="crim__hours" data-hours-edit aria-label="Scrivi le ore">${hours() ? `<b>${hours()}</b> h` : '<span>tocca per scrivere</span>'}</button><button type="button" data-hours="1" aria-label="Un'ora in più">+</button></span></div>
     </section>`;
@@ -94,7 +94,11 @@ function infoSheet() {
   showSheet({ title: 'Come funziona', body });
 }
 
-export function bind(root, rerender) {
+/** Ridisegna solo il riquadro: ridisegnare tutta la pagina faceva sfarfallare le foto dei personaggi sotto (Mike, 26/11) */
+const repaint = () => { const el = document.getElementById('profilo-criminale'); if (!el) return false; const t = document.createElement('template'); t.innerHTML = homeCard(); el.replaceWith(t.content.firstElementChild); return true; };
+
+export function bind(root, rerender0) {
+  const rerender = () => { if (!repaint()) rerender0(); };
   root.addEventListener('click', (e) => {
     if (e.target.closest('[data-crim-info]')) { infoSheet(); return; }
     const h = e.target.closest('[data-hours]');
@@ -108,10 +112,11 @@ export function bind(root, rerender) {
     if (w) { who = w.dataset.crimWho; rerender(); return; }
     const b = e.target.closest('[data-crime]'); if (!b) return;
     const id = b.dataset.crime;
+    const cur = document.getElementById('profilo-criminale')?.dataset.crimW || 'both';
     progress.update((s) => { const p = pair(s.crime);
-      if (who === 'jason') p.jason = p.jason === id ? '' : id; else if (who === 'lucia') p.lucia = p.lucia === id ? '' : id;
+      if (cur === 'jason') { p.jason = id; if (!p.lucia) p.lucia = id; } else if (cur === 'lucia') { p.lucia = id; if (!p.jason) p.jason = id; }
       else if (p.jason === id && p.lucia === id) { p.jason = ''; p.lucia = ''; } else { p.jason = id; p.lucia = id; }
-      if (!p.jason && !p.lucia) delete s.crime; else s.crime = join(p.jason || p.lucia, p.lucia || p.jason);
+      if (!p.jason && !p.lucia) delete s.crime; else s.crime = join(p.jason, p.lucia);
       s.crimeAt = new Date().toISOString(); });
     rerender();
   });
