@@ -58,6 +58,9 @@ Pubblicata al «pubblica la 2.0» di Mike, che ha confermato di aver lanciato la
 ## 0-quinquies. Modalità di prova `?prova` (chat Grafica, 26/11) — approvata da Mike, su `sviluppo` (anteprima `grafica-35`)
 Mike vuole provare le anteprime «come un giocatore vero già loggato». `docs/js/store/prova.js`: con `?prova` nell'indirizzo lo stato è finto (prologo + 10 missioni del capitolo 1, una in corso, 3 opzionali, un trofeo, qualche sfida, attrezzatura, 14 ore non aggiornate), la banda è inventata (Dada, Lollo, Salvo, Gigio), ci sono 4 foto (una coperta dalla polvere), gli avvisi «Dalla banda» compaiono a ogni apertura e, chiusi quelli, il promemoria. Chiavi di localStorage separate (`leonida:prova:…`, funzione `key()`), `cloud.rpc` deviato su `prova.rpc`: provato che i dati veri restano identici e che le chiamate a Supabase sono zero. Riparte da capo a ogni apertura. Funziona anche online (`…/leonida/?prova`) una volta pubblicato.
 
+## 0-sexies. Giro di ritocchi del 26/11 (chat Grafica, «una per una», in attesa dell'OK di Mike sul ramo `claude/great-turing-94rkcc`; alla fine Mike vuole un riepilogo)
+1. **La «i» del Profilo criminale apre un foglio corto** (`infoSheet()` in criminale.js, testi in `meccaniche.json → mec-profilo-criminale.quick`): due righe sul profilo, i cinque diavoletti con una riga ciascuno, dove vederlo nel gioco, e **«Tempo di gioco: dove lo trovi»** in tre passi (touch pad → R1 due volte → Progresso › Statistiche). I passi vengono da un testo incollato da Mike (risposta di Google su un video): da confermare nel gioco. La scheda lunga resta dietro «Scheda completa del profilo». Anteprima `grafica-36`.
+
 ## 1. Cos'è, in una riga
 Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Edition), web app installata sull'iPhone Duo di Mike (usata aperta, verticale), pubblicata da GitHub Pages: https://mike3am-dev.github.io/leonida/ . Vanilla HTML/CSS/JS, dati in `docs/data/*.json`, zero build.
 

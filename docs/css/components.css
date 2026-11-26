@@ -2946,3 +2946,9 @@ html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absol
 html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400; opacity: .7; }
 /* Stesso carattere degli avvisi «Dalla banda»: la personalità sta nella frase e nelle stelle, non nel font (Mike, 26/11) */
 .memo__t { font-family: inherit; font-style: normal; font-size: 1rem; line-height: 1.35; }
+/* La «i» del profilo criminale: foglio corto */
+.criminfo p { margin: 0 0 var(--s-3); }
+.criminfo__list { list-style: none; margin: 0 0 var(--s-3); padding: 0; display: grid; gap: 8px; }
+.criminfo__list li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: center; font-size: .95rem; line-height: 1.3; }
+.criminfo .fsec__t { margin-top: var(--s-4); }
+.criminfo .fsec__t:first-child { margin-top: 0; }
