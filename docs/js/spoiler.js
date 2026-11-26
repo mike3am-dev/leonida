@@ -185,9 +185,13 @@ function inkMarks(root) {
 export const plain = (s) => String(s ?? '').replace(/[⟦⟧]/g, '');
 
 export function mountInk() {
-  const scan = () => { inkMarks(document.body); document.querySelectorAll('[data-ink]:not(.is-open)').forEach(setup); kick(); };
+  const scan = () => {
+    // gli elementi delle pagine lasciate tenevano in vita la pagina intera (Mike, 29/11): si dimenticano
+    for (const [el] of inks) if (!el.isConnected) { io?.unobserve(el); ro?.unobserve(el); inks.delete(el); }
+    inkMarks(document.body); document.querySelectorAll('[data-ink]:not(.is-open)').forEach(setup); kick(); };
   scan();
-  new MutationObserver(() => { clearTimeout(mountInk.t); mountInk.t = setTimeout(scan, 30); }).observe(document.body, { childList: true, subtree: true });
+  // le tessere e i segnaposto della mappa cambiano di continuo mentre la muovi: lì non c'è polvere, si ignorano
+  new MutationObserver((ms) => { if (ms.every((m) => m.target.closest?.('.mapboard__content'))) return; clearTimeout(mountInk.t); mountInk.t = setTimeout(scan, 30); }).observe(document.body, { childList: true, subtree: true });
   document.addEventListener('click', (e) => { const el = e.target.closest('[data-ink]:not(.is-open)'); if (!el) return; e.preventDefault(); e.stopPropagation(); reveal(el, e.clientX, e.clientY); }, true);
   document.addEventListener('keydown', (e) => { if (e.key !== 'Enter' && e.key !== ' ') return; const el = e.target.closest?.('[data-ink]:not(.is-open)'); if (el) { e.preventDefault(); reveal(el); } });
   window.addEventListener('pageshow', kick);

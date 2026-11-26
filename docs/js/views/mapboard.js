@@ -163,6 +163,7 @@ export function boardHtml(districts) {
 }
 
 let pz = null, board = null;
+let ac = null;   // ascoltatori del disegno corrente: si staccano al disegno dopo, così la mappa vecchia può essere liberata
 let tilesT = null;
 const tilesSoon = () => { clearTimeout(tilesT); tilesT = setTimeout(updateTiles, IOS ? 220 : 60); };
 function lock(on) { if (!board) return; board.classList.toggle('is-locked', on); const b = board.querySelector('.mb-explore'); if (b) { b.querySelector('span').textContent = on ? 'Tocca per esplorare la mappa' : 'Blocca la mappa'; b.querySelector('use').setAttribute('href', on ? '#i-lock' : '#i-check'); } }
@@ -235,6 +236,10 @@ export function focusPoint(key) {
 
 /** Da chiamare dopo ogni render della pagina Mappa */
 export function mount(root) {
+  // Ogni disegno della pagina Mappa (apertura, ricerca, «Trovato», Anteprima/Gioco) chiamava mount() e lasciava appeso
+  // un ascoltatore sul documento che teneva in vita TUTTA la mappa precedente (foto, segnaposto, panzoom): decine di MB
+  // ogni volta, finché Safari su iPhone si chiudeva (Mike, 29/11). Ora prima si stacca tutto il disegno vecchio.
+  ac?.abort(); pz?.destroy?.(); clearTimeout(tilesT); clearTimeout(clashT); ac = new AbortController(); const signal = ac.signal;
   board = root.querySelector('.mapboard'); if (!board) { pz = null; return; }
   const vp = board.querySelector('.mapboard__viewport'), content = board.querySelector('.mapboard__content');
   // Su iPhone/iPad: trasformazione 2D, zoom massimo più basso e tessere chieste solo quando il dito si ferma
@@ -243,15 +248,15 @@ export function mount(root) {
   const baseImg = board.querySelector('.mapboard__base');
   const start = () => { pz.fit(); const p = prefs(); if (p.view && board.dataset.style !== 'poster') { pz.flyTo(p.view.cx, p.view.cy, p.view.s, { animate: false }); } };
   // Blocco: finché è bloccata, il dito scorre la pagina; un tocco la sblocca, un tocco fuori la riblocca
-  document.addEventListener('pointerdown', (e) => { if (board && !board.contains(e.target) && !board.classList.contains('is-full') && !e.target.closest('.sheet, .sheet-backdrop, #dossier')) lock(true); }, { passive: true });
+  document.addEventListener('pointerdown', (e) => { if (board && !board.contains(e.target) && !board.classList.contains('is-full') && !e.target.closest('.sheet, .sheet-backdrop, #dossier')) lock(true); }, { passive: true, signal });
   // Pizzico con due dita sulla mappa bloccata: il tasto «Tocca per esplorare» sobbalza per farsi notare (la pagina non si blocca)
   const nudge = () => { if (!board?.classList.contains('is-locked')) return; const b = board.querySelector('.mb-explore'); if (!b || b.classList.contains('is-nudge')) return; b.classList.add('is-nudge'); setTimeout(() => b.classList.remove('is-nudge'), 1300); };
-  vp.addEventListener('touchstart', (e) => { if (e.touches.length >= 2) nudge(); }, { passive: true });
-  vp.addEventListener('gesturestart', nudge, { passive: true });
-  vp.addEventListener('wheel', (e) => { if (e.ctrlKey) nudge(); }, { passive: true });
+  vp.addEventListener('touchstart', (e) => { if (e.touches.length >= 2) nudge(); }, { passive: true, signal });
+  vp.addEventListener('gesturestart', nudge, { passive: true, signal });
+  vp.addEventListener('wheel', (e) => { if (e.ctrlKey) nudge(); }, { passive: true, signal });
   start(); // la misura del contenuto è nello stile: non serve aspettare l'immagine
   // ricorda dove eri
-  let t = null; vp.addEventListener('pointerup', () => { clearTimeout(t); t = setTimeout(() => { const st = pz.state(); const c = pz.toContent(vp.clientWidth / 2, vp.clientHeight / 2); savePref('view', { cx: c.x, cy: c.y, s: st.s }); }, 400); });
+  let t = null; vp.addEventListener('pointerup', () => { clearTimeout(t); t = setTimeout(() => { const st = pz.state(); const c = pz.toContent(vp.clientWidth / 2, vp.clientHeight / 2); savePref('view', { cx: c.x, cy: c.y, s: st.s }); }, 400); }, { signal });
 }
 
 function setStyle(style) {
