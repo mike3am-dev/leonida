@@ -113,6 +113,20 @@ const examples = Object.values(collections).flat().filter((x) => x?.example).len
 const byStatus = {};
 for (const it of Object.values(collections).flat()) byStatus[it?.status] = (byStatus[it?.status] || 0) + 1;
 
+// Comandi (docs/data/comandi.json): fuori dallo schema generale, controllo essenziale
+try {
+  const c = JSON.parse(await readFile(new URL('../docs/data/comandi.json', import.meta.url), 'utf8'));
+  const seen = new Set();
+  for (const it of c.items || []) {
+    const w = `comandi.json ${it.id || '(senza id)'}`;
+    if (!it.id || seen.has(it.id)) errors.push(`${w}: id mancante o doppio`); seen.add(it.id);
+    if (!(c.contesti || []).includes(it.contesto)) errors.push(`${w}: contesto "${it.contesto}" non in elenco`);
+    if (!it.tasto || !it.azione) errors.push(`${w}: manca tasto o azione`);
+    if (!['verificato', 'da verificare'].includes(it.status)) errors.push(`${w}: status "${it.status}"`);
+    if (typeof it.nascosto !== 'boolean') errors.push(`${w}: "nascosto" deve essere vero o falso`);
+  }
+} catch (e) { errors.push(`comandi.json: ${e.message}`); }
+
 report();
 console.log(`\n${total} voci in tutto · ${examples} ESEMPIO · ` + Object.entries(byStatus).map(([k, v]) => `${v} ${k}`).join(' · '));
 console.log(`Versione dati: ${data.meta.dataVersion} (${data.meta.updatedAt})`);

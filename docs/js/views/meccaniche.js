@@ -2,6 +2,7 @@
 import { db, byId, TYPE_ROUTE } from '../data.js';
 import { esc, statusChip } from '../ui/dom.js';
 import { showSheet } from '../ui/sheet.js';
+import * as comandi from './comandi.js';
 import { sectionHead, backLink, vis, sectionOf, extrasHtml } from './shared.js';
 
 const section = sectionOf('meccaniche');
@@ -28,6 +29,7 @@ function index(q) {
     <div class="chips actlist">${acts.map((a) => `<button class="chip chip--btn actchip" type="button" data-act="${esc(a.id)}" data-g="${esc(a.group)}">${esc(a.name)}</button>`).join('')}</div>`;
   return `${sectionHead(section, `${all.length} schede`)}
     <input class="input" type="search" placeholder="Cerca: furto, polizia, palestra…" value="${esc(q || '')}" data-mec-q aria-label="Cerca nelle meccaniche" style="margin-bottom:var(--s-3)">
+    ${needle || !db.comandi?.items?.length ? '' : `<a class="cmd__link" href="#/comandi"><span class="cmd__pad" aria-hidden="true">🎮</span><span><b>Tutti i comandi</b><span>${comandi.count()} tasti, situazione per situazione</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`}
     ${body}
     ${actBlock}`;
 }

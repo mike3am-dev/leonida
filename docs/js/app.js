@@ -31,6 +31,7 @@ import * as avvisi from './views/avvisi.js';
 import * as prova from './store/prova.js';
 import * as promemoria from './views/promemoria.js';
 import * as benvenuto from './views/benvenuto.js';
+import * as comandi from './views/comandi.js';
 import * as profilo from './views/profilo.js';
 import * as playlistView from './views/playlist.js';
 import * as radioDeck from './views/radio.js';
@@ -56,7 +57,7 @@ function navHtml(activePath, forRail) {
   const tabs = items.map((s) => {
     // Fila del Duo: «Come si gioca» è la voce «Guida», che apre la pagina a tasselli e resta accesa nelle sezioni senza una voce loro
     const guida = s.id === 'meccaniche';
-    const active = guida ? ['/game', '/meccaniche', '/mondo', '/diario', '/trucchi', '/altro'].some((x) => activePath === x || activePath.startsWith(x + '/')) : s.id === 'progressi' ? progressi.isProgressPath(activePath) : activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
+    const active = guida ? ['/game', '/meccaniche', '/comandi', '/mondo', '/diario', '/trucchi', '/altro'].some((x) => activePath === x || activePath.startsWith(x + '/')) : s.id === 'progressi' ? progressi.isProgressPath(activePath) : activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
     const label = guida ? 'Guida' : s.title;
     const home = s.path === '/';
     return `<a class="tab ${home ? 'tab--home' : ''} ${s.disabled ? 'is-disabled' : ''}" href="#${guida ? '/game' : s.path}" ${active ? 'aria-current="page"' : ''} ${s.disabled ? 'aria-disabled="true"' : ''}>
@@ -90,6 +91,7 @@ const views = {
   '/missioni/:id?': missioni.render,
   '/meccaniche/:id?': (p, q) => meccaniche.render(p, q),
   '/trucchi': () => meccaniche.renderTrucchi(),
+  '/comandi': () => comandi.render(),
   '/game': () => game.render(),
   '/banda': () => conAvvisi(banda.render()),
   '/scatti': () => { setTimeout(() => document.getElementById('scatti')?.scrollIntoView({ block: 'start' }), 120); return conAvvisi(banda.render()); },
@@ -274,6 +276,7 @@ function bindGlobal() {
   progressi.bind(root, rerender);
   armi.bind(root, rerender);
   meccaniche.bind(root, rerender);
+  comandi.bind(root);
   benvenuto.bind(root);
   playlistView.bind(root, rerender);
   radioDeck.bind(root);
