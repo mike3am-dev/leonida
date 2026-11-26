@@ -19,8 +19,9 @@ const join = (j, l) => (j === l ? j : `${j}|${l}`);
 export const isSplit = (v) => { const p = pair(v); return !!p.jason && !!p.lucia && p.jason !== p.lucia; };
 export const mine = () => typeOf(pair(progress.get().crime).jason);
 const WHO = [['jason', 'Jason'], ['lucia', 'Lucia']];
-// A 20 pixel le due foto non si distinguono: una lettera nel cerchio, J verde acqua e L rosa, si legge subito
-const face = (w, cls = '') => `<span class="crimface crimface--${w} ${cls}" role="img" aria-label="${w === 'jason' ? 'Jason' : 'Lucia'}">${w === 'jason' ? 'J' : 'L'}</span>`;
+// Avatar di Jason e Lucia: il volto ritagliato dalle loro foto (ritaglio in CSS, .crimface--jason/--lucia). Niente colori:
+// rosa e verde acqua nel confronto sono già «tu» e «l'amico» (Mike, 26/11).
+const face = (w, cls = '') => `<span class="crimface crimface--${w} ${cls}" role="img" aria-label="${w === 'jason' ? 'Jason' : 'Lucia'}"></span>`;
 let who = 'jason', seenSplit = false;
 /** Ore di gioco dichiarate (state.playHours): le legge dal menu Statistiche del gioco e le scrive qui; la banda le vede */
 export const hours = (st = progress.get()) => Math.max(0, Math.round(Number(st.playHours) || 0));
