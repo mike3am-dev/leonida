@@ -2,7 +2,7 @@
  * Carica i JSON dei contenuti e li mette in relazione.
  * L'interfaccia legge da qui e basta: nessun contenuto vive nel codice.
  */
-const FILES = ['meta', 'missions', 'districts', 'collectibles', 'activities', 'characters', 'radio', 'brands', 'tips', 'vehicles', 'weapons', 'news', 'trophies', 'luoghi', 'teorie', 'meccaniche', 'progressi'];
+const FILES = ['meta', 'missions', 'districts', 'collectibles', 'activities', 'characters', 'radio', 'brands', 'tips', 'vehicles', 'weapons', 'news', 'trophies', 'luoghi', 'teorie', 'meccaniche', 'progressi', 'promemoria'];
 
 export const db = {
   meta: null,
@@ -36,6 +36,7 @@ export async function loadAll() {
   db.activities = raw.activities.items || [];
   db.progressi = raw.progressi?.tree || [];
   db.punteggio = raw.progressi?.score || [];
+  db.promemoria = raw.promemoria?.items || {};
   db.characters = raw.characters.items || [];
   db.radio = raw.radio.items || [];
   db.brands = raw.brands.items || [];

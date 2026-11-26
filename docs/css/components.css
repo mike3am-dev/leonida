@@ -2929,3 +2929,9 @@ html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absol
 .shot.is-spoiler .shot__blur img { filter: blur(24px) brightness(.75) saturate(1.1); transform: scale(1.15); }
 .shot.is-revealed .shot__blur img { filter: none; transform: none; }
 
+/* Promemoria in cima a Gioca (26/11): una riga discreta, frase alla GTA */
+.memo { margin-bottom: var(--s-4); padding: var(--s-3) var(--s-4); border-radius: var(--radius); background: var(--paper); border: var(--hair) dashed color-mix(in srgb, var(--accent) 45%, var(--rule)); }
+.memo__t { margin: 0 0 var(--s-2); font-family: var(--font-display); font-style: italic; font-size: 1.08rem; line-height: 1.35; color: var(--ink); }
+.memo__row { display: flex; align-items: center; gap: var(--s-3); }
+.memo__go { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 14px; border-radius: 999px; border: 1.5px solid var(--accent); background: transparent; color: var(--accent); font: inherit; font-size: var(--fs-sm); font-weight: 700; text-decoration: none; cursor: pointer; }
+.memo__x { margin-left: auto; min-height: 36px; padding: 4px 8px; border: 0; background: transparent; color: var(--ink-3); font: inherit; font-size: var(--fs-sm); cursor: pointer; }

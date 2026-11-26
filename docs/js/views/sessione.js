@@ -12,6 +12,7 @@ import * as criminale from './criminale.js';
 import { nodeCount } from './progressi.js';
 import { score } from './punteggio.js';
 import * as avvisi from './avvisi.js';
+import * as promemoria from './promemoria.js';
 import { pctLabel } from './shared.js';
 
 const section = sectionOf('home');
@@ -61,6 +62,7 @@ export function render() {
 
   const left = `
     ${avvisi.bannerHtml()}
+    ${avvisi.count() ? '' : promemoria.bannerHtml()}
     ${storyHero(st)}
 
     <section class="profile">

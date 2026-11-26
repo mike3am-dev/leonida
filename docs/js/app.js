@@ -28,6 +28,7 @@ import * as armi from './views/armi.js';
 import * as meccaniche from './views/meccaniche.js';
 import * as criminale from './views/criminale.js';
 import * as avvisi from './views/avvisi.js';
+import * as promemoria from './views/promemoria.js';
 import * as benvenuto from './views/benvenuto.js';
 import * as profilo from './views/profilo.js';
 import * as playlistView from './views/playlist.js';
@@ -276,6 +277,7 @@ function bindGlobal() {
   banda.bind(root, rerender);
   criminale.bind(root, rerender);
   avvisi.bind(root, rerender);
+  promemoria.bind(root, rerender);
   scatti.bind(root);
   profilo.bind(root, rerender, { after: () => { if (router.parse()?.path === '/benvenuto') benvenuto.done(); } });
   let qt = null;

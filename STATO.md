@@ -48,6 +48,12 @@ Pubblicata al «pubblica la 2.0» di Mike, che ha confermato di aver lanciato la
 - Nei fogli «Nuovo scatto» e «Modifica la foto» zona e spoiler si scelgono con pastiglie (`picks()` in scatti.js), non più con le tendine di sistema.
 - **Admin**: nella scheda della foto di un altro, «Copri con la polvere (admin)» / «Togli la polvere (admin)» → funzione nuova `scatto_copri` in `scripts/supabase/scatti-admin.sql`: **Mike deve lanciarla** (testo dato in chat). Senza, il pulsante dà «manca un passaggio in Supabase»; tutto il resto funziona senza SQL.
 
+## 0-quater. Promemoria alla GTA in cima a Gioca (chat Grafica, 26/11) — IN ATTESA DELL'OK DI MIKE, solo sul ramo `claude/great-turing-94rkcc` (anteprima `grafica-32`)
+- `docs/js/views/promemoria.js` + frasi in `docs/data/promemoria.json` (9 tipi, 3-5 varianti l'uno, segnaposto `{n} {giorni} {cap} {trofeo} {profilo}`; la variante cambia ogni giorno). Mike: «delicati, discreti, frasi alla GTA, il giocatore deve restare sorpreso».
+- Tipi, in ordine di priorità (`candidates()`): capitolo che sta per chiudersi con cose che spariscono · trofeo della storia non segnato · ore di gioco non aggiornate dopo ≥3 missioni (o mai scritte) · profilo criminale mai scelto o scelto ≥8 missioni fa · ultima missione segnata ≥3 giorni fa · niente segnato in Progressi · progressi solo sul telefono (non entrato con l'email).
+- Regole: **uno solo alla volta**; non compare se ci sono avvisi «Dalla banda»; «Non ora» lo zittisce 3 giorni e per mezza giornata non ne esce un altro (`localStorage leonida:promemoria`); interruttore «Promemoria» in Impostazioni (`settings.promemoria`). Campi nuovi facoltativi nello stato: `playHoursAt`, `crimeAt`.
+- Per aggiungere frasi basta `promemoria.json`; per un tipo nuovo serve anche una regola in `candidates()`.
+
 ## 1. Cos'è, in una riga
 Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Edition), web app installata sull'iPhone Duo di Mike (usata aperta, verticale), pubblicata da GitHub Pages: https://mike3am-dev.github.io/leonida/ . Vanilla HTML/CSS/JS, dati in `docs/data/*.json`, zero build.
 

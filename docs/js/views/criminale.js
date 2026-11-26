@@ -14,7 +14,7 @@ export const typeOf = (id) => types().find((t) => t.id === id) || null;
 export const mine = () => typeOf(progress.get().crime);
 /** Ore di gioco dichiarate (state.playHours): le legge dal menu Statistiche del gioco e le scrive qui; la banda le vede */
 export const hours = (st = progress.get()) => Math.max(0, Math.round(Number(st.playHours) || 0));
-const setHours = (v) => progress.update((s) => { const n = Math.max(0, Math.min(9999, Math.round(Number(v) || 0))); if (n) s.playHours = n; else delete s.playHours; });
+const setHours = (v) => progress.update((s) => { const n = Math.max(0, Math.min(9999, Math.round(Number(v) || 0))); if (n) s.playHours = n; else delete s.playHours; s.playHoursAt = new Date().toISOString(); });
 
 /** Il diavoletto del gioco, ricalcato dal menu (foto di Mike, 27/11): ogni profilo ha il suo colore e la sua faccia.
  *  Professionale giallo chiaro e impassibile, Senza scrupoli arancione e accigliato, Violento viola a denti stretti,
@@ -44,7 +44,7 @@ export function tag(id) {
 export function homeCard() {
   const list = types(); if (!list.length) return '';
   const cur = mine();
-  return `<section class="crim">
+  return `<section class="crim" id="profilo-criminale">
       <div class="profile__head"><span class="kicker kicker--accent">Profilo criminale</span><a class="info-btn" href="#/meccaniche/${MEC}" aria-label="Come funziona il profilo criminale">i</a></div>
       <div class="crim__grid" role="radiogroup" aria-label="Il tuo profilo criminale">${list.map((t) => `<button type="button" class="crim__opt ${cur?.id === t.id ? 'is-on' : ''}" role="radio" aria-checked="${cur?.id === t.id}" data-crime="${esc(t.id)}" style="--c:${esc(t.color)}">${devil(t, 34)}<b>${esc(t.name)}</b></button>`).join('')}</div>
       <p class="small crim__say">${cur ? `<b>${esc(cur.name)}.</b> ${esc(cur.short)} La banda lo vede accanto al tuo nome.` : 'Qual è il tuo nel gioco? Toccalo: la banda lo vede accanto al tuo nome.'}</p>
@@ -64,7 +64,7 @@ export function bind(root, rerender) {
       showSheet({ title: 'Tempo di gioco', body }); setTimeout(() => body.h.focus(), 250); return; }
     const b = e.target.closest('[data-crime]'); if (!b) return;
     const id = b.dataset.crime;
-    progress.update((s) => { if (s.crime === id) delete s.crime; else s.crime = id; });
+    progress.update((s) => { if (s.crime === id) delete s.crime; else s.crime = id; s.crimeAt = new Date().toISOString(); });
     rerender();
   });
 }

@@ -19,6 +19,8 @@ export function render() {
       ${panelHtml()}
     </div>
     <div class="block"><span class="kicker">Aspetto</span>
+      <div class="switch-row"><div><div>Promemoria</div><p>Una riga in cima a Gioca quando c'è qualcosa da segnare: ore di gioco, trofei, cose che scadono.</p></div>
+        <button class="switch" role="switch" aria-checked="${s.promemoria !== false}" data-switch="promemoria" aria-label="Promemoria"></button></div>
       <div class="switch-row"><div>Tema</div>
         <div class="segmented" role="group" aria-label="Tema">
           ${['dark', 'light', 'auto'].map((t) => `<button type="button" aria-pressed="${s.theme === t}" data-theme-set="${t}">${{ dark: 'Scuro', light: 'Chiaro', auto: 'Auto' }[t]}</button>`).join('')}
