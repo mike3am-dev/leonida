@@ -87,11 +87,12 @@ function compare(r) {
   const catName = (id) => (db.collectibleCategories || []).find((k) => k.id === id)?.name || '';
   const body = document.createElement('div');
   const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tagLong(me.crime) || '<span class="small muted">non scelto</span>'}</span><span></span><span>${criminale.tagLong(o.crime, true) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
-  body.innerHTML = `<div class="cmpb"><div class="cmpb__head"><span>Tu</span><span></span><span>${esc(r.nick)}</span></div>${crimes}
+  body.innerHTML = `<div class="cmpb"><div class="cmpb__head"><span><i class="cmpb__dot cmpb__dot--me"></i>Tu</span><span></span><span>${esc(r.nick)}<i class="cmpb__dot cmpb__dot--him"></i></span></div>${crimes}
       ${rowsCmp.map(([l, a, b, t, u]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}${u}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}${u}</span></div>`).join('')}
-      ${criminale.hours(me) || criminale.hours(o) ? `<div class="cmpb__row cmpb__row--plain"><span class="cmpb__n">${criminale.hours(me) ? criminale.hours(me) + ' h' : '—'}</span><span class="cmpb__mid"><span class="small">Tempo di gioco</span></span><span class="cmpb__n">${criminale.hours(o) ? criminale.hours(o) + ' h' : '—'}</span></div>` : ''}
+      ${(() => { const a = criminale.hours(me), b = criminale.hours(o), t = Math.max(a, b); if (!t) return '';   // stessa riga delle altre: le barre sono in proporzione a chi ha giocato di più
+        return `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a ? a + ' h' : '—'}</span><span class="cmpb__mid"><span class="small cmpb__lab"><svg aria-hidden="true"><use href="#i-clock"/></svg>Tempo di gioco</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b ? b + ' h' : '—'}</span></div>`; })()}
       </div>`;
-  showSheet({ title: 'Confronto', body });
+  showSheet({ title: 'Confronto', body, cls: 'sheet--cmp' });
 }
 
 export function bind(root, rerender) {
