@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "note": "Promemoria in cima a Gioca (chat Grafica, 26/11): frasi alla GTA, più varianti per la stessa cosa, scelte a caso giorno per giorno. Segnaposto: {n} {giorni} {cap} {trofeo} {profilo}. Niente spoiler: solo cosa fare.",
+  "items": {
+    "ore": {
+      "action": "Aggiorna le ore",
+      "phrases": [
+        "{n} missioni e il contatore delle ore fermo. A Leonida il tempo vola, il tuo no?",
+        "Weazel News: giocatore segna {n} missioni «in zero ore». Gli esperti sono perplessi.",
+        "Le ore di gioco non si riciclano come le banconote segnate. Aggiornale.",
+        "{n} missioni dopo, l'orologio è ancora dove l'avevi lasciato. Dagli una spinta.",
+        "Il tuo alibi ha un buco di {n} missioni. Sistema le ore di gioco."
+      ]
+    },
+    "ore-mai": {
+      "action": "Scrivi le ore",
+      "phrases": [
+        "Quante ore hai regalato a Leonida? La banda vuole saperlo.",
+        "Nessuno ti giudica per le ore di gioco. Tranne la banda. Scrivile.",
+        "Il sole di Vice City tramonta, tu sei ancora lì. Da quante ore, di preciso?",
+        "Ogni criminale serio tiene i conti. Comincia dalle ore di gioco."
+      ]
+    },
+    "missioni": {
+      "action": "Segna le missioni",
+      "phrases": [
+        "{giorni} giorni di silenzio. O sei in vacanza, o ti sei dimenticato di segnare le missioni.",
+        "Leonida chiama: l'ultima missione segnata è di {giorni} giorni fa.",
+        "Jason e Lucia ti aspettano da {giorni} giorni. O hai giocato senza dirlo a nessuno?",
+        "{giorni} giorni senza una missione segnata. Anche i criminali timbrano il cartellino.",
+        "Radio in sottofondo, motore acceso, e la guida ferma a {giorni} giorni fa."
+      ]
+    },
+    "profilo": {
+      "action": "Scegli il profilo",
+      "phrases": [
+        "Professionale o Folle? La banda scommette. Dichiara il tuo profilo criminale.",
+        "Il diavoletto sulla tua spalla non ha ancora un colore. Sceglilo.",
+        "Ogni criminale ha uno stile. Il tuo qual è?",
+        "A Leonida ti conoscono tutti, ma nessuno sa che tipo sei. Diglielo."
+      ]
+    },
+    "profilo-vecchio": {
+      "action": "Controlla il profilo",
+      "phrases": [
+        "Sei ancora «{profilo}»? {n} missioni possono cambiare una persona.",
+        "{n} missioni fa eri «{profilo}». La strada cambia la gente: lo sei ancora?",
+        "Il diavoletto dice «{profilo}». Dopo {n} missioni, è ancora sincero?"
+      ]
+    },
+    "trofeo": {
+      "action": "Segna il trofeo",
+      "phrases": [
+        "«{trofeo}» dovrebbe essere già tuo. L'hai segnato?",
+        "PlayStation dice «{trofeo}». La guida non ne sa niente. Rimedia.",
+        "C'è una coppa che ti aspetta sullo scaffale: «{trofeo}».",
+        "Hai fatto il lavoro, prenditi il merito: segna «{trofeo}»."
+      ]
+    },
+    "capitolo": {
+      "action": "Guarda cosa manca",
+      "phrases": [
+        "Il capitolo {cap} sta per chiudersi e ti restano {n} cose che poi spariscono.",
+        "Ultima chiamata per il capitolo {cap}: {n} cose da fare prima che sia tardi.",
+        "{n} occasioni stanno per scadere con il capitolo {cap}. A Leonida niente aspetta.",
+        "Prima di chiudere il capitolo {cap}: {n} conti in sospeso."
+      ]
+    },
+    "progressi": {
+      "action": "Apri i Progressi",
+      "phrases": [
+        "Solo missioni? Leonida è piena di roba da trovare.",
+        "Niente carte, niente animali, niente veicoli. Sei qui solo per la trama?",
+        "I tuoi Progressi sono vuoti come un caveau dopo il tuo passaggio. Riempili.",
+        "C'è un mondo intero oltre le missioni. Anche solo un fenicottero, dai."
+      ]
+    },
+    "email": {
+      "action": "Entra con l'email",
+      "phrases": [
+        "I tuoi progressi vivono solo su questo telefono. Un tuffo in piscina e addio.",
+        "Nessuna copia dei progressi. A Vice City si chiama «vivere pericolosamente».",
+        "Un telefono perso e la tua carriera criminale sparisce. Mettila al sicuro.",
+        "La banda non ti vede: senza email sei un fantasma. Suggestivo, ma poco pratico."
+      ]
+    }
+  }
+}
