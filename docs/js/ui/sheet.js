@@ -20,11 +20,12 @@ export function showSheet({ title, body, side = 'right', onClose, cls = '' }) {
   const bodyEl = sheet.querySelector('.sheet__body');
   if (typeof body === 'string') bodyEl.innerHTML = body; else bodyEl.append(body);
   root.append(backdrop, sheet);
-  const close = () => { backdrop.remove(); sheet.remove(); open = null; onClose?.(); };
+  const close = () => { removeEventListener('keydown', onKey); backdrop.remove(); sheet.remove(); open = null; onClose?.(); };
   backdrop.onclick = close;
   sheet.addEventListener('click', (e) => { const d = e.target.closest('[data-discover]'); if (d) { import('../store/progress.js').then((p) => { p.toggleDiscovered(d.dataset.discover); close(); document.dispatchEvent(new CustomEvent('leonida:rerender')); }); } });
   sheet.querySelector('[data-close]').onclick = close;
-  const onKey = (e) => { if (e.key === 'Escape') { close(); removeEventListener('keydown', onKey); } };
+  // prima si staccava solo con Esc: chiudendo col dito ogni foglio (con la sua foto) restava in memoria
+  function onKey(e) { if (e.key === 'Escape') close(); }
   addEventListener('keydown', onKey);
   open = { close, el: sheet };
   const first = sheet.querySelector('textarea, input, select, button:not([data-close])');

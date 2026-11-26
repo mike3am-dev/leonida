@@ -2456,3 +2456,11 @@ html[data-posture="closed"] .dealer--v .dcard__name { font-size: var(--fs-md) !i
 html[data-posture="closed"] .dealer--v .dcard__body { padding: 8px 10px 10px; }
 
 html[data-posture="closed"] .dealer--v .vown { width: 34px; height: 34px; right: 6px; top: 6px; }
+/* MAPPA, regola d'oro (chat Bug, 29/11): dentro .mapboard__content NIENTE deve diventare un livello composito.
+   Basta un figlio animato con opacity/transform (la dissolvenza delle foto, il battito di «Tu sei qui») e Safari su iPhone
+   ricrea come livello tutta la mappa 2896×3700 a risoluzione ×3: centinaia di MB, lampeggi e schermata nera.
+   Quindi: foto della mappa senza dissolvenza, e il battito di «Tu sei qui» fatto con dimensione e colore del bordo (solo ridisegno). */
+.mapboard img, #app .mapboard img:not(.is-loaded), #app .mapboard img.is-loaded { opacity: 1 !important; animation: none !important; transition: none !important; }
+.mb-here__pulse { left: 50%; top: 50%; transform: translate(-50%, -50%); animation: here-ring 1.8s ease-out infinite; }
+@keyframes here-ring { from { width: 16px; height: 16px; border-color: rgba(46, 196, 182, .9); } to { width: 64px; height: 64px; border-color: rgba(46, 196, 182, 0); } }
+
