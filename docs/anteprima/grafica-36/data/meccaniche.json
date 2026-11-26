@@ -407,7 +407,17 @@
           "short": "Sei rimasto «Folle» troppo a lungo: nel gioco non si torna più indietro.",
           "horns": "#2a668f"
         }
-      ]
+      ],
+      "quick": {
+        "what": "Il gioco guarda come commetti i crimini, non quanti. Più sei pulito, più resti in alto; la storia ne tiene conto.",
+        "where": "Nel gioco: tieni premuto il touch pad e apri la scheda «Jason e Lucia».",
+        "playTime": [
+          "Tieni premuto il touch pad: si apre la mappa.",
+          "Premi R1 due volte: arrivi a «Progresso».",
+          "Apri «Statistiche» e scorri: trovi «Tempo di gioco», anche diviso tra Jason, Lucia e insieme."
+        ],
+        "playTimeNote": "Qui scrivi solo le ore, arrotondate."
+      }
     },
     {
       "id": "mec-fisico-salute",

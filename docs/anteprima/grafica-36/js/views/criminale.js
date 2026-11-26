@@ -45,7 +45,7 @@ export function homeCard() {
   const list = types(); if (!list.length) return '';
   const cur = mine();
   return `<section class="crim" id="profilo-criminale">
-      <div class="profile__head"><span class="kicker kicker--accent">Profilo criminale</span><a class="info-btn" href="#/meccaniche/${MEC}" aria-label="Come funziona il profilo criminale">i</a></div>
+      <div class="profile__head"><span class="kicker kicker--accent">Profilo criminale</span><button type="button" class="info-btn" data-crim-info aria-label="Come funzionano profilo criminale e tempo di gioco">i</button></div>
       <div class="crim__grid" role="radiogroup" aria-label="Il tuo profilo criminale">${list.map((t) => `<button type="button" class="crim__opt ${cur?.id === t.id ? 'is-on' : ''}" role="radio" aria-checked="${cur?.id === t.id}" data-crime="${esc(t.id)}" style="--c:${esc(t.color)}">${devil(t, 34)}<b>${esc(t.name)}</b></button>`).join('')}</div>
       <p class="small crim__say">${cur ? `<b>${esc(cur.name)}.</b> ${esc(cur.short)} La banda lo vede accanto al tuo nome.` : 'Qual è il tuo nel gioco? Toccalo: la banda lo vede accanto al tuo nome.'}</p>
       <div class="crim__time"><span class="crim__timel"><svg aria-hidden="true"><use href="#i-clock"/></svg>Tempo di gioco</span>
@@ -53,8 +53,22 @@ export function homeCard() {
     </section>`;
 }
 
+/** La «i» del riquadro: poche righe, non la scheda intera (Mike, 26/11: «è la Divina Commedia») */
+function infoSheet() {
+  const q = (db.meccaniche || []).find((m) => m.id === MEC)?.quick || {};
+  const body = document.createElement('div'); body.className = 'criminfo';
+  body.innerHTML = `<h3 class="fsec__t">Profilo criminale</h3><p>${esc(q.what || '')}</p>
+    <ul class="criminfo__list">${types().map((t) => `<li>${devil(t, 26)}<span><b>${esc(t.name)}</b> ${esc(t.short)}</span></li>`).join('')}</ul>
+    ${q.where ? `<p class="small muted">${esc(q.where)}</p>` : ''}
+    ${(q.playTime || []).length ? `<h3 class="fsec__t">Tempo di gioco: dove lo trovi</h3><ol class="steps">${q.playTime.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>${q.playTimeNote ? `<p class="small muted">${esc(q.playTimeNote)}</p>` : ''}` : ''}
+    <div class="actions" style="margin-bottom:0"><a class="btn btn--ghost" href="#/meccaniche/${MEC}">Scheda completa del profilo</a></div>`;
+  body.addEventListener('click', (e) => { if (e.target.closest('a')) setTimeout(() => document.querySelector('.sheet-backdrop')?.click(), 0); });
+  showSheet({ title: 'Come funziona', body });
+}
+
 export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
+    if (e.target.closest('[data-crim-info]')) { infoSheet(); return; }
     const h = e.target.closest('[data-hours]');
     if (h) { setHours(hours() + Number(h.dataset.hours)); rerender(); return; }
     if (e.target.closest('[data-hours-edit]')) {
