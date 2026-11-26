@@ -86,11 +86,11 @@ function compare(r) {
   const colls = vis(db.collectibles || []).filter((c) => o.collectibles?.[c.id] && !me.collectibles?.[c.id]);
   const catName = (id) => (db.collectibleCategories || []).find((k) => k.id === id)?.name || '';
   const body = document.createElement('div');
-  const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tagLong(me.crime) || '<span class="small muted">non scelto</span>'}</span><span class="small muted">Profilo criminale</span><span>${criminale.tagLong(o.crime, true) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
+  const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tagLong(me.crime) || '<span class="small muted">non scelto</span>'}</span><span></span><span>${criminale.tagLong(o.crime, true) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
   body.innerHTML = `<div class="cmpb"><div class="cmpb__head"><span>Tu</span><span></span><span>${esc(r.nick)}</span></div>${crimes}
       ${rowsCmp.map(([l, a, b, t, u]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}${u}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}${u}</span></div>`).join('')}
       ${criminale.hours(me) || criminale.hours(o) ? `<div class="cmpb__row cmpb__row--plain"><span class="cmpb__n">${criminale.hours(me) ? criminale.hours(me) + ' h' : '—'}</span><span class="cmpb__mid"><span class="small">Tempo di gioco</span></span><span class="cmpb__n">${criminale.hours(o) ? criminale.hours(o) + ' h' : '—'}</span></div>` : ''}
-      <p class="small muted">${his.cap > mine.cap ? `È più avanti di te nella storia: capitolo ${his.cap} contro il tuo ${mine.cap || 'iniziale'}.` : his.cap < mine.cap ? `Sei più avanti tu nella storia: capitolo ${mine.cap} contro il suo ${his.cap || 'iniziale'}.` : 'Siete allo stesso capitolo.'}</p></div>`;
+      </div>`;
   showSheet({ title: 'Confronto', body });
 }
 
