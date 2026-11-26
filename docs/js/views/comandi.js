@@ -26,13 +26,15 @@ export const count = () => list().length;
 const list = () => (db.comandi?.items || []).filter((c) => c.tasto && c.tasto !== '—' && c.azione);
 
 function row(c) {
-  return `<li class="cmd${c.nascosto ? ' is-hidden-cmd' : ''}" data-cmd-n="${c.nascosto ? 1 : 0}" data-cmd-t="${esc(`${c.tasto} ${c.azione}`.toLowerCase())}">
+  return `<li id="${esc(c.id)}" class="cmd${c.nascosto ? ' is-hidden-cmd' : ''}" data-cmd-n="${c.nascosto ? 1 : 0}" data-cmd-t="${esc(`${c.tasto} ${c.azione}`.toLowerCase())}">
     <span class="cmd__keys">${keys(c.tasto)}</span>
     <span class="cmd__what">${keys(c.azione)}${c.status !== 'verificato' ? ' <span class="chip chip--da-verificare">Da verificare</span>' : ''}</span>
     ${c.nascosto ? '<span class="cmd__star" title="Il gioco non lo spiega" aria-label="Il gioco non lo spiega">★</span>' : ''}</li>`;
 }
 
-export function render() {
+export function render(params, query = {}) {
+  // dalla Ricerca: si arriva sulla riga giusta, evidenziata
+  if (query.id) setTimeout(() => { const li = document.getElementById(query.id); if (li) { li.scrollIntoView({ block: 'center' }); li.classList.add('is-found'); } }, 120);
   const all = list(); const ctx = (db.comandi?.contesti || []).filter((c) => all.some((x) => x.contesto === c));
   const hidden = all.filter((c) => c.nascosto).length;
   const left = `${sectionHead(section, `${all.length} comandi`)}

@@ -91,7 +91,7 @@ const views = {
   '/missioni/:id?': missioni.render,
   '/meccaniche/:id?': (p, q) => meccaniche.render(p, q),
   '/trucchi': () => meccaniche.renderTrucchi(),
-  '/comandi': () => comandi.render(),
+  '/comandi': (p, q) => comandi.render(p, q),
   '/game': () => game.render(),
   '/banda': () => conAvvisi(banda.render()),
   '/scatti': () => { setTimeout(() => document.getElementById('scatti')?.scrollIntoView({ block: 'start' }), 120); return conAvvisi(banda.render()); },

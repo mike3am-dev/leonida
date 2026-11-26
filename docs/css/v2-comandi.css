@@ -30,3 +30,5 @@
 .cmd__star { position: absolute; top: 12px; right: 12px; color: #e0a100; font-size: var(--fs-md); line-height: 1; }
 .cmd__legend { margin-top: var(--s-4); text-align: center; }
 html:not([data-posture="closed"]) .cmd { grid-template-columns: minmax(150px, 34%) minmax(0, 1fr); gap: var(--s-4); align-items: center; }
+.cmd.is-found { background: color-mix(in srgb, var(--teal) 14%, var(--paper)); box-shadow: inset 3px 0 0 var(--teal); }
+.result--cmd .result__title { line-height: 2; }

@@ -3,6 +3,7 @@ import { esc } from '../ui/dom.js';
 import { search, highlight } from '../search.js';
 import * as spoiler from '../spoiler.js';
 import { showEx, opener, isMet } from './shared.js';
+import { keys } from './comandi.js';
 
 const section = { id: 'ricerca', num: 0, title: 'Ricerca', accent: 'magenta' };
 
@@ -22,7 +23,11 @@ function resultsHtml(results, q) {
   if (!q) return '<p class="muted small">Scrivi almeno due lettere.</p>';
   if (!results.length) return `<div class="placeholder"><strong>Nessun risultato</strong>Niente per «${esc(q)}». Prova con un'altra parola.</div>`;
   const virgin = spoiler.virgin();
+  // i primi tre comandi salgono in cima: chi cerca «radio» mentre gioca vuole il tasto
+  const top = results.filter((r) => r.item._type === 'comando').slice(0, 3);
+  results = [...top, ...results.filter((r) => !top.includes(r))];
   return results.filter((r) => !(virgin && r.item._type === 'character' && !isMet(r.item)) && !(r.item._type === 'mission' && !spoiler.missionRevealed(r.item))).map((r) => {
+    if (r.item._type === 'comando') return `<a class="result result--cmd" href="#/comandi?id=${esc(r.item.id)}"><div class="result__type">Comando · ${esc(r.item.contesto)}</div><div class="result__title">${keys(r.item.tasto)}</div><div class="result__snip">${highlight(esc(r.item.azione), q)}</div></a>`;
     const hidden = spoiler.isHidden(r.item);
     // in modalità vergine si vedono solo i titoli: gli estratti possono raccontare la trama
     if (virgin && !hidden) r = { ...r, snippet: '' };

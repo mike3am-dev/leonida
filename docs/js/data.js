@@ -59,6 +59,7 @@ export async function loadAll() {
   const tag = (list, type) => list.forEach((it) => { it._type = type; db.byId.set(it.id, it); });
   tag(db.acts, 'act'); tag(db.missions, 'mission'); tag(db.sideMissions, 'mission'); tag(db.districts, 'district');
   tag(db.collectibles, 'collectible'); tag(db.activities, 'activity'); tag(db.characters, 'character');
+  tag((db.comandi.items || []).filter((c) => c.tasto && c.tasto !== '—' && c.azione), 'comando');
   tag(db.radio, 'radio'); tag(db.brands, 'brand'); tag(db.tips, 'tip'); tag(db.collectibleCategories, 'category'); tag(db.vehicles, 'vehicle'); tag(db.weapons, 'weapon'); tag(db.news, 'news'); tag(db.trophies, 'trophy'); tag(db.pois, 'poi'); tag(db.luoghi, 'luogo'); tag(db.guide, 'guida'); tag(db.teorie, 'teoria'); tag(db.meccaniche, 'mechanic');
 
   const byOrder = (a, b) => actNum(a.actId) - actNum(b.actId) || (a.chapter || 0) - (b.chapter || 0) || (a.order || 0) - (b.order || 0);
@@ -77,7 +78,7 @@ export function visible(list, showExamples) {
 
 export const TYPE_LABEL = {
   mission: 'Missione', district: 'Distretto', collectible: 'Collezionabile', activity: 'Attività',
-  character: 'Personaggio', radio: 'Radio', brand: 'Marchio', tip: 'Consiglio', act: 'Atto', category: 'Categoria', vehicle: 'Veicolo', weapon: 'Arma', poi: 'Luogo', news: 'Novità', trophy: 'Trofeo', luogo: 'Scheda luogo', guida: 'Guida', teoria: 'Teoria', mechanic: 'Come si gioca',
+  character: 'Personaggio', radio: 'Radio', brand: 'Marchio', tip: 'Consiglio', act: 'Atto', category: 'Categoria', vehicle: 'Veicolo', weapon: 'Arma', poi: 'Luogo', news: 'Novità', trophy: 'Trofeo', luogo: 'Scheda luogo', guida: 'Guida', teoria: 'Teoria', mechanic: 'Come si gioca', comando: 'Comando',
 };
 export const TYPE_ROUTE = {
   mission: (it) => `/missioni/${it.id}`, district: (it) => `/atlante/${it.id}`,
@@ -85,6 +86,7 @@ export const TYPE_ROUTE = {
   activity: (it) => `/meccaniche?att=${it.id}`, character: (it) => `/personaggi/${it.id}`,
   radio: (it) => `/cultura/${it.id}`, brand: (it) => (['Colonna sonora', 'Musica'].includes(it.category) ? `/cultura/${it.id}` : `/mondo/${it.id}`), tip: (it) => `/news/${it.id}`,
   act: (it) => `/missioni?atto=${it.id}`, category: (it) => `/collezionabili?cat=${it.id}`,
+  comando: (it) => `/comandi?id=${it.id}`,
   mechanic: (it) => `/meccaniche/${it.id}`, vehicle: (it) => `/veicoli/${it.id}`, weapon: (it) => `/armi/${it.id}`, news: (it) => `/novita/${it.id}`, poi: (it) => `/mappa?punto=${encodeURIComponent('poi:' + it.id)}`,
   luogo: (it) => `/mappa/luogo/${it.slug}`, guida: (it) => `/news/${it.id}`, teoria: (it) => `/news?tipo=teorie`,
 };

@@ -39,10 +39,11 @@ function fieldsOf(item) {
 }
 
 export function buildIndex() {
-  const lists = [db.missions, db.districts, db.collectibles, db.activities, db.characters, db.radio, db.brands, db.tips, db.vehicles, db.weapons, db.news, db.trophies, db.pois, db.luoghi, db.guide, db.meccaniche || [], db.teorie || []];
+  const lists = [db.missions, db.districts, db.collectibles, db.activities, db.characters, db.radio, db.brands, db.tips, db.vehicles, db.weapons, db.news, db.trophies, db.pois, db.luoghi, db.guide, db.meccaniche || [], db.teorie || [], (db.comandi?.items || []).filter((c) => c._type === 'comando')];
   index = lists.flat().map((item) => {
-    const title = item.title || item.name || '';
-    const body = fieldsOf(item);
+    const cmd = item._type === 'comando';   // i comandi si cercano per azione («radio» → il tasto)
+    const title = cmd ? item.azione : item.title || item.name || '';
+    const body = cmd ? `${item.contesto} • ${item.tasto}` : fieldsOf(item);
     const nt = norm(title), nb = norm(body);
     return { item, title, body, nt, nb, words: new Set(nb.split(' ')), tri: trigrams(nt) };
   });
