@@ -3036,3 +3036,17 @@ html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400;
 .crimtag--duo .crimface { font-size: 11px; }
 .crimface, .crimface--jason, .crimface--lucia, .crim__who .crimface, .crimtag--duo .crimface { padding: 0 0 .12em; }
 .crimface { font-size: 17px; } .crim__who .crimface { font-size: 23px; } .crimduo .crimface { font-size: 18px; } .crimtag--duo .crimface { font-size: 13px; }
+/* Jason e Lucia (quinta versione, 26/11): cerchio pieno chiaro, lettera nel carattere normale in grassetto. Il carattere dei titoloni a questa misura non si leggeva. */
+.crimface, .crimface--jason, .crimface--lucia, .crim__who .crimface, .crimtag--duo .crimface { font-family: var(--font-text, inherit); font-weight: 800; padding: 0; letter-spacing: 0; }
+.crimface { font-size: 13px; } .crim__who .crimface { font-size: 16px; } .crimduo .crimface { font-size: 14px; } .crimtag--duo .crimface { font-size: 10px; }
+/* Jason e Lucia: due diavoletti accostati, il primo è Jason (alternativa 8 del menabò, scelta da Mike il 26/11) */
+.crimduo2 { display: inline-flex; align-items: center; flex: none; }
+.crimduo2 svg + svg { margin-left: calc(var(--s) * -.3); filter: drop-shadow(-2px 0 0 var(--paper)); }
+.crimtag2 { display: inline-flex; align-items: center; flex: none; }
+.crimcmp { display: grid; gap: 4px; justify-items: start; }
+.crimcmp small { font-size: .8rem; color: var(--ink-2); line-height: 1.2; }
+.crimcmp--r { justify-items: end; text-align: right; }
+.cmpb__crime { align-items: start; }
+.crim__none { width: 30px; height: 30px; border-radius: 50%; border: 1.5px dashed var(--rule-strong); flex: none; }
+.crim__who button { gap: 10px; }
+.brow.is-me .crimduo2 svg + svg, .crim__who button[aria-selected="true"] .crimduo2 svg + svg { filter: none; }
