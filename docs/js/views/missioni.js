@@ -1,7 +1,7 @@
 /**
  * Missioni: la storia, capitolo per capitolo, senza spoiler.
  * Regola: si vede solo ciò che stai facendo o hai già fatto. Il resto è «Missione 03 · bloccata».
- * La prossima missione si rivela quando tocchi «Inizio adesso».
+ * La prossima missione si rivela quando tocchi «Inizia».
  */
 import { db, byId, actNum } from '../data.js';
 import * as progress from '../store/progress.js';

@@ -11,7 +11,7 @@ const DATA = `leonida-data-${VERSION}`;
 
 const SHELL_FILES = [
   './', 'index.html', 'manifest.webmanifest',
-  'css/tokens.css', 'css/base.css', 'css/layout.css', 'css/components.css',
+  'css/tokens.css', 'css/base.css', 'css/layout.css', 'css/components.css', 'css/v2-profilo.css', 'css/v2-banda.css', 'css/v2-veicoli.css', 'css/v2-varie.css', 'css/v2-missioni.css', 'css/v2-sfide.css', 'css/v2-home.css', 'css/v2-progressi.css', 'css/tipografia.css',
   'js/app.js', 'js/router.js', 'js/data.js', 'js/search.js', 'js/spoiler.js', 'js/posture.js',
   'js/store/adapter.js', 'js/store/local-adapter.js', 'js/store/migrations.js', 'js/store/progress.js', 'js/store/cloud.js',
   'js/ui/dom.js', 'js/ui/sheet.js', 'js/ui/panzoom.js',

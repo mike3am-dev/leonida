@@ -29,10 +29,14 @@
   --font-display: "Fraunces", "Iowan Old Style", "Palatino", Georgia, serif;
   --font-text: "Inter Tight", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 
+  /* Scala dei corpi: 10 · 11 · 12 · 14 · 16 · 19 · 22 px. Le regole d'uso stanno in tipografia.css */
+  --fs-3xs: 0.625rem;
+  --fs-2xs: 0.6875rem;
   --fs-xs: 0.75rem;
   --fs-sm: 0.875rem;
   --fs-md: 1rem;
   --fs-lg: 1.1875rem;
+  --fs-tl: 1.375rem;
   --fs-xl: clamp(1.5rem, 1.2rem + 1.5cqi, 2rem);
   --fs-2xl: clamp(2rem, 1.4rem + 3cqi, 3rem);
   --fs-hero: clamp(2.6rem, 1.6rem + 6cqi, 4.6rem);
