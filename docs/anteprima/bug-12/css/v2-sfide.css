@@ -1,0 +1,87 @@
+/* Sfide (e i tasselli colorati usati anche in Progressi). Strato della 2.0, diviso per funzione il 26/11 (prima era tutto in fondo a components.css).
+   Dentro il file le regole sono nell'ordine in cui sono nate: le ultime vincono. */
+/* ---------- Sfide: sezione propria (chat Grafica, 25/11) ---------- */
+.sbar { position: relative; display: block; height: 6px; border-radius: 3px; background: rgba(255, 255, 255, .18); }
+.sbar > i { display: block; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--orange), var(--magenta)); box-shadow: 0 0 8px color-mix(in srgb, var(--orange) 60%, transparent); }
+.sbar > b { position: absolute; top: -3px; width: 2px; height: 12px; margin-left: -1px; border-radius: 1px; background: rgba(255, 255, 255, .45); }
+.sbar > b.is-on { background: #fff; }
+.sgoal { margin: var(--s-3) 0 var(--s-4); padding: var(--s-4); border-radius: var(--radius); background: var(--paper); border: var(--hair) solid var(--rule); box-shadow: var(--shadow); }
+.sgoal__top { display: flex; align-items: center; gap: var(--s-4); }
+.sgoal__num { font-family: var(--font-display); font-style: italic; white-space: nowrap; }
+.sgoal__num b { font-size: 3rem; line-height: 1; font-weight: 600; color: var(--orange); }
+.sgoal__num span { margin-left: 6px; font-size: var(--fs-tl); color: var(--ink-3); }
+.sgoal__say { margin: 0; color: var(--ink-2); }
+.sgoal__track { position: relative; margin: var(--s-4) 0 26px; }
+.sgoal__track .sbar { height: 10px; border-radius: 5px; background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.sgoal__track .sbar > i { border-radius: 5px; }
+.sgoal__mark { position: absolute; top: -4px; transform: translateX(-50%); display: grid; justify-items: center; gap: 3px; }
+.sgoal__mark i { width: 18px; height: 18px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink-3); }
+.sgoal__mark small { font: 700 var(--fs-xs) var(--font-ui, inherit); color: var(--ink-3); }
+.sgoal__mark.is-on i { background: var(--gold); border-color: var(--gold); box-shadow: 0 0 10px color-mix(in srgb, var(--gold) 60%, transparent); }
+.sgoal__mark.is-on small { color: var(--ink); }
+.sgoal__mark:last-child { transform: translateX(-100%); justify-items: end; }
+.sgoal__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: var(--fs-sm); color: var(--ink-2); }
+.sgoal__list li { display: flex; gap: 10px; align-items: baseline; }
+.sgoal__list b { min-width: 26px; font: italic 600 var(--fs-md) var(--font-display); color: var(--ink-3); }
+.sgoal__list li.is-on { color: var(--ink); }
+.sgoal__list li.is-on b { color: var(--gold); }
+.sgoal__list span::first-letter { text-transform: uppercase; }
+.scats { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: var(--s-3); }
+.scat { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; gap: 8px; min-height: 190px; padding: 12px; border-radius: var(--radius); color: #fff; text-decoration: none;
+  background: radial-gradient(120% 90% at 100% 0%, hsl(var(--h) 85% 48% / .6), transparent 62%), linear-gradient(160deg, hsl(var(--h) 60% 24%), #14111b 88%); border: var(--hair) solid hsl(var(--h) 80% 58% / .55); box-shadow: var(--shadow); }
+.scat__emoji { font-size: 2.3rem; line-height: 1; filter: drop-shadow(0 3px 8px rgba(0, 0, 0, .45)); }
+.scat__n { position: absolute; top: 10px; right: 10px; padding: 2px 10px; border-radius: 999px; background: rgba(10, 8, 16, .55); border: var(--hair) solid rgba(255, 255, 255, .22); font: italic 600 var(--fs-md) var(--font-display); color: #fff; white-space: nowrap; }
+.scat__n span { font-size: .85em; opacity: .7; }
+.scat__name { margin-top: auto; font-family: var(--font-display); font-style: italic; font-size: var(--fs-tl); line-height: 1.1; text-shadow: 0 1px 8px rgba(0, 0, 0, .5); }
+.scat__prizes { display: grid; gap: 3px; font-size: var(--fs-xs); color: rgba(255, 255, 255, .62); }
+.scat__prizes span { display: flex; gap: 6px; align-items: baseline; min-width: 0; }
+.scat__prizes i { flex: none; min-width: 18px; font: 700 var(--fs-2xs) var(--font-ui, inherit); font-style: normal; text-align: center; border-radius: 4px; background: rgba(255, 255, 255, .16); }
+.scat__prizes span.is-on { color: #fff; }
+.scat__prizes span.is-on i { background: var(--gold); color: #1a1408; }
+.scat.is-full { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 0 18px color-mix(in srgb, var(--gold) 40%, transparent); }
+.scat.is-full .scat__n { background: var(--gold); color: #1a1408; border-color: var(--gold); }
+.shead { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px var(--s-3); align-items: center; padding: var(--s-4); margin-bottom: var(--s-3); border-radius: var(--radius); color: #fff;
+  background: radial-gradient(120% 90% at 100% 0%, hsl(var(--h) 85% 48% / .6), transparent 62%), linear-gradient(160deg, hsl(var(--h) 60% 24%), #14111b 88%); border: var(--hair) solid hsl(var(--h) 80% 58% / .55); }
+.shead h1 { margin: 0; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 1.8rem; padding-right: 80px; }
+.shead p { margin: 4px 0 0; font-size: var(--fs-sm); color: rgba(255, 255, 255, .78); }
+.shead .sbar, .shead .scat__prizes { grid-column: 1 / -1; }
+.shead .scat__prizes { font-size: var(--fs-sm); }
+.slist { list-style: none; margin: 0 0 var(--s-3); padding: 0; display: grid; gap: 8px; }
+.srow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--s-3); align-items: center; width: 100%; padding: 12px var(--s-3); border-radius: 14px; border: var(--hair) solid var(--rule); background: var(--paper); color: var(--ink); text-align: left; font: inherit; cursor: pointer; }
+.srow__tick { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--orange); color: #0b0a0f; }
+.srow__tick svg { width: 17px; height: 17px; opacity: 0; }
+.srow__main { display: grid; gap: 2px; min-width: 0; }
+.srow__name { font-weight: 700; }
+.srow__todo { font-size: var(--fs-sm); line-height: 1.35; color: var(--ink-2); }
+.srow__num { font: italic 600 var(--fs-tl) var(--font-display); color: color-mix(in srgb, var(--ink) 22%, transparent); }
+.srow.is-done { background: color-mix(in srgb, var(--teal) 9%, var(--paper)); border-color: color-mix(in srgb, var(--teal) 40%, var(--rule)); }
+.srow.is-done .srow__tick { background: var(--teal); border-color: var(--teal); }
+.srow.is-done .srow__tick svg { opacity: 1; }
+.srow.is-done .srow__name { text-decoration: line-through; color: var(--ink-3); }
+.srow.is-done .srow__todo { color: var(--ink-3); }
+html[data-posture="closed"] .scat { min-height: 176px; }
+html[data-posture="closed"] .sgoal__num b { font-size: 2.4rem; }
+.srow__todo::first-letter { text-transform: uppercase; }
+.sbar--off { visibility: hidden; }
+.shead .ptile3__face { width: 64px; height: 64px; }
+.shead__lore { grid-column: 1 / -1; margin: 0; font-family: var(--font-display); font-style: italic; font-size: var(--fs-md); line-height: 1.4; color: rgba(255, 255, 255, .88); }
+/* Tasselli delle categorie (Progressi e Sfide) con gli stessi colori tenui dei tasselli di Progressi/Game:
+   Mike, 26/11 sera: quelli scuri e saturi erano «un pugno in un occhio». Fondo carta, velo di colore, testo normale. */
+.scat, .shead { --c: hsl(var(--h) 78% 56%); color: var(--ink); background: linear-gradient(150deg, color-mix(in srgb, var(--c) 22%, var(--paper)), var(--paper) 70%); border: 1px solid color-mix(in srgb, var(--c) 40%, var(--rule)); box-shadow: var(--shadow); }
+.scat__emoji { filter: none; }
+.scat__n { background: color-mix(in srgb, var(--c) 14%, var(--paper)); border-color: color-mix(in srgb, var(--c) 35%, var(--rule)); color: var(--ink); }
+.scat__n span { opacity: 1; color: var(--ink-3); }
+.scat__name { color: var(--ink); text-shadow: none; }
+.scat__prizes { color: var(--ink-3); }
+.scat__prizes i { background: color-mix(in srgb, var(--ink) 10%, transparent); color: var(--ink-2); }
+.scat__prizes span.is-on { color: var(--ink); }
+.sbar { background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.sbar > i { background: var(--c, var(--magenta)); box-shadow: none; }
+.sbar > b { background: color-mix(in srgb, var(--ink) 35%, transparent); }
+.sbar > b.is-on { background: var(--ink); }
+.sgoal__track .sbar > i { background: linear-gradient(90deg, var(--orange), var(--magenta)); }
+.scat.is-full { border-color: var(--gold); box-shadow: var(--shadow), 0 0 0 1px var(--gold); }
+.shead { color: var(--ink); }
+.shead h1 { color: var(--ink); }
+.shead p, .shead__lore { color: var(--ink-2); }
+.shead__role { margin: 2px 0 0; font: 700 var(--fs-xs) var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--c); }
