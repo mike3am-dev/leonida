@@ -3020,3 +3020,11 @@ html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400;
 .crimtag--duo .crimface { width: 20px; height: 20px; box-shadow: none; }
 .crimtag--duo { padding: 2px 7px 2px 2px; }
 .crimduo { gap: 6px; }
+/* Jason e Lucia: bollino neutro con la lettera (26/11, terza versione) */
+.crimface, .crimface--jason, .crimface--lucia { width: 22px; height: 22px; background: var(--ink); background-image: none; color: var(--paper); font: 800 12px/1 var(--font-ui, inherit); box-shadow: none; border-radius: 7px; }
+.crim__who .crimface { width: 30px; height: 30px; font-size: 15px; border-radius: 9px; }
+.crim__who button:not([aria-selected="true"]) .crimface { background: var(--ink-3); }
+.crimface--mark { width: 22px; height: 22px; top: -7px; left: -5px; box-shadow: 0 0 0 2px var(--paper); }
+.crimface--mark.crimface--r { right: -5px; }
+.crimduo .crimface { width: 24px; height: 24px; font-size: 13px; }
+.crimtag--duo .crimface { width: 17px; height: 17px; font-size: 10px; border-radius: 5px; }
