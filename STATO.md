@@ -52,6 +52,7 @@ Pubblicata al «pubblica la 2.0» di Mike, che ha confermato di aver lanciato la
 - `docs/js/views/promemoria.js` + frasi in `docs/data/promemoria.json` (9 tipi, 3-5 varianti l'uno, segnaposto `{n} {giorni} {cap} {trofeo} {profilo}`; la variante cambia ogni giorno). Mike: «delicati, discreti, frasi alla GTA, il giocatore deve restare sorpreso».
 - Tipi, in ordine di priorità (`candidates()`): capitolo che sta per chiudersi con cose che spariscono · trofeo della storia non segnato · ore di gioco non aggiornate dopo ≥3 missioni (o mai scritte) · profilo criminale mai scelto o scelto ≥8 missioni fa · ultima missione segnata ≥3 giorni fa · niente segnato in Progressi · progressi solo sul telefono (non entrato con l'email).
 - Regole: **uno solo alla volta**; non compare se ci sono avvisi «Dalla banda»; «Non ora» lo zittisce 3 giorni e per mezza giornata non ne esce un altro (`localStorage leonida:promemoria`); interruttore «Promemoria» in Impostazioni (`settings.promemoria`). Campi nuovi facoltativi nello stato: `playHoursAt`, `crimeAt`.
+- Grafica rifatta su richiesta di Mike (anteprima `grafica-33`): riquadro piccolo come un avviso dell'HUD, con le **sei stelle di sospetto** accese quanto è urgente il promemoria (`stars` in promemoria.json; da 4 in su rosse; lampeggiano due volte all'apertura), frase in corsivo, azione come scritta rosa con la freccia, × per «non ora». Gli avvisi «Dalla banda» restano come sono.
 - Per aggiungere frasi basta `promemoria.json`; per un tipo nuovo serve anche una regola in `candidates()`.
 
 ## 1. Cos'è, in una riga

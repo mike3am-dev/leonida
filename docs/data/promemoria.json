@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "note": "Promemoria in cima a Gioca (chat Grafica, 26/11): frasi alla GTA, più varianti per la stessa cosa, scelte a caso giorno per giorno. Segnaposto: {n} {giorni} {cap} {trofeo} {profilo}. Niente spoiler: solo cosa fare.",
+  "note": "Promemoria in cima a Gioca (chat Grafica, 26/11): frasi alla GTA, più varianti per la stessa cosa, scelte a caso giorno per giorno. Segnaposto: {n} {giorni} {cap} {trofeo} {profilo}. Niente spoiler: solo cosa fare. `stars` (1-6) = quanto è urgente: sono le stelle di sospetto che si accendono nel promemoria.",
   "items": {
     "ore": {
       "action": "Aggiorna le ore",
@@ -10,7 +10,8 @@
         "Le ore di gioco non si riciclano come le banconote segnate. Aggiornale.",
         "{n} missioni dopo, l'orologio è ancora dove l'avevi lasciato. Dagli una spinta.",
         "Il tuo alibi ha un buco di {n} missioni. Sistema le ore di gioco."
-      ]
+      ],
+      "stars": 3
     },
     "ore-mai": {
       "action": "Scrivi le ore",
@@ -19,7 +20,8 @@
         "Nessuno ti giudica per le ore di gioco. Tranne la banda. Scrivile.",
         "Il sole di Vice City tramonta, tu sei ancora lì. Da quante ore, di preciso?",
         "Ogni criminale serio tiene i conti. Comincia dalle ore di gioco."
-      ]
+      ],
+      "stars": 2
     },
     "missioni": {
       "action": "Segna le missioni",
@@ -29,7 +31,8 @@
         "Jason e Lucia ti aspettano da {giorni} giorni. O hai giocato senza dirlo a nessuno?",
         "{giorni} giorni senza una missione segnata. Anche i criminali timbrano il cartellino.",
         "Radio in sottofondo, motore acceso, e la guida ferma a {giorni} giorni fa."
-      ]
+      ],
+      "stars": 2
     },
     "profilo": {
       "action": "Scegli il profilo",
@@ -38,7 +41,8 @@
         "Il diavoletto sulla tua spalla non ha ancora un colore. Sceglilo.",
         "Ogni criminale ha uno stile. Il tuo qual è?",
         "A Leonida ti conoscono tutti, ma nessuno sa che tipo sei. Diglielo."
-      ]
+      ],
+      "stars": 2
     },
     "profilo-vecchio": {
       "action": "Controlla il profilo",
@@ -46,7 +50,8 @@
         "Sei ancora «{profilo}»? {n} missioni possono cambiare una persona.",
         "{n} missioni fa eri «{profilo}». La strada cambia la gente: lo sei ancora?",
         "Il diavoletto dice «{profilo}». Dopo {n} missioni, è ancora sincero?"
-      ]
+      ],
+      "stars": 1
     },
     "trofeo": {
       "action": "Segna il trofeo",
@@ -55,7 +60,8 @@
         "PlayStation dice «{trofeo}». La guida non ne sa niente. Rimedia.",
         "C'è una coppa che ti aspetta sullo scaffale: «{trofeo}».",
         "Hai fatto il lavoro, prenditi il merito: segna «{trofeo}»."
-      ]
+      ],
+      "stars": 3
     },
     "capitolo": {
       "action": "Guarda cosa manca",
@@ -64,7 +70,8 @@
         "Ultima chiamata per il capitolo {cap}: {n} cose da fare prima che sia tardi.",
         "{n} occasioni stanno per scadere con il capitolo {cap}. A Leonida niente aspetta.",
         "Prima di chiudere il capitolo {cap}: {n} conti in sospeso."
-      ]
+      ],
+      "stars": 5
     },
     "progressi": {
       "action": "Apri i Progressi",
@@ -73,7 +80,8 @@
         "Niente carte, niente animali, niente veicoli. Sei qui solo per la trama?",
         "I tuoi Progressi sono vuoti come un caveau dopo il tuo passaggio. Riempili.",
         "C'è un mondo intero oltre le missioni. Anche solo un fenicottero, dai."
-      ]
+      ],
+      "stars": 1
     },
     "email": {
       "action": "Entra con l'email",
@@ -82,7 +90,8 @@
         "Nessuna copia dei progressi. A Vice City si chiama «vivere pericolosamente».",
         "Un telefono perso e la tua carriera criminale sparisce. Mettila al sicuro.",
         "La banda non ti vede: senza email sei un fantasma. Suggestivo, ma poco pratico."
-      ]
+      ],
+      "stars": 4
     }
   }
 }
