@@ -10,7 +10,7 @@ import * as progress from '../store/progress.js';
 import * as cloud from '../store/cloud.js';
 import { esc } from '../ui/dom.js';
 import { vis } from './shared.js';
-import { typeOf } from './criminale.js';
+import { typeOf, pair } from './criminale.js';
 
 import { key } from '../store/prova.js';
 const KEY = key('leonida:promemoria'), DAY = 86400000;
@@ -41,7 +41,7 @@ export function candidates(st = progress.get(), now = Date.now()) {
   else if (!st.playHours && mainDone.length >= 3) out.push({ type: 'ore-mai', vars: {}, attr: 'data-hours-edit' });
   // 4. Profilo criminale: mai scelto, oppure scelto tante missioni fa
   if (!st.crime && mainDone.length >= 3) out.push({ type: 'profilo', vars: {}, href: '#/', scroll: 'profilo-criminale' });
-  else if (st.crime && st.crimeAt) { const n = since(st.crimeAt); if (n >= 8) out.push({ type: 'profilo-vecchio', vars: { n, profilo: typeOf(st.crime)?.name || '' }, href: '#/', scroll: 'profilo-criminale' }); }
+  else if (st.crime && st.crimeAt) { const n = since(st.crimeAt); if (n >= 8) out.push({ type: 'profilo-vecchio', vars: { n, profilo: typeOf(pair(st.crime).jason)?.name || '' }, href: '#/', scroll: 'profilo-criminale' }); }
   // 5. Missioni ferme da giorni (l'unico a tempo: è una domanda, non un rimprovero)
   const last = done.reduce((a, m) => Math.max(a, at(m)), 0);
   if (last && mainDone.length < main.length) { const giorni = Math.floor((now - last) / DAY); if (giorni >= 3) out.push({ type: 'missioni', vars: { giorni }, href: '#/missioni' }); }

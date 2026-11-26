@@ -2952,3 +2952,27 @@ html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400;
 .criminfo__list li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: center; font-size: .95rem; line-height: 1.3; }
 .criminfo .fsec__t { margin-top: var(--s-4); }
 .criminfo .fsec__t:first-child { margin-top: 0; }
+/* Profilo criminale di Jason e di Lucia (26/11) */
+.crimface { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; flex: none; border: 1.5px solid var(--paper); box-shadow: 0 0 0 1px var(--rule-strong); }
+.crim__who { display: inline-flex; gap: 2px; padding: 2px; margin-bottom: var(--s-3); border-radius: 999px; border: var(--hair) solid var(--rule-strong); }
+.crim__who button { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 3px 12px 3px 4px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
+.crim__who button:first-child { padding-left: 12px; }
+.crim__who button[aria-selected="true"] { background: var(--magenta); color: #fff; }
+.crim__who .crimface { width: 24px; height: 24px; }
+.crim__opt { position: relative; }
+.crimface--mark { position: absolute; top: -6px; left: -4px; width: 22px; height: 22px; z-index: 1; }
+.crimface--mark.crimface--r { left: auto; right: -4px; }
+.crim__say { display: flex; flex-wrap: wrap; gap: 6px var(--s-4); align-items: center; }
+.crim__two { display: inline-flex; align-items: center; gap: 6px; }
+.crimtag--duo { gap: 3px; padding: 1px 6px 1px 2px; background: color-mix(in srgb, var(--ink) 7%, transparent); border-color: var(--rule-strong); }
+.crimtag--duo .crimface { width: 16px; height: 16px; border-width: 1px; }
+.crimtag--duo i { width: 1px; height: 12px; margin: 0 3px; background: var(--rule-strong); }
+.crimduo { display: grid; gap: 4px; }
+.crimduo > span { display: inline-flex; align-items: center; gap: 5px; }
+.cmpb__crime > span:last-child .crimduo > span { justify-content: flex-end; }
+.crimface { object-position: 50% 18%; }
+.crimface { display: inline-grid; place-items: center; font: 800 11px/1 var(--font-ui, inherit); color: #0b0a0f; border: 0; box-shadow: none; }
+.crimface--jason { background: var(--teal); } .crimface--lucia { background: var(--magenta); color: #fff; }
+.crim__who .crimface { font-size: 12px; } .crim__who button[aria-selected="true"] .crimface { box-shadow: 0 0 0 1.5px #fff; }
+.crimface--mark { box-shadow: 0 0 0 2px var(--paper); }
+.crimtag--duo .crimface { font-size: 9px; }

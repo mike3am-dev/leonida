@@ -89,7 +89,7 @@ function compare(r) {
   const byAct = {};
   for (const m of vis(db.sideMissions || [])) if (o.missions?.[m.id]?.state === 'completata' && me.missions?.[m.id]?.state !== 'completata') { const n = (db.acts || []).find((a) => a.id === m.actId)?.number ?? 0; byAct[n] = (byAct[n] || 0) + 1; }
   const body = document.createElement('div');
-  const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tag(me.crime) || '<span class="small muted">non scelto</span>'}</span><span class="small muted">Profilo criminale</span><span>${criminale.tag(o.crime) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
+  const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tagLong(me.crime) || '<span class="small muted">non scelto</span>'}</span><span class="small muted">Profilo criminale</span><span>${criminale.tagLong(o.crime) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
   body.innerHTML = `<div class="cmpb"><div class="cmpb__head"><span>Tu</span><span></span><span>${esc(r.nick)}</span></div>${crimes}
       ${rowsCmp.map(([l, a, b, t, u]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}${u}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}${u}</span></div>`).join('')}
       ${criminale.hours(me) || criminale.hours(o) ? `<div class="cmpb__row cmpb__row--plain"><span class="cmpb__n">${criminale.hours(me) ? criminale.hours(me) + ' h' : '—'}</span><span class="cmpb__mid"><span class="small">Tempo di gioco</span></span><span class="cmpb__n">${criminale.hours(o) ? criminale.hours(o) + ' h' : '—'}</span></div>` : ''}
