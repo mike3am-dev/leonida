@@ -77,9 +77,9 @@ Mike vuole provare le anteprime «come un giocatore vero già loggato». `docs/j
 - **Tasti disegnati anche nelle schede di Come si gioca** (Mike, 26/11: «sì, falla»): passi, dettagli e consigli passano da `comandi.keysProse()`, che riconosce anche «Quadrato», «Triangolo», «Cerchio» scritti a parole.
 - **Profilo criminale in Home**: la linguetta di Jason selezionata è verde acqua come la sua J (Lucia resta rosa).
 
-## 0-novies. Poteri admin sugli Scatti (chat Grafica, 26/11, per la 2.2.1) — **sul ramo di sessione `claude/great-turing-94rkcc`, in attesa dell'OK di Mike**
+## 0-novies. Poteri admin sugli Scatti (chat Grafica, 26/11, per la 2.2.1) — **approvato da Mike, su `sviluppo`; Supabase a posto**
 - L'admin cancellava già foto e commenti di chiunque (attivo in Supabase). **Nuovo**: nella scheda di una foto altrui il pulsante «Spoiler (admin)» apre la scelta No · Capitolo 1–5 · Per tutti (`coverSheet` in `views/scatti.js`, funzione `scatto_copri`).
-- **Supabase: `scatto_copri` NON è ancora attiva** (controllato il 26/11: la funzione non esiste). Mike deve lanciare `scripts/supabase/scatti-spoiler-admin.sql` (11 righe). Finché non lo fa, il pulsante risponde «manca un passaggio in Supabase».
+- **Supabase: `scatto_copri` attiva** (Mike ha lanciato `scripts/supabase/scatti-spoiler-admin.sql` il 26/11; controllato: la funzione risponde).
 - Nel link `?prova` il codice admin è «provaprova» (Impostazioni › «Ho un codice admin»).
 
 ## 1. Cos'è, in una riga
