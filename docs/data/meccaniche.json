@@ -1419,7 +1419,7 @@
       "steps": [
         "Scegli le armi dalla ruota: il gioco non si mette in pausa mentre scegli.",
         "Tieni addosso al massimo due armi corte e due lunghe: una in spalla, l'altra in mano.",
-        "Per cambiare arsenale torna all'auto personale e apri il bagagliaio dal menu del veicolo.",
+        "Per cambiare arsenale torna all'auto personale e apri il bagagliaio dal menu del veicolo; se sei seduto dentro, basta tenere premuto L1 e scegliere dalla ruota.",
         "Le armi comprate finiscono nel veicolo personale: da lì le recuperi.",
         "Raccogli le armi dei nemici da terra quando ti servono.",
         "Prima di entrare in un negozio nascondi la pistola dietro la schiena.",
@@ -2173,7 +2173,7 @@
         },
         {
           "source": "stampa",
-          "text": "Scorciatoie che il gioco quasi non spiega: due tocchi a sinistra sulla croce accendono o spengono la radio; due tocchi di Cerchio cambiano i fari tra spenti, abbaglianti e anabbaglianti; due tocchi di Triangolo ti fanno scendere lasciando motore e radio accesi (anche in corsa, e l'auto va avanti da sola). In barca due tocchi di Triangolo ti fanno alzare dal timone e camminare sul ponte mentre la barca procede (Kotaku)."
+          "text": "Scorciatoie che il gioco quasi non spiega: due tocchi a sinistra sulla croce accendono o spengono la radio; un tocco di Cerchio cambia i fari tra spenti, anabbaglianti e abbaglianti; due tocchi di Triangolo ti fanno scendere lasciando motore e radio accesi (anche in corsa, e l'auto va avanti da sola). In barca due tocchi di Triangolo ti fanno alzare dal timone e camminare sul ponte mentre la barca procede (Kotaku)."
         },
         {
           "source": "stampa",
@@ -3323,6 +3323,10 @@
         {
           "title": "Quando si sblocca",
           "text": "Da subito: puoi volare ovunque e togliere la nebbia già nel capitolo 1."
+        },
+        {
+          "title": "Dove si entra",
+          "text": "Sulla mappa gli edifici blu scuro hanno un ingresso o un interno da visitare, quelli blu chiaro no. Da vicino la minimappa segna le porte con una lineetta bianca (Insider Gaming, GameRiv)."
         }
       ],
       "tips": [
@@ -3363,11 +3367,13 @@
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-long-to-fly-across-map/",
         "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
         "https://www.ign.com/wikis/gta-6/Chapter_3_Guide_and_Tips",
-        "https://www.polygon.com/gta-6-reveal-map-best-method-defog-tips/"
+        "https://www.polygon.com/gta-6-reveal-map-best-method-defog-tips/",
+        "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/",
+        "https://gameriv.com/gta-6-how-to-find-buildings-you-can-enter-using-the-map/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-11-26"
     },
     {
       "id": "mec-impostazioni",
@@ -3377,7 +3383,7 @@
       "short": "GTA VI cambia i comandi storici di Rockstar: si scatta premendo la levetta sinistra. C'è lo schema classico, ci sono molti aiuti e opzioni di accessibilità, e il gioco gira a 30 fps su tutte le console.",
       "steps": [
         "Scatto su L3, salto e arrampicata su X, corpo a corpo su Quadrato. Se preferisci i comandi di GTA V scegli lo schema classico nelle impostazioni; c'è anche uno schema per mancini. I tasti non si rimappano liberamente.",
-        "La croce direzionale: su apre il telefono (tenuto premuto WAiNK); sinistra la radio (in auto le frecce, tenuto premuto il menu del veicolo); destra il menu del partner (tenuto premuto); giù obiettivo e minimappa (tenuto premuto la navigazione rapida). Un tocco a destra fa esplodere le cariche piazzate. Il touchpad apre la mappa; Cerchio, tenuto premuto, ti fa accovacciare o sedere a riposare.",
+        "La croce direzionale: su apre il telefono (tenuto premuto: a piedi WAiNK, in auto interagisci con la gente come con L2); sinistra la radio (in auto le frecce, tenuto premuto il menu del veicolo); destra il menu del partner (tenuto premuto); giù obiettivo e minimappa (tenuto premuto la navigazione rapida). Un tocco a destra fa esplodere le cariche piazzate. Il touchpad apre la mappa; Cerchio ti fa accovacciare; tenuto premuto riposi (ti appoggi a un muro, ti siedi). R3 tenuto ti fa guardare dietro, anche alla guida.",
         "L'interfaccia è dinamica: minimappa, soldi e barre di salute, resistenza e concentrazione compaiono premendo giù sulla croce. Puoi tenerle fisse a schermo dalle impostazioni.",
         "Mira: scegli tra aggancio, parziale e libera, e l'aiuto da 0 a 5. Si regolano anche l'aiuto nei drive-by e l'estrazione rapida dell'ultima arma con L2 e R2.",
         "Aiuti: tasti da premere a ripetizione fino a 5 volte più veloci, tasti da tenere premuti fino a 4 volte più veloci, minigiochi semplificati (palestra, canestri, avviamento coi fili), meno danni ai veicoli, scontri più accessibili. In fondo a Impostazioni › Gioco ci sono Combattimento accessibile (meno danni a te, più ai nemici) e Danni ridotti ai veicoli: non cambiano la storia e non bloccano i trofei.",
@@ -3404,6 +3410,10 @@
         {
           "title": "Velocità di movimento",
           "text": "Jason e Lucia camminano piano? In Impostazioni › Gioco, sezione Movimento, la voce «Movement Speed» decide il passo con la levetta tutta spinta, senza toccare lo scatto: Walk (quella di partenza), Fast Walk, Jog e Run. Accanto c'è quella in combattimento, con tre scelte (Fast Walk, Jog, Run). Inclinando poco la levetta vai comunque piano (PC Gamer, Insider Gaming)."
+        },
+        {
+          "title": "Comandi che il gioco non spiega",
+          "text": "Mirando: R1 tenuto lancia al volo l'esplosivo scelto, su e giù sulla croce regolano lo zoom del cannocchiale, Triangolo passa all'altra arma equipaggiata. R2 senza mirare spara con la pistola a una mano. Con un oggetto in mano, sinistra sulla croce lo passa all'altra mano. Vicino a una ringhiera, L3 tenuto ti ci appoggi. In bici: Cerchio saltello, L3 campanello, X scatto, Triangolo scendi. In acqua: R1 ti immergi, X risali, L3 nuoti più veloce. Col paracadute: X lo apri, L2 e R2 curve strette, Triangolo lo sganci. In aereo L3 alza e abbassa il carrello (Insider Gaming e Shacknews, schema dei comandi del gioco; DayOne, Lifehacker)."
         }
       ],
       "tips": [
@@ -3460,11 +3470,14 @@
         "https://www.videogameschronicle.com/news/gta-6-has-more-framerate-drops-on-ps5-than-xbox-series-x-according-to-analysis/",
         "https://insider-gaming.com/gta-6-runs-better-xbox-series-x/",
         "https://www.gamesradar.com/games/grand-theft-auto/rockstar-isnt-keeping-anything-amazing-from-you-gta-6-60fps-glitch-isnt-all-its-cracked-up-to-be-tech-analysis-shows/",
-        "https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html"
+        "https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html",
+        "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+        "https://playday.one/2026/11/24/gta-6-hidden-controls-secret-mechanics/",
+        "https://lifehacker.com/tech/10-hidden-controls-every-gta-6-player-should-know"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "extras": [
         {
           "source": "stampa",
