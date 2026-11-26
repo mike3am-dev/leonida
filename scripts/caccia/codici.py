@@ -5,7 +5,7 @@
 import json, re, sys
 
 FILES = ['collectibles', 'districts', 'missions', 'tips', 'trophies', 'weapons', 'meccaniche', 'activities',
-         'characters', 'luoghi', 'brands', 'vehicles']
+         'characters', 'luoghi', 'brands', 'vehicles', 'comandi']
 SKIP_KEYS = {'id', 'image', 'imageUrl', 'sourceUrl', 'moreSources', 'updatedAt', 'variantsSource'}
 KW = re.compile(r"(?i)(codic[ei]|combinazione|cassaforte|casseforti|password|capanno|porta|si apre con|apri\b|aprire|uscito|segue|è il doppio|garage|tastierino)")
 MESI = r"(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)"
