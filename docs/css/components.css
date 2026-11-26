@@ -3009,3 +3009,14 @@ html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400;
 .cmpb__crime { padding: 4px 0 12px; }
 .sheet--cmp { padding-bottom: calc(var(--safe-b) + var(--s-4)); }
 .sheet--cmp .cmpb__n, .sheet--cmp .cmpb__n.is-win { color: var(--ink); font-weight: 600; }   /* non è una gara (Mike): nessun numero in evidenza */
+/* Avatar di Jason e Lucia (volto ritagliato dalla foto), senza colori propri */
+.crimface, .crimface--jason, .crimface--lucia { width: 26px; height: 26px; background-color: var(--bg-2); background-repeat: no-repeat; color: transparent; font-size: 0; border: 0; box-shadow: 0 0 0 1.5px var(--rule-strong); }
+.crimface--jason { background-image: url(../assets/img/jason.jpg); background-size: 320% auto; background-position: 54% 14%; }
+.crimface--lucia { background-image: url(../assets/img/lucia.jpg); background-size: 360% auto; background-position: 35% 33%; }
+.crim__who .crimface { width: 34px; height: 34px; }
+.crimface--mark { width: 26px; height: 26px; top: -8px; left: -6px; box-shadow: 0 0 0 2px var(--paper); }
+.crimface--mark.crimface--r { right: -6px; }
+.crimduo .crimface { width: 28px; height: 28px; }
+.crimtag--duo .crimface { width: 20px; height: 20px; box-shadow: none; }
+.crimtag--duo { padding: 2px 7px 2px 2px; }
+.crimduo { gap: 6px; }
