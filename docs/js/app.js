@@ -38,7 +38,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'v2.0.2';
+window.__LEONIDA_VERSION__ = 'v2.1.0';
 
 const $ = (id) => document.getElementById(id);
 let currentRender = null;
