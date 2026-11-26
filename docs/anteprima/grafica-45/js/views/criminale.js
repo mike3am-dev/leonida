@@ -21,6 +21,8 @@ export const mine = () => typeOf(pair(progress.get().crime).jason);
 const WHO = [['jason', 'Jason'], ['lucia', 'Lucia']];
 // Jason e Lucia senza lettere né avatar (scelta di Mike dal menabò del 26/11, alternativa 8): due diavoletti accostati,
 // il primo è sempre Jason, il secondo Lucia. Dove c'è spazio (confronto) sotto ci sono i due nomi dei profili.
+// Solo nel riquadro della Home (dove rosa e verde acqua non vogliono dire altro): J verde acqua e L rosa in un cerchio, come piace a Mike
+const jl = (w, cls = '') => `<span class="crimjl crimjl--${w} ${cls}" role="img" aria-label="${w === 'jason' ? 'Jason' : 'Lucia'}">${w === 'jason' ? 'J' : 'L'}</span>`;
 const duo = (a, b, size) => `<span class="crimduo2" style="--s:${size}px">${devil(a, size)}${devil(b, size)}</span>`;
 let who = 'jason', seenSplit = false;
 /** Ore di gioco dichiarate (state.playHours): le legge dal menu Statistiche del gioco e le scrive qui; la banda le vede */
@@ -68,12 +70,13 @@ export function homeCard() {
   // Dal capitolo 2 si scelgono separatamente, uno e poi l'altro (Mike, 26/11); nel capitolo 1 il profilo è uno solo
   const w = canSplit ? who : 'both';
   const on = (id) => p.jason === id || p.lucia === id;
+  const marks = (id) => (canSplit ? `${p.jason === id ? jl('jason', 'crimjl--mark') : ''}${p.lucia === id ? jl('lucia', 'crimjl--mark crimjl--r') : ''}` : '');
   const a = typeOf(p.jason), b = typeOf(p.lucia);
   const say = canSplit ? '' : (!a ? 'Qual è il tuo nel gioco? Toccalo: la banda lo vede accanto al tuo nome.' : '');
   return `<section class="crim" id="profilo-criminale" data-crim-w="${w}">
       <div class="profile__head"><span class="kicker kicker--accent">Profilo criminale</span><button type="button" class="info-btn" data-crim-info aria-label="Come funzionano profilo criminale e tempo di gioco">i</button></div>
-      ${canSplit ? `<div class="crim__who" role="tablist" aria-label="Di chi è il profilo">${WHO.map(([k, l]) => { const t = typeOf(p[k]); return `<button type="button" role="tab" aria-selected="${w === k}" data-crim-who="${k}">${t ? devil(t, 30) : '<span class="crim__none" aria-hidden="true"></span>'}<span>${l}<small>${t ? esc(t.name) : 'da scegliere'}</small></span></button>`; }).join('')}</div>` : ''}
-      <div class="crim__grid" role="radiogroup" aria-label="Il profilo criminale">${list.map((t) => `<button type="button" class="crim__opt ${on(t.id) ? 'is-on' : ''}" role="radio" aria-checked="${on(t.id)}" data-crime="${esc(t.id)}" style="--c:${esc(t.color)}">${devil(t, 34)}<b>${esc(t.name)}</b></button>`).join('')}</div>
+      ${canSplit ? `<div class="crim__who" role="tablist" aria-label="Di chi è il profilo">${WHO.map(([k, l]) => { const t = typeOf(p[k]); return `<button type="button" role="tab" aria-selected="${w === k}" data-crim-who="${k}">${jl(k)}<span>${l}<small>${t ? esc(t.name) : 'da scegliere'}</small></span></button>`; }).join('')}</div>` : ''}
+      <div class="crim__grid" role="radiogroup" aria-label="Il profilo criminale">${list.map((t) => `<button type="button" class="crim__opt ${on(t.id) ? 'is-on' : ''}" role="radio" aria-checked="${on(t.id)}" data-crime="${esc(t.id)}" style="--c:${esc(t.color)}">${marks(t.id)}${devil(t, 34)}<b>${esc(t.name)}</b></button>`).join('')}</div>
       ${say ? `<p class="small crim__say">${say}</p>` : ''}
       <div class="crim__time"><span class="crim__timel"><svg aria-hidden="true"><use href="#i-clock"/></svg>Tempo di gioco</span>
         <span class="pstep pstep--time"><button type="button" data-hours="-1" aria-label="Un'ora in meno">−</button><button type="button" class="crim__hours" data-hours-edit aria-label="Scrivi le ore">${hours() ? `<b>${hours()}</b> h` : '<span>tocca per scrivere</span>'}</button><button type="button" data-hours="1" aria-label="Un'ora in più">+</button></span></div>

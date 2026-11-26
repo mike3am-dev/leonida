@@ -38,7 +38,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova grafica-44';
+window.__LEONIDA_VERSION__ = 'prova grafica-45';
 
 const $ = (id) => document.getElementById(id);
 let currentRender = null;
