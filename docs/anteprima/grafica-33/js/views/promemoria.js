@@ -61,13 +61,19 @@ export function current(now = Date.now()) {
   if (!c) return null;
   const def = db.promemoria[c.type], day = Math.floor(now / DAY);
   const text = def.phrases[hash(c.type + day) % def.phrases.length].replace(/\{(\w+)\}/g, (_, k) => esc(String(c.vars[k] ?? '')));
-  return { ...c, text, action: def.action };
+  return { ...c, text, action: def.action, stars: Math.max(1, Math.min(6, def.stars || 1)) };
 }
+
+/** Le sei stelle di sospetto del gioco: se ne accendono tante quanto è urgente il promemoria (da 4 in su diventano rosse) */
+const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.200-6.5L2.5 9.5l6.600-.9z"/></svg>';
+const stars = (n) => `<span class="memo__stars ${n >= 4 ? 'is-hot' : ''}" role="img" aria-label="Urgenza ${n} su 6">${Array.from({ length: 6 }, (_, i) => `<i class="${i >= 6 - n ? 'is-on' : ''}">${STAR}</i>`).join('')}</span>`;
 
 export function bannerHtml() {
   const c = current(); if (!c) return '';
-  const act = c.attr ? `<button type="button" class="memo__go" ${c.attr} data-memo-done="${esc(c.type)}">${esc(c.action)}</button>` : `<a class="memo__go" href="${c.href}" data-memo-done="${esc(c.type)}" ${c.scroll ? `data-memo-scroll="${esc(c.scroll)}"` : ''}>${esc(c.action)}</a>`;
-  return `<aside class="memo" aria-label="Promemoria"><p class="memo__t">${c.text}</p><div class="memo__row">${act}<button type="button" class="memo__x" data-memo-x="${esc(c.type)}" aria-label="Non ora">Non ora</button></div></aside>`;
+  const go = `${esc(c.action)}<svg aria-hidden="true"><use href="#i-arrow"/></svg>`;
+  const act = c.attr ? `<button type="button" class="memo__go" ${c.attr} data-memo-done="${esc(c.type)}">${go}</button>` : `<a class="memo__go" href="${c.href}" data-memo-done="${esc(c.type)}" ${c.scroll ? `data-memo-scroll="${esc(c.scroll)}"` : ''}>${go}</a>`;
+  return `<aside class="memo" aria-label="Promemoria">${stars(c.stars)}<button type="button" class="memo__x" data-memo-x="${esc(c.type)}" aria-label="Non ora">×</button>
+    <p class="memo__t">${c.text}</p>${act}</aside>`;
 }
 
 export function bind(root, rerender) {
