@@ -18,35 +18,38 @@ export function render() {
   const installed = isInstalled();
   const sw = (key, label, desc) => `<div class="switch-row"><div><div>${esc(label)}</div>${desc ? `<p>${esc(desc)}</p>` : ''}</div>
     <button class="switch" role="switch" aria-checked="${!!s[key]}" data-switch="${key}" aria-label="${esc(label)}"></button></div>`;
+  const can = [
+    ['🎯', 'Missioni', 'Cosa fare, passo passo. E cosa non perderti prima che il capitolo si chiuda.', 330],
+    ['📊', 'Progressi', 'Lo stesso menu del gioco: spunti, conti e punti dritto al 100%.', 265],
+    ['😈', 'Profilo criminale', 'Che tipo sei con Jason, che tipo con Lucia. E quante ore ci hai buttato.', 10],
+    ['🤝', 'Banda', 'Classifica, confronto con gli amici e avvisi quando qualcuno si muove.', 175],
+    ['📸', 'Scatti', 'Carica le tue foto migliori. Se è spoiler, resta sfocata.', 40],
+    ['🏆', 'Trofei e Guida', 'Platino, trucchi, mappa, armi e veicoli: tutto a portata di pollice.', 210],
+  ];
   const left = `<header class="chapter-head"><span class="kicker">Prima di partire</span><h1>Benvenuto a Leonida</h1>
-      <p class="lede">La guida da tenere accanto alla PS5: dove andare, cosa trovare, cosa ti manca. Senza rovinarti la storia.</p></header>
+      <p class="lede">Tu giochi, lei tiene i conti. Senza rovinarti la storia.</p></header>
+    <ul class="wcan">${can.map(([e, t, d, h]) => `<li class="wcan__i" style="--h:${h}"><span class="wcan__e" aria-hidden="true">${e}</span><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join('')}</ul>
     <ol class="welcome">
       <li class="card welcome__step">
         <span class="welcome__num">1</span>
         <div><h2>${installed ? 'È installata' : 'Mettila sulla schermata Home'}</h2>
-        ${installed ? '<p>Perfetto: la apri dalla sua icona, i progressi restano salvati e funziona anche senza rete.</p>'
-          : `<p>Da Safari tocca ${SHARE_ICON} <b>Condividi</b>, scorri e scegli <b>«Aggiungi alla schermata Home»</b>. Poi aprila sempre dall'icona: così i tuoi progressi restano salvati e funziona anche senza rete.</p>`}</div>
+        ${installed ? '<p>La apri dalla sua icona e funziona anche senza rete.</p>'
+          : `<p>Da Safari tocca ${SHARE_ICON} <b>Condividi</b> e scegli <b>«Aggiungi alla schermata Home»</b>. Poi aprila sempre dall'icona.</p>`}</div>
       </li>
       <li class="card welcome__step">
         <span class="welcome__num">2</span>
         <div><h2>Niente spoiler</h2>
-        <p>Le missioni si rivelano solo quando tocchi <b>«Inizio adesso»</b>. Se non hai visto nemmeno i trailer, accendi la modalità vergine.</p>
-        ${sw('virginMode', 'Modalità vergine', 'Nasconde anche i personaggi che non hai incontrato, le teorie e i dettagli nella ricerca.')}</div>
-      </li>
-      <li class="card welcome__step">
-        <span class="welcome__num">3</span>
-        <div><h2>Le etichette</h2>
-        <p>Ogni voce dice quanto è sicura. Tocca un'etichetta, ovunque, per la spiegazione.</p>
-        <div class="legend welcome__chips"><span class="chip chip--verificato">Ufficiale</span><span class="chip chip--src-stampa">Stampa</span><span class="chip chip--src-community">Community</span><span class="chip chip--src-rumor">Rumor</span><span class="chip chip--src-leak">Leak</span></div></div>
+        <p>Vedi solo fin dove sei arrivato: ogni missione si scopre quando tocchi <b>«Inizia»</b>. Mai visto nemmeno i trailer? Accendi la modalità vergine.</p>
+        ${sw('virginMode', 'Modalità vergine', 'Nasconde anche i personaggi che non hai ancora incontrato.')}</div>
       </li>
       <li class="card welcome__step" id="profilo">
-        <span class="welcome__num">4</span>
+        <span class="welcome__num">3</span>
         <div><h2>${cloud.account() ? 'Il tuo profilo' : 'Entra con la tua email'}</h2>
         ${panelHtml({ compact: true })}</div>
       </li>
     </ol>
     ${cloud.account() ? '<button class="btn btn--accent btn--block" type="button" data-welcome-done>Entra nella guida</button>'
-      : '<button class="btn btn--ghost btn--block" type="button" data-welcome-done>Continua senza profilo</button><p class="small muted" style="text-align:center;margin-top:4px">I progressi restano solo su questo telefono. Puoi entrare dopo da Impostazioni.</p>'}`;
+      : '<button class="btn btn--ghost btn--block" type="button" data-welcome-done>Continua senza profilo</button><p class="small muted" style="text-align:center;margin-top:4px">Senza profilo niente banda, e i progressi restano solo su questo telefono. Puoi entrare dopo da Impostazioni.</p>'}`;
   return { left, right: '', show: 'left', accent: 'magenta', title: 'Benvenuto' };
 }
 
