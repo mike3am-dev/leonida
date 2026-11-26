@@ -2989,3 +2989,23 @@ html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400;
 .crimface { display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0; text-align: center; font-weight: 800; }
 .crimduo--r { justify-items: end; }
 .crimduo .crimface { width: 22px; height: 22px; font-size: 12px; }
+/* Confronto della banda (26/11): barre più spesse, la tua rosa e la sua verde acqua, col pallino accanto ai nomi */
+.cmpb { margin-bottom: 0; }
+.cmpb__head { align-items: center; font-size: 1rem; }
+.cmpb__head > span { display: inline-flex; align-items: center; gap: 7px; }
+.cmpb__head > span:last-child { justify-content: flex-end; }
+.cmpb__dot { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+.cmpb__dot--me { background: linear-gradient(90deg, var(--magenta), var(--orange)); }
+.cmpb__dot--him { background: var(--teal); }
+.cmpb__row { grid-template-columns: 58px minmax(0, 1fr) 58px; padding: 10px 0; }
+.cmpb__row:last-child { border-bottom: 0; }
+.cmpb__bars { gap: 4px; }
+.cmpb__bars .bbar { height: 9px; border-radius: 5px; background: color-mix(in srgb, var(--ink) 9%, transparent); }
+.cmpb__bars .bbar i { min-width: 9px; border-radius: 5px; }
+.cmpb__bars .bbar:last-child i { background: var(--teal); }
+.cmpb__n { font-size: 1.05rem; }
+.cmpb__lab { display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
+.cmpb__lab svg { width: 14px; height: 14px; color: var(--ink-3); }
+.cmpb__crime { padding: 4px 0 12px; }
+.sheet--cmp { padding-bottom: calc(var(--safe-b) + var(--s-4)); }
+.sheet--cmp .cmpb__n, .sheet--cmp .cmpb__n.is-win { color: var(--ink); font-weight: 600; }   /* non è una gara (Mike): nessun numero in evidenza */
