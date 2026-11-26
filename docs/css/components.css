@@ -3050,3 +3050,8 @@ html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400;
 .crim__none { width: 30px; height: 30px; border-radius: 50%; border: 1.5px dashed var(--rule-strong); flex: none; }
 .crim__who button { gap: 10px; }
 .brow.is-me .crimduo2 svg + svg, .crim__who button[aria-selected="true"] .crimduo2 svg + svg { filter: none; }
+/* Riquadro in Home: J verde acqua e L rosa nel cerchio (versione approvata da Mike il 26/11; nella banda invece i due diavoletti) */
+.crimjl { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; border-radius: 50%; font: 800 15px/1 var(--font-text, inherit); }
+.crimjl--jason { background: var(--teal); color: #0b0a0f; } .crimjl--lucia { background: var(--magenta); color: #fff; }
+.crimjl--mark { position: absolute; top: -8px; left: -6px; z-index: 1; width: 24px; height: 24px; font-size: 12px; box-shadow: 0 0 0 2px var(--paper); }
+.crimjl--mark.crimjl--r { left: auto; right: -6px; }
