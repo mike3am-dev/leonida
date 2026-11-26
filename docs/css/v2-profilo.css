@@ -72,3 +72,5 @@ html[data-posture="closed"] .crim .crim__grid { gap: 4px; }
 .crimjl--lucia { background: var(--magenta); color: #fff; }
 .crimjl--mark { position: absolute; top: -8px; left: -6px; z-index: 1; width: 24px; height: 24px; font-size: var(--fs-xs); box-shadow: 0 0 0 2px var(--paper); }
 .crimjl--mark.crimjl--r { left: auto; right: -6px; }
+/* Jason selezionato: verde acqua come la sua J (Mike, 26/11); Lucia resta rosa */
+.crim__who button[data-crim-who="jason"][aria-selected="true"] { background: color-mix(in srgb, var(--teal) 14%, var(--paper)); border-color: var(--teal); }

@@ -56,9 +56,9 @@ function detail(m) {
   return `${backLink('/meccaniche', 'Come si gioca')}
     <header class="mhero"><span class="mhero__emoji" aria-hidden="true">${esc(m.emoji || '•')}</span><div><span class="kicker kicker--accent">${esc(m.group || 'Come si gioca')}</span><h1>${esc(m.title)}</h1><div class="chips">${statusChip(m)}</div></div></header>
     ${m.short ? `<p class="lede">${esc(m.short)}</p>` : ''}
-    ${m.steps?.length ? `<section class="msteps"><h3 class="fsec__t">Passo per passo</h3><ol>${m.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></section>` : ''}
-    ${(m.details || []).map((d) => `<section class="fsec"><h3 class="fsec__t">${esc(d.title)}</h3><p>${esc(d.text)}</p></section>`).join('')}
-    ${m.tips?.length ? `<section class="mtips"><h3 class="fsec__t">Consigli</h3><ul>${m.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+    ${m.steps?.length ? `<section class="msteps"><h3 class="fsec__t">Passo per passo</h3><ol>${m.steps.map((s) => `<li><span>${comandi.keysProse(s)}</span></li>`).join('')}</ol></section>` : ''}
+    ${(m.details || []).map((d) => `<section class="fsec"><h3 class="fsec__t">${esc(d.title)}</h3><p>${comandi.keysProse(d.text)}</p></section>`).join('')}
+    ${m.tips?.length ? `<section class="mtips"><h3 class="fsec__t">Consigli</h3><ul>${m.tips.map((t) => `<li><span>${comandi.keysProse(t)}</span></li>`).join('')}</ul></section>` : ''}
     ${extrasHtml(m)}
     ${rel.length ? `<section class="fsec"><h3 class="fsec__t">Ne parla anche</h3><div class="chips">${rel.map(link).join('')}</div></section>` : ''}
     <div class="actions"><button class="btn btn--ghost" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto</button></div>`;

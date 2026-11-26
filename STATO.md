@@ -74,7 +74,8 @@ Mike vuole provare le anteprime «come un giocatore vero già loggato». `docs/j
 - Pagina `#/comandi` (`views/comandi.js`, stile `css/v2-comandi.css`), dentro Guida: ci si arriva dalla carta «Tutti i comandi» in cima a Come si gioca. Legge `docs/data/comandi.json` (ora in `data.js` come `db.comandi`; controllo essenziale in fondo a `validate.mjs`).
 - In alto ricerca e linguette (★ Nascosti + i 14 contesti); ogni riga = tasti disegnati (`comandi.keys(testo)` trasforma ○ △ □ ✕ L1… ↑↓←→ Touchpad Options e le levette in tasti, riusabile altrove) + azione; ★ sui `nascosto`, etichetta «Da verificare» sulle voci con una fonte sola. Le voci senza tasto («—») non si mostrano (245 su 247).
 - **Nella Ricerca generale** (Mike, 26/11: «indicizzati»): i comandi sono nell'indice (`search.js`, tipo `comando`, si cercano per azione); i primi tre salgono in cima ai risultati, con i tasti disegnati; toccandone uno si apre `#/comandi?id=cmd-NNN` sulla riga giusta, evidenziata.
-- Da fare se Mike vuole: i tasti disegnati anche nelle schede di Come si gioca.
+- **Tasti disegnati anche nelle schede di Come si gioca** (Mike, 26/11: «sì, falla»): passi, dettagli e consigli passano da `comandi.keysProse()`, che riconosce anche «Quadrato», «Triangolo», «Cerchio» scritti a parole.
+- **Profilo criminale in Home**: la linguetta di Jason selezionata è verde acqua come la sua J (Lucia resta rosa).
 
 ## 1. Cos'è, in una riga
 Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Edition), web app installata sull'iPhone Duo di Mike (usata aperta, verticale), pubblicata da GitHub Pages: https://mike3am-dev.github.io/leonida/ . Vanilla HTML/CSS/JS, dati in `docs/data/*.json`, zero build.

@@ -20,6 +20,9 @@ function cap(k) {
   if (/levette/i.test(k)) return `<kbd class="key key--stick" aria-label="levetta sinistra">L</kbd><kbd class="key key--stick" aria-label="levetta destra">R</kbd>`;
   return `<kbd class="key key--wide">${esc(k)}</kbd>`;
 }
+/** Nei testi discorsivi (schede di Come si gioca) i tasti sono scritti anche a parole: «Quadrato», «Triangolo», «Cerchio» */
+const WORD = { Quadrato: '□', Triangolo: '△', Cerchio: '○' };
+export const keysProse = (text) => String(text || '').split(/(○|△|□|✕|\bX\b|\b[LR][123]\b|\bQuadrato\b|\bTriangolo\b|\bCerchio\b|\bTouchpad\b|\bOptions\b)/g).map((p, i) => (i % 2 ? cap(WORD[p] || p) : esc(p))).join('');
 export const keys = (text) => String(text || '').split(KEY).map((p, i) => (i % 2 ? cap(p) : esc(p))).join('');
 
 export const count = () => list().length;
