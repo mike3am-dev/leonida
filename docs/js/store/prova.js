@@ -1,0 +1,70 @@
+/**
+ * Modalità di prova (26/11): aggiungendo «?prova» all'indirizzo la guida si apre come un giocatore finto già entrato,
+ * a metà del capitolo 1, con una banda inventata, foto, avvisi e promemoria. Serve a Mike per provare le anteprime
+ * (e a far vedere la guida a un collega) senza toccare niente di vero:
+ *  - i progressi finti stanno sotto chiavi a parte (`leonida:prova:…`): quelli veri non vengono né letti né scritti;
+ *  - Supabase non viene mai chiamato: `cloud.js` passa tutto a `rpc()` qui sotto, che risponde con dati inventati.
+ * Ogni volta che si apre la pagina la prova riparte da capo.
+ */
+import { db } from '../data.js';
+
+export const PROVA = (() => { try { return new URLSearchParams(location.search).has('prova'); } catch { return false; } })();
+/** Chiave di localStorage: in prova è separata da quella vera */
+export const key = (k) => (PROVA ? k.replace(/^leonida:/, 'leonida:prova:') : k);
+
+const H = 3600e3, ago = (h) => new Date(Date.now() - h * H).toISOString();
+const FOTO = ['molo.jpg', 'oceandrive.jpg', 'palme.jpg', 'oceanview-notte.jpg', 'stripclub.jpg'];
+export const photo = (path) => `assets/img/sfondi/${FOTO[(Number(String(path).match(/(\d+)/)?.[1]) || 0) % FOTO.length]}`;
+
+if (PROVA) { try {   // prima di tutto: si entra come utente finto, e avvisi e promemoria ripartono da capo
+  localStorage.setItem(key('leonida:account'), JSON.stringify({ email: 'prova@leonida.test', localAt: ago(0), pushedAt: ago(0) }));
+  localStorage.removeItem(key('leonida:progress:v1')); localStorage.removeItem(key('leonida:promemoria')); localStorage.removeItem(key('leonida:admin'));
+  localStorage.setItem(key('leonida:avvisi'), JSON.stringify({ at: ago(72), me: 'Mike', rank: { Mike: 1, Dada: 2, Lollo: 3, Salvo: 4 }, lastPhoto: ago(72) }));
+} catch {} }
+
+const main = () => (db.missions || []), side = () => (db.sideMissions || []);
+/** Uno stato finto: n missioni principali, s opzionali, trofei, e un po' di tutto il resto */
+function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
+  const st = { missions: {}, trophies: {}, collectibles: {}, checks: {}, counters: {}, owned: {}, discovered: {}, myVehicles: {}, crime, playHours: hours };
+  main().slice(0, m).forEach((x, i) => { st.missions[x.id] = { state: 'completata', at: ago(6 + (m - i) * 9), extras: {} }; });
+  side().filter((x) => x.actId === 'act-1').slice(0, s).forEach((x, i) => { st.missions[x.id] = { state: 'completata', at: ago(20 + i * 7), extras: {} }; });
+  tro.forEach((id, i) => { st.trophies[id] = ago(30 + i * 20); });
+  (db.collectibles || []).filter((_, i) => i % Math.round(60 / extra) === 0).forEach((c, i) => { st.collectibles[c.id] = ago(4 + i); });
+  (db.vehicles || []).filter((_, i) => i % Math.round(70 / extra) === 0).forEach((v) => { st.owned[v.id] = ago(40); });
+  (db.weapons || []).slice(0, 3 * extra).forEach((w) => { st.owned[w.id] = ago(40); });
+  ['wpn-binoculars', 'wpn-flashlight', 'wpn-duffel'].forEach((id) => { st.owned[id] = ago(50); });
+  (db.activities || []).filter((a) => Array.isArray(a.challenges)).slice(0, 2 * extra).forEach((c, k) => c.challenges.slice(0, 4 - k).forEach((x) => { st.checks[`sfida:${c.id}:${x.id}`] = ago(25); }));
+  st.checks['prog:sport:pesca'] = ago(30); st.checks['prog:sport:basket'] = ago(28); st.counters['prog:rapine:minimarket'] = 4 * extra;
+  return st;
+}
+
+/** Lo stato del giocatore di prova: prologo fatto, capitolo 1 a metà, una missione in corso, le ore di gioco non aggiornate da un po' */
+export function state(empty) {
+  const pro = main().filter((x) => x.actId === 'act-0').length;
+  const st = { ...empty, ...make({ m: pro + 10, s: 3, tro: ['tro-just-like-paradise'], crime: 'professionale', hours: 14 }) };
+  const next = main()[pro + 10]; if (next) { st.missions[next.id] = { state: 'in-corso', at: ago(1), extras: {} }; st.current = { ...(empty.current || {}), missionId: next.id }; }
+  st.playHoursAt = ago(60); st.crimeAt = ago(60);
+  st.settings = { ...(empty.settings || {}), welcomeSeen: true, nick: 'Mike', spoilerShield: true };
+  st.notes = [{ id: 'n-prova', ts: ago(5), text: 'Fenicottero sul tetto del motel a Hamlet?', districtId: null, missionId: null }];
+  return st;
+}
+
+const NOMI = [['Dada', { m: 24, s: 5, tro: ['tro-just-like-paradise', 'tro-paradise-lost'], crime: 'folle', hours: 31, extra: 2 }], ['Lollo', { m: 9, s: 8, tro: ['tro-just-like-paradise'], crime: 'senza-scrupoli', hours: 12 }],
+  ['Salvo', { m: 7, s: 0, tro: [], crime: 'violento', hours: 9 }], ['Gigio', { m: 3, s: 1, tro: [], crime: '', hours: 2 }]];
+const shots = () => [
+  { id: 'p1', nick: 'Dada', percorso: 'prova/1.jpg', didascalia: 'Alba sul molo di Key Lento', zona: 'Leonida Keys', spoiler: 0, creato: ago(5), mio: false, likes: 3, piace: false, commenti: 2 },
+  { id: 'p2', nick: 'Lollo', percorso: 'prova/2.jpg', didascalia: 'Ocean Drive di sera', zona: 'Vice City', spoiler: 0, creato: ago(20), mio: false, likes: 1, piace: true, commenti: 0 },
+  { id: 'p3', nick: 'Salvo', percorso: 'prova/3.jpg', didascalia: 'Non guardare se non ci sei arrivato', zona: 'Vice City', spoiler: 9, creato: ago(26), mio: false, likes: 0, piace: false, commenti: 1 },
+  { id: 'p4', nick: 'Mike', percorso: 'prova/4.jpg', didascalia: 'La mia prima notte a Vice Beach', zona: 'Vice Beach', spoiler: 0, creato: ago(90), mio: true, likes: 2, piace: false, commenti: 0 }];
+
+/** Le risposte finte al posto di Supabase */
+export async function rpc(fn) {
+  await new Promise((r) => setTimeout(r, 150));
+  if (fn === 'banda') return [{ nick: 'Mike', sei_tu: true, aggiornato: ago(0), progressi: {} }, ...NOMI.map(([nick, o], i) => ({ nick, sei_tu: false, aggiornato: ago(2 + i * 9), progressi: make(o) }))];
+  if (fn === 'scatti_lista') return shots();
+  if (fn === 'scatto_commenti') return [{ id: 'c1', nick: 'Lollo', testo: 'Che luce!', creato: ago(4), mio: false }, { id: 'c2', nick: 'Mike', testo: 'Dove l’hai fatta?', creato: ago(3), mio: true }];
+  if (fn === 'scatto_piace') return true;
+  if (fn === 'scatto_nuovo') return 'p-nuova';
+  if (fn === 'leonida_admin_ok') return false;
+  return null;   // salvataggi, modifiche, cancellazioni: in prova non succede niente
+}

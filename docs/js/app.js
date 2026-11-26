@@ -28,6 +28,7 @@ import * as armi from './views/armi.js';
 import * as meccaniche from './views/meccaniche.js';
 import * as criminale from './views/criminale.js';
 import * as avvisi from './views/avvisi.js';
+import * as prova from './store/prova.js';
 import * as promemoria from './views/promemoria.js';
 import * as benvenuto from './views/benvenuto.js';
 import * as profilo from './views/profilo.js';
@@ -366,6 +367,7 @@ async function checkUpdate() {
     $('page-left').innerHTML = `<div class="page__inner"><div class="empty"><h2>Dati non disponibili</h2><p>${esc(e.message)}</p><p class="small">Se sei offline, riapri l’app quando torni in rete: la prossima volta i dati resteranno salvati.</p></div></div>`;
     return;
   }
+  if (prova.PROVA) { await progress.importState(prova.state(progress.get())); document.documentElement.dataset.prova = '1'; }   // ?prova: giocatore finto, niente di vero viene toccato
   buildIndex();
   bindGlobal();
   router.start(render);

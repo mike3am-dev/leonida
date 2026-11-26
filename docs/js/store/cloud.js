@@ -6,11 +6,12 @@
  * Regola: vince la copia modificata per ultima (savedAt).
  */
 import * as progress from './progress.js';
+import * as prova from './prova.js';
 
 const BASE = 'https://geuppepguqzhjwiqbvwl.supabase.co';
 const API = BASE + '/rest/v1/rpc/';
 const KEY = 'sb_publishable_qjrsrBCvY9NA3Zc7rEJaiA_EVrxgb_l';
-const ACC = 'leonida:account';
+const ACC = prova.key('leonida:account');
 
 export const normalize = (e) => String(e || '').trim().toLowerCase();
 export const isValid = (e) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(normalize(e));
@@ -34,6 +35,7 @@ export const getStatus = () => status;
 export const watch = (fn) => { watchers.add(fn); return () => watchers.delete(fn); };
 
 async function rpc(fn, body, opts = {}) {
+  if (prova.PROVA) return prova.rpc(fn, body);   // modalità di prova: Supabase non si tocca mai
   const res = await fetch(API + fn, {
     method: 'POST', keepalive: !!opts.keepalive,
     headers: { apikey: KEY, 'Content-Type': 'application/json' },
@@ -50,20 +52,22 @@ export async function call(fn, body = {}) {
   return rpc(fn, { p_email: a.email, ...body });
 }
 /** Foto degli Scatti: indirizzo pubblico e caricamento nel bucket «scatti» */
-export const photoUrl = (path) => `${BASE}/storage/v1/object/public/scatti/${path}`;
+export const photoUrl = (path) => prova.PROVA ? prova.photo(path) : `${BASE}/storage/v1/object/public/scatti/${path}`;
 export async function uploadPhoto(path, blob) {
+  if (prova.PROVA) return;
   const res = await fetch(`${BASE}/storage/v1/object/scatti/${path}`, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'image/jpeg', 'x-upsert': 'false' }, body: blob });
   if (!res.ok) { let m = ''; try { m = (await res.json()).message || ''; } catch {} throw new Error(`Caricamento non riuscito (${res.status}) ${m}`.trim()); }
 }
 
 /** Cancella dal bucket un file che la funzione `scatto_cancella` ha appena messo nel cestino */
 export async function deletePhoto(path) {
+  if (prova.PROVA) return true;
   const res = await fetch(`${BASE}/storage/v1/object/scatti/${path}`, { method: 'DELETE', headers: { apikey: KEY } });
   return res.ok;
 }
 
 /** Admin: il codice sta solo su questo telefono (mai nel profilo online) e ogni funzione lo ricontrolla sul server */
-const ADM = 'leonida:admin';
+const ADM = prova.key('leonida:admin');
 export const adminCode = () => { try { return localStorage.getItem(ADM) || ''; } catch { return ''; } };
 export const isAdmin = () => !!adminCode();
 export async function adminLogin(code) {
