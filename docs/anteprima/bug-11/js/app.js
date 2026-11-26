@@ -38,7 +38,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova bug-10';
+window.__LEONIDA_VERSION__ = 'prova bug-11';
 
 const $ = (id) => document.getElementById(id);
 let currentRender = null;
@@ -234,9 +234,10 @@ function kickImages() {
     for (const im of document.querySelectorAll('img:not(.is-loaded)')) if (im.complete && im.naturalWidth) im.classList.add('is-loaded');
     const H = innerHeight, W = innerWidth;
     for (const im of document.querySelectorAll('img[loading="lazy"]')) {
-      if (im.complete && im.naturalWidth) continue;
+      // la mappa intera sta tutta «sullo schermo» rimpicciolita: forzarle faceva partire centinaia di foto insieme (29/11)
+      if ((im.complete && im.naturalWidth) || im.closest('.mapboard')) continue;
       const r = im.getBoundingClientRect(); if (!r.width && !r.height) continue;
-      if (r.bottom > -600 && r.top < H + 600 && r.right > -W && r.left < W * 2) { im.loading = 'eager'; if (!im.complete) { const src = im.src; im.src = ''; im.src = src; } }
+      if (r.bottom > -600 && r.top < H + 600 && r.right > -W && r.left < W * 2) { im.loading = 'eager'; }
     }
   }, 150);
 }
