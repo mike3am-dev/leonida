@@ -1907,11 +1907,12 @@
       "type": "attività",
       "name": "Gare di droni Top Fun",
       "districtId": null,
-      "description": "Quarantadue prove a tempo in 14 posti, tre per posto: Hamlet, Watson Bay, Capri, Buckskin Swamp, Balsero, Downtown, Dalton Island, Vice Beach, Waning Sands, Ambrosia, Port Gellhorn, Draper Island, la segheria di Moreau e Millport. Compaiono in blu a meno di 100 metri.",
+      "description": "Quarantadue prove a tempo in 14 posti, tre per posto: Hamlet, Watson Bay, Capri, Buckskin Swamp, Balsero, Downtown, Dalton Island, Vice Beach, Waning Sands, Ambrosia, Port Gellhorn, Draper Island, Moreau e Millport. Compaiono in blu a meno di 100 metri.",
       "requirements": [
-        "Batti il tempo di riferimento nelle prime due per aprire la terza.",
+        "Batti il tempo di riferimento nelle prime due per aprire la terza (i tempi vanno da 0:59 a 2:08, gara per gara nelle righe del menu).",
         "Per il 100% servono tutte e 42; nella terza basta arrivare.",
-        "Dalton Island si raggiunge solo in barca o in volo."
+        "Dalton Island si raggiunge solo in barca o in volo.",
+        "Ambrosia all'inizio è chiusa: il riquadro della mappa dice di tornare più avanti nella storia."
       ],
       "rewards": [
         "Trofeo «Top Fun»: vinci una gara in ogni posto."
@@ -1926,261 +1927,307 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "group": "Corse",
       "menuRows": [
         {
           "name": "Deep Roots",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Hamlet"
+          "voce": "Top Fun Drones - Hamlet",
+          "par": "1:31"
         },
         {
           "name": "Power Station South",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Hamlet"
+          "voce": "Top Fun Drones - Hamlet",
+          "par": "1:26"
         },
         {
           "name": "Power Station North",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Hamlet"
+          "voce": "Top Fun Drones - Hamlet",
+          "par": "2:04"
         },
         {
           "name": "Leonida RC Raceway",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Watson Bay"
+          "voce": "Top Fun Drones - Watson Bay",
+          "par": "1:27"
         },
         {
           "name": "Watson Bay",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Watson Bay"
+          "voce": "Top Fun Drones - Watson Bay",
+          "par": "1:34"
         },
         {
           "name": "Marshland Animal Park",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Watson Bay"
+          "voce": "Top Fun Drones - Watson Bay",
+          "par": "1:17"
         },
         {
           "name": "Capri Train Station",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Capri"
+          "voce": "Top Fun Drones - Capri",
+          "par": "1:50"
         },
         {
           "name": "Ravella Drive",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Capri"
+          "voce": "Top Fun Drones - Capri",
+          "par": "1:51"
         },
         {
           "name": "Capri Lake",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Capri"
+          "voce": "Top Fun Drones - Capri",
+          "par": "2:01"
         },
         {
           "name": "Kowaachobee Village",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Buckskin Swamp"
+          "voce": "Top Fun Drones - Buckskin Swamp",
+          "par": "1:24"
         },
         {
           "name": "Swampy Sal's Safari Park",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Buckskin Swamp"
+          "voce": "Top Fun Drones - Buckskin Swamp",
+          "par": "1:40"
         },
         {
           "name": "Camp Moonflower",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Buckskin Swamp"
+          "voce": "Top Fun Drones - Buckskin Swamp",
+          "par": "1:48"
         },
         {
           "name": "Navitrak",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Balsero"
+          "voce": "Top Fun Drones - Balsero",
+          "par": "1:29"
         },
         {
           "name": "Apollo Aggregates",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Balsero"
+          "voce": "Top Fun Drones - Balsero",
+          "par": "1:27"
         },
         {
           "name": "Tisha-Wocka Flea Market",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Balsero"
+          "voce": "Top Fun Drones - Balsero",
+          "par": "1:08"
         },
         {
           "name": "Future Leonida Art Museum",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Downtown"
+          "voce": "Top Fun Drones - Downtown",
+          "par": "1:47"
         },
         {
           "name": "Shoreline Market",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Downtown"
+          "voce": "Top Fun Drones - Downtown",
+          "par": "2:01"
         },
         {
           "name": "Wildland Zoo",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Downtown"
+          "voce": "Top Fun Drones - Downtown",
+          "par": "1:30"
         },
         {
           "name": "Avarice Petroleum",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Dalton Island"
+          "voce": "Top Fun Drones - Dalton Island",
+          "par": "1:53"
         },
         {
           "name": "The Jamaica",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Dalton Island"
+          "voce": "Top Fun Drones - Dalton Island",
+          "par": "1:16"
         },
         {
           "name": "Ivory Towers",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Dalton Island"
+          "voce": "Top Fun Drones - Dalton Island",
+          "par": "1:42"
         },
         {
           "name": "Leaf Links",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Vice Beach"
+          "voce": "Top Fun Drones - Vice Beach",
+          "par": "1:30"
         },
         {
           "name": "Vice Regal Hotel",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Vice Beach"
+          "voce": "Top Fun Drones - Vice Beach",
+          "par": "1:41"
         },
         {
           "name": "St. Vitus Medical Center",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Vice Beach"
+          "voce": "Top Fun Drones - Vice Beach",
+          "par": "2:00"
         },
         {
           "name": "Hot Skidz",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Waning Sands"
+          "voce": "Top Fun Drones - Waning Sands",
+          "par": "1:39"
         },
         {
           "name": "Thundergolf",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Waning Sands"
+          "voce": "Top Fun Drones - Waning Sands",
+          "par": "1:57"
         },
         {
           "name": "Evergreen Mall",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Waning Sands"
+          "voce": "Top Fun Drones - Waning Sands",
+          "par": "1:52"
         },
         {
           "name": "Captain O'Malley Marina",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Ambrosia"
+          "voce": "Top Fun Drones - Ambrosia",
+          "par": "2:03"
         },
         {
           "name": "Allied Crystal",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Ambrosia"
+          "voce": "Top Fun Drones - Ambrosia",
+          "par": "2:02"
         },
         {
           "name": "Waste Transfer Services",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Ambrosia"
+          "voce": "Top Fun Drones - Ambrosia",
+          "par": "1:55"
         },
         {
           "name": "Manifest Canyon",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Port Gellhorn"
+          "voce": "Top Fun Drones - Port Gellhorn",
+          "par": "1:28"
         },
         {
           "name": "Red Apple Orchard",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Port Gellhorn"
+          "voce": "Top Fun Drones - Port Gellhorn",
+          "par": "1:12"
         },
         {
           "name": "Port Gellhorn",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Port Gellhorn"
+          "voce": "Top Fun Drones - Port Gellhorn",
+          "par": "1:39"
         },
         {
           "name": "Draper Island Terminal",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Draper Island"
+          "voce": "Top Fun Drones - Draper Island",
+          "par": "1:49"
         },
         {
           "name": "Draper Refinery East",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Draper Island"
+          "voce": "Top Fun Drones - Draper Island",
+          "par": "1:44"
         },
         {
           "name": "Draper Refinery West",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Draper Island"
+          "voce": "Top Fun Drones - Draper Island",
+          "par": "1:51"
         },
         {
           "name": "Abandoned Mining Pit",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Moreau Sawmill"
+          "voce": "Top Fun Drones - Moreau",
+          "par": "1:03"
         },
         {
           "name": "Adler Creek",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Moreau Sawmill"
+          "voce": "Top Fun Drones - Moreau",
+          "par": "1:21"
         },
         {
           "name": "Macalister Gold Mine",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Moreau Sawmill"
+          "voce": "Top Fun Drones - Moreau",
+          "par": "0:59"
         },
         {
           "name": "Millport",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Millport"
+          "voce": "Top Fun Drones - Millport",
+          "par": "1:31"
         },
         {
           "name": "Rushwood Logging",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Millport"
+          "voce": "Top Fun Drones - Millport",
+          "par": "2:08"
         },
         {
           "name": "Tallaloko Lakeside Resort",
           "total": null,
           "check": true,
-          "voce": "Top Fun Drones - Millport"
+          "voce": "Top Fun Drones - Millport",
+          "par": "2:05"
         }
+      ],
+      "moreSources": [
+        "https://gta.wiki/w/Top_Fun_Drone_Races",
+        "https://github.com/fbritoferreira/gta6"
       ]
     },
     {
@@ -3040,7 +3087,9 @@
       "districtId": null,
       "description": "Tredici prove a tempo o a punti, con bronzo, argento e oro: Ambrosia Raceway, BMX di Hamlet, Boone Speedway, circuito e dragstrip di Gellhorn, ciclismo sul Kalaga, sei prove al Mud Club (salti, drag, salita, sterrato, ovale, palude) e motocross a Waning Sands.",
       "requirements": [
-        "Per il 100% servono 10 ori su 13: scegli i più facili."
+        "Per il 100% servono 10 ori su 13: scegli i più facili.",
+        "Ogni prova compare sulla mappa (icona blu) quando arrivi a meno di 100 metri; finché non la scopri, nel menu resta col lucchetto.",
+        "Le tre Stunt Run (BMX di Hamlet, Air Time al Mud Club, motocross di Waning Sands) danno la medaglia col punteggio; le altre dieci col tempo. La Swamp Run del Mud Club si fa a piedi."
       ],
       "rewards": [
         "Ogni prova dà bronzo, argento o oro secondo il tempo o il punteggio.",
@@ -3060,7 +3109,8 @@
       "moreSources": [
         "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
         "https://insider-gaming.com/gta-6-100-completion-a-long-road-trophy/",
-        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "menuRows": [
         {
@@ -3076,6 +3126,161 @@
           "voce": "ognuna delle 13 sfide",
           "nameEn": "Medal",
           "source": "gioco-mike"
+        },
+        {
+          "name": "Best Score",
+          "nameEn": "Best Score",
+          "total": null,
+          "voce": "le 3 Stunt Run (BMX di Hamlet, Air Time al Mud Club, motocross di Waning Sands)",
+          "note": "nelle Stunt Run il gioco segna il punteggio, non il tempo (riquadro della mappa: Best Medal, Best Score); nome italiano da confermare",
+          "source": "stampa"
+        }
+      ],
+      "menuItems": [
+        {
+          "pos": 1,
+          "name": "Ambrosia Raceway Trial",
+          "nameEn": "Ambrosia Raceway Trial",
+          "mapName": "Ambrosia Raceway - Raceway Trial",
+          "where": "Ambrosia Raceway, nel nord di Ambrosia",
+          "kind": "tempo",
+          "todo": "Giro dell'autodromo: taglia il traguardo nel minor tempo possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 2,
+          "name": "Hamlet BMX Stunt Run",
+          "nameEn": "Hamlet BMX Stunt Run",
+          "mapName": "Hamlet - BMX Stunt Run",
+          "where": "Hamlet, su una pista BMX improvvisata",
+          "kind": "punteggio",
+          "todo": "Fai punti con acrobazie e salti sulla pista BMX.",
+          "mezzo": "BMX",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 3,
+          "name": "Prova a tempo - Boone Speedway",
+          "nameEn": "Boone Speedway Trial",
+          "mapName": "Boone Speedway - Speedway Trial",
+          "where": "Boone Speedway, Hamlet",
+          "kind": "tempo",
+          "todo": "Giro dell'ovale sterrato: taglia il traguardo nel minor tempo possibile.",
+          "source": "gioco-mike"
+        },
+        {
+          "pos": 4,
+          "name": "Gellhorn Raceway Trial",
+          "nameEn": "Gellhorn Raceway Trial",
+          "mapName": "Gellhorn Raceway - Raceway Trial",
+          "where": "Gellhorn International Raceway, a sud di Port Gellhorn",
+          "kind": "tempo",
+          "todo": "Completa i giri del circuito il più in fretta possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 5,
+          "name": "Gellhorn Dragway Trial",
+          "nameEn": "Gellhorn Dragway Trial",
+          "mapName": "Gellhorn Raceway - Dragway Trial",
+          "where": "Gellhorn International Raceway, sul rettilineo drag",
+          "kind": "tempo",
+          "todo": "Accelerazione sul rettilineo: arriva al traguardo nel minor tempo possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 6,
+          "name": "Kalaga Cycling Trial",
+          "nameEn": "Kalaga Cycling Trial",
+          "mapName": "Mount Kalaga - Cycling Trial",
+          "where": "Mount Kalaga, vicino alla vetta",
+          "kind": "tempo",
+          "todo": "Scendi in bici dai pendii del Mount Kalaga fino al traguardo, il più in fretta possibile.",
+          "mezzo": "bicicletta",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 7,
+          "name": "Mud Club Air Time Stunt Run",
+          "nameEn": "Mud Club Air Time Stunt Run",
+          "mapName": "Thrillbilly Mud Club - Air Time Stunt Run",
+          "where": "Thrillbilly Mud Club, nord della Kelly County",
+          "kind": "punteggio",
+          "todo": "Prendi il grande salto e fai punti restando in aria il più a lungo possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 8,
+          "name": "Mud Club Drag Trial",
+          "nameEn": "Mud Club Drag Trial",
+          "mapName": "Thrillbilly Mud Club - Drag Trial",
+          "where": "Thrillbilly Mud Club, nord della Kelly County",
+          "kind": "tempo",
+          "todo": "Accelerazione sulla pista drag: arriva al traguardo nel minor tempo possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 9,
+          "name": "Mud Club Hill Climb Trial",
+          "nameEn": "Mud Club Hill Climb Trial",
+          "mapName": "Thrillbilly Mud Club - Hill Climb Trial",
+          "where": "Thrillbilly Mud Club, nord della Kelly County",
+          "kind": "tempo",
+          "todo": "Sali il pendio più ripido del Mud Club e arriva in cima il più in fretta possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 10,
+          "name": "Mud Club Dirt Track Trial",
+          "nameEn": "Mud Club Dirt Track Trial",
+          "mapName": "Thrillbilly Mud Club - Dirt Track Trial",
+          "where": "Thrillbilly Mud Club, nord della Kelly County",
+          "kind": "tempo",
+          "todo": "Un giro della pista da motocross nel minor tempo possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 11,
+          "name": "Mud Club Oval Trial",
+          "nameEn": "Mud Club Oval Trial",
+          "mapName": "Thrillbilly Mud Club - Oval Trial",
+          "where": "Thrillbilly Mud Club, nord della Kelly County",
+          "kind": "tempo",
+          "todo": "Un giro dell'ovale nel minor tempo possibile.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 12,
+          "name": "Mud Club Swamp Run Trial",
+          "nameEn": "Mud Club Swamp Run Trial",
+          "mapName": "Thrillbilly Mud Club - Swamp Run Trial",
+          "where": "Thrillbilly Mud Club, nord della Kelly County",
+          "kind": "tempo",
+          "todo": "Corsa a piedi lungo la striscia di fango, contro il tempo o contro altri corridori.",
+          "mezzo": "a piedi",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
+        },
+        {
+          "pos": 13,
+          "name": "Waning Sands Motocross Stunt Run",
+          "nameEn": "Waning Sands Motocross Stunt Run",
+          "mapName": "Waning Sands - Motocross Stunt Run",
+          "where": "Waning Sands, sulla pista di motocross",
+          "kind": "punteggio",
+          "todo": "Fai punti con acrobazie e salti sulla pista di motocross.",
+          "source": "stampa",
+          "note": "nome inglese del menu; italiano da confermare"
         }
       ]
     },

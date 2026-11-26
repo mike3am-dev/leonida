@@ -2172,13 +2172,14 @@
       "category": "tecnica",
       "priority": 8,
       "title": "Capitolo 3: attenzione a un blocco",
-      "body": "All'inizio del capitolo 3, quando giochi solo con Jason e non puoi passare a Lucia, non fare la missione secondaria delle persone scomparse nella contea di Kelly: ti fa passare a Lucia e, finita, a molti giocatori lascia bloccati con lei, senza poter tornare a Jason e quindi senza poter andare avanti con la storia. La patch del 23 novembre non l'ha corretto. Falla quando il cambio di personaggio è libero, e tieni sempre qualche salvataggio manuale di riserva. Se ci sei già cascato, cosa ha funzionato per alcuni (Polygon, 25/11): ricarica un salvataggio di prima dell'ultimo incontro nel magazzino di Port Gellhorn, passa a Jason e vai avanti con la sua missione principale finché il cambio torna libero, salva in uno slot nuovo e solo allora finisci l'incarico con Lucia. Altri hanno risolto chiamando Dunk dal telefono di Lucia o facendo una rapina in coppia (GAMINGbible, Polygon).",
-      "status": "da verificare",
+      "body": "All'inizio del capitolo 3, quando giochi solo con Jason e non puoi passare a Lucia, non fare la missione secondaria delle persone scomparse nella contea di Kelly: ti fa passare a Lucia e, finita, a molti giocatori lascia bloccati con lei, senza poter tornare a Jason e quindi senza poter andare avanti con la storia. La patch del 23 novembre non l'ha corretto: il 26/11 i giocatori lo segnalano ancora (GameRant). Falla quando il cambio di personaggio è libero, e tieni sempre qualche salvataggio manuale di riserva. Se ci sei già cascato, cosa ha funzionato per alcuni (Polygon, 25/11): ricarica un salvataggio di prima dell'ultimo incontro nel magazzino di Port Gellhorn, passa a Jason e vai avanti con la sua missione principale finché il cambio torna libero, salva in uno slot nuovo e solo allora finisci l'incarico con Lucia. Altri hanno risolto chiamando Dunk dal telefono di Lucia o facendo una rapina in coppia (GAMINGbible, Polygon).",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.gamingbible.com/news/gta-6-missing-persons-softlock-glitch-838670-20261123",
       "moreSources": [
         "https://www.gamingbible.com/news/gta-6-first-update-patch-notes-ps5-xbox-seven-fixes-442192-20261123",
-        "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/"
+        "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/",
+        "https://gamerant.com/gta-6-patch-jason-grayed-out-cant-switch-bug/"
       ],
       "relatedIds": [
         "mec-cambiare-protagonista",
@@ -2186,7 +2187,7 @@
       ],
       "spoilerLevel": 2,
       "image": null,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "example": false
     },
     {
@@ -2460,6 +2461,41 @@
       "image": null,
       "example": false,
       "updatedAt": "2026-11-25"
+    },
+    {
+      "id": "tip-segreto-tartarughe-ninja",
+      "category": "esplorazione",
+      "title": "Le Tartarughe Ninja nelle fogne della Lummox County",
+      "body": "Omaggio alle Tartarughe Ninja. Vai nella East Lummox County, poco a sud del Lake Tallaloko, sotto l'operazione illegale della banda M7 dove si coltiva erba (VGTimes la colloca vicino alla diga del Tallaloko, a nord di Millport). Scavalca il guardrail lungo la strada e scendi la scarpata fino allo sbocco di una fogna da cui esce acqua verde. Sul lato est dello sbocco ci sono quattro tartarughe e un topo accanto a due cartoni di pizza vuoti. Il posto si visita quando vuoi, ma VICE consiglia di andarci dopo le 22 per vederli. Avvicinati piano: il topo si spaventa e scappa. Sopra di loro, da una crepa nel muro cola una melma verde: scansionala con WAiNK e la registri tra i luoghi.",
+      "priority": 40,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/",
+      "moreSources": [
+        "https://vgtimes.com/gaming-news/175706-gta-6-players-discover-teenage-mutant-ninja-turtles-easter-egg-featuring-green-mutagen-pizza-and-splinter.html"
+      ],
+      "image": null,
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "relatedIds": []
+    },
+    {
+      "id": "tip-segreto-scarface",
+      "category": "esplorazione",
+      "title": "L'appartamento di Scarface e il Little Friend W-10",
+      "body": "Omaggio alla scena della motosega di «Scarface», con un'arma rara in premio. A Vice City, su Shore Drive, vai tra mezzogiorno e le 14 al palazzo accanto alle discoteche (il Sunlite Motel) e sali le scale sotto la tenda rossa. Prova ad aprire la prima porta in cima: il personaggio deve proprio afferrare la maniglia. Poi riscendi nel vicolo ed esci in strada: parte una scena. Segui la scia di sangue fino alla stessa porta, che ora è aperta. Appena dentro, a terra, c'è il Little Friend W-10, una delle varianti uniche di armi, col silenziatore. Il resto dell'appartamento è una scena cruenta; puoi prendere anche della cocaina, ma la polizia arriva presto: prendi l'arma ed esci.",
+      "priority": 45,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/",
+      "image": null,
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "relatedIds": [
+        "wpn-mac11"
+      ]
     }
   ]
 }

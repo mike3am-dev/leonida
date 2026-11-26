@@ -127,7 +127,7 @@
           "kind": "arma",
           "id": "monty-1992",
           "title": "Pistola di Monty (variante unica)",
-          "text": "In una missione principale di Lucia, dopo aver abbattuto il primo nemico torna nella stanza delle foto: a terra c'è la Monty's 1992. Se vai avanti senza prenderla la perdi.",
+          "text": "In una missione principale di Lucia, dopo aver abbattuto il primo nemico torna nella stanza delle foto: a terra c'è la Monty's 1922. Se vai avanti senza prenderla la perdi.",
           "sourceUrl": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
         },
         {
@@ -900,7 +900,12 @@
       "districtId": "dis-keys",
       "summary": "Kenton, cacciatore di tesori con un negozio sulla spiaggia, cerca un relitto e usa come copertura un'immersione per un addio al celibato. Sott'acqua qualcosa va storto.",
       "prerequisites": [],
-      "unlocks": [],
+      "unlocks": [
+        {
+          "type": "mission",
+          "ref": "mis-check-in-with-kenton"
+        }
+      ],
       "rewards": [
         "400 $.",
         "Si sbloccano le cacce al tesoro sott'acqua."
@@ -924,7 +929,7 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-26",
       "sourceUrl": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
       "subtitle": "Work for Kenton",
       "contact": "chr-kenton-rees",
@@ -954,7 +959,7 @@
         {
           "trophyId": "tro-this-was-no-boat-accident",
           "tipo": "occasione",
-          "testo": "Qualche tempo dopo Kenton ti chiama (icona verde «KR» a Key Lento) per i recuperi nei 7 relitti: falli tutti. Se sparisce per un po', torna."
+          "testo": "Kenton ti chiama (icona verde «KR» a Key Lento) per i recuperi nei relitti: dopo i primi 3 passa al suo negozio. Il trofeo arriva con la sua ultima missione, nel capitolo 3, quando ti richiama: nel capitolo 2 sparisce, poi torna."
         }
       ]
     },
@@ -4912,7 +4917,7 @@
       "source": "stampa",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
       "optional": true,
       "contact": "chr-yago",
@@ -4936,9 +4941,10 @@
         }
       ],
       "titleEn": "Bumper to Bumper",
-      "titleNote": "Titolo italiano da una sola fonte (Jugin Gamer, titolo del video della missione): da confermare a schermo.",
+      "titleNote": "Titolo italiano da 2 giocatori italiani (Jugin Gamer, IosonoOtakuman nella serie «Sconosciuti e folli: Yago (2)»), nei titoli dei loro video della missione.",
       "moreSources": [
-        "https://www.youtube.com/watch?v=M_PqiggVtKA"
+        "https://www.youtube.com/watch?v=M_PqiggVtKA",
+        "https://www.youtube.com/watch?v=FCE6hwlScQ8"
       ]
     },
     {
@@ -5223,7 +5229,7 @@
       "source": "stampa",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-26",
       "sourceUrl": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
       "subtitle": "Steal the Zorrusso for Randy",
       "contact": "chr-randy",
@@ -5247,7 +5253,7 @@
         {
           "trophyId": "tro-supply-demand",
           "tipo": "occasione",
-          "testo": "Dopo la missione Randy ti dà la lista di 16 auto sportive: consegnagliele tutte (anche rubate in strada), meglio se intatte."
+          "testo": "Dopo la missione Randy ti dà la lista di 16 auto sportive: consegnagliele tutte (anche rubate in strada), meglio se intatte. Il trofeo arriva con l'ultima missione di Randy, che si apre a lista finita."
         },
         {
           "trophyId": "tro-capital-offense",
@@ -5258,7 +5264,7 @@
     },
     {
       "id": "mis-race-against-yago",
-      "title": "Race Against Yago",
+      "title": "Gara contro Yago",
       "actId": "act-3",
       "chapter": 3,
       "order": 31,
@@ -5286,7 +5292,7 @@
       "source": "stampa",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-26",
       "sourceUrl": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
       "optional": true,
       "missable": true,
@@ -5313,6 +5319,11 @@
           "tipo": "attento",
           "testo": "Ha la clessidra e scade: falla appena compare. Anche se perdi la gara, la serie di Yago conta lo stesso."
         }
+      ],
+      "titleEn": "Race Against Yago",
+      "titleNote": "Titolo italiano da una sola fonte (Jugin Gamer, titolo del video): da confermare a schermo, potrebbe essere una sua descrizione.",
+      "moreSources": [
+        "https://www.youtube.com/watch?v=H0FabsQrQ5k"
       ]
     },
     {
@@ -5364,7 +5375,7 @@
     },
     {
       "id": "mis-security-expert",
-      "title": "Security Expert",
+      "title": "Esperta di sicurezza",
       "actId": "act-3",
       "chapter": 3,
       "order": 33,
@@ -5390,7 +5401,7 @@
       "source": "stampa",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-26",
       "sourceUrl": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
       "contact": "chr-raul",
       "startableBy": [
@@ -5408,8 +5419,11 @@
         "https://www.gtabase.com/gta-6/missions/security-expert",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
         "https://www.ign.com/wikis/gta-6/Security_Expert_Walkthrough",
-        "https://www.videogameschronicle.com/guide/gta-6-security-expert-mission-walkthrough-how-to-find-and-rescue-nicole/"
-      ]
+        "https://www.videogameschronicle.com/guide/gta-6-security-expert-mission-walkthrough-how-to-find-and-rescue-nicole/",
+        "https://www.youtube.com/watch?v=bM9Ia1tD-SY"
+      ],
+      "titleEn": "Security Expert",
+      "titleNote": "Titolo italiano da una sola fonte (Jugin Gamer, titolo del video della missione): da confermare a schermo."
     },
     {
       "id": "mis-ride-or-die",
@@ -5566,7 +5580,7 @@
       "missables": [
         {
           "when": "durante",
-          "text": "Dopo aver abbattuto il primo nemico torna nella stanza delle foto: a terra c'è la pistola di Monty (Monty's 1992 Pistol), un'arma unica. Se vai avanti, non la recuperi."
+          "text": "Dopo aver abbattuto il primo nemico torna nella stanza delle foto: a terra c'è la pistola di Monty (Monty's 1922 Pistol), un'arma unica. Se vai avanti, non la recuperi."
         }
       ],
       "moreSources": [
@@ -8892,8 +8906,8 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
-      "title": "Climbing the Cellerichain",
+      "updatedAt": "2026-11-26",
+      "title": "Scalare la Celleriscala",
       "order": 18,
       "districtId": "dis-waning-sands",
       "actId": "act-3",
@@ -8913,7 +8927,8 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.youtube.com/watch?v=EKpmfUDksrs"
       ],
       "chapter": 3,
       "spoilerLevel": 3,
@@ -8923,7 +8938,9 @@
           "tipo": "occasione",
           "testo": "Prima delle 5 missioni di Andy, solo con Lucia: finiscile tutte (non contano però tra le serie di sconosciuti). Restano dopo la storia."
         }
-      ]
+      ],
+      "titleEn": "Climbing the Cellerichain",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, serie «Sconosciuti e folli: Andy (1)», titolo del video): da confermare a schermo. Jugin Gamer scrive «Scalata della scala antincendio», che sembra una sua descrizione."
     },
     {
       "id": "mis-pay-the-cellerica-fee",
@@ -8995,8 +9012,8 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-18",
-      "title": "Peach!",
+      "updatedAt": "2026-11-26",
+      "title": "Pesca!",
       "subtitle": "Join the Cellerica Initiation",
       "order": 20,
       "districtId": "dis-waning-sands",
@@ -9018,7 +9035,8 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.youtube.com/watch?v=zLkmBKd70CU"
       ],
       "chapter": 3,
       "spoilerLevel": 3,
@@ -9028,7 +9046,9 @@
           "tipo": "occasione",
           "testo": "Terza delle 5 missioni di Andy: la serie va finita tutta per il trofeo."
         }
-      ]
+      ],
+      "titleEn": "Peach!",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, serie «Sconosciuti e folli: Andy (2)», titolo del video «PESCA!»): da confermare a schermo."
     },
     {
       "id": "mis-read-the-label",
@@ -10772,7 +10792,12 @@
     },
     {
       "prerequisites": [],
-      "unlocks": [],
+      "unlocks": [
+        {
+          "type": "mission",
+          "ref": "mis-mansion-thrax"
+        }
+      ],
       "rewards": [
         "12.110 $ più un extra per le condizioni dell'auto.",
         "Da qui puoi registrare e vendere anche le auto con il localizzatore avanzato."
@@ -10789,7 +10814,7 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "optional": true,
       "id": "mis-dale-mamba",
       "title": "¡Dale Mamba!",
@@ -10858,6 +10883,259 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
       "moreSources": [
         "https://gta.wiki/wiki/Strangers_%26_Freaks_in_GTA_VI"
+      ]
+    },
+    {
+      "prerequisites": [],
+      "unlocks": [
+        {
+          "type": "mission",
+          "ref": "mis-maritime-dispute"
+        }
+      ],
+      "rewards": [
+        "Kenton segna sulla mappa altri 3 relitti."
+      ],
+      "extraObjectives": [],
+      "tips": [
+        "Dopo la scena Kenton si fa risentire da solo più avanti: non serve cercarlo."
+      ],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "optional": true,
+      "id": "mis-check-in-with-kenton",
+      "title": "Check in with Kenton",
+      "actId": "act-1",
+      "chapter": 1,
+      "order": 42,
+      "protagonist": "jason",
+      "startableBy": [
+        "jason"
+      ],
+      "contact": "chr-kenton-rees",
+      "districtId": "dis-keys",
+      "summary": "Dopo i primi tre relitti che ti ha segnato, Kenton vuole rivedere Jason al suo negozio di Key Lento per fare il punto sulla caccia al tesoro.",
+      "objectives": [
+        "Recupera i tesori dei primi 3 relitti segnati da Kenton",
+        "Torna al negozio di Kenton a Key Lento: è solo una scena"
+      ],
+      "spoilerLevel": 1,
+      "sourceUrl": "https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "prerequisites": [],
+      "unlocks": [],
+      "rewards": [
+        "Trofeo «Ci serve una barca più grossa»."
+      ],
+      "extraObjectives": [],
+      "tips": [
+        "Si apre nel capitolo 3, quando Kenton richiama Jason: prima servono almeno 3 relitti e la visita al negozio del capitolo 1. Nel capitolo 2 Kenton non c'è.",
+        "Per l'aereo scendi dritto verso la valle sul fondale a sud, segui il metal detector e tieni le svolte a destra: è oltre un arco di roccia.",
+        "[spoiler] Quando sott'acqua ti piomba addosso un sub nemico, premi subito il tasto indicato: lo metti fuori gioco e ti prendi il suo fucile subacqueo.",
+        "Sulla nave non hai le tue armi: prendi il fucile d'assalto a sinistra prima delle scale.",
+        "Se un lato della nave è bloccato, passa dal centro per arrivare all'altro."
+      ],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "optional": true,
+      "id": "mis-maritime-dispute",
+      "title": "Dispute marittime",
+      "titleEn": "Maritime Dispute",
+      "subtitle": "Stop by Kenton's Shop",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, serie «Sconosciuti e folli: Kenton (2)», titolo del video della missione): da confermare a schermo.",
+      "actId": "act-3",
+      "chapter": 3,
+      "order": 59,
+      "protagonist": "jason",
+      "startableBy": [
+        "jason"
+      ],
+      "contact": "chr-kenton-rees",
+      "districtId": "dis-keys",
+      "summary": "Kenton ha nuove informazioni sui medaglioni e chiede a Jason di passare al negozio di Key Lento. Si esce in barca verso Gambit Bay, dove c'è una nave cargo.",
+      "objectives": [
+        "Guida la barca di Kenton verso Gambit Bay",
+        "Cerca la nave cargo con il binocolo",
+        "Sali a bordo dalla scaletta",
+        "Indossa l'attrezzatura da sub e tuffati",
+        "Trova l'aereo sul fondale e aggancia i palloni alle casse",
+        "Torna a nuoto alla nave e risali a bordo dall'apertura sul fianco",
+        "Raggiungi la stiva D e porta in salvo Kenton",
+        "Segui Kenton fino all'uscita e risali in superficie"
+      ],
+      "trophyTips": [
+        {
+          "trophyId": "tro-this-was-no-boat-accident",
+          "tipo": "arriva",
+          "testo": "Arriva da solo a fine missione: è l'ultima missione di Kenton."
+        }
+      ],
+      "spoilerLevel": 3,
+      "sourceUrl": "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.youtube.com/watch?v=voofZE_l2y4"
+      ]
+    },
+    {
+      "prerequisites": [],
+      "unlocks": [
+        {
+          "type": "mission",
+          "ref": "mis-delivery-day"
+        }
+      ],
+      "rewards": [
+        "31.510 $."
+      ],
+      "extraObjectives": [],
+      "tips": [
+        "Si apre circa un giorno dopo che hai consegnato a Randy tutte le altre auto della lista.",
+        "Gli uomini in abito nero sono la sicurezza del proprietario: se ti vedono, ti trovi addosso loro e la polizia. Stordisci quelli vicini prima di prendere l'auto.",
+        "Se ti hanno visto, verso il traghetto c'è un piccolo posto di blocco e al molo ti aspetta la polizia: tira dritto e semina la polizia prima della consegna."
+      ],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "optional": true,
+      "id": "mis-mansion-thrax",
+      "title": "Mansion Thrax",
+      "subtitle": "Steal the Truffade Thrax",
+      "actId": "act-3",
+      "chapter": 3,
+      "order": 60,
+      "protagonist": "entrambi",
+      "startableBy": [
+        "jason",
+        "lucia"
+      ],
+      "contact": "chr-randy",
+      "districtId": "dis-vice-beach",
+      "summary": "Consegnate tutte le altre auto della lista, Randy ha trovato una Truffade Thrax in un club esclusivo di Dalton Island.",
+      "objectives": [
+        "Vai a Dalton Island (traghetto, barca o elicottero) e chiama Randy dal club",
+        "Cerca la Thrax nel club: è nel parcheggio sul lato ovest, oltre l'arco SPA SPLENDIDO",
+        "Ruba la Thrax",
+        "Raggiungi il traghetto a nord dell'isola",
+        "Porta la Thrax al garage segnato"
+      ],
+      "spoilerLevel": 3,
+      "sourceUrl": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "prerequisites": [],
+      "unlocks": [
+        {
+          "type": "mission",
+          "ref": "mis-collect-the-tempesta"
+        }
+      ],
+      "rewards": [
+        "25.000 $.",
+        "Trofeo «Domanda e offerta»."
+      ],
+      "extraObjectives": [],
+      "tips": [
+        "Randy ti chiama circa un giorno dopo che hai finito tutta la lista.",
+        "Puoi tenere l'acceleratore a fondo: vai alla stessa velocità di Randy, non serve frenare.",
+        "[spoiler] Quando arrivano gli attacchi passi al compagno che viaggia con Randy, con un mitra già in mano: colpisci le auto che si avvicinano."
+      ],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "optional": true,
+      "id": "mis-delivery-day",
+      "title": "Delivery Day",
+      "subtitle": "Meet Randy",
+      "actId": "act-3",
+      "chapter": 3,
+      "order": 61,
+      "protagonist": "entrambi",
+      "startableBy": [
+        "jason",
+        "lucia"
+      ],
+      "contact": "chr-randy",
+      "districtId": "dis-vice-city",
+      "summary": "Randy è pronto a spedire all'estero le auto della lista e vuole una mano: appuntamento al suo showroom di Balsero.",
+      "objectives": [
+        "Vai allo showroom di Randy a Balsero",
+        "Sali su una delle due auto, la Mamba o la Thrax",
+        "Segui Randy fino al porto",
+        "Difendi le auto dagli inseguitori"
+      ],
+      "trophyTips": [
+        {
+          "trophyId": "tro-supply-demand",
+          "tipo": "arriva",
+          "testo": "Arriva da solo a fine missione: è l'ultima missione di Randy."
+        }
+      ],
+      "spoilerLevel": 3,
+      "sourceUrl": "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "prerequisites": [],
+      "unlocks": [],
+      "rewards": [
+        "La Pegassi Tempesta: la vendi per circa 27.150 $ se è in buone condizioni, o la registri per 11.600 $.",
+        "Il garage Domestic Timbers, con 1 posto auto."
+      ],
+      "extraObjectives": [],
+      "tips": [],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "optional": true,
+      "id": "mis-collect-the-tempesta",
+      "title": "Collect the Tempesta",
+      "actId": "act-3",
+      "chapter": 3,
+      "order": 62,
+      "protagonist": "entrambi",
+      "startableBy": [
+        "jason",
+        "lucia"
+      ],
+      "contact": "chr-randy",
+      "districtId": "dis-vice-city",
+      "summary": "Per la lista completata Randy ti regala la Pegassi Tempesta che avevi rubato per Raul: te la lascia in un garage di Balsero.",
+      "objectives": [
+        "Leggi il messaggio di Randy",
+        "Vai al garage segnato a Balsero",
+        "Prendi la Tempesta"
+      ],
+      "spoilerLevel": 3,
+      "sourceUrl": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
       ]
     }
   ]

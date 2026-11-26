@@ -4867,10 +4867,10 @@
     {
       "isProtagonist": false,
       "image": "assets/img/vice/personaggi/chr-manuel.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "insight": "",
       "id": "chr-manuel",
       "name": "Manuel",
@@ -4887,7 +4887,8 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
-        "https://www.powerpyx.com/gta-6-manuel-character/"
+        "https://www.powerpyx.com/gta-6-manuel-character/",
+        "https://gta.wiki/w/Yago_Jim%C3%A9nez"
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-manuel-2.jpg",
       "imageCredit": "PowerPyx (screenshot) — da confermare che sia lui/lei"
@@ -7919,13 +7920,16 @@
       "firstMissionId": "mis-welcome-to-vice-city",
       "relations": [],
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-vanessa-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://gta.wiki/w/Caught_Slipping",
+        "https://gta.wiki/w/Company_Cars"
+      ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "insight": "",
       "extras": []
     },
@@ -8166,13 +8170,16 @@
         "chr-lucia"
       ],
       "image": "assets/img/vice/personaggi/chr-pedro.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-pedro-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://gta.wiki/w/Mami_Knows_Best",
+        "https://gta.wiki/w/Mia_Caminos"
+      ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "insight": "",
       "extras": [],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-pedro.jpg",
@@ -9014,7 +9021,7 @@
       "image": null,
       "imageUrl": null,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "insight": "",
       "extras": [
         {
@@ -9027,12 +9034,13 @@
       "tagline": "Un recinto nelle paludi.",
       "bio": "Ha un allevamento di maiali nelle paludi, sorvegliato dai Kingfishers. Nel capitolo 1 ci vai con Brian: lui parla con Doug, tu dai un'occhiata al recinto.",
       "firstMissionId": "mis-swamped",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-swamped-walkthrough/",
       "moreSources": [
         "https://www.gtabase.com/gta-6/missions/swamped",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://gta.wiki/w/Brian_Heder"
       ],
       "spoilerLevel": 1
     },
@@ -9079,7 +9087,7 @@
       "image": null,
       "imageUrl": null,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "insight": "",
       "extras": [
         {
@@ -9090,15 +9098,17 @@
       "name": "Wax",
       "role": "Dell'ambiente di Dre'Quan",
       "tagline": "Due parole alla festa.",
-      "bio": "Lo trovi con Dre'Quan alla serata in discoteca con le Real Dimez, nel capitolo 4: se resti al locale puoi fermarti a parlare con lui. Non dà lavori.",
-      "firstMissionId": "mis-headliners",
-      "status": "da verificare",
+      "bio": "Del giro di Dre'Quan e dello studio di registrazione: lo trovi già nel capitolo 3, in studio con Dre'Quan e le Real Dimez durante una sessione. Più avanti lo rivedi a una serata in discoteca, dove puoi fermarti a parlare con lui. Non dà lavori.",
+      "firstMissionId": "mis-dealers-choice",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/headliners_Walkthrough",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://gta.wiki/w/Dealer%27s_Choice",
+        "https://gta.wiki/w/Dre%27Quan_Priest"
       ],
-      "spoilerLevel": 4
+      "spoilerLevel": 3
     },
     {
       "id": "chr-dobbs",
@@ -9125,6 +9135,450 @@
         "https://gta.wiki/w/Dobbs"
       ],
       "spoilerLevel": 1
+    },
+    {
+      "id": "chr-yolanda",
+      "name": "Yolanda",
+      "role": "Compagna di cella di Lucia",
+      "tagline": "Il cruciverba non si fa da solo.",
+      "bio": "Divide la cella con Lucia nel penitenziario di Hamlet, insieme a Zoey, Antonia e Lexa. All'inizio del prologo puoi andare a parlarle: sta facendo un cruciverba e ti chiede una mano con una parola.",
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": "mis-prologo-lucia",
+      "relations": [
+        "chr-lucia"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "verificato",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Hamlet_Correctional_Facility",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/prologue_Walkthrough",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Kai Heath: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-bert",
+      "name": "Bert",
+      "role": "Vicino di casa di Mandy",
+      "tagline": "Sempre in mezzo alle liti.",
+      "bio": "Abita accanto a Mandy, a Key Lento. Quando Jason arriva per l'affitto, Mandy sta litigando con lui in giardino.",
+      "isProtagonist": false,
+      "districtId": "dis-keys",
+      "firstMissionId": "mis-pipework",
+      "relations": [
+        "chr-mandy"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/pipework_Walkthrough",
+      "moreSources": [
+        "https://gta.wiki/w/Mandy",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Holter Graham: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-agenti-jackson-gutierrez",
+      "name": "Agenti Jackson e Gutierrez",
+      "role": "Agenti della polizia di Vice City",
+      "tagline": "In divisa, accanto al sergente.",
+      "bio": "Due agenti della polizia di Vice City che stanno con il sergente Pete Galeki al centro visitatori di Grassrivers, quando Jason e Lucia vengono portati nella stanza degli interrogatori.",
+      "isProtagonist": false,
+      "districtId": "dis-grassrivers",
+      "firstMissionId": "mis-tourist-trap",
+      "relations": [
+        "chr-pete-galeki"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Tourist_Trap",
+      "moreSources": [
+        "https://gta.wiki/w/Pete_Galecki",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Li interpretano Almeria Campbell (agente Jackson) e Luis Vega (agente Gutierrez): titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-miguel-castro",
+      "name": "Miguel Castro",
+      "role": "Agente della polizia di Vice City",
+      "tagline": "Arriva con il capitano.",
+      "bio": "Agente della polizia di Vice City al seguito del capitano Aldo Méndez: arriva con lui al centro visitatori di Grassrivers mentre il sergente Galeki interroga Jason e Lucia.",
+      "isProtagonist": false,
+      "districtId": "dis-grassrivers",
+      "firstMissionId": "mis-tourist-trap",
+      "relations": [
+        "chr-mendez",
+        "chr-pete-galeki"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Tourist_Trap",
+      "moreSources": [
+        "https://gta.wiki/w/Pete_Galecki",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 1,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Gene Gabriel: nei titoli di coda pubblicati da Rockstar il 19/11 è «Officer Miguel Castro»."
+        }
+      ]
+    },
+    {
+      "id": "chr-pineapples",
+      "name": "Pineapples",
+      "role": "Dei Guardia Brothers",
+      "tagline": "Lo perdi alla prima fermata.",
+      "bio": "Un uomo dei Guardia Brothers. Lucia lo pedina sulla metropolitana sopraelevata di Vice City: le porte le si chiudono davanti, devi correre alla stazione dopo, salire sull'ultima carrozza e costringerlo a chiamare i suoi.",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-crosstown-traffic",
+      "relations": [
+        "chr-raul"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Crosstown_Traffic_Walkthrough",
+      "moreSources": [
+        "https://gta.wiki/w/Crosstown_Traffic",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Danny Bolero: titoli di coda pubblicati da Rockstar il 19/11. Il nome lo dava la guida IGN (22/11); PowerPyx e gta.wiki lo chiamano solo «il Guardia»."
+        }
+      ]
+    },
+    {
+      "id": "chr-vypertec-100",
+      "name": "Vypertec-100",
+      "role": "Rapper rivale di DWNPLY",
+      "tagline": "Litiga in diretta.",
+      "bio": "Rapper di Vice City. Lo vedi nel video che Dre'Quan mostra a Jason: litiga con DWNPLY al lancio delle sue scarpe, nel negozio Eris dello stadio dei Narcos.",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "firstMissionId": "mis-ride-or-die",
+      "relations": [
+        "chr-dwnply",
+        "chr-drequan"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Ride_or_Die",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Donald Chang: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-annabelle",
+      "name": "Annabelle",
+      "role": "Cliente di Benedict Halifax",
+      "tagline": "Paga per la compagnia.",
+      "bio": "Una signora anziana che paga Benedict Halifax per passare del tempo con lui: è nella sua stanza del motel quando Jason e Lucia lo cercano porta per porta.",
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": "mis-dubious-provenance",
+      "relations": [
+        "chr-halifax"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Dubious_Provenance",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Alix Elias: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-steve-dodo",
+      "name": "Steve",
+      "role": "Attivista dei Dodos Rising",
+      "tagline": "Il compagno di Tyler.",
+      "bio": "Un Dodo, compagno di Tyler: lo trovi con lui a Watson Bay, a nord di Key Lento, per l'azione contro il sito di fracking. Prima di andartene dal sito devi aiutarlo a uscire: liberalo dal tubo e portalo via.",
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": "mis-twin-flames",
+      "relations": [
+        "chr-tyler",
+        "chr-yvonne"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Twin_Flames",
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Gunnar Manchester: nei titoli di coda pubblicati da Rockstar il 19/11 è «Dodo Steve»."
+        }
+      ]
+    },
+    {
+      "id": "chr-pablo",
+      "name": "Pablo",
+      "role": "Barista dello Y Hotel",
+      "tagline": "Litiga con Celine.",
+      "bio": "Il barista del bar dello sport dello Y Hotel: lo trovi al bancone, spesso a discutere con Celine.",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "firstMissionId": null,
+      "relations": [
+        "chr-celine"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-celine-character/",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 4,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Rob Raco: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-ri-ri",
+      "name": "Zaria «Ri Ri» Luckett",
+      "role": "Lavora al Jack of Hearts",
+      "tagline": "",
+      "bio": "Ballerina dello strip club Jack of Hearts di Crosstown, a Vice City: è una delle Jack of Hearts Dancers, la serie di carte collezionabili con le ballerine del locale (bronzo, argento e oro).",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "firstMissionId": null,
+      "relations": [
+        "chr-boobie",
+        "chr-monalisa"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Brigitte Madera: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-priscilla-pace",
+      "name": "Priscilla Pace",
+      "role": "Lavora al Jack of Hearts",
+      "tagline": "",
+      "bio": "Ballerina dello strip club Jack of Hearts di Crosstown, a Vice City: è una delle Jack of Hearts Dancers, la serie di carte collezionabili con le ballerine del locale (bronzo, argento e oro). Sulla carta il nome è scritto «Pricilla Pace».",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "firstMissionId": null,
+      "relations": [
+        "chr-boobie",
+        "chr-monalisa"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Oriana Lada: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-lexy-campbell",
+      "name": "Lexy Campbell",
+      "role": "Lavora al Jack of Hearts",
+      "tagline": "",
+      "bio": "Ballerina dello strip club Jack of Hearts di Crosstown, a Vice City: è una delle Jack of Hearts Dancers, la serie di carte collezionabili con le ballerine del locale (bronzo, argento e oro). Sulla carta il nome è scritto «Lexi Campbell».",
+      "isProtagonist": false,
+      "districtId": "dis-vice-city",
+      "firstMissionId": null,
+      "relations": [
+        "chr-boobie",
+        "chr-monalisa"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "La interpreta Viviana Cleveland: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-dj-pretzel",
+      "name": "DJ Pretzel",
+      "role": "Conduttore di The Vault Radio",
+      "tagline": "La musica del Vault.",
+      "bio": "Conduce The Vault Radio, la stazione segreta del nightclub The Vault a Downtown: musica dance ed elettronica. La stazione si aggiunge alla tua radio quando scansioni con WAiNK il poster all'ingresso del club.",
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [],
+      "image": null,
+      "imageUrl": null,
+      "status": "verificato",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Lo interpreta Sandro Isaack: titoli di coda pubblicati da Rockstar il 19/11."
+        }
+      ]
+    },
+    {
+      "id": "chr-bodega",
+      "name": "Bodega the DJ",
+      "role": "DJ di Vice City Rap Radio",
+      "tagline": "I mix del Sud.",
+      "bio": "DJ vero che firma alcuni dei mix di Vice City Rap Radio, pieni di rap del Sud e della Florida, accanto a quelli di DJ Stevie J.",
+      "isProtagonist": false,
+      "districtId": null,
+      "firstMissionId": null,
+      "relations": [
+        "chr-stevie-j"
+      ],
+      "image": null,
+      "imageUrl": null,
+      "status": "verificato",
+      "source": "community",
+      "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_VI",
+      "moreSources": [
+        "https://www.rockstargames.com/VI/credits"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "insight": "",
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 compare nel cast come sé stesso («Bodega», Bodega the DJ)."
+        }
+      ]
     }
   ],
   "schemaVersion": 1

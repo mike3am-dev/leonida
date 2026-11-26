@@ -7,14 +7,14 @@
       "manufacturer": "Hawk & Little",
       "class": "pistola",
       "description": "I revolver dell'Ultimate Edition: pesanti, lenti, soddisfacenti.",
-      "howToGet": "Ultimate Edition: si compra all'Ammu-Nation parlando con il commesso.",
+      "howToGet": "Ultimate Edition: dal capitolo 2 li ritiri gratis dall'armadietto delle armi di qualsiasi Ammu-Nation, uno per Jason e uno per Lucia.",
       "image": "assets/img/revolvers.jpg",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/media/screenshots",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "realModel": "Smith & Wesson Model 629 Classic",
       "seenIn": "Screenshot ufficiali",
       "ultimate": true,
@@ -31,7 +31,8 @@
         "https://www.radiotimes.com/technology/gaming/gta-6-ultimate-edition-bonuses-rewards/",
         "https://www.rockpapershotgun.com/gta-6-all-weapons",
         "https://www.dexerto.com/wikis/gta-6/weapons/revolvers/hawk-little-morgan/",
-        "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+        "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/",
+        "https://game8.co/games/GTA-6/archives/638292"
       ],
       "caliber": ".44 Magnum",
       "magazine": "6 colpi",
@@ -42,13 +43,14 @@
         "handling": 7.8,
         "range": 6.0
       },
-      "whereToBuy": "Ammu-Nation, dal commesso: una versione per Jason e una per Lucia",
+      "whereToBuy": "Non si comprano: armadietto delle armi di qualsiasi Ammu-Nation, dal capitolo 2",
       "extras": [
         {
           "source": "stampa",
-          "text": "Calendario dei bonus (Radio Times): i revolver Morgan arrivano dal capitolo 2 nell'armadietto di qualsiasi Ammu-Nation; PowerPyx invece dice che si comprano dal commesso."
+          "text": "Game8, Radio Times e Rock Paper Shotgun li danno nell'armadietto delle armi dal capitolo 2; PowerPyx diceva invece che si comprano dal commesso."
         }
-      ]
+      ],
+      "price": "Gratis (Ultimate Edition)"
     },
     {
       "id": "wpn-girardi-es9",
@@ -1157,7 +1159,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/weapons/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-26",
       "realModel": "Remington 700 BDL",
       "seenIn": "Screenshot ufficiali",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/armes/gta6-arme-gtabase-bolt-action-sniper.webp",
@@ -1181,7 +1183,9 @@
         "https://www.gtabase.com/gta-6/weapons/bolt-action-sniper",
         "https://vice-central.com/guide-toutes-les-armes-identifiees-dans-gta-vi-pistolets-fusils-melee/",
         "https://www.ign.com/wikis/gta-6/Weapons",
-        "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+        "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+        "https://nerdschalk.com/modify-weapons-grand-theft-auto-vi/",
+        "https://nerdschalk.com/buy-shrewsbury-sm-69-gta-6/"
       ],
       "caliber": "7,62×51 mm",
       "magazine": "5 colpi",
@@ -1236,7 +1240,40 @@
           "howToGet": "Vice Beach, in cima a un grattacielo tra i due ospedali. Compare solo dopo aver fatto una missione della storia legata a quel posto."
         }
       ],
-      "variantsSource": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+      "variantsSource": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+      "upgrades": [
+        {
+          "name": "Muzzle Brake",
+          "note": "Bocche e silenziatori",
+          "price": "240 $"
+        },
+        {
+          "name": "Suppressor",
+          "note": "Bocche e silenziatori: silenziatore",
+          "price": "1.125 $"
+        },
+        {
+          "name": "26-inch Long",
+          "note": "Canne: gittata +0,4, maneggevolezza −0,4",
+          "price": "470 $"
+        },
+        {
+          "name": "5-Round External",
+          "note": "Caricatori",
+          "price": "165 $"
+        },
+        {
+          "name": "Standard Polymer",
+          "note": "Calci: quello di serie",
+          "price": "montato"
+        }
+      ],
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Accessori in sei gruppi: canne, otturatori, caricatori, bocche e silenziatori, ottiche, calci. Prezzi letti sulle schermate del negozio Pawn & Gun di Port Gellhorn (Nerd's Chalk): da confermare con una seconda guida."
+        }
+      ]
     },
     {
       "id": "wpn-hunter-sniper",
@@ -1562,17 +1599,21 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-how-to-equip-body-armor/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-26",
       "facts": [
-        "Nel bagagliaio delle auto della polizia ci sono fucili e giubbotti, ma ogni volante ha un localizzatore"
+        "Nel bagagliaio delle auto della polizia ci sono fucili e giubbotti, ma ogni volante ha un localizzatore",
+        "Quattro colori: nero, verde, marrone (250 $) e mimetico marrone (275 $); si può comprare e mandare nel bagagliaio (Game8)"
       ],
       "moreSources": [
         "https://www.gtavice.net/news/gta-vi-edge-preview-reveals-huge-new-details-on-gameplay-police-relationships-and-more",
         "https://playday.one/2026/11/18/every-cheat-code-in-gta-6/",
-        "https://playday.one/2026/11/18/all-stats-tracked-in-gta-6/"
+        "https://playday.one/2026/11/18/all-stats-tracked-in-gta-6/",
+        "https://www.dexerto.com/wikis/gta-6/equipment/body-armor/",
+        "https://game8.co/games/GTA-6/archives/637166"
       ],
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/trailer-lancement-full/gta-6-trailer-lancement-plan-048.jpg",
-      "whereToBuy": "Ammu-Nation, dal commesso (sezione Equipaggiamento)"
+      "whereToBuy": "Ammu-Nation, dal commesso (sezione Equipaggiamento)",
+      "price": "250 $"
     },
     {
       "id": "wpn-slim-jim",
@@ -1623,9 +1664,9 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-26",
       "id": "wpn-heavy-pistol",
-      "name": "Duke 1992",
+      "name": "Duke 1922",
       "manufacturer": "Duke",
       "class": "pistola",
       "description": "La classica americana in .45: più potere d'arresto delle 9 mm.",
@@ -1650,7 +1691,7 @@
         "Nel gioco la produce Duke; la pistola del primo trailer aveva invece un logo Capo",
         "Ha la base di una M1911, la guardia del grilletto di una Beretta 92FS e un'incisione sulla canna come le Staccato 2011",
         "Caricatore da 8 colpi; si compra da Ammu-Nation",
-        "Il nome è «1992»: così lo scrivono IGN (anche per le sue nove varianti uniche) e PowerPyx; DayOne scrive «1922»"
+        "Il nome è «1922»: così lo scrivono PowerPyx, Game8, Rock Paper Shotgun, Dexerto e DayOne (anche per le varianti uniche); IGN scrive quasi sempre «1992»"
       ],
       "moreSources": [
         "https://gta.wiki/w/Unnamed_GTA_VI_Capo_pistol",
@@ -1660,7 +1701,9 @@
         "https://www.ign.com/wikis/gta-6/Weapons",
         "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
         "https://game8.co/games/GTA-6/archives/638774",
-        "https://github.com/fbritoferreira/gta6"
+        "https://github.com/fbritoferreira/gta6",
+        "https://www.powerpyx.com/gta-6-all-weapons/",
+        "https://www.rockpapershotgun.com/gta-6-all-weapons"
       ],
       "caliber": ".45",
       "magazine": "8 colpi",
@@ -1675,7 +1718,7 @@
       "price": "1.050 $",
       "variants": [
         {
-          "name": "Brainwasher 1992",
+          "name": "Brainwasher 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 4.8,
@@ -1684,7 +1727,7 @@
           }
         },
         {
-          "name": "Brian's 1992",
+          "name": "Brian's 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 5.1,
@@ -1693,7 +1736,7 @@
           }
         },
         {
-          "name": "Deadringer 1992",
+          "name": "Deadringer 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 4.8,
@@ -1703,17 +1746,17 @@
           "howToGet": "East Lummox County, riva sud del Moreau River: a terra in una casa mobile, vicino ai piedi di un uomo. Un tizio può correrti incontro: non preoccuparti."
         },
         {
-          "name": "Money Bag 1992",
+          "name": "Money Bag 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 4.8,
             "handling": 8.0,
             "range": 4.6
           },
-          "howToGet": "East Lummox County, riva sud del Moreau River: nella stessa casa mobile della Deadringer 1992, sul divano a destra."
+          "howToGet": "East Lummox County, riva sud del Moreau River: nella stessa casa mobile della Deadringer 1922, sul divano a destra."
         },
         {
-          "name": "Martha's 1992",
+          "name": "Martha's 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 4.8,
@@ -1723,7 +1766,7 @@
           "howToGet": "Moreau, la vecchia «Outlaw's Cabin» abbandonata: entra in cantina dalle scale sul lato sud-est, sali dritto nella stanza principale e fruga nel camino."
         },
         {
-          "name": "Monty's 1992",
+          "name": "Monty's 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 4.8,
@@ -1733,7 +1776,7 @@
           "howToGet": "Capitolo 3: da terra durante una missione principale di Lucia, subito dopo il primo nemico abbattuto. Se vai avanti senza prenderla la perdi."
         },
         {
-          "name": "Raul's 1992",
+          "name": "Raul's 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 5.3,
@@ -1742,7 +1785,7 @@
           }
         },
         {
-          "name": "Russo's 1992",
+          "name": "Russo's 1922",
           "stats": {
             "damage": 5.5,
             "accuracy": 4.8,
@@ -1752,7 +1795,7 @@
           "howToGet": "Nel bunker di Sharktooth Island."
         },
         {
-          "name": "The Silver 1992",
+          "name": "The Silver 1922",
           "howToGet": "In vetrina all'Ammu-Nation Big Shots, 2.210 $.",
           "stats": {
             "damage": 5.5,
@@ -1888,7 +1931,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-26",
       "id": "wpn-mac11",
       "name": "Wortham W-10",
       "manufacturer": "Wortham",
@@ -1908,7 +1951,8 @@
         "https://www.gtabase.com/weapons/gta-6/mac-11",
         "https://www.ign.com/wikis/gta-6/Weapons",
         "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
-        "https://game8.co/games/GTA-6/archives/638907"
+        "https://game8.co/games/GTA-6/archives/638907",
+        "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/"
       ],
       "caliber": "9 mm",
       "magazine": "20 colpi",
@@ -1949,7 +1993,7 @@
             "handling": 6.6,
             "range": 3.2
           },
-          "howToGet": "Vice City, Sunlite Motel su Shore Drive: sali le scale sotto la tenda rossa; è a terra appena dentro la porta sporca di sangue a destra, sulla scena di un delitto."
+          "howToGet": "Vice City, Sunlite Motel su Shore Drive, accanto alle discoteche, tra le 12 e le 14: sali le scale sotto la tenda rossa e prova ad aprire la prima porta, poi riscendi in strada; dopo la scena segui la scia di sangue: la porta ora è aperta e l'arma è a terra appena dentro."
         },
         {
           "name": "Roxy's W-10",
@@ -4101,11 +4145,14 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-how-to-get-parachute/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-26",
       "whereToBuy": "Ammu-Nation, dal commesso (sezione Equipaggiamento)",
       "moreSources": [
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/"
-      ]
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/",
+        "https://www.dexerto.com/wikis/gta-6/equipment/parachute-bag/",
+        "https://game8.co/games/GTA-6/archives/639307"
+      ],
+      "price": "300 $"
     },
     {
       "id": "wpn-schlamm-drx",
@@ -4324,6 +4371,47 @@
         "https://game8.co/games/GTA-6/archives/639103"
       ],
       "whereToBuy": "Phil's Ammu-Nation, Iron & Oak, Prestige Firearms, Griffin Range, Rusty Willis Jr. Hunting Supplies, Woodhatch e Black Eagle"
+    },
+    {
+      "manufacturer": null,
+      "class": "equipaggiamento",
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "id": "wpn-explosives-pack",
+      "name": "Explosives Pack",
+      "description": "Rifornimento completo di granate e bombe adesive in un solo acquisto.",
+      "howToGet": "Si compra dal commesso dell'Ammu-Nation, nella sezione delle munizioni e dell'equipaggiamento; come munizioni e giubbotti, finisce nel bagagliaio dell'auto personale.",
+      "whereToBuy": "Ammu-Nation Big Shots (Hamlet) e Chuck's Tackle & Shot (Key Lento)",
+      "price": "1.500 $",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/equipment/explosives-pack/",
+      "moreSources": [
+        "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/"
+      ]
+    },
+    {
+      "manufacturer": null,
+      "class": "equipaggiamento",
+      "image": null,
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-26",
+      "id": "wpn-ammo-pack",
+      "name": "Ammo Pack",
+      "description": "Rifornimento completo di tutte le munizioni normali in un solo acquisto.",
+      "howToGet": "Si compra dal commesso dell'Ammu-Nation, nella sezione delle munizioni e dell'equipaggiamento; finisce nel bagagliaio dell'auto personale. Dal menu di un'arma che possiedi puoi anche ricaricare solo le sue munizioni.",
+      "whereToBuy": "Ammu-Nation Big Shots (Hamlet) e Chuck's Tackle & Shot (Key Lento)",
+      "price": "950 $",
+      "sourceUrl": "https://www.dexerto.com/wikis/gta-6/equipment/ammo-pack/",
+      "moreSources": [
+        "https://insider-gaming.com/gta-6-full-weapons-guide-types-and-how-to-buy/",
+        "https://nerdschalk.com/how-to-buy-ammo-gta-6/"
+      ]
     }
   ],
   "notes": {
