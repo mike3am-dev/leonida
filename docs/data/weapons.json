@@ -543,7 +543,7 @@
           }
         },
         {
-          "name": "Kolt & Associates 556",
+          "name": "Kolt e soci 556",
           "howToGet": "Nel bottino dell'operazione illegale Stash House.",
           "stats": {
             "damage": 5.0,
@@ -853,7 +853,7 @@
           "howToGet": "Sul fondale del golfo a ovest di Bobcat Key (Mariana County), posato sulla sabbia: il punto lo segnalano tre corpi che galleggiano in superficie."
         },
         {
-          "name": "Kolt & Associates Vatra",
+          "name": "Kolt e soci Vatra",
           "howToGet": "Nel bottino dell'operazione illegale June Warehouse.",
           "stats": {
             "damage": 4.2,
@@ -1046,7 +1046,7 @@
       "variants": [
         {
           "name": "Gutterball Moreland 850",
-          "howToGet": "Tra gli oggetti di valore della sala da bowling dei Kolt & Associates, a Port Gellhorn.",
+          "howToGet": "Tra gli oggetti di valore della sala da bowling dei Kolt e soci, a Port Gellhorn.",
           "stats": {
             "damage": 7.5,
             "accuracy": 5.7,
@@ -1617,18 +1617,18 @@
     },
     {
       "id": "wpn-slim-jim",
-      "name": "Slim Jim",
+      "name": "Spadino",
       "manufacturer": null,
       "class": "equipaggiamento",
       "description": "Apre le portiere chiuse senza rompere il vetro e senza far scattare l'allarme: trovi il punto giusto con la levetta, ci mette un po' più del gomito. Apre in silenzio anche il bagagliaio, dove a volte ci sono armi, droga o contanti. Non serve con chi è seduto al volante e non avvia le auto keyless: per quelle serve il Key Cloner.",
       "howToGet": "Te lo dà il meccanico di Port Gellhorn in una missione principale del capitolo 2, giocando con Lucia.",
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "sourceUrl": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-27",
       "facts": [
         "Rompere il finestrino resta possibile, ma fa rumore e fa partire l'allarme"
       ],
@@ -1637,7 +1637,8 @@
         "https://playday.one/2026/11/18/equipment-and-gadgets-in-gta-6/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars/",
         "https://www.powerpyx.com/gta-6-all-equipment/"
-      ]
+      ],
+      "nameEn": "Slim Jim"
     },
     {
       "id": "wpn-fishing-rod",
@@ -2355,12 +2356,12 @@
     {
       "image": "assets/img/vice/armi/wpn-mask.jpg",
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-27",
       "id": "wpn-mask",
-      "name": "Maschera",
+      "name": "Maschere",
       "manufacturer": null,
       "class": "equipaggiamento",
       "description": "Si indossa durante il crimine e poi si toglie appena sei fuori vista: nasconde il volto anche alle telecamere. In auto le maschere hanno una ruota a parte. Nel capitolo 3 scegli un paio di maschere per i colpi in banca.",
@@ -2372,17 +2373,18 @@
         "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
         "https://playday.one/2026/11/18/all-stats-tracked-in-gta-6/",
         "https://www.powerpyx.com/gta-6-all-equipment/"
-      ]
+      ],
+      "nameEn": "Maschera"
     },
     {
       "image": null,
       "status": "verificato",
-      "source": "stampa",
+      "source": "gioco-mike",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-27",
       "id": "wpn-duffel",
-      "name": "Borsa della refurtiva",
+      "name": "Borsone",
       "manufacturer": null,
       "class": "equipaggiamento",
       "description": "La refurtiva si raccoglie una mazzetta alla volta e va nelle borse della refurtiva: servono per portare banconote segnate, gioielli e stupefacenti fino alla consegna. Ne puoi portare più d'una e passarne una al partner tenendo premuto il tasto; la capienza dipende dal veicolo. Nelle Statistiche il gioco conta le borse sequestrate, perse e recuperate.",
@@ -2392,7 +2394,8 @@
         "https://playday.one/2026/11/18/equipment-and-gadgets-in-gta-6/",
         "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
         "https://www.powerpyx.com/gta-6-all-equipment/"
-      ]
+      ],
+      "nameEn": "Borsa della refurtiva"
     },
     {
       "image": null,
@@ -2477,13 +2480,13 @@
     },
     {
       "image": null,
-      "status": "da verificare",
-      "source": "stampa",
+      "status": "verificato",
+      "source": "gioco-mike",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-11-27",
       "id": "wpn-headphones",
-      "name": "Auricolari",
+      "name": "Cuffie",
       "manufacturer": null,
       "class": "equipaggiamento",
       "description": "Per ascoltare a piedi radio, playlist e podcast.",
@@ -2492,7 +2495,8 @@
       "whereToBuy": "Negozi di elettronica",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-equipment/"
-      ]
+      ],
+      "nameEn": "Auricolari"
     },
     {
       "image": null,

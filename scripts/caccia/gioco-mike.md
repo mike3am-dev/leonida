@@ -95,3 +95,10 @@ Differenze già note con la guida: Meditazioni 18 (guida: 10); «Collezionabili�
 - Droni Top Fun (14): tutte bloccate («Elemento non scoperto»), niente nomi né ordine.
 **Bande (9)**: Kingfisher in 1ª casella, **Final Chapter** in 5ª (operazioni 4; testo: motociclisti «dalla reputazione impeccabile» che in realtà spacciano metanfetamina e fanno gli strozzini), **Criminali** in 9ª (operazioni **13**; l'ultima riga è «Criminali uccisi», non «Membri uccisi»). Le altre 6 bloccate. Testi del gioco in `progressi.json`.
 **Collezioni**: schede I tesori di Kenton · Carte collezionabili · Luoghi di WAiNK · Esplorazione. **I tesori di Kenton** nell'ordine del gioco: Nuestra Señora del Ocio (**Dobloni trovati x/10**, niente tesori) · de la Ética Laxa (5 tesori) · de la Noche (7) · **Urca de Cinco Torres (6)** · **Nuestra Señora Lujuriosa (6)** · Urca de Santa Eulalia (6); righe Tesori trovati / Tesori venduti; descrizioni brevi del gioco in `progressi.json`. **Luoghi di WAiNK**: Punti di interesse 31 · Curiosità 35 · Sculture 23 (+ 2 bloccate); dentro ogni categoria le schede «Generato da WAiNK» hanno un testo ironico (esempi: Curiosità 14/35 «Casa natalizia», Sculture 21/23 «The Wonder Whale» a Key Lento).
+
+
+## Nomi dal menu Progresso (Mike, 27/11, giro di impressioni con la chat Grafica)
+- Attrezzatura: **Spadino** (non Slim Jim), **Borsone** (non borsa della refurtiva), **Cuffie** (non auricolari), **Maschere** (plurale; nel gioco il disegno è una bandana).
+- Rapine: **Negozi di alcolici** (non «liquori»).
+- Bande: **Kolt e soci** (non Kolt & Associates), 5 operazioni, simbolo pillole. «Final Chapter» confermato. Un'altra banda ha la descrizione «facciata per il traffico di animali esotici». Per operazione il gioco mostra «oggetti di valore importanti trovati x/y» e «colpi riusciti n» (Sunrise RV Park oggetti 0/3, Manatee Motel 1/2).
+- Contatti: diventano contatti quando ti danno lavori, non quando li incontri.
