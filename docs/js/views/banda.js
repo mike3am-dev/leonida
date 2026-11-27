@@ -7,7 +7,7 @@ import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import * as cloud from '../store/cloud.js';
 import { esc, toast } from '../ui/dom.js';
-import { showSheet } from '../ui/sheet.js';
+import { showSheet, closeSheet } from '../ui/sheet.js';
 import { sectionHead, sectionOf, vis, landmarkIds, pctLabel } from './shared.js';
 import { score } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
@@ -89,9 +89,10 @@ function compare(r) {
   const crimes = me.crime || o.crime ? `<div class="cmpb__crime"><span>${criminale.tagLong(me.crime) || '<span class="small muted">non scelto</span>'}</span><span></span><span>${criminale.tagLong(o.crime, true) || '<span class="small muted">non scelto</span>'}</span></div>` : '';
   body.innerHTML = `<div class="cmpb"><div class="cmpb__head"><span><i class="cmpb__dot cmpb__dot--me"></i>Tu</span><span></span><span>${esc(r.nick)}<i class="cmpb__dot cmpb__dot--him"></i></span></div>${crimes}
       ${rowsCmp.map(([l, a, b, t, u]) => `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a}${u}</span><span class="cmpb__mid"><span class="small">${esc(l)}</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b}${u}</span></div>`).join('')}
-      ${(() => { const a = criminale.hours(me), b = criminale.hours(o), t = Math.max(a, b); if (!t) return '';   // stessa riga delle altre: le barre sono in proporzione a chi ha giocato di più
-        return `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a ? a + ' h' : '—'}</span><span class="cmpb__mid"><span class="small cmpb__lab"><svg aria-hidden="true"><use href="#i-clock"/></svg>Tempo di gioco</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b ? b + ' h' : '—'}</span></div>`; })()}
+      ${(() => { const a = criminale.hours(me), b = criminale.hours(o), t = Math.max(a, b, 1);   // stessa riga delle altre: le barre sono in proporzione a chi ha giocato di più
+        return `<div class="cmpb__row"><span class="cmpb__n ${a > b ? 'is-win' : ''}">${a ? a + ' h' : '<button type="button" class="cmpb__add" data-cmp-hours>scrivile</button>'}</span><span class="cmpb__mid"><span class="small cmpb__lab"><svg aria-hidden="true"><use href="#i-clock"/></svg>Tempo di gioco</span><span class="cmpb__bars">${bar(a, t)}${bar(b, t)}</span></span><span class="cmpb__n ${b > a ? 'is-win' : ''}">${b ? b + ' h' : '<span class="cmpb__none">non segnate</span>'}</span></div>`; })()}
       </div>`;
+  body.addEventListener('click', (e) => { if (!e.target.closest('[data-cmp-hours]')) return; closeSheet(); setTimeout(() => criminale.openHours(() => document.dispatchEvent(new CustomEvent('leonida:rerender'))), 250); });
   showSheet({ title: 'Confronto', body, cls: 'sheet--cmp' });
 }
 

@@ -135,3 +135,17 @@ html[data-posture="closed"] .sitem.op { grid-template-columns: minmax(0, 1fr); }
 /* Pulsanti pieni: sul rosa il testo è BIANCO (Mike, 28/11) */
 .btn--accent { color: #fff; }   /* l'accento dei pulsanti è sempre il rosa: `:root { --accent }` in tokens.css vince sulle sezioni */
 .btn--accent svg { color: inherit; }
+
+/* ---------- Trofei (28/11) ---------- */
+/* La bacheca «impazziva» su Safari: ogni coppa aveva un filtro (grigio) con transizione, e Safari a volte la ridisegnava fuori posto.
+   Niente più filtri: la coppa spenta è grigia perché cambiano i suoi colori; quella accesa brilla con un alone di fondo. */
+.shelfcup, .showcase .shelfcup:not(.is-lit), .showcase .shelfcup.is-lit { filter: none; transition: none; }
+.shelfcup.is-lit { transform: none; }
+/* (le coppe dello stesso livello condividono la sfumatura, quindi il grigio si dà direttamente al disegno) */
+.shelfcup:not(.is-lit) .cup svg path { fill: #56515c; stroke: #56515c; }
+.shelfcup:not(.is-lit) .cup svg path:first-of-type { fill: #8a8590; stroke: none; }
+.shelfcup:not(.is-lit) .cup svg path[fill="none"] { fill: none; }
+.shelfcup:not(.is-lit) .cup svg path:last-of-type { stroke: rgba(255, 255, 255, .35); }
+.showcase .shelfcup.is-lit .cup svg, .shelfcup.is-lit .cup svg { filter: none; }
+.showcase .shelfcup.is-lit { background: radial-gradient(55% 55% at 50% 30%, rgba(255, 214, 110, .38), transparent 70%) !important; }
+.showcase__names { margin: var(--s-2) 0 var(--s-3); padding: 0; color: rgba(243, 237, 228, .8); font-size: var(--fs-sm); border: 0; min-height: 40px; }

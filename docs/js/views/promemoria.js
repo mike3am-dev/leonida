@@ -11,6 +11,7 @@ import * as cloud from '../store/cloud.js';
 import { esc } from '../ui/dom.js';
 import { vis } from './shared.js';
 import { typeOf, pair } from './criminale.js';
+import * as spoiler from '../spoiler.js';
 
 import { key } from '../store/prova.js';
 const KEY = key('leonida:promemoria'), DAY = 86400000;
@@ -37,8 +38,8 @@ export function candidates(st = progress.get(), now = Date.now()) {
   const tro = vis(db.trophies || []).find((t) => !st.trophies?.[t.id] && ((t.missions || []).some((id) => st.missions?.[id]?.state === 'completata') || (t.chapterDone && (() => { const l = main.filter((m) => m.actId === t.chapterDone); return l.length && l.every((m) => st.missions?.[m.id]?.state === 'completata'); })())));
   if (tro) out.push({ type: 'trofeo', vars: { trofeo: tro.name }, href: '#/trofei' });
   // 3. Ore di gioco: hai segnato missioni senza aggiornarle (o non le hai mai scritte)
-  if (st.playHoursAt) { const n = since(st.playHoursAt); if (n >= 3) out.push({ type: 'ore', vars: { n }, attr: 'data-hours-edit' }); }
-  else if (!st.playHours && mainDone.length >= 3) out.push({ type: 'ore-mai', vars: {}, attr: 'data-hours-edit' });
+  if (st.playHoursAt) { const n = since(st.playHoursAt), fermo = (now - Date.parse(st.playHoursAt)) / DAY;
+    if (n >= 3 || (n >= 1 && fermo >= 3)) out.push({ type: 'ore', vars: { n }, attr: 'data-hours-edit' }); }   // tre missioni dopo, oppure una sola ma da tre giorni
   // 4. Profilo criminale: mai scelto, oppure scelto tante missioni fa
   if (!st.crime && mainDone.length >= 3) out.push({ type: 'profilo', vars: {}, href: '#/', scroll: 'profilo-criminale' });
   else if (st.crime && st.crimeAt) { const n = since(st.crimeAt); if (n >= 8) out.push({ type: 'profilo-vecchio', vars: { n, profilo: typeOf(pair(st.crime).jason)?.name || '' }, href: '#/', scroll: 'profilo-criminale' }); }
@@ -51,6 +52,18 @@ export function candidates(st = progress.get(), now = Date.now()) {
   // 7. Progressi solo su questo telefono
   if (!cloud.account() && mainDone.length >= 5) out.push({ type: 'email', vars: {}, href: '#/impostazioni' });
   return out.filter((c) => db.promemoria?.[c.type]?.phrases?.length);
+}
+
+/** «Da fare una volta» (Mike, 28/11): una riga FISSA in cima a Gioca finché non hai MAI scritto le ore di gioco o, dal capitolo 2,
+ *  mai guardato il profilo di Jason e di Lucia. Non si chiude: sparisce appena lo fai, poi restano solo i promemoria discreti. */
+export function todoHtml(st = progress.get()) {
+  const started = Object.values(st.missions || {}).some((m) => m?.state);
+  if (!started) return '';
+  const rows = [];
+  if (!st.playHours && !st.playHoursAt) rows.push(`<button type="button" class="todo__row" data-hours-edit><span class="todo__e" aria-hidden="true">⏱️</span><span><b>Quante ore hai giocato?</b><small>Scrivile una volta: la banda le vede nel confronto.</small></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>`);
+  if (!st.crime) rows.push(`<a class="todo__row" href="#/" data-memo-scroll="profilo-criminale"><span class="todo__e" aria-hidden="true">😈</span><span><b>Che criminale sei?</b><small>Scegli il tuo profilo, come nel gioco.</small></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`);
+  else if (spoiler.reachedAct() >= 2 && !String(st.crime).includes('|') && !st.checks?.['crim:due']) rows.push(`<a class="todo__row" href="#/" data-memo-scroll="profilo-criminale"><span class="todo__e" aria-hidden="true">😈</span><span><b>Capitolo 2: ora i profili sono due</b><small>Uno per Jason, uno per Lucia. Dai un'occhiata.</small></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`);
+  return rows.length ? `<aside class="todo" aria-label="Da fare"><span class="kicker kicker--accent">Ti manca solo questo</span>${rows.join('')}</aside>` : '';
 }
 
 /** Quello da mostrare adesso (uno solo), oppure null */
@@ -81,6 +94,7 @@ export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
     const x = e.target.closest('[data-memo-x]');
     if (x) { const m = mem(), now = Date.now(); m[x.dataset.memoX] = now + 3 * DAY; m._quiet = now + DAY / 2; save(m); rerender(); return; }
+    const td = e.target.closest('.todo [data-memo-scroll]'); if (td) { e.preventDefault(); document.getElementById(td.dataset.memoScroll)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     const g = e.target.closest('[data-memo-done]');
     if (g) { const m = mem(), now = Date.now(); m[g.dataset.memoDone] = now + DAY; m._quiet = now + DAY / 2; save(m);   // l'hai seguito: per oggi basta
       if (g.dataset.memoScroll) { e.preventDefault(); document.getElementById(g.dataset.memoScroll)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); }

@@ -65,7 +65,7 @@ export function render(params, query) {
       <button type="button" class="wrow__have ${own[x.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!own[x.id]}" data-own="${esc(x.id)}" aria-label="Nel garage"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button></span></div>`;
   const mineRow = ([id, m]) => `<div class="row wrow"><button class="wrow__main" type="button" data-mine="${esc(id)}"><span class="row__thumb"><svg aria-hidden="true"><use href="#i-key"/></svg></span><span><span class="row__title">${esc(m.name)}</span><span class="row__meta">${esc(classLabel(m.cls))} · aggiunto da te</span></span></button></div>`;
   const tools = `<div class="wtools wtools--one"><input class="input" type="search" placeholder="Cerca un veicolo…" value="${esc(query.q || '')}" data-vehicle-q aria-label="Cerca un veicolo" autocomplete="off" autocorrect="off" enterkeyhint="search"></div>`;
-  const head = '<a class="vback pback" href="#/progressi">‹ Progresso</a>' + sectionHead(section, `${found} / ${total} scoperti`);
+  const head = '<a class="vback pback" href="#/progressi">‹ Progressi</a>' + sectionHead(section, `${found} / ${total} scoperti`);
   // trofei collegati ai veicoli: una riga sola ciascuno, come nelle altre pagine di Progressi (progressi.json → veicoli.trophies)
   const cups = ((db.progressi || []).find((n) => n.id === 'veicoli')?.trophies || []).map((id) => byId(id)).filter(Boolean).map((t) => { const on = !!st.trophies?.[t.id], hid = spoiler.isHidden(t) && !on; return `<p class="pcup ${on ? 'is-on' : ''}"><span aria-hidden="true">🏆</span><span><b>${hid ? 'Un trofeo nascosto' : esc(t.name)}</b>${hid ? '' : ` · ${esc(t.description || '')}`}</span></p>`; }).join('');
 

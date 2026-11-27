@@ -13,7 +13,7 @@ export const SECTIONS = [
   { id: 'personaggi', num: 5, title: 'Personaggi', path: '/personaggi', icon: 'person', accent: 'magenta', hue: 275, tagline: 'Amici, soci e gente da evitare', tab: true, bg: 'oceanview-notte.jpg' },
   { id: 'armi', num: 6, title: 'Armi', path: '/armi', icon: 'crosshair', accent: 'magenta', hue: 0, tagline: 'I ferri del mestiere', bg: 'oceanview-notte.jpg', hidden: true },
   { id: 'garage', num: 7, title: 'Veicoli', path: '/veicoli', icon: 'car', accent: 'orange', hue: 205, tagline: 'Se ha un motore, sta qui', bg: 'oceandrive.jpg', hidden: true },
-  { id: 'progressi', num: 8, title: 'Progresso', path: '/progressi', icon: 'star', accent: 'teal', hue: 172, tagline: 'Fatto, da fare e quanto manca al 100%', bg: 'palme.jpg' },
+  { id: 'progressi', num: 8, title: 'Progressi', path: '/progressi', icon: 'star', accent: 'teal', hue: 172, tagline: 'Fatto, da fare e quanto manca al 100%', bg: 'palme.jpg' },
   { id: 'collezionabili', num: 8, title: 'Collezionabili', path: '/collezionabili', icon: 'star', accent: 'teal', hue: 95, tagline: 'Tutto quello che c’è da trovare', bg: 'palme.jpg', hidden: true },
   { id: 'trofei', num: 9, title: 'Trofei', path: '/trofei', icon: 'trophy', accent: 'orange', hue: 44, tagline: 'Il Platino non si prende da solo', bg: 'palme.jpg' },
   { id: 'sfide', num: 10, title: 'Sfide', path: '/sfide', icon: 'target', accent: 'orange', hue: 14, tagline: 'Ottanta modi per farsi notare', bg: 'oceandrive.jpg', hidden: true },

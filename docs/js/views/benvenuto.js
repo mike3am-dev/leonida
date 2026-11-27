@@ -20,7 +20,7 @@ export function render() {
     <button class="switch" role="switch" aria-checked="${!!s[key]}" data-switch="${key}" aria-label="${esc(label)}"></button></div>`;
   const can = [
     ['🎯', 'Missioni', 'Cosa fare, passo passo. E cosa non perderti prima che il capitolo si chiuda.', 330],
-    ['📊', 'Progresso', 'Il menu del gioco, uguale: armi, veicoli, bande, rapine. Copi i numeri e punti al 100%.', 265],
+    ['📊', 'Progressi', 'Il menu del gioco, uguale: armi, veicoli, bande, rapine. Copi i numeri e punti al 100%.', 265],
     ['😈', 'Profilo criminale', 'Che tipo sei con Jason, che tipo con Lucia. E quante ore ci hai buttato.', 10],
     ['🤝', 'Banda', 'Classifica, confronto con gli amici e avvisi quando qualcuno si muove.', 175],
     ['📸', 'Scatti', 'Carica le tue foto migliori. Se è spoiler, resta sfocata.', 40],

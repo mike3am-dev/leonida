@@ -61,8 +61,9 @@ export function render() {
   const metCount = chars.filter(met).length, foundCount = zones.filter((z) => z.found).length;
 
   const left = `
+    ${promemoria.todoHtml()}
     ${avvisi.bannerHtml()}
-    ${avvisi.count() ? '' : promemoria.bannerHtml()}
+    ${avvisi.count() || promemoria.todoHtml() ? '' : promemoria.bannerHtml()}
     ${storyHero(st)}
 
     <section class="profile">
@@ -147,7 +148,7 @@ function storyHero(st) {
           ? `<a class="btn btn--accent" href="#/missioni/${esc(cur.id)}"><svg aria-hidden="true"><use href="#i-book"/></svg>Apri la missione</a><button class="btn home-hero__done" type="button" data-mission="${esc(cur.id)}" data-set="completata"><svg aria-hidden="true"><use href="#i-check"/></svg>Compiuta</button>`
           : `<button class="btn btn--accent" type="button" data-start-mission="${esc(next.id)}"><svg aria-hidden="true"><use href="#i-flag"/></svg>Inizia</button><a class="btn home-hero__done" href="#/missioni">Tutte le missioni</a>`}</div>`;
   } else if (missions.length) {
-    body = `<span class="home-hero__eyebrow">La storia</span><h1 class="home-hero__title">Completata. Bravo.</h1><div class="home-hero__actions"><a class="btn btn--accent" href="#/trofei">Verso il Platino</a><a class="btn home-hero__done" href="#/progressi">Progresso</a></div>`;
+    body = `<span class="home-hero__eyebrow">La storia</span><h1 class="home-hero__title">Completata. Bravo.</h1><div class="home-hero__actions"><a class="btn btn--accent" href="#/trofei">Verso il Platino</a><a class="btn home-hero__done" href="#/progressi">Progressi</a></div>`;
   } else body = countdownHtml();
   return `<section class="home-hero home-hero--story">
       <img src="${HERO}" alt="">

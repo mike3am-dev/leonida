@@ -12,8 +12,10 @@ const section = sectionOf('trofei');
 /* …ma quando lo hai preso si vede in chiaro: nome, descrizione e coppa (Mike, 25/11) */
 const secret = (t) => spoiler.isHidden(t) && !progress.get().trophies?.[t.id];
 const stext = (t, s) => (secret(t) ? spoiler.text(t, s) : esc(s));
-const plainName = (t) => (secret(t) ? 'Trofeo nascosto' : t.name);
-const richName = (t) => (secret(t) ? stext(t, t.name) : esc(t.name));
+/* «Mostra i nomi nascosti» (interruttore in bacheca, Mike 28/11): scopre solo i NOMI; le descrizioni restano coperte */
+const names = () => !!progress.settings().trophyNames;
+const plainName = (t) => (secret(t) && !names() ? 'Trofeo nascosto' : t.name);
+const richName = (t) => (secret(t) && !names() ? stext(t, t.name) : esc(t.name));
 const TIER = { platino: 'Platino', oro: 'Oro', argento: 'Argento', bronzo: 'Bronzo' };
 const CAT = { storia: 'Storia', completamento: 'Completamento', collezionabili: 'Collezionabili', attivita: 'Attività e sfide', mondo: 'Mondo e segreti', online: 'Online' };
 const CAT_ICON = { storia: 'flag', completamento: 'star', collezionabili: 'bookmark', attivita: 'bolt', mondo: 'globe', online: 'radio' };
@@ -41,8 +43,9 @@ export function render(params, query = {}) {
   const fold = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const q = fold(query.q).trim();
   const all = vis(db.trophies || []);
-  // La ricerca non guarda dentro i trofei nascosti: il solo fatto di trovarli svelerebbe la storia
-  const found = q ? all.filter((t) => !secret(t) && fold(t.name + ' ' + (t.description || '') + ' ' + (t.guide || '')).includes(q)) : [];
+  // La ricerca trova anche i trofei nascosti, ma solo per NOME (chi l'ha appena preso sulla PS5 lo cerca così, Mike 28/11):
+  // escono coperti come sempre, quindi trovarli non svela niente a chi non conosce già il nome
+  const found = q ? all.filter((t) => fold(secret(t) ? t.name : t.name + ' ' + (t.description || '') + ' ' + (t.guide || '')).includes(q)) : [];
   const st = progress.get().trophies || {};
   const done = all.filter((t) => st[t.id]).length;
   const cats = [...new Set(all.map((t) => t.category))];
@@ -57,7 +60,7 @@ export function render(params, query = {}) {
         <div class="trophy__body"><div class="trophy__name">${richName(t)} <span class="chip chip--${esc(t.tier)}">${esc(TIER[t.tier] || t.tier)}</span></div>
           ${whenHtml(t, { note: 'warn' })}
           <div class="trophy__desc">${stext(t, t.description || '')}</div>
-          ${t.guide ? `<div class="small muted">${esc(t.guide)}</div>` : ''}
+          ${t.guide ? `<div class="small muted">${stext(t, t.guide)}</div>` : ''}
           <div class="chips" style="margin-top:4px">${statusChip(t)}</div></div>
       </div>`; };
   const left = `${sectionHead(section, `${done} / ${all.length}`)}
@@ -69,9 +72,9 @@ export function render(params, query = {}) {
       <div class="trophy-board__tiers">${tiers.map(({ t, done: d, total }) => `<div class="tiercount">${cup(t, 30)}<b>${d}</b><span>/ ${total}</span><small>${TIER[t]}</small></div>`).join('')}</div>
       <div class="progress progress--gold"><i style="--p:${pct}%"></i></div>
     </div>
-    ${(() => { const next = all.find((t) => !st[t.id] && t.tier === 'bronzo' && !secret(t)) || all.find((t) => !st[t.id] && !secret(t)); return next ? `<a class="card card--link nexttrophy" href="#/trofei"><span class="kicker kicker--accent">Prossimo trofeo alla portata</span><span class="nexttrophy__row">${cup(next.tier, 40)}<span><b>${richName(next)}</b><span class="small muted"> · ${stext(next, next.description || '')}</span></span></span></a>` : ''; })()}
     ${(db.roadmap || []).length ? `<details class="card roadmap"><summary><span class="kicker kicker--accent">Da non perdere per il Platino</span><span class="small muted">${db.roadmap.length} punti</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><ul>${db.roadmap.map((r) => `<li>${esc(r.text)}${r.trophy ? ` <span class="small muted">· «${esc(r.trophy)}»</span>` : ''}</li>`).join('')}</ul></details>` : ''}
     <div class="showcase"><div class="showcase__head"><span class="kicker">La tua bacheca</span><span class="small muted">${done ? `${done} ${done === 1 ? 'trofeo ottenuto' : 'trofei ottenuti'}` : 'Vuota: tocca un trofeo per segnarlo'}</span></div>
+      ${all.some((t) => spoiler.isHidden(t) && !st[t.id]) ? `<div class="switch-row showcase__names"><div>Mostra i nomi nascosti</div><button class="switch" role="switch" aria-checked="${names()}" data-trophy-names aria-label="Mostra i nomi dei trofei nascosti"></button></div>` : ''}
       ${['platino', 'oro', 'argento', 'bronzo'].map((tier) => { const l = all.filter((t) => t.tier === tier); return l.length ? `<div class="shelf shelf--${tier}"><div class="shelf__cups">${l.map((t) => `<button type="button" class="shelfcup ${st[t.id] ? 'is-lit' : ''}" data-trophy-open="${esc(t.id)}" aria-pressed="${!!st[t.id]}" aria-label="${esc(plainName(t))}">${cup(tier, tier === 'platino' ? 52 : 36)}<span class="shelfcup__name">${esc(plainName(t))}</span></button>`).join('')}</div><span class="shelf__glass"></span><span class="shelf__label">${TIER[tier]} · ${l.filter((t) => st[t.id]).length}/${l.length}</span></div>` : ''; }).join('')}</div>
     ${official ? '' : `<div class="callout callout--warn"><strong>Lista ufficiale non ancora pubblicata.</strong> Rockstar la rilascia di solito a ridosso del lancio (per GTA V arrivò pochi giorni prima). Questo è uno schema ricostruito da GTA V e RDR2 per prepararti: nomi e requisiti cambieranno. Appena esce la lista vera, la sostituisco e i tuoi spunti restano.</div>`}
     ${q ? '' : cats.map((c) => { const list = all.filter((t) => t.category === c); const d = list.filter((t) => st[t.id]).length; return `<div class="block">${acc(`${CAT[c] || c} · ${d}/${list.length}`, list.map(row).join(''), false)}</div>`; }).join('')}`;
@@ -82,11 +85,11 @@ function trophySheet(t, rerender) {
   const ok = !!(progress.get().trophies || {})[t.id];
   const body = document.createElement('div');
   body.innerHTML = `<div style="display:flex;gap:var(--s-3);align-items:center;margin-bottom:var(--s-3)">${cup(t.tier, 56)}<div><span class="chip chip--${esc(t.tier)}">${esc(TIER[t.tier] || t.tier)}</span> ${statusChip(t)}</div></div>
-    ${whenHtml(t, { note: true })}<p>${stext(t, t.description || '')}</p>${t.guide ? `<p class="small muted">${esc(t.guide)}</p>` : ''}
+    ${whenHtml(t, { note: true })}<p>${stext(t, t.description || '')}</p>${t.guide ? `<p class="small muted">${stext(t, t.guide)}</p>` : ''}
     <button type="button" class="btn ${ok ? 'btn--accent' : 'btn--solid'} found-btn" data-trophy-toggle="${esc(t.id)}">${ok ? 'Ottenuto ✓' : 'Segna come ottenuto'}</button>`;
   body.addEventListener('click', (e) => { const b = e.target.closest('[data-trophy-toggle]'); if (!b) return; progress.toggleTrophy(t.id); document.querySelector('.sheet-backdrop')?.click(); rerender(); });
   showSheet({ title: plainName(t), body });
-  if (secret(t)) body.insertAdjacentHTML('afterbegin', `<p class="small"><b>${stext(t, t.name)}</b></p>`);
+  if (secret(t) && !names()) body.insertAdjacentHTML('afterbegin', `<p class="small"><b>${stext(t, t.name)}</b></p>`);
 }
 export function bind(root, rerender) {
   let t = null;
@@ -94,6 +97,7 @@ export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
     const o = e.target.closest('[data-trophy-open]');
     if (o) { const t = (db.trophies || []).find((x) => x.id === o.dataset.trophyOpen); if (t) trophySheet(t, rerender); return; }
+    if (e.target.closest('[data-trophy-names]')) { progress.setSetting('trophyNames', !names()); rerender(); return; }
     const b = e.target.closest('[data-trophy]');
     if (b) { progress.toggleTrophy(b.dataset.trophy); rerender(); }
   });
