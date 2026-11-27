@@ -1,6 +1,6 @@
 # LEONIDA — stato dei lavori e passaggio di consegne
 
-Aggiornato il 25 novembre 2026 (giro di caccia 11), versione live **v3.0.0** (pubblicata il 27/11 dalla chat Pubblicazione: armi e veicoli rifatti, «Progresso», controllo generale, caccia del 27/11; controlli completi ok, 3.307 pagine); il lavoro nuovo si fa sul ramo **`sviluppo`**. Da leggere insieme a `CLAUDE.md` (regole, routine, «Le chat di Leonida»). Questo file dice **dove siamo, cosa manca, come lavora Mike**. Le sezioni 2 e 4b-4m sono storiche (prima dell'uscita): lo stato di oggi è nella sezione 0 e nelle sezioni 4, 4o-4z, 5-5e.
+Aggiornato il 25 novembre 2026 (giro di caccia 11), versione live **v3.0.1** (pubblicata il 27/11 sera dalla chat Pubblicazione: nomi italiani da Wikily, recap delle missioni, trofei nascosti, micro-rilascio della Grafica; controlli completi ok, 3.307 pagine, nessun id sparito); il lavoro nuovo si fa sul ramo **`sviluppo`**. Da leggere insieme a `CLAUDE.md` (regole, routine, «Le chat di Leonida»). Questo file dice **dove siamo, cosa manca, come lavora Mike**. Le sezioni 2 e 4b-4m sono storiche (prima dell'uscita): lo stato di oggi è nella sezione 0 e nelle sezioni 4, 4o-4z, 5-5e.
 
 ## 0. Da dove ripartire (passaggio di consegne del 20/11 sera)
 Da qui Mike lavora con più chat (Caccia e news · Dal gioco · Grafica e nuove funzioni · Bug · Pubblicazione: CLAUDE.md «Le chat di Leonida»). Tutte partono dal ramo `sviluppo`.
