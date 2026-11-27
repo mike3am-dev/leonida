@@ -66,6 +66,10 @@ const shortName = (w) => (w.manufacturer && w.name.startsWith(w.manufacturer + '
 const owned = () => progress.get().owned || {};
 /** «Scoperta» di una singola arma (checks['arma:<id>']); chi ce l'ha l'ha per forza scoperta */
 const FOUND = 'arma:';
+/** L'ultimo tocco su «Scoperta» / «Ce l'ho» si può annullare (Mike, 27/11): un tocco sbagliato in armadietto faceva sparire la riga */
+let undo = null;
+const undoBtn = () => (undo && Date.now() - undo.t < 60000 ? `<button type="button" class="wundo" data-armi-undo><svg aria-hidden="true"><use href="#i-back"/></svg>Annulla</button>` : '');
+const snap = (id) => { const st = progress.get(); undo = { id, owned: st.owned?.[id], found: st.checks?.[FOUND + id], t: Date.now() }; };
 const byDamage = (a, b) => b.stats.damage - a.stats.damage;
 const pool = () => vis(db.weapons).filter(hasStats);
 
@@ -199,12 +203,14 @@ export function render(params, query) {
       ${ws.map((w) => `<section class="pgroup"><h2 class="pgroup__h"><a href="#/armi/${esc(w.id)}">${esc(w.name)}</a><span>${w.variants.length}</span></h2><ul class="slist">${w.variants.map((v) => { const k = variantKey(w, v), on = !!chk[k];
         return `<li class="sitem ${on ? 'is-done' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" data-prog-check="${esc(k)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${esc(v.name)}</span>${v.howToGet ? `<span class="srow__todo">${esc(v.howToGet)}</span>` : ''}</span></button></li>`; }).join('')}</ul></section>`).join('')}`;
     return { left, right: '', show: 'left', accent: section.accent, title: grp.name, fromTop: true }; }
-  if (grp && !q) { const ws = all.filter((w) => grp.classes.includes(w.class)); const have = ws.filter((w) => favs[w.id]).length;
+  if (grp && !q) { const offIds = (db.progressi || []).find((x) => x.id === 'armi')?.uncounted || []; const inCls = all.filter((w) => grp.classes.includes(w.class));
+    const ws = inCls.filter((w) => !offIds.includes(w.id)), extra = inCls.filter((w) => offIds.includes(w.id)); const have = ws.filter((w) => favs[w.id]).length;
     const left = `<a class="vback pback" href="#/armi">‹ Armi</a>
       <header class="ghead phead2" style="--h:0"><h1>${esc(grp.name)}</h1></header>
       ${grp.counter ? `<div class="pbig pbig--tally"><button type="button" data-prog-step="${esc(grp.counter)}" data-d="-1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in meno">−</button><b>${grp.n}<span> / ${grp.total}</span></b><button type="button" data-prog-step="${esc(grp.counter)}" data-d="1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in più">+</button></div><p class="small muted ptally__note">Scoperte: copia il numero dal menu Progresso.</p>` : ''}
-      <p class="wlegend"><span><svg aria-hidden="true"><use href="#i-eye"/></svg>scoperta</span><span><svg aria-hidden="true"><use href="#i-check"/></svg>ce l'ho</span></p>
-      ${grp.classes.map((c) => { const l = ws.filter((w) => w.class === c).sort((a, b) => a.name.localeCompare(b.name, 'it')); return l.length ? `<section class="pgroup">${grp.classes.length > 1 ? `<h2 class="pgroup__h">${esc(classLabel(l[0]))}<span>${l.length}</span></h2>` : ''}<div class="wlist">${list(l)}</div></section>` : ''; }).join('')}`;
+      <p class="wlegend">${undoBtn()}<span><svg aria-hidden="true"><use href="#i-eye"/></svg>scoperta</span><span><svg aria-hidden="true"><use href="#i-check"/></svg>ce l'ho</span></p>
+      ${grp.classes.map((c) => { const l = ws.filter((w) => w.class === c).sort((a, b) => a.name.localeCompare(b.name, 'it')); return l.length ? `<section class="pgroup">${grp.classes.length > 1 ? `<h2 class="pgroup__h">${esc(classLabel(l[0]))}<span>${l.length}</span></h2>` : ''}<div class="wlist">${list(l)}</div></section>` : ''; }).join('')}
+      ${extra.length ? `<section class="pgroup"><h2 class="pgroup__h">Il gioco non le conta<span>${extra.length}</span></h2><div class="wlist">${list(extra)}</div></section>` : ''}`;
     return { left, right: '', show: 'left', accent: section.accent, title: grp.name, fromTop: true }; }
   const found = q ? all.filter((w) => fold(`${w.name} ${w.manufacturer || ''} ${w.realModel || ''} ${classLabel(w)}`).includes(q)) : [];
   const mine = all.filter((w) => favs[w.id] && w.class !== 'equipaggiamento').sort((a, b) => a.name.localeCompare(b.name, 'it'));
@@ -214,19 +220,20 @@ export function render(params, query) {
         ${list(found) || `<p class="muted small">Niente con «${esc(query.q)}». Si cerca nel nome, nel produttore e nella categoria.</p>`}</div>`
     : `<section class="wfound"><h2 class="pgroup__h">Scoperte<span>copia i numeri dal menu Progresso</span></h2><div class="cstats" style="--h:0">${fnd.map((x) => `<div class="cstat">${0 ? '' : `<a class="cstat__name wfound__open" href="#/armi?gruppo=${esc(x.counter.split(':').pop())}"><svg aria-hidden="true"><use href="#i-list"/></svg>${esc(x.name)}</a>`}<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(x.counter)}" data-d="-1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in meno">−</button><b>${x.n}<span> / ${x.total}</span></b><button type="button" data-prog-step="${esc(x.counter)}" data-d="1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in più">+</button></span></div>`).join('')}</div></section>
     ${tools}
-    <section class="wlocker"><h2 class="pgroup__h wzaino__h">Il tuo armadietto<span>${mine.length}</span></h2>
-      ${mine.length ? `<div class="wlist">${list(mine)}</div>` : '<p class="muted small">Vuoto, come appena usciti di galera. Apri un elenco qui sopra e segna i ferri che hai.</p>'}
-      <a class="pcf__link" href="#/armi?gruppo=equip">Equipaggiamento ›</a></section>`}`;
+    <section class="wlocker"><h2 class="pgroup__h wzaino__h">Il tuo armadietto${undoBtn()}<span>${mine.length}</span></h2>
+      ${mine.length ? `<div class="wlist">${list(mine)}</div>` : '<p class="muted small">Vuoto, come appena usciti di galera. Apri un elenco qui sopra e segna i ferri che hai.</p>'}</section>`}`;
   return { left, right: '', show: 'left', accent: section.accent, title: 'Armi', fromTop: true };
 }
 
 export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
+    if (e.target.closest('[data-armi-undo]') && undo) { const u = undo; undo = null;
+      progress.update((s) => { s.owned = s.owned || {}; s.checks = s.checks || {}; if (u.owned) s.owned[u.id] = u.owned; else delete s.owned[u.id]; if (u.found) s.checks[FOUND + u.id] = u.found; else delete s.checks[FOUND + u.id]; }); rerender(); return; }
     const f = e.target.closest('[data-own]');
     // «Ce l'ho» vuol dire anche scoperta; togliere «Scoperta» toglie anche «Ce l'ho»
-    if (f && location.hash.startsWith('#/armi')) { const id = f.dataset.own; progress.toggleOwned(id); if (progress.isOwned(id)) progress.update((s) => { s.checks = s.checks || {}; s.checks[FOUND + id] = true; }); rerender(); return; }
+    if (f && location.hash.startsWith('#/armi')) { const id = f.dataset.own; snap(id); progress.toggleOwned(id); if (progress.isOwned(id)) progress.update((s) => { s.checks = s.checks || {}; s.checks[FOUND + id] = true; }); rerender(); return; }
     const fd = e.target.closest('[data-found]');
-    if (fd) { const id = fd.dataset.found, on = progress.isOwned(id) || !!progress.get().checks?.[FOUND + id];
+    if (fd) { const id = fd.dataset.found; snap(id); const on = progress.isOwned(id) || !!progress.get().checks?.[FOUND + id];
       if (on && progress.isOwned(id)) progress.toggleOwned(id);
       progress.update((s) => { s.checks = s.checks || {}; if (on) delete s.checks[FOUND + id]; else s.checks[FOUND + id] = true; }); rerender(); return; }
     const c = e.target.closest('[data-cmp-open]');

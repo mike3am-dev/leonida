@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "gioco-mike",
   "updatedAt": "2026-11-27",
-  "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progresso (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta.",
+  "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progresso (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta. `armi.uncounted`: armi che la guida conosce ma che il menu Progresso non conta (le 9 da corpo a corpo e i 4 esplosivi sono quelli di IGN e del gioco): stanno in fondo all'elenco, fuori dal conto.",
   "score": [
     {
       "id": "missioni",
@@ -140,6 +140,12 @@
           ],
           "extra": true
         }
+      ],
+      "uncounted": [
+        "wpn-bat",
+        "wpn-pool-cue",
+        "wpn-mini-golf-club",
+        "wpn-jerry-can"
       ]
     },
     {
