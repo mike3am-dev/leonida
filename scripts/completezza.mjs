@@ -44,6 +44,11 @@ add('Mappa', 'Punti con coordinate', pois.filter((p) => Array.isArray(p.xy)).len
 const arms = weapons.items.filter((w) => w.class !== 'equipaggiamento');
 const armsBarre = arms.filter((w) => !['corpo-a-corpo', 'lancio'].includes(w.class)); // armi bianche ed esplosivi nel gioco non hanno barre
 add('Arsenale', 'Armi con dati veri', armsBarre.filter((w) => w.stats && Object.keys(w.stats).length).length, armsBarre.length);
+const ndv = (x, f) => (x.noData || []).includes(f);
+for (const [nome, f] of [['Veicoli con «dove trovarlo»', 'whereToFind'], ['Veicoli con il prezzo', 'price'], ['Veicoli con le barre', 'stats']]) {
+  const L = vehicles.items.filter((x) => !ndv(x, f));
+  add('Arsenale', nome, L.filter((x) => x[f]).length, L.length);
+}
 add('Arsenale', 'Veicoli confermati', vehicles.items.filter((v) => v.status === 'verificato' || v.whereToFind).length, 557, 'totale del gioco: 557');
 
 // Attività, persone, radio
