@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "gioco-mike",
   "updatedAt": "2026-11-27",
-  "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progresso (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta. `armi.uncounted`: armi che la guida conosce ma che il menu Progresso non conta (le 9 da corpo a corpo e i 4 esplosivi sono quelli di IGN e del gioco): stanno in fondo all'elenco, fuori dal conto.",
+  "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progresso (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta. Le armi con `menu: false` in weapons.json (Caccia, 27/11) il menu Progresso non le conta: stanno in fondo all'elenco, fuori dai contatori.",
   "score": [
     {
       "id": "missioni",
@@ -140,12 +140,6 @@
           ],
           "extra": true
         }
-      ],
-      "uncounted": [
-        "wpn-bat",
-        "wpn-pool-cue",
-        "wpn-mini-golf-club",
-        "wpn-jerry-can"
       ]
     },
     {
@@ -1139,15 +1133,55 @@
               "desc": "Veterano e cacciatore. Ti manda sulle tracce degli animali più rari, e compra quello che riporti.",
               "counters": [
                 {
-                  "name": "Cacce completate",
+                  "name": "Target Decks Completed",
+                  "nameEn": "Target Decks Completed",
                   "key": "prog:contatti:chr-bret-vogel:0",
                   "total": 15
+                },
+                {
+                  "name": "Species Sold",
+                  "nameEn": "Species Sold",
+                  "key": "prog:contatti:chr-bret-vogel:1"
+                },
+                {
+                  "name": "Animals Sold",
+                  "nameEn": "Animals Sold",
+                  "key": "prog:contatti:chr-bret-vogel:2"
                 }
               ],
               "trophies": [
                 "tro-fair-game"
               ],
-              "check": "prog:contatto:chr-bret-vogel"
+              "check": "prog:contatto:chr-bret-vogel",
+              "menuRows": [
+                {
+                  "name": "Target Decks Completed",
+                  "nameEn": "Target Decks Completed",
+                  "total": 15
+                },
+                {
+                  "name": "Species Sold",
+                  "nameEn": "Species Sold",
+                  "total": null
+                },
+                {
+                  "name": "Animals Sold",
+                  "nameEn": "Animals Sold",
+                  "total": null
+                },
+                {
+                  "name": "Most Sold Species",
+                  "nameEn": "Most Sold Species",
+                  "total": null
+                },
+                {
+                  "name": "Cash Earned",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-1.jpg"
             },
             {
               "name": "Brian Heder",
@@ -1157,24 +1191,111 @@
               "counters": [
                 {
                   "name": "Lavori completati",
+                  "nameEn": "Jobs Completed",
                   "key": "prog:contatti:chr-brian:0"
                 }
               ],
-              "check": "prog:contatto:chr-brian"
+              "check": "prog:contatto:chr-brian",
+              "menuRows": [
+                {
+                  "name": "Lavori completati",
+                  "nameEn": "Jobs Completed",
+                  "total": null
+                },
+                {
+                  "name": "Contanti ricavati",
+                  "nameEn": "Cash from Drop-Offs",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-2.jpg"
             },
             {
               "name": "Donnie Carter",
               "met": "chr-donnie",
               "chapter": 1,
               "desc": "Il pilota di Brian. Berretto rosso, idrovolante, e una certa tendenza a perdere il carico.",
-              "check": "prog:contatto:chr-donnie"
+              "check": "prog:contatto:chr-donnie",
+              "counters": [
+                {
+                  "name": "Lost Drug Signals Tracked",
+                  "nameEn": "Lost Drug Signals Tracked",
+                  "key": "prog:contatti:chr-donnie:0"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Lost Drug Signals Tracked",
+                  "nameEn": "Lost Drug Signals Tracked",
+                  "total": null
+                },
+                {
+                  "name": "Contanti ricavati",
+                  "nameEn": "Cash from Drop-Offs",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-3.jpg"
             },
             {
               "name": "Dunk Porter",
               "met": "chr-dunk",
               "chapter": 2,
               "desc": "Ricettatore di Port Gellhorn. Vive in roulotte e conosce tutti.",
-              "check": "prog:contatto:chr-dunk"
+              "check": "prog:contatto:chr-dunk",
+              "counters": [
+                {
+                  "name": "Tips Completed",
+                  "nameEn": "Tips Completed",
+                  "key": "prog:contatti:chr-dunk:0"
+                },
+                {
+                  "name": "Narcotics Fenced",
+                  "nameEn": "Narcotics Fenced",
+                  "key": "prog:contatti:chr-dunk:1"
+                },
+                {
+                  "name": "Jewelry Fenced",
+                  "nameEn": "Jewelry Fenced",
+                  "key": "prog:contatti:chr-dunk:2"
+                },
+                {
+                  "name": "Marked Bills Fenced",
+                  "nameEn": "Marked Bills Fenced",
+                  "key": "prog:contatti:chr-dunk:3"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Tips Completed",
+                  "nameEn": "Tips Completed",
+                  "total": null
+                },
+                {
+                  "name": "Narcotics Fenced",
+                  "nameEn": "Narcotics Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Jewelry Fenced",
+                  "nameEn": "Jewelry Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Marked Bills Fenced",
+                  "nameEn": "Marked Bills Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Cash Earned",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-4.jpg"
             },
             {
               "name": "Kenton Rees",
@@ -1184,11 +1305,18 @@
               "counters": [
                 {
                   "name": "Relitti ripuliti",
+                  "nameEn": "Shipwrecks Cleared",
                   "key": "prog:contatti:chr-kenton-rees:0",
                   "total": 7
                 },
                 {
+                  "name": "Meteorites Sold",
+                  "nameEn": "Meteorites Sold",
+                  "key": "prog:contatti:chr-kenton-rees:2"
+                },
+                {
                   "name": "Dobloni venduti",
+                  "nameEn": "Doubloons Sold",
                   "key": "prog:contatti:chr-kenton-rees:1",
                   "total": 99
                 }
@@ -1196,7 +1324,31 @@
               "trophies": [
                 "tro-this-was-no-boat-accident"
               ],
-              "check": "prog:contatto:chr-kenton-rees"
+              "check": "prog:contatto:chr-kenton-rees",
+              "menuRows": [
+                {
+                  "name": "Relitti ripuliti",
+                  "nameEn": "Shipwrecks Cleared",
+                  "total": 7
+                },
+                {
+                  "name": "Meteorites Sold",
+                  "nameEn": "Meteorites Sold",
+                  "total": null
+                },
+                {
+                  "name": "Dobloni venduti",
+                  "nameEn": "Doubloons Sold",
+                  "total": 99
+                },
+                {
+                  "name": "Cash Earned",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-5.jpg"
             },
             {
               "name": "Moses Watkins",
@@ -1205,12 +1357,26 @@
               "desc": "Meccanico e ricettatore di Port Gellhorn. Auto senza localizzatore, nessuna domanda.",
               "counters": [
                 {
-                  "name": "Veicoli consegnati",
-                  "key": "prog:contatti:chr-moses:0",
-                  "total": 6
+                  "name": "Vehicles Fenced",
+                  "nameEn": "Vehicles Fenced",
+                  "key": "prog:contatti:chr-moses:0"
                 }
               ],
-              "check": "prog:contatto:chr-moses"
+              "check": "prog:contatto:chr-moses",
+              "menuRows": [
+                {
+                  "name": "Vehicles Fenced",
+                  "nameEn": "Vehicles Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Cash Earned",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-6.jpg"
             },
             {
               "name": "Pete Wozniak",
@@ -1219,12 +1385,21 @@
               "desc": "Pilot Pete: un vecchio contatto di Brian che lavora dall'alto.",
               "counters": [
                 {
-                  "name": "Consegne in volo",
-                  "key": "prog:contatti:chr-pilot-pete:0",
-                  "total": 5
+                  "name": "Drug Drops Completed",
+                  "nameEn": "Drug Drops Completed",
+                  "key": "prog:contatti:chr-pilot-pete:0"
                 }
               ],
-              "check": "prog:contatto:chr-pilot-pete"
+              "check": "prog:contatto:chr-pilot-pete",
+              "menuRows": [
+                {
+                  "name": "Drug Drops Completed",
+                  "nameEn": "Drug Drops Completed",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-7.jpg"
             },
             {
               "name": "Randy Kozlov",
@@ -1234,7 +1409,39 @@
               "trophies": [
                 "tro-supply-demand"
               ],
-              "check": "prog:contatto:chr-randy"
+              "check": "prog:contatto:chr-randy",
+              "counters": [
+                {
+                  "name": "Export List Completed",
+                  "nameEn": "Export List Completed",
+                  "key": "prog:contatti:chr-randy:0",
+                  "total": 1
+                },
+                {
+                  "name": "Vehicles Fenced",
+                  "nameEn": "Vehicles Fenced",
+                  "key": "prog:contatti:chr-randy:1"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Export List Completed",
+                  "nameEn": "Export List Completed",
+                  "total": null
+                },
+                {
+                  "name": "Vehicles Fenced",
+                  "nameEn": "Vehicles Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Cash Earned",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-8.jpg"
             },
             {
               "name": "Tyrone Russo",
@@ -1243,22 +1450,118 @@
               "desc": "Spacciatore di La Perle. Prima di tutto chiede se sei un federale.",
               "counters": [
                 {
-                  "name": "Laboratori chiusi",
-                  "key": "prog:contatti:chr-tyrone:0",
-                  "total": 14
+                  "name": "Kitty Litter Operation Shut Down",
+                  "nameEn": "Kitty Litter Operation Shut Down",
+                  "key": "prog:contatti:chr-tyrone:casella",
+                  "total": 1
+                },
+                {
+                  "name": "Narcotics Fenced",
+                  "nameEn": "Narcotics Fenced",
+                  "key": "prog:contatti:chr-tyrone:1"
+                },
+                {
+                  "name": "Jewelry Fenced",
+                  "nameEn": "Jewelry Fenced",
+                  "key": "prog:contatti:chr-tyrone:2"
+                },
+                {
+                  "name": "Marked Bills Fenced",
+                  "nameEn": "Marked Bills Fenced",
+                  "key": "prog:contatti:chr-tyrone:3"
                 }
               ],
               "trophies": [
                 "tro-spin-on-this"
               ],
-              "check": "prog:contatto:chr-tyrone"
+              "check": "prog:contatto:chr-tyrone",
+              "menuRows": [
+                {
+                  "name": "Kitty Litter Operation Shut Down",
+                  "nameEn": "Kitty Litter Operation Shut Down",
+                  "total": null
+                },
+                {
+                  "name": "Narcotics Fenced",
+                  "nameEn": "Narcotics Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Jewelry Fenced",
+                  "nameEn": "Jewelry Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Marked Bills Fenced",
+                  "nameEn": "Marked Bills Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Cash Earned",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-9.jpg"
             },
             {
               "name": "Yasmani Cabrera",
               "met": "chr-yasmani",
               "chapter": 3,
               "desc": "Ricettatore di Little Cuba: per gioielli e banconote segnate è quello che paga meglio.",
-              "check": "prog:contatto:chr-yasmani"
+              "check": "prog:contatto:chr-yasmani",
+              "counters": [
+                {
+                  "name": "Robbery Tips Completed",
+                  "nameEn": "Robbery Tips Completed",
+                  "key": "prog:contatti:chr-yasmani:0"
+                },
+                {
+                  "name": "Narcotics Fenced",
+                  "nameEn": "Narcotics Fenced",
+                  "key": "prog:contatti:chr-yasmani:1"
+                },
+                {
+                  "name": "Jewelry Fenced",
+                  "nameEn": "Jewelry Fenced",
+                  "key": "prog:contatti:chr-yasmani:2"
+                },
+                {
+                  "name": "Marked Bills Fenced",
+                  "nameEn": "Marked Bills Fenced",
+                  "key": "prog:contatti:chr-yasmani:3"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Robbery Tips Completed",
+                  "nameEn": "Robbery Tips Completed",
+                  "total": null
+                },
+                {
+                  "name": "Narcotics Fenced",
+                  "nameEn": "Narcotics Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Jewelry Fenced",
+                  "nameEn": "Jewelry Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Marked Bills Fenced",
+                  "nameEn": "Marked Bills Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Cash Earned",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-10.jpg"
             }
           ]
         }

@@ -46,8 +46,13 @@
   --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
 
   --tap: 44px;              /* tap target minimo */
+  /* Angoli: una scala sola (Mike, 28/11). xs 6 = cose minute (miniature, etichette, tasti) · sm 10 = riquadri piccoli dentro una carta ·
+     radius 14 = carte, righe, foto, pulsanti grandi, voce attiva del menu · lg 20 = fogli e pannelli grandi · 999px pastiglie · 50% cerchi.
+     Sotto i 5px solo barre e trattini. Niente numeri a mano nei file di stile. */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
   --radius: 14px;
-  --radius-sm: 8px;
+  --radius-lg: 20px;
   --hair: 0.5px;            /* filetto sottile */
 
   /* Accenti — invariati fra i temi */

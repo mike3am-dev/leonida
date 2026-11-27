@@ -2,7 +2,7 @@
    Dentro il file le regole sono nell'ordine in cui sono nate: le ultime vincono. */
 /* Ricompense della missione nel Taccuino (21/11, chat Caccia) */
 .rewards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.reward { display: flex; align-items: center; gap: 12px; padding: 6px 12px 6px 6px; border-radius: 14px; background: color-mix(in srgb, var(--tone) 7%, var(--bg-2)); }
+.reward { display: flex; align-items: center; gap: 12px; padding: 6px 12px 6px 6px; border-radius: var(--radius); background: color-mix(in srgb, var(--tone) 7%, var(--bg-2)); }
 .reward[data-tone="magenta"] { --tone: var(--magenta); }
 .reward[data-tone="teal"] { --tone: var(--teal); }
 .reward[data-tone="orange"] { --tone: var(--orange); }
@@ -12,7 +12,7 @@
 .notebook__rewards { padding-top: var(--s-3); border-top: var(--hair) dashed var(--rule-strong); }
 /* Varianti uniche nella scheda dell'arma (21/11, chat Caccia) */
 .uvar-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.uvar { display: grid; gap: 3px; padding: 10px 12px; border-radius: 14px; background: var(--bg-2); border-left: 3px solid var(--accent); }
+.uvar { display: grid; gap: 3px; padding: 10px 12px; border-radius: var(--radius); background: var(--bg-2); border-left: 3px solid var(--accent); }
 .uvar__name { font-family: var(--font-display); font-style: italic; font-weight: 600; font-size: var(--fs-md); }
 .uvar__how { color: var(--ink-2); font-size: var(--fs-sm); line-height: 1.4; }
 .uvar__stats { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 2px; font-size: var(--fs-xs); color: var(--ink-2); }
@@ -87,3 +87,9 @@ span.wfound__open { padding-left: 30px; }
 .wstate--own.is-on { background: var(--teal); border-color: var(--teal); }
 .wstate--found:not(.is-on) svg { color: var(--orange); } .wstate--own:not(.is-on) svg { color: var(--teal); }
 .wlist + .pgroup, .wlegend + .pgroup { margin-top: var(--s-3); }
+/* Elenco armi: meno aria; la legenda sta sulla riga del primo titolo, a destra, sopra la colonna dei segni */
+.whead { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); min-height: 32px; margin: var(--s-4) 0 var(--s-2); }
+.whead .pgroup__h { margin: 0; }
+.whead .wlegend { margin: 0; gap: 10px; flex: none; }
+.pbig--tally { margin: var(--s-3) 0 0; }
+.wlist .wrow__marks { margin-right: -6px; }

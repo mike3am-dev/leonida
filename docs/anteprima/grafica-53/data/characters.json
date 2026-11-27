@@ -1779,7 +1779,7 @@
       ]
     },
     {
-      "image": "../../assets/img/vice/personaggi/chr-yago.png",
+      "image": "../../assets/img/vice/personaggi/chr-yago.webp",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
@@ -2921,12 +2921,12 @@
       ],
       "image": "../../assets/img/vice/personaggi/chr-ej.webp",
       "gallery": [],
-      "status": "da verificare",
-      "source": "leak",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/EJ",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "isProtagonist": false,
       "insight": "",
       "extras": [
@@ -2988,7 +2988,7 @@
       "name": "Sparky Malarky",
       "role": "Meccanico del Thrillbilly Mud Club",
       "tagline": "",
-      "bio": "Il meccanico del Thrillbilly Mud Club, detto anche Sparks. Finora si vede solo nel video trapelato a ottobre 2026 con la presentazione di Billy; le guide non lo nominano ancora.",
+      "bio": "Il meccanico del Thrillbilly Mud Club, detto anche Sparks. Nei titoli di coda di Rockstar c'è come «Sparky», quindi è nel gioco finito; il ruolo di meccanico e il soprannome «Malarky» vengono però solo dal video trapelato a ottobre 2026, e le guide non dicono ancora dove lo incontri.",
       "districtId": null,
       "firstMissionId": null,
       "relations": [
@@ -3002,17 +3002,13 @@
       "sourceUrl": "https://gta.wiki/w/Sparky_Malarky",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "isProtagonist": false,
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 compare come «Sparky», interpretato da Daniel Walton: il personaggio c'è, il soprannome «Malarky» resta solo dal video trapelato."
-        },
-        {
-          "source": "stampa",
-          "text": "Nei titoli di coda pubblicati da Rockstar il 19/11 c'è «Sparky» (lo interpreta Daniel Walton): il personaggio è nel gioco finito, anche se le guide non dicono ancora in quale missione si vede."
         }
       ],
       "moreSources": [
@@ -3022,7 +3018,7 @@
     },
     {
       "id": "chr-krever",
-      "name": "Krever",
+      "name": "Buddy Krever",
       "role": "Candidato sindaco di Ambrosia",
       "tagline": "",
       "bio": "Il rivale di Erin Henshaw nella corsa a sindaco di Ambrosia. I suoi cartelli si vedono, in parte coperti, in uno screenshot ufficiale; il nome intero è uscito solo con i leak dell'agosto 2026.",
@@ -3035,12 +3031,15 @@
       "gallery": [],
       "status": "da verificare",
       "source": "leak",
-      "sourceUrl": "https://gta.wiki/w/Krever",
+      "sourceUrl": "https://gta.wiki/w/Buddy_Krever",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-27",
       "isProtagonist": false,
-      "insight": ""
+      "insight": "",
+      "moreSources": [
+        "https://gta.wiki/w/Erin_Henshaw"
+      ]
     },
     {
       "id": "chr-monalisa",
@@ -3984,7 +3983,7 @@
       "role": "Meccanico e ricettatore di Port Gellhorn",
       "isProtagonist": false,
       "tagline": "Auto senza localizzatore, nessuna domanda.",
-      "bio": "Meccanico di Port Gellhorn. Registra come veicolo personale le auto rubate senza localizzatore, ti regala lo Slim Jim per aprire le portiere senza far scattare l'allarme e compra auto rubate (circa 1.000 $).",
+      "bio": "Meccanico di Port Gellhorn. Registra come veicolo personale le auto rubate senza localizzatore, ti regala lo spadino per aprire le portiere senza far scattare l'allarme e compra auto rubate (circa 1.000 $).",
       "districtId": "dis-port-gellhorn",
       "firstMissionId": "mis-moses",
       "relations": [
@@ -4585,7 +4584,7 @@
         "chr-lucia",
         "chr-valentina"
       ],
-      "image": "../../assets/img/vice/personaggi/chr-abe-gonzalez.png",
+      "image": "../../assets/img/vice/personaggi/chr-abe-gonzalez.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
@@ -5086,7 +5085,7 @@
     {
       "id": "chr-kd",
       "isProtagonist": false,
-      "image": "../../assets/img/vice/personaggi/chr-kd.png",
+      "image": "../../assets/img/vice/personaggi/chr-kd.webp",
       "insight": "",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -5228,9 +5227,9 @@
       "image": "../../assets/img/vice/personaggi/chr-ms-sharleen.webp",
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-19",
-      "status": "da verificare",
-      "source": "community",
+      "updatedAt": "2026-11-27",
+      "status": "verificato",
+      "source": "stampa",
       "relations": [],
       "districtId": "dis-keys",
       "firstMissionId": null,
@@ -5241,7 +5240,8 @@
       "spoilerLevel": 1,
       "sourceUrl": "https://gta.wiki/w/Ms._Sharleen",
       "moreSources": [
-        "https://gta.wiki/w/Gary_(alligator)"
+        "https://gta.wiki/w/Gary_(alligator)",
+        "https://gameoverdrive.com.br/gta-6-shirley-sharleen-vizinhas-jason/"
       ],
       "imageUrl": "https://gta.wiki/images/thumb/MsSharleen-GTAVI-Portrait.png/600px-MsSharleen-GTAVI-Portrait.png?74e33",
       "imageCredit": "gta.wiki"
@@ -5545,7 +5545,7 @@
         "chr-tyrone",
         "chr-jason"
       ],
-      "image": "../../assets/img/vice/personaggi/chr-dook.png",
+      "image": "../../assets/img/vice/personaggi/chr-dook.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
@@ -5794,11 +5794,13 @@
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Chase",
       "moreSources": [
-        "https://gta.wiki/w/Apex"
+        "https://gta.wiki/w/Apex",
+        "https://www.gamesradar.com/games/grand-theft-auto/furries-are-outlawed-in-gta-6-and-form-an-underground-furverts-group-but-you-can-still-help-them-escape-the-cops/",
+        "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [],
       "imageUrl": "https://gta.wiki/images/thumb/Chase-GTAVI-Portrait.png/600px-Chase-GTAVI-Portrait.png?24029",
@@ -5821,11 +5823,12 @@
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Apex",
       "moreSources": [
-        "https://gta.wiki/w/Chase"
+        "https://gta.wiki/w/Chase",
+        "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [],
       "imageUrl": "https://gta.wiki/images/thumb/Apex-GTAVI-Portrait.png/600px-Apex-GTAVI-Portrait.png?24029",
@@ -6095,7 +6098,7 @@
         "chr-cesar",
         "chr-petra"
       ],
-      "image": "../../assets/img/vice/personaggi/chr-gustavo-herrera.png",
+      "image": "../../assets/img/vice/personaggi/chr-gustavo-herrera.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-gustavo-herrera-character/",
@@ -6250,11 +6253,12 @@
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bledar-character/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Protective_Custody_Walkthrough"
       ],
       "spoilerLevel": 5,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -6822,7 +6826,7 @@
         "chr-roxy"
       ],
       "image": "../../assets/img/vice/personaggi/chr-stevie-j.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-stevie-j-character/",
       "moreSources": [
@@ -6830,7 +6834,7 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -6886,7 +6890,7 @@
       "relations": [
         "chr-kordell"
       ],
-      "image": "../../assets/img/vice/personaggi/chr-jalen-wang.png",
+      "image": "../../assets/img/vice/personaggi/chr-jalen-wang.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-j-wang-jalen-character/",
@@ -7325,13 +7329,15 @@
         "chr-jason"
       ],
       "image": "../../assets/img/vice/personaggi/chr-dolores.webp",
-      "status": "da verificare",
-      "source": "community",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Dolores",
-      "moreSources": [],
+      "moreSources": [
+        "https://gameriv.com/gta-6-how-to-get-a-free-focus-boost-by-feeding-dolores-the-snake/"
+      ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [],
       "imageUrl": "https://gta.wiki/images/thumb/Dolores-GTAVI.png/600px-Dolores-GTAVI.png?d2d22",
@@ -7343,22 +7349,23 @@
       "role": "Il manager di GTA Vice City, in un easter egg",
       "isProtagonist": false,
       "tagline": "Fermo al 1986.",
-      "bio": "Il manager inglese di GTA Vice City (2002) compare nell'easter egg più complicato del gioco: si parte dalla torre radio di Key Lento, si fa il giro delle 12 sottostazioni elettriche LPL e alla fine un portale ti porta nel Malibu Club della vecchia Vice City. Lui ti aspetta nell'ufficio al piano di sopra, confuso quanto te. In Leonida c'è chi giura di averlo visto al The Vault, identico agli anni Ottanta.",
+      "bio": "Il manager inglese di GTA Vice City (2002) compare nell'easter egg più complicato del gioco: si parte dalla torre radio di Key Lento, si fa il giro delle 12 sottostazioni elettriche LPL e alla fine un portale ti porta nel Malibu Club della vecchia Vice City. Lui ti aspetta dentro il locale, confuso quanto te. In Leonida c'è chi giura di averlo visto al The Vault, identico agli anni Ottanta.",
       "districtId": null,
       "firstMissionId": null,
       "relations": [],
       "image": "../../assets/img/vice/personaggi/chr-kent-paul.webp",
-      "status": "da verificare",
-      "source": "community",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/3D_Universe_Portal",
       "moreSources": [
         "https://insider-gaming.com/tommy-vercetti-gta-6-easter-egg/",
         "https://gta.wiki/w/Kent_Paul_(HD_Universe)",
-        "https://gta.wiki/w/Kent_Paul"
+        "https://gta.wiki/w/Kent_Paul",
+        "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -7902,10 +7909,12 @@
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-nico-vape-smoke-shop-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fence-locations/"
+      ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": []
     },
@@ -8030,7 +8039,7 @@
     },
     {
       "id": "chr-jackie",
-      "name": "Jackie",
+      "name": "Jacki",
       "role": "Fa la guardia alla porta di Roxy",
       "isProtagonist": false,
       "tagline": "Il suo cane si chiama Pluto.",
@@ -8042,13 +8051,18 @@
         "chr-lucia"
       ],
       "image": "../../assets/img/vice/personaggi/chr-jackie.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jackie-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Top_Billing_Walkthrough",
+        "https://www.videogameschronicle.com/guide/gta-6-top-billing-walkthrough-how-to-complete-the-mission-and-rewards/",
+        "https://gta.wiki/w/Top_Billing",
+        "https://www.rockstargames.com/VI/credits"
+      ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-jackie.jpg",
@@ -8202,10 +8216,13 @@
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-martin-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.ign.com/wikis/gta-6/Afternoon_Delight_Walkthrough",
+        "https://gta.wiki/w/Afternoon_Delight"
+      ],
       "spoilerLevel": 2,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-martin.jpg",
@@ -8465,7 +8482,7 @@
         "chr-santino",
         "chr-valentina"
       ],
-      "image": "../../assets/img/vice/personaggi/chr-rob.png",
+      "image": "../../assets/img/vice/personaggi/chr-rob.webp",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-rob-character/",
@@ -8520,13 +8537,15 @@
       "firstMissionId": null,
       "relations": [],
       "image": "../../assets/img/vice/personaggi/chr-dumpster-man.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-dumpster-man-dumpster-lawyer-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/random-events/"
+      ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-dumpster-man-lawyer-3.jpg",
@@ -8987,7 +9006,7 @@
         "chr-gil",
         "chr-rodney"
       ],
-      "image": "../../assets/img/vice/personaggi/chr-sasha-samantha.png",
+      "image": "../../assets/img/vice/personaggi/chr-sasha-samantha.webp",
       "imageUrl": "https://gta.wiki/images/thumb/Sasha-GTAVI-Portrait.png/600px-Sasha-GTAVI-Portrait.png?16563",
       "example": false,
       "updatedAt": "2026-11-25",
@@ -9058,7 +9077,7 @@
       "image": null,
       "imageUrl": null,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9069,13 +9088,14 @@
       "name": "Cullen",
       "role": "Attivista dei Dodos Rising",
       "tagline": "Le maniere forti.",
-      "bio": "Un Dodo che entra con te e Rosebud nel Vice City Oceanarium di notte, per liberare l'orca: è lui a occuparsi della prima guardia, mentre tu segui Rosebud tra i cespugli.",
+      "bio": "Un Dodo che entra con te e Rosebud nel Vice City Oceanarium di notte, per liberare l'orca: lo trovi mentre picchia una delle guardie per farsi dare informazioni, poi tu continui a seguire Rosebud tra i cespugli.",
       "firstMissionId": "mis-sisters-of-the-sea",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Sisters_of_the_Sea"
       ],
       "spoilerLevel": 3
     },
@@ -9218,16 +9238,17 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
-      "source": "community",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Tourist_Trap",
       "moreSources": [
         "https://gta.wiki/w/Pete_Galecki",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Tourist_Trap_Walkthrough"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9251,16 +9272,17 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
-      "source": "community",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Tourist_Trap",
       "moreSources": [
         "https://gta.wiki/w/Pete_Galecki",
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Tourist_Trap_Walkthrough"
       ],
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9283,7 +9305,7 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Crosstown_Traffic_Walkthrough",
       "moreSources": [
@@ -9292,7 +9314,7 @@
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9316,15 +9338,15 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
-      "source": "community",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Ride_or_Die",
       "moreSources": [
         "https://www.rockstargames.com/VI/credits"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9347,15 +9369,16 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
-      "source": "community",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Dubious_Provenance",
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits"
+        "https://www.rockstargames.com/VI/credits",
+        "https://www.ign.com/wikis/gta-6/Dubious_Provenance_Walkthrough"
       ],
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9443,7 +9466,7 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations",
       "moreSources": [
@@ -9451,7 +9474,7 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9475,7 +9498,7 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations",
       "moreSources": [
@@ -9483,7 +9506,7 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {
@@ -9507,7 +9530,7 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/All_Jack_of_Hearts_Dancers_Card_Locations",
       "moreSources": [
@@ -9515,7 +9538,7 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "insight": "",
       "extras": [
         {

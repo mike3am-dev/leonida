@@ -89,7 +89,7 @@
     background: color-mix(in srgb, var(--paper) 50%, var(--bg));
     overflow-y: auto; scrollbar-width: none;
   }
-  .rail .tab { min-height: 66px; font-size: var(--fs-2xs); line-height: 1.15; border-radius: var(--radius-sm); padding: 8px 4px; }
+  .rail .tab { min-height: 66px; font-size: var(--fs-2xs); line-height: 1.15; border-radius: var(--radius); padding: 8px 4px; }
   .rail .tab svg { width: 26px; height: 26px; }
   .rail .tab--home { min-height: 92px; margin-bottom: var(--s-3); }
   .rail .tab--home svg { width: 44px; height: 44px; margin-top: 0; }

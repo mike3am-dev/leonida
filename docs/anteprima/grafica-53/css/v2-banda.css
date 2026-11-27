@@ -35,7 +35,7 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .shot.is-spoiler .shot__blur img { filter: blur(24px) brightness(.75) saturate(1.1); transform: scale(1.15); }
 .shot.is-revealed .shot__blur img { filter: none; transform: none; }
 /* Promemoria in cima a Gioca (26/11): piccolo, come un avviso dell'HUD del gioco, con le stelle di sospetto */
-.memo { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--s-3); align-items: center; margin-bottom: var(--s-3); padding: 10px 8px 10px 14px; border-radius: 14px; background: color-mix(in srgb, var(--ink) 5%, var(--paper)); border: var(--hair) solid var(--rule); overflow: hidden; }
+.memo { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--s-3); align-items: center; margin-bottom: var(--s-3); padding: 10px 8px 10px 14px; border-radius: var(--radius); background: color-mix(in srgb, var(--ink) 5%, var(--paper)); border: var(--hair) solid var(--rule); overflow: hidden; }
 .memo::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--magenta), var(--orange)); }
 .memo__stars { display: inline-flex; gap: 2px; }
 .memo__stars i { display: block; width: 17px; height: 17px; }
@@ -61,8 +61,8 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .cmpb__row { grid-template-columns: 58px minmax(0, 1fr) 58px; padding: 10px 0; }
 .cmpb__row:last-child { border-bottom: 0; }
 .cmpb__bars { gap: 4px; }
-.cmpb__bars .bbar { height: 9px; border-radius: 5px; background: color-mix(in srgb, var(--ink) 9%, transparent); }
-.cmpb__bars .bbar i { min-width: 9px; border-radius: 5px; }
+.cmpb__bars .bbar { height: 9px; border-radius: var(--radius-xs); background: color-mix(in srgb, var(--ink) 9%, transparent); }
+.cmpb__bars .bbar i { min-width: 9px; border-radius: var(--radius-xs); }
 .cmpb__bars .bbar:last-child i { background: var(--teal); }
 .cmpb__n { font-size: var(--fs-md); }
 .cmpb__lab { display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
