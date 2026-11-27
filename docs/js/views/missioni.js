@@ -153,10 +153,11 @@ function recap(missions, st) {
   if (!done.length) return db.synopsis ? `<blockquote class="synopsis"><span class="kicker kicker--accent">La storia</span><p>${esc(db.synopsis)}</p></blockquote>` : '';
   const last = done[done.length - 1], before = done.slice(-4, -1).reverse();
   const dot = (t) => (/[.!?…]$/.test(t) ? t : t + '.');   // «Chi dorme…» ha già la sua punteggiatura
+  const told = (m) => db.recap?.[m.id] || m.summary || '';   // al passato, con la voce di un compagno di gioco (docs/data/recap.json)
   const first = (t) => { const i = String(t || '').search(/[.!?](\s|$)/); return i > 0 ? t.slice(0, i + 1) : (t || ''); };
   return `<section class="recap"><span class="kicker kicker--accent">Dove eravamo rimasti</span>
-      <p class="recap__last"><b>${esc(dot(last.title))}</b> ${esc(last.summary || '')}</p>
-      ${before.length ? `<details class="recap__more"><summary>Prima ancora</summary><ul>${before.map((m) => `<li><b>${esc(dot(m.title))}</b> ${esc(first(m.summary))}</li>`).join('')}</ul></details>` : ''}
+      <p class="recap__last"><b>${esc(dot(last.title))}</b> ${esc(told(last))}</p>
+      ${before.length ? `<details class="recap__more"><summary>Prima ancora</summary><ul>${before.map((m) => `<li><b>${esc(dot(m.title))}</b> ${esc(first(told(m)))}</li>`).join('')}</ul></details>` : ''}
     </section>`;
 }
 
