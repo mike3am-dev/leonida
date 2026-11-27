@@ -7,6 +7,11 @@
 ## MENU PROGRESSO DAL GIOCO DI MIKE (25/11 notte) — intoccabile
 111 foto trascritte in `scripts/caccia/foto-progressi.md` (riepilogo in `gioco-mike.md`, «secondo invio»): nomi e testi delle 80 sfide, righe delle attività, ordine dei tesori di Kenton e testi delle bande vengono dal gioco di Mike e non si sostituiscono con le guide; nelle ricerche si usano i nomi italiani di lì. Da cercare fuori restano solo: 12 prove a tempo, droni Top Fun, 6 bande bloccate, bancomat (righe «solo dalle foto di Mike» di `completezza.mjs`). Ogni squadra riceve questa regola da `BRIEF.md`.
 
+## LEZIONE DEL 27/11 (Mike: «le righe in basso del report sono ferme da giorni»)
+- Le righe di `completezza.mjs` si **calcolano dai dati**, mai numeri scritti a mano (erano ferme anche quando i dati erano già pieni: droni 42/42, prove a tempo 13/13). Ogni campo nuovo che una caccia riempie (`valuables`, `menuRows`, `counters`…) ha la sua riga calcolata.
+- Le cose che si leggono **solo nel gioco italiano di Mike** (testi delle bande bloccate, nomi italiani delle prove, ordine dei droni) stanno nel gruppo «Solo dal gioco di Mike (fuori media)»: la caccia non le può chiudere e non devono abbassare la media.
+- Il livello di dettaglio richiesto è quello delle operazioni delle bande del 27/11: **una riga per voce**, con numero, cosa/dove, fonti e «certo sì/no»; i buchi si chiudono voce per voce, non per categoria. Se Mike trova una fonte che noi non abbiamo usato, è un errore nostro: la si legge subito e si ricontrollano le voci vicine.
+
 ## LEZIONI DEL 25/11 (Mike: «cacce superficiali, ho dovuto lanciarne di mirate a mano») — valgono prima di tutto il resto
 Cosa è andato storto: le squadre partivano da un TEMA («personaggi») e cercavano voci nuove; nessuno guardava i CAMPI vuoti delle voci che c'erano già. Così 99 personaggi senza foto (Kirk compreso), 287 veicoli senza foto, 78 sfide senza nome italiano e i buchi del menu Progressi sono rimasti lì finché Mike non li ha visti. E finivano in fretta: una fonte, «non trovato», avanti.
 Come si fa da ora:

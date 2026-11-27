@@ -42,27 +42,44 @@ add('Mappa', 'Punti con coordinate', pois.filter((p) => Array.isArray(p.xy)).len
 
 // Arsenale e garage
 const arms = weapons.items.filter((w) => w.class !== 'equipaggiamento');
-add('Arsenale', 'Armi con dati veri', arms.filter((w) => w.stats && Object.keys(w.stats).length).length, arms.length);
+const armsBarre = arms.filter((w) => !['corpo-a-corpo', 'lancio'].includes(w.class)); // armi bianche ed esplosivi nel gioco non hanno barre
+add('Arsenale', 'Armi con dati veri', armsBarre.filter((w) => w.stats && Object.keys(w.stats).length).length, armsBarre.length);
 add('Arsenale', 'Veicoli confermati', vehicles.items.filter((v) => v.status === 'verificato' || v.whereToFind).length, 557, 'totale del gioco: 557');
 
 // Attività, persone, radio
 add('Mondo', 'Attività con requisiti e premi', acts.items.filter((a) => (a.requirements || []).length || (a.rewards || []).length).length, acts.items.length);
 add('Mondo', 'Personaggi confermati', chars.items.filter((c) => c.status === 'verificato').length, chars.items.length);
-add('Mondo', 'Stazioni radio con scaletta', radio.items.filter((r) => (r.highlights || r.tracks || []).length).length, radio.items.length);
+const radioMus = radio.items.filter((r) => r.genre !== 'Talk radio'); // WKTT è solo parlata
+add('Mondo', 'Stazioni radio con scaletta', radioMus.filter((r) => (r.highlights || r.tracks || []).length).length, radioMus.length);
 
 // Richieste di Mike del 24-26/11 (Progressi del gioco, foto, capitoli)
 const animali = coll.items.filter((i) => i.categoryId === 'cat-animali' || i.gameGroup);
 add('Progressi', 'Animali con la categoria del gioco', animali.filter((i) => i.gameGroup).length, 255);
 add('Progressi', 'Tesori di Kenton (41 in 7 siti)', coll.items.reduce((a, i) => a + (i.treasures || []).length, 0), 41);
 add('Progressi', 'Sfide (80): nomi italiani', acts.items.flatMap((a) => a.challenges || []).filter((c) => c.nameEn).length, 80, 'dal gioco di Mike (111 foto, 25/11)');
-add('Progressi', 'Droni Top Fun: nomi e ordine certi', 0, 14, 'da cercare fuori: nel gioco di Mike sono ancora bloccati');
-add('Progressi', 'Contatti con il totale certo', 3, 10, 'Bret, Kenton, Pete; Randy 16 o 20; Dunk, Yasmani, Donnie: foto di Mike');
-add('Progressi', 'Bancomat: totale del menu', 0, 1, 'da cercare fuori');
-add('Progressi', 'Bande con il testo del gioco italiano', 3, 9, 'Kingfisher, Final Chapter, Criminali dal gioco di Mike; 6 bloccate: da cercare fuori');
-add('Progressi', 'Sfide in gara: prove a tempo coi nomi', 1, 13, 'Boone Speedway dal gioco di Mike; 12 da cercare fuori');
+// Righe calcolate dai dati (27/11: prima erano numeri scritti a mano e restavano ferme)
+const actBy = Object.fromEntries(acts.items.map((a) => [a.id, a]));
+const droni = actBy['act-droni-top-fun']?.menuRows || [];
+add('Progressi', 'Droni Top Fun: gare con nome e tempo', droni.filter((r) => r.name && r.par).length, 42);
+const prove = actBy['act-sfide-gara']?.menuItems || [];
+add('Progressi', 'Sfide in gara: posto e cosa fare', prove.filter((x) => x.where && x.todo).length, 13);
+const prog = D('progressi');
+const contatti = (prog.tree.find((g) => g.id === 'contatti')?.groups || []).flatMap((g) => g.items || []);
+add('Progressi', 'Contatti con i contatori del gioco', contatti.filter((c) => (c.counters || []).length && c.counters.every((k) => k.total)).length, contatti.length || 10);
+const ops = pois.filter((p) => p.gang && p.id !== 'poi-ptt-compound');
+add('Progressi', 'Operazioni: oggetti di valore certi', ops.filter((p) => p.valuables != null && !p.valuablesNote).length, 39);
+add('Progressi', 'Bancomat: totale del menu', 0, 1, 'nessuna fonte lo pubblica: forse il menu non ha un totale');
+// Cose che si leggono solo nel gioco italiano di Mike (le fonti esterne non le hanno): fuori dalla media
+const extra = [];
+const addX = (nome, n, t, nota) => extra.push({ gruppo: 'Solo dal gioco di Mike (fuori media)', nome, n, t, pct: pct(n, t), nota, fuori: true });
+addX('Bande: testo italiano della scheda', 3, 9, 'le 6 bande bloccate si leggono quando le sblocchi');
+addX('Prove a tempo: nome italiano', prove.filter((x) => x.source === 'gioco-mike' || /Prova a tempo/.test(x.name || '')).length, 13);
+addX('Droni Top Fun: ordine nel menu', 0, 14, 'nel gioco di Mike sono ancora bloccati');
 add('Progressi', 'Bande con emblema e testo del gioco', D('brands').items.filter((b) => b.emblem && b.gameText).length, 9, 'testi in inglese; nomi italiani: foto di Mike');
 add('Progressi', 'Capitoli con «Prima che finisca»', missions.acts.filter((a) => (a.missables || []).length).length, missions.acts.filter((a) => a.id !== 'act-0').length);
-add('Mondo', 'Personaggi con foto', chars.items.filter((c) => c.image || c.imageUrl).length, chars.items.length, '30 senza: voci radio, solo nominati, scene di trama');
+const senzaVolto = (c) => /conduttor|\\bdj\\b|podcast|radio|solo nominat|citato|elenco/i.test(`${c.role || ''} ${c.name}`);
+const conVolto = chars.items.filter((c) => !senzaVolto(c));
+add('Mondo', 'Personaggi con foto', conVolto.filter((c) => c.image || c.imageUrl).length, conVolto.length, 'escluse le voci della radio e chi è solo nominato');
 
 const args = process.argv.slice(2);
 const label = args.includes('--salva') ? args[args.indexOf('--salva') + 1] : null;
@@ -74,6 +91,8 @@ for (const r of rows) {
   r.delta = p == null ? null : Math.round((r.pct - p) * 10) / 10;
 }
 const media = Math.round(rows.reduce((a, r) => a + r.pct, 0) / rows.length * 10) / 10;
+for (const r of extra) { const p = prev?.valori?.[r.nome]; r.delta = p == null ? null : Math.round((r.pct - p) * 10) / 10; }
+rows.push(...extra);
 console.log(JSON.stringify({ media, rows }, null, 2));
 if (label) {
   storico.push({ versione: label, data: new Date().toISOString().slice(0, 10), media, valori: Object.fromEntries(rows.map((r) => [r.nome, r.pct])) });
