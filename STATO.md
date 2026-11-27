@@ -111,7 +111,7 @@ Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Editio
 ## 4. Cose da fare (taccuino, aggiornato al 19/11 sera, dopo la v1.0.0)
 Elenco unico: quando una voce è fatta, si toglie da qui e si racconta nella sezione della versione. **Regola di Mike (19/11 sera): queste voci si segnano e basta; si lavora solo quando lui dice di partire.**
 
-### PROGRESSI RIVISTI DOPO IL GIRO DI MIKE (27/11, chat Grafica) — **fatto, sul ramo di sessione `claude/great-turing-94rkcc`, in attesa dell'OK di Mike** (schermate mandate)
+### PROGRESSI RIVISTI DOPO IL GIRO DI MIKE (27/11, chat Grafica) — **approvato da Mike, su `sviluppo`** (anteprima `grafica-48`)
 Mike compila i Progressi dal suo gioco: i nomi che dà sono `gioco-mike`.
 - **Rapine**: «Negozi di alcolici» (la chiave del contatore resta `prog:rapine:negozi-di-liquori`); fuori il totale dei colpi sulla somma dei luoghi (`"sum": true`; il Bancomat, senza totale, non entra nella somma).
 - **Bande**: ogni operazione ha due segni, `found` = scoperta (`prog:opf:<poi>`) e `check` = smantellata (`prog:op:<poi>`, la spunta di prima: chi l'aveva resta smantellata). Smantellata vuol dire anche scoperta. Tassello e scheda mostrano «Scoperte x/y · Smantellate x/y»; fuori Bande = smantellate sul totale delle operazioni (39), non più bande complete su 9. La percentuale conta le smantellate. «Kolt e soci» 💊; «Facciata per il traffico di animali esotici». **Mancano (chiesto alla Caccia, vedi sotto)**: i nomi italiani delle altre operazioni e, per operazione, «oggetti di valore importanti x/y» e «colpi riusciti» (lo spazio non è stato disegnato: niente segnaposto).
