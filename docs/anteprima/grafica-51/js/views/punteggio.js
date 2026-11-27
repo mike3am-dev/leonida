@@ -31,7 +31,7 @@ const group = (g, st) => mean(g.items.map((i) => item(i, st)));
  *  → [{ name, counter, total, n, min, extra }] ; `extra` (Varianti) non entra nel totale «x / 66» */
 export const variantKey = (w, v) => `variante:${w.id}:${String(v.name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
 export function armiFound(st) {
-  const node = (db.progressi || []).find((x) => x.id === 'armi'); const ws = vis(db.weapons || []);
+  const node = (db.progressi || []).find((x) => x.id === 'armi'); const off = node?.uncounted || []; const ws = vis(db.weapons || []).filter((w) => !off.includes(w.id));
   const out = (node?.found || []).map((f) => { const min = Math.min(f.total, ws.filter((w) => f.classes.includes(w.class) && (st.owned?.[w.id] || st.checks?.['arma:' + w.id])).length);
     return { ...f, min, n: Math.min(f.total, Math.max(min, Number(st.counters?.[f.counter]) || 0)) }; });
   // le Varianti uniche sono un conto a parte: il minimo sono quelle spuntate nell'elenco (checks['variante:<arma>:<nome>'])
