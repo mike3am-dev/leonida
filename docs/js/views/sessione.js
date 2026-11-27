@@ -97,7 +97,7 @@ export function render() {
 
     <section class="block">
       <div class="block__head"><span class="kicker">Regioni scoperte · ${foundCount} / ${zones.length}</span></div>
-      <div class="zonestrip">${zones.map(({ d, s: z, found }) => `<button type="button" class="zcard ${found ? 'is-found' : 'is-locked'}" data-home-zone="${esc(d.id)}">${d.image ? thumbImg(d.image, null, 'mini-m') : ''}<span class="zcard__veil"></span><span class="zcard__text"><b>${esc(d.name.replace(' National Park', ''))}</b><small>${found ? (z.total ? `${z.done} / ${z.total} fatti` : 'scoperto') : 'da scoprire'}</small>${found ? `<i class="progress"><i style="--p:${z.pct}%"></i></i>` : ''}</span></button>`).join('')}</div>
+      <div class="zonestrip">${zones.map(({ d, s: z, found }) => `<button type="button" class="zcard ${found ? 'is-found' : 'is-locked'}" data-home-zone="${esc(d.id)}">${d.image ? thumbImg(d.image, null, 'mini-m') : ''}<span class="zcard__veil"></span><span class="zcard__text"><b>${esc(d.name.replace(' National Park', ''))}</b><small>${found ? (z.total ? `${z.done} / ${z.total} fatti` : 'scoperta') : 'da scoprire'}</small>${found ? `<i class="progress"><i style="--p:${z.pct}%"></i></i>` : ''}</span></button>`).join('')}</div>
     </section>
 
     ${notesCard(st)}
@@ -147,7 +147,7 @@ function storyHero(st) {
           ? `<a class="btn btn--accent" href="#/missioni/${esc(cur.id)}"><svg aria-hidden="true"><use href="#i-book"/></svg>Apri la missione</a><button class="btn home-hero__done" type="button" data-mission="${esc(cur.id)}" data-set="completata"><svg aria-hidden="true"><use href="#i-check"/></svg>Compiuta</button>`
           : `<button class="btn btn--accent" type="button" data-start-mission="${esc(next.id)}"><svg aria-hidden="true"><use href="#i-flag"/></svg>Inizia</button><a class="btn home-hero__done" href="#/missioni">Tutte le missioni</a>`}</div>`;
   } else if (missions.length) {
-    body = `<span class="home-hero__eyebrow">La storia</span><h1 class="home-hero__title">Completata. Bravo.</h1><div class="home-hero__actions"><a class="btn btn--accent" href="#/trofei">Verso il Platino</a><a class="btn home-hero__done" href="#/progressi">Progressi</a></div>`;
+    body = `<span class="home-hero__eyebrow">La storia</span><h1 class="home-hero__title">Completata. Bravo.</h1><div class="home-hero__actions"><a class="btn btn--accent" href="#/trofei">Verso il Platino</a><a class="btn home-hero__done" href="#/progressi">Progresso</a></div>`;
   } else body = countdownHtml();
   return `<section class="home-hero home-hero--story">
       <img src="${HERO}" alt="">

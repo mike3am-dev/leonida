@@ -60,7 +60,7 @@ const CMP_MAX = 3;
 const hasStats = (w) => !!w.stats && WEAPON_AXES.every(([k]) => typeof w.stats[k] === 'number');
 const num = (v) => Number(v).toLocaleString('it-IT', { maximumFractionDigits: 1 });
 const fold = (x) => String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-const classLabel = (w) => (SLICES.find(([k]) => k === w.class) || [])[1] || 'Equipaggiamento';
+const classLabel = (w) => (SLICES.find(([k]) => k === w.class) || [])[1] || 'Attrezzatura';
 /** Nome corto per le righe del confronto: senza il produttore davanti */
 const shortName = (w) => (w.manufacturer && w.name.startsWith(w.manufacturer + ' ') ? w.name.slice(w.manufacturer.length + 1) : w.name);
 const owned = () => progress.get().owned || {};
@@ -157,7 +157,7 @@ function detail(it) {
   const own = progress.isOwned(it.id), fnd1 = own || !!progress.get().checks?.[FOUND + it.id];
   return `
     ${backLink('/armi', 'Armi')}
-    ${hero(it, { kicker: `${(SLICES.find(([k]) => k === it.class) || [])[1] || 'Equipaggiamento'}${it.manufacturer ? ' · ' + it.manufacturer : ''}`, title: it.name, chips: statusChip(it) })}
+    ${hero(it, { kicker: `${(SLICES.find(([k]) => k === it.class) || [])[1] || 'Attrezzatura'}${it.manufacturer ? ' · ' + it.manufacturer : ''}`, title: it.name, chips: statusChip(it) })}
     <div class="actions actions--w">
       <button class="btn btn--ghost wstate wstate--found ${fnd1 ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${fnd1}" data-found="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button>
       <button class="btn btn--ghost wstate wstate--own ${own ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${own}" data-own="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-check"/></svg>In possesso</button>
@@ -183,7 +183,7 @@ export function render(params, query) {
   const favs = owned(), chk = progress.get().checks || {};
   const q = fold(query.q).trim();
   const fnd = armiFound(progress.get());
-  const GEAR = { id: 'equip', name: 'Equipaggiamento', classes: ['equipaggiamento'] };
+  const GEAR = { id: 'equip', name: 'Attrezzatura', classes: ['equipaggiamento'] };
   const grp = query.gruppo ? [...fnd.map((f) => ({ ...f, id: f.counter.split(':').pop() })), GEAR].find((g) => g.id === query.gruppo) : null;
   // Riga di un'arma: la scheda a sinistra, a destra il segno «nell'armadietto» (si tocca) 
   const item = (w, eye = true) => `<div class="row wrow"><a class="wrow__main" href="#/armi/${esc(w.id)}">

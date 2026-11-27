@@ -23,7 +23,7 @@ def tag(t):
         if not KW.search(before): return m.group(0)
         if re.search(r'\b(nel|del|dal|anno|fino al|al|' + MESI + r')\s*$', before, re.I): return m.group(0)
         return '⟦' + m.group(0) + '⟧'
-    t = re.sub(r'(?<![⟦\d.,])\b\d{4,5}\b(?![⟧\d])', num, t)
+    t = re.sub(r'(?<![⟦\d.,])\b\d{4,6}\b(?![⟧\d])', num, t)
     if t != o: log.append(t)
     return t
 

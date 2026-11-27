@@ -31,7 +31,7 @@ export function render(params, query) {
       <li><b>Claude aggiorna la guida e fa il push.</b> Alla riapertura dell’app i tuoi appunti sono diventati contenuto. Poi tocchi «Segna come inviati» e il contatore torna a zero.</li>
     </ol>`, !notes.length)}</div>` : ''}
     <div class="stats">
-      <div class="card"><div class="stat"><div class="stat__value tnum">${pending.length}</div><div class="stat__label">da passare a Claude</div></div></div>
+      <div class="card"><div class="stat"><div class="stat__value tnum">${pending.length}</div><div class="stat__label">${creator ? 'da passare a Claude' : 'da rileggere'}</div></div></div>
       <div class="card"><div class="stat"><div class="stat__value tnum">${open.length}</div><div class="stat__label">domande aperte (con «?»)</div></div></div>
       <div class="card"><div class="stat"><div class="stat__value tnum">${st.sessions.length}</div><div class="stat__label">sessioni di gioco</div></div></div>
     </div>
@@ -49,7 +49,7 @@ function noteHtml(n) {
   return `<div class="note" data-note="${esc(n.id)}">
     <div class="note__time">${fmtTime(n.ts)}${m ? ` · <a href="#/missioni/${esc(m.id)}">${esc(spoiler.missionName(m))}</a>` : ''}${d ? ` · <a href="#/mappa/${esc(d.id)}">${esc(d.name)}</a>` : ''}${n.exported ? ' · <span class="chip chip--verificato">inviato</span>' : ''}</div>
     <div class="note__text">${esc(n.text)}</div>
-    <div class="note__actions"><button class="icon-btn" type="button" data-del-note="${esc(n.id)}" aria-label="Elimina appunto"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div class="note__actions"><button class="icon-btn" type="button" data-del-note="${esc(n.id)}" aria-label="Cancella appunto"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div>
   </div>`;
 }
 
@@ -235,7 +235,7 @@ export function openMissionDone(m, { next = null, onNext = null } = {}) {
 export function bind(root, rerender) {
   root.addEventListener('click', async (e) => {
     const del = e.target.closest('[data-del-note]');
-    if (del) { if (confirm('Eliminare questo appunto?')) { progress.deleteNote(del.dataset.delNote); rerender(); } return; }
+    if (del) { if (confirm('Cancellare questo appunto?')) { progress.deleteNote(del.dataset.delNote); rerender(); } return; }
     if (e.target.closest('[data-action="packet"]')) { location.hash = '/diario?pacchetto=1'; return; }
     if (e.target.closest('[data-copy-packet]')) {
       const t = document.getElementById('packet-text').value;

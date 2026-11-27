@@ -77,8 +77,8 @@ export function visible(list, showExamples) {
 }
 
 export const TYPE_LABEL = {
-  mission: 'Missione', district: 'Distretto', collectible: 'Collezionabile', activity: 'Attività',
-  character: 'Personaggio', radio: 'Radio', brand: 'Marchio', tip: 'Consiglio', act: 'Atto', category: 'Categoria', vehicle: 'Veicolo', weapon: 'Arma', poi: 'Luogo', news: 'Novità', trophy: 'Trofeo', luogo: 'Scheda luogo', guida: 'Guida', teoria: 'Teoria', mechanic: 'Come si gioca', comando: 'Comando',
+  mission: 'Missione', district: 'Regione', collectible: 'Collezionabile', activity: 'Attività',
+  character: 'Personaggio', radio: 'Radio', brand: 'Marchio', tip: 'Consiglio', act: 'Capitolo', category: 'Categoria', vehicle: 'Veicolo', weapon: 'Arma', poi: 'Luogo', news: 'Novità', trophy: 'Trofeo', luogo: 'Scheda luogo', guida: 'Guida', teoria: 'Teoria', mechanic: 'Come si gioca', comando: 'Comando',
 };
 export const TYPE_ROUTE = {
   mission: (it) => `/missioni/${it.id}`, district: (it) => `/atlante/${it.id}`,

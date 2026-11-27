@@ -136,7 +136,7 @@ const POI_FAMILIES = [
   ['Armi e attrezzatura', /armeria|ammu|poligono/i],
   ['Auto e mezzi', /officina|carrozzeria|pay 'n' spray|autolavaggio|garage|concession|sfasciacarr|gommista|ricambi|distributore|noleggio|marina|cantiere|porto|aeroport|aviazione|drone/i],
   ['Vestiti e aspetto', /abbigliamento|calzature|tatuaggi|parrucchiere|barbiere|estetico|skate/i],
-  ['Cibo, bar e locali', /fast food|bar|caff|cibo|ristorante|diner|gastronomia|alimentari|liquori|minimarket|macelleria|nightclub|strip|locale|mercato/i],
+  ['Cibo, bar e locali', /fast food|bar|caff|cibo|ristorante|diner|gastronomia|alimentari|liquori|alcolici|minimarket|macelleria|nightclub|strip|locale|mercato/i],
   ['Negozi e servizi', /elettronica|negozi|negozio|banca|agenzia|banco dei pegni|ferramenta|feste|dischi|telefoni|centro commerciale|gioielleria|spedizioni/i],
   ['Stazioni e trasporti', /stazione|metro|trasporto|terminal/i],
   ['Svago e sport', /golf|minigolf|palestra|stadio|arena|circuito|teatro|anfiteatro|zoo|acquario|museo|galleria|ruota|attrazione|casin|wrestling|club di fango|squadra/i],
@@ -177,7 +177,7 @@ function zoneCard(d, expanded, num = 0) {
       ${extrasHtml(d)}
       ${b.total ? zoneStats(b, d) : ''}
       ${main ? `<a class="guidelink" href="#/mappa/luogo/${esc(main.slug)}"><span class="guidelink__img">${img(main.hero?.local, main.hero?.src, '', '', 'mini-m')}</span><span><span class="kicker">Guida alla regione</span><b>${esc(main.name)}</b><span class="small muted">Tocca per aprirla${main.landmarks?.length ? ` · ${main.landmarks.length} punti da trovare` : ''}</span></span><svg class="guidelink__arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>` : ''}
-      ${pois.length ? `<span class="kicker">Punti d'interesse (${pois.length})</span>${poiGroups(pois)}` : ''}
+      ${pois.length ? `<span class="kicker">Punti di interesse (${pois.length})</span>${poiGroups(pois)}` : ''}
       ${(() => { const fauna = vis(db.collectibles).filter((c) => c.categoryId === 'cat-fauna' && (c.districtId === d.id || (c.districtIds || []).includes(d.id))); return fauna.length ? `<span class="kicker">Animali della zona</span><div class="chips">${fauna.map((c) => `<a class="chip chip--btn" href="#/collezionabili?cat=cat-fauna">${esc(c.emoji || '🐾')} ${esc(c.name)}</a>`).join('')}</div>` : ''; })()}
       ${places.length ? `<span class="kicker">Luoghi con la loro guida</span><div class="placegrid placegrid--mini">${places.map(luogoCard).join('')}</div>` : ''}
       ${photos.length ? `<span class="kicker">Foto</span><div class="zone__photos">${photos.map((g) => `<figure>${img(g.src, g.url, '', '', 'mini-m')}${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : ''}

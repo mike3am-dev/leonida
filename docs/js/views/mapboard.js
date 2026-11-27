@@ -155,7 +155,7 @@ export function boardHtml(districts) {
       <div class="mb-mode mb-base" role="group" aria-label="Quale mappa"><button type="button" data-mb-base="giorno" aria-pressed="${style === 'giorno'}">Mappa del gioco</button><button type="button" data-mb-base="ufficiale" aria-pressed="${style === 'ufficiale'}">Mappa ufficiale</button></div>
       <div class="mb-mode" role="group" aria-label="Cosa mostrare"><button type="button" data-mb-mode="anteprima" aria-pressed="${mode === 'anteprima'}">Anteprima</button><button type="button" data-mb-mode="gioco" aria-pressed="${mode === 'gioco'}">Gioco</button></div>
       <span class="mb-mode__hint">${mode === 'gioco' ? 'Gioco: vedi solo quello che hai segnato come trovato (con la spunta). Nelle regioni che la storia ti ha aperto compare in grigio anche quello che ti manca.' : 'Anteprima: tutto quello che si sa, per studiare.'}</span>
-      ${tool('territori', 'map', 'Regioni', layers.territori)}${tool('luoghi', 'photo', 'Luoghi', layers.luoghi)}${tool('poi', 'pin', 'Punti d’interesse', layers.poi)}${tool('lmk', 'eye', 'Punti di riferimento', layers.lmk)}${tool('foto', 'bookmark', 'Polaroid', layers.foto)}
+      ${tool('territori', 'map', 'Regioni', layers.territori)}${tool('luoghi', 'photo', 'Luoghi', layers.luoghi)}${tool('poi', 'pin', 'Punti di interesse', layers.poi)}${tool('lmk', 'eye', 'Punti di riferimento', layers.lmk)}${tool('foto', 'bookmark', 'Polaroid', layers.foto)}
       <span class="mb-tool__sep"></span>
       ${tool('here', 'target', 'Tu sei qui', false)}${tool('fit', 'map', 'Centra', false)}${tool('full', 'expand', 'Schermo intero', false)}
     </div>

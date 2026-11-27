@@ -52,7 +52,7 @@ function chapterOpen(m) { return actNum(m.actId) <= spoiler.reachedAct(); }
 const actName = (a) => (a ? (a.number === 0 ? 'Prologo' : `Capitolo ${a.number}`) : '');
 const isSide = (m) => !!(m.optional || m.kind);
 function place(m) {
-  if (isSide(m)) { const all = vis(db.sideMissions || []).filter((x) => x.actId === m.actId); return { i: all.indexOf(m) + 1, n: all.length, act: actName(db.acts.find((x) => x.id === m.actId)), side: m.kind === 'compito' ? 'Compito' : 'Facoltativa' }; }
+  if (isSide(m)) { const all = vis(db.sideMissions || []).filter((x) => x.actId === m.actId); return { i: all.indexOf(m) + 1, n: all.length, act: actName(db.acts.find((x) => x.id === m.actId)), side: m.kind === 'compito' ? 'Compito' : 'Opzionale' }; }
   const all = vis(db.missions).filter((x) => x.actId === m.actId);
   return { i: all.indexOf(m) + 1, n: all.length, act: actName(db.acts.find((x) => x.id === m.actId)) };
 }
@@ -138,7 +138,7 @@ function missionRow(m, { n, state, next = false, side = false }) {
   const cls = state === 'completata' ? 'is-done' : state === 'in-corso' ? 'is-cur' : next ? 'is-next' : '';
   const tag = state === 'in-corso' ? '<span class="mrow__tag mrow__tag--cur"><i aria-hidden="true"></i>In corso</span>' : next ? '<span class="mrow__tag mrow__tag--next">La prossima</span>'
     : state === 'completata' ? '<span class="mrow__tag mrow__tag--done"><svg aria-hidden="true"><use href="#i-check"/></svg>Fatta</span>' : '';
-  const kind = side ? (m.kind === 'compito' ? 'Compito' : 'Facoltativa') : '';
+  const kind = side ? (m.kind === 'compito' ? 'Compito' : 'Opzionale') : '';
   const meta = named ? [kind, byId(m.districtId)?.name, WHO[m.protagonist], m.missable ? 'si può perdere' : ''].filter(Boolean).join(' · ') : (side ? 'Si scopre giocando' : 'Capitolo non ancora raggiunto');
   return `<li><a class="mrow ${cls}" href="#/missioni/${esc(m.id)}" ${state === 'in-corso' ? 'aria-current="true"' : ''}>
       <span class="mrow__n" aria-hidden="true">${side ? '·' : n}</span>
@@ -343,7 +343,7 @@ function chapterMissables(a, st, shield, cur = false, { title = 'Da non perdere'
       const o = { kind: w.ponr ? 'ponr' : 'missione', when: WHEN[w.when] || '', trophy: w.trophy || '', done: state === 'completata' };
       if (o.done) past.push({ ...o, title: m.title, href: `#/missioni/${esc(m.id)}`, body: dnpText(w.text) });
       else if (known) inMission.push({ ...o, title: m.title, href: `#/missioni/${esc(m.id)}`, body: dnpText(w.text) });
-      else later.push({ ...o, title: '', extra: m.optional ? 'Missione facoltativa' : '', body: spoiler.ink(`<span class="dnp__lead">${esc(w.text)}</span>`, { inline: true }) });
+      else later.push({ ...o, title: '', extra: m.optional ? 'Missione opzionale' : '', body: spoiler.ink(`<span class="dnp__lead">${esc(w.text)}</span>`, { inline: true }) });
     }
   }
   const total = due.length + inMission.length + later.length + past.length; if (!total) return '';
@@ -383,7 +383,7 @@ function beforeChapterEnds(a, st, shield, cur, nx) {
   const all = [...vis(db.missions || []), ...vis(db.sideMissions || [])].filter((x) => x.actId === a.id);
   for (const m of all.filter((x) => x.missable && x.optional)) {
     const named = spoiler.missionNamed(m) || !!st.missions[m.id]?.state, who = m.contact ? byId(m.contact) : null;
-    gone.push({ kind: 'missione', title: named ? titleHtml(m) : 'Una facoltativa da scoprire', sub: [named && who ? `Per ${esc(who.name.split(' ')[0])}` : '', esc(m.missableNote || 'Si fa solo in questo capitolo.')].filter(Boolean).join(' · '),
+    gone.push({ kind: 'missione', title: named ? titleHtml(m) : 'Una opzionale da scoprire', sub: [named && who ? `Per ${esc(who.name.split(' ')[0])}` : '', esc(m.missableNote || 'Si fa solo in questo capitolo.')].filter(Boolean).join(' · '),
       done: st.missions[m.id]?.state === 'completata', tick: `data-pcf-mission="${esc(m.id)}"`, link: named ? `#/missioni/${esc(m.id)}` : '' });
   }
   (a.missables || []).forEach((x, i) => {

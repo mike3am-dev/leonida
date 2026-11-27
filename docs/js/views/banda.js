@@ -58,7 +58,7 @@ async function load(rerender) {
 export function render() {
   const a = cloud.account();
   const head = sectionHead(section, cache ? `${cache.rows.length} in banda` : '');
-  if (!a) return { left: `${head}<div class="card banda-in"><h2>Entra per vedere la banda</h2><p>La banda mostra a che punto siete tu e i tuoi amici: storia, trofei, collezionabili. Serve il profilo online.</p><a class="btn btn--accent btn--block" href="#/impostazioni">Entra con la tua email</a></div>`, right: '', show: 'left', accent: section.accent, title: 'La banda' };
+  if (!a) return { left: `${head}<div class="card banda-in"><h2>Entra per vedere la banda</h2><p>La banda mostra a che punto siete tu e i tuoi amici: storia, trofei, collezioni. Serve il profilo online.</p><a class="btn btn--accent btn--block" href="#/impostazioni">Entra con la tua email</a></div>`, right: '', show: 'left', accent: section.accent, title: 'La banda' };
   if (!cache || Date.now() - cache.at > 60000) setTimeout(() => load(() => document.dispatchEvent(new CustomEvent('leonida:rerender'))), 0);
   const nick = progress.settings().nick;
   const off = progress.settings().banda === false;

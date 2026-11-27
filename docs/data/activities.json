@@ -122,9 +122,9 @@
       "type": "attività",
       "name": "Pesca",
       "districtId": "dis-mount-kalaga",
-      "description": "Si pesca con la canna, che vendono gli Ammu-Nation con l'icona del pesce. Le sfide di pesca di Cal contano come compiti facoltativi per il 100%.",
+      "description": "Si pesca con la canna, che vendono gli Ammu-Nation con l'icona del pesce. Le sfide di pesca di Cal contano come compiti opzionali per il 100%.",
       "requirements": [
-        "Per il 100% le sfide di pesca di Cal contano come compiti facoltativi, e i pesci contano tra i 100 animali da studiare.",
+        "Per il 100% le sfide di pesca di Cal contano come compiti opzionali, e i pesci contano tra i 100 animali da studiare.",
         "Le sfide di Cal si aprono nel capitolo 1, dopo una delle prime missioni con Cal: ti scrive e segna un posto di pesca in viola sulla mappa."
       ],
       "rewards": [
@@ -254,7 +254,7 @@
       "type": "attività",
       "name": "Rapine ai negozi",
       "districtId": null,
-      "description": "Ci sono due tipi di colpo. Le rapine lampo in minimarket, fast food e negozi di liquori (91 sulla mappa): punti la pistola al cassiere e prendi l'incasso. E gli «Smash 'n' Grab» in 35 tra banchi dei pegni e gioiellerie: rompi le vetrine e svuoti la cassaforte nel retro.",
+      "description": "Ci sono due tipi di colpo. Le rapine lampo in minimarket, fast food e negozi di alcolici (91 sulla mappa): punti la pistola al cassiere e prendi l'incasso. E gli «Smash 'n' Grab» in 35 tra banchi dei pegni e gioiellerie: rompi le vetrine e svuoti la cassaforte nel retro.",
       "requirements": [
         "I banchi dei pegni si sbloccano a metà del capitolo 2, le gioiellerie a metà del capitolo 3.",
         "Per il 100%: 34 Smash 'n' Grab, cassaforte del retro compresa. Per le rapine lampo le guide non concordano: IGN ne chiede 100, Eurogamer «tutte», altre 50 in negozi diversi; il numero giusto è nel menu Progresso.",
@@ -264,7 +264,7 @@
         "Una gioielleria rende da 1.000 a 25.000 $ a colpo.",
         "Trofeo «Mani di fata»: gioielleria senza farti notare (entra dal retro con la Snap Gun, spegni l'allarme, il codice della cassaforte è su un biglietto).",
         "Trofeo «Shopping compulsivo»: 3 negozi di fila col partner senza perdere il livello di sospetto.",
-        "Un negozio di liquori rende da 100 a 3.000 $."
+        "Un negozio di alcolici rende da 100 a 3.000 $."
       ],
       "steps": [
         "Gioielli e contanti vanno venduti a un ricettatore.",
@@ -519,7 +519,7 @@
       "type": "attività",
       "name": "Poligono di tiro",
       "districtId": null,
-      "description": "Due poligoni con sei sfide ciascuno: nel menu Progressi contano 14 (i 2 poligoni più le 12 sfide). Poligono Ranch Rodgers, a nord-est di Port Gellhorn, prove da fermo a punteggio con moltiplicatore: Saloon, Caccia, Zombie, Guardie e ladri, Mercato, Alieni. Poligono di tiro Griffin, a nord-ovest di Vice City, percorsi a ostacoli a tempo: 3 punti, Ad angolo, Anello, Labirinto, Covo, Villaggio. Ogni sfida ha bronzo, argento e oro.",
+      "description": "Due poligoni con sei sfide ciascuno: nel menu Progresso contano 14 (i 2 poligoni più le 12 sfide). Poligono Ranch Rodgers, a nord-est di Port Gellhorn, prove da fermo a punteggio con moltiplicatore: Saloon, Caccia, Zombie, Guardie e ladri, Mercato, Alieni. Poligono di tiro Griffin, a nord-ovest di Vice City, percorsi a ostacoli a tempo: 3 punti, Ad angolo, Anello, Labirinto, Covo, Villaggio. Ogni sfida ha bronzo, argento e oro.",
       "requirements": [
         "Compra il pass da 5 $ dal commesso di ciascun poligono: le sfide compaiono sulla mappa.",
         "Se non hai l'arma richiesta la noleggi per 10 $: bastano quelle a noleggio.",
@@ -818,7 +818,7 @@
       "type": "attività",
       "name": "Vita notturna: club, strip club, fight club",
       "districtId": "dis-vice-city",
-      "description": "Locali notturni da visitare: il Jack of Hearts di Boobie a Crosstown, il NINE1NINE nel nord di Downtown, il cabaret Delights a Port Gellhorn e The Vault, il nightclub di Downtown, a Vice City. Il fight club visto nei trailer non compare tra le attività del menu Progressi.",
+      "description": "Locali notturni da visitare: il Jack of Hearts di Boobie a Crosstown, il NINE1NINE nel nord di Downtown, il cabaret Delights a Port Gellhorn e The Vault, il nightclub di Downtown, a Vice City. Il fight club visto nei trailer non compare tra le attività del menu Progresso.",
       "requirements": [
         "Per il 100% servono le 2 playlist uniche, e passano dai locali: The Vault Radio si sblocca con un poster nel club; The Sniper of La Perle con 4 poster tra La Perle e Crosstown, uno dentro il Jack of Hearts."
       ],
@@ -863,7 +863,7 @@
       "districtId": null,
       "description": "American Mania, il ring di backyard wrestling di Hamlet, si gioca: c'è un incontro contro «The Gentrifier», che vive nella roulotte accanto al ring. Si fa già nel capitolo 1.",
       "requirements": [
-        "Il wrestling non è tra i tipi di attività del menu Progressi (sono nove: pesca, caccia, golf, poligono, biliardo, basket, videogiochi, gare (anche di droni) e acrobazie).",
+        "Il wrestling non è tra i tipi di attività del menu Progresso (sono nove: pesca, caccia, golf, poligono, biliardo, basket, videogiochi, gare (anche di droni) e acrobazie).",
         "Per il 100% conta il set di carte «Backyard Wrestling», 12 carte: è uno dei 18 set, e ne servono 15 completi."
       ],
       "rewards": [
@@ -951,7 +951,7 @@
       ],
       "steps": [
         "Le prime sono già in casa di Jason: in soggiorno, accanto al barbecue e nel capanno.",
-        "Gli scambi di libri sono una categoria a parte ma contano per il totale: Progressi › Collezioni › Esplorazione."
+        "Gli scambi di libri sono una categoria a parte ma contano per il totale: Progresso › Collezioni › Esplorazione."
       ],
       "sourceUrl": "https://www.vice.com/en/article/gta-6-new-gameplay-features-details-revealed/",
       "group": "Svago",
@@ -986,7 +986,7 @@
         "Porta bombe adesive: aprono le casseforti.",
         "Avvicinati dal lato coperto: per i covi sull'acqua arriva in barca, da dove non ti vedono. Con la concentrazione vedi in rosso guardie, esplosivi e animali pericolosi (in alcuni covi ci sono alligatori o una tigre).",
         "L'arma unica del covo raccoglila almeno una volta: da quel momento resta tua per sempre, nel veicolo personale (GTA BOOM). Prendila prima del resto.",
-        "Dopo i primi spari arrivano rinforzi della banda e poi la polizia: raccogli in fretta contanti e droga, carica le borse della refurtiva nel veicolo (comando per depositarle) e vendi la droga a un ricettatore.",
+        "Dopo i primi spari arrivano rinforzi della banda e poi la polizia: raccogli in fretta contanti e droga, carica i borsoni nel veicolo (comando per depositarle) e vendi la droga a un ricettatore.",
         "Prima di andare passa col cursore sull'icona: vedi la banda, quanto c'è da prendere e quanto è difeso. All'inizio sono poche centinaia di dollari con qualche teppista, presto 20.000-30.000 $ con una ventina di uomini armati (Insider Gaming).",
         "Alcuni covi compaiono sulla mappa solo quando ci passi vicino, all'inizio come una generica opportunità di rapina; a volte un biglietto trovato in un covo te ne segna un altro (IGN)."
       ],
@@ -1241,7 +1241,7 @@
       "name": "Appuntamenti con Lucia (o Jason)",
       "type": "attività",
       "districtId": null,
-      "description": "Non ci sono appuntamenti a orario: il rapporto tra Jason e Lucia cresce con i gesti di tutti i giorni e il tempo passato insieme (minigolf, immersioni, palestra, un locale, un lancio col paracadute). I livelli sono quattro: Agli sgoccioli, Potrebbe andare meglio, Innamoratissimi e Passione infuocata. Lo vedi tenendo premuto destra sulla croce o nel menu Jason & Lucia.",
+      "description": "Non ci sono appuntamenti a orario: il rapporto tra Jason e Lucia cresce con i gesti di tutti i giorni e il tempo passato insieme (minigolf, immersioni, palestra, un locale, un lancio col paracadute). I livelli sono quattro: Agli sgoccioli, Potrebbe andare meglio, Innamoratissimi e Passione infuocata. Lo vedi tenendo premuto destra sulla croce o nel menu Jason e Lucia.",
       "requirements": [
         "Per i trofei e per il 100% il livello della relazione non conta.",
         "Si sale solo giocando con tutti e due: se usi sempre lo stesso personaggio, il rapporto si raffredda."
@@ -1798,7 +1798,7 @@
       ],
       "steps": [
         "Sott'acqua scegli il metal detector dalla ruota: nella zona segnata nuota finché la luce diventa verde, poi scava il tesoro.",
-        "Puoi seguire i progressi in Progressi › Collezioni › Esplorazione › Scoperte subacquee."
+        "Puoi seguire i progressi in Progresso › Collezioni › Esplorazione › Scoperte subacquee."
       ],
       "group": "Sport acquatici",
       "moreSources": [
@@ -1822,7 +1822,7 @@
       "updatedAt": "2026-11-18",
       "type": "attività",
       "requirements": [
-        "Non sono tra i tipi di attività del menu Progressi (sono nove: pesca, caccia, golf, poligono, biliardo, basket, videogiochi, gare (anche di droni) e acrobazie)."
+        "Non sono tra i tipi di attività del menu Progresso (sono nove: pesca, caccia, golf, poligono, biliardo, basket, videogiochi, gare (anche di droni) e acrobazie)."
       ],
       "rewards": [
         "La sfida più vicina è di combattimento: metti fuori gioco 5 nemici di fila in corpo a corpo senza morire.",
@@ -1851,7 +1851,7 @@
       "updatedAt": "2026-11-18",
       "type": "attività",
       "requirements": [
-        "Non è tra i tipi di attività del menu Progressi (sono nove: pesca, caccia, golf, poligono, biliardo, basket, videogiochi, gare (anche di droni) e acrobazie)."
+        "Non è tra i tipi di attività del menu Progresso (sono nove: pesca, caccia, golf, poligono, biliardo, basket, videogiochi, gare (anche di droni) e acrobazie)."
       ],
       "rewards": [],
       "steps": [],
@@ -1874,7 +1874,7 @@
       ],
       "rewards": [
         "Trofeo «Mentalità positiva»: medita in ogni luogo.",
-        "Ogni meditazione conta come compito facoltativo per il 100%."
+        "Ogni meditazione conta come compito opzionale per il 100%."
       ],
       "steps": [
         "Chiama il partner e andate insieme: vale doppio.",
@@ -2553,7 +2553,7 @@
       "requirements": [
         "Per il 100% batti 5 avversari su 7.",
         "Delights chiude per un periodo: se non batti l'avversario entro il capitolo 2, ci torni quando riapre.",
-        "Per IGN il 100% chiede di liberare tutti i tavoli, non solo di battere gli avversari: le due guide non concordano, controlla in Progressi › Attività › Sport › Biliardo."
+        "Per IGN il 100% chiede di liberare tutti i tavoli, non solo di battere gli avversari: le due guide non concordano, controlla in Progresso › Attività › Sport › Biliardo."
       ],
       "rewards": [
         "Il biliardo alza la concentrazione.",
@@ -2563,7 +2563,7 @@
       ],
       "steps": [
         "Contano solo i sette avversari fissi: gli altri dieci tavoli sono senza avversario.",
-        "I progressi sono in Progressi › Attività › Sport › Biliardo.",
+        "I progressi sono in Progresso › Attività › Sport › Biliardo.",
         "Contro un avversario paghi per giocare e, se vinci, incassi il doppio. Ti toccano piene o spezzate: perdi il turno se mandi in buca la bianca o una palla dell'altro, o se colpisci per prima una sua palla; se mandi in buca la nera prima del tempo perdi la partita.",
         "Al tavolo da solo il tavolo è «liberato» quando mandi in buca la nera: arriva un avviso."
       ],
@@ -2835,7 +2835,7 @@
         "Tutte e 80: trucco del jet Hauners P-996 Lazer. L'elenco dei veicoli per categoria è nelle schede «Sfide: …»."
       ],
       "steps": [
-        "Progressi › Sfide: le completate hanno la spunta.",
+        "Progresso › Sfide: le completate hanno la spunta.",
         "Le dieci sfide di ogni categoria, con cosa fare, sono nelle schede «Sfide: combattimento», «Sfide: crimine» e così via."
       ],
       "image": null,
@@ -2933,7 +2933,7 @@
       "districtId": "dis-vice-city",
       "description": "Quattordici laboratori della droga da distruggere per Tyrone a Vice City: la zona è segnata in viola, il capannone giusto è quello col fumo rosa. Distruggi l'attrezzatura con esplosivi o fuoco. Solo Jason.",
       "requirements": [
-        "Non sono una voce del 100%, ma ogni laboratorio conta come compito facoltativo.",
+        "Non sono una voce del 100%, ma ogni laboratorio conta come compito opzionale.",
         "Distruggine abbastanza per aprire l'ultima missione di Tyrone: dà il trofeo.",
         "Non si perdono: puoi finirli anche dopo la storia."
       ],
@@ -3009,7 +3009,7 @@
       ],
       "rewards": [
         "Trofeo «Sconosciuti e folli».",
-        "Ogni missione conta come compito facoltativo per il 100%."
+        "Ogni missione conta come compito opzionale per il 100%."
       ],
       "steps": [
         "Le serie con trofeo proprio (Kenton, Bret, Andy, Billy, Tyrone) restano disponibili anche dopo la storia."
@@ -3300,7 +3300,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -3406,7 +3406,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -3512,7 +3512,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -3618,7 +3618,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -3724,7 +3724,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -3830,7 +3830,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -3936,7 +3936,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -4043,7 +4043,7 @@
         "Tutte e 80 le sfide: trucco del jet Hauners P-996 Lazer."
       ],
       "steps": [
-        "In Progressi › Sfide le sfide fatte hanno la spunta in basso a destra."
+        "In Progresso › Sfide le sfide fatte hanno la spunta in basso a destra."
       ],
       "image": null,
       "status": "verificato",
@@ -4179,7 +4179,7 @@
       "group": "Lavoretti e crimini",
       "description": "Incarichi esclusivi dell'Ultimate Edition: Wyman, che conosci al motel, ti manda a cercare relitti di auto classiche da fotografare con WAiNK, e lui le ricostruisce. Si aprono nel capitolo 2: prima recuperi la Vapid Dominator Buggy '67 nel garage del Paradise RV Park, poi lui ti scrive per ogni nuova auto.",
       "requirements": [
-        "Contano come incarichi facoltativi per il 100%: ti permettono di saltarne altri.",
+        "Contano come incarichi opzionali per il 100%: ti permettono di saltarne altri.",
         "Li trovi nella scheda Esplorazione della mappa (lente), con l'icona viola «W»; i progressi sono in Progresso › Collezioni › Esplorazione.",
         "Servono 15 scansioni: 3 per la '67 Transgressor (tutte a Port Gellhorn), 3 per la '70 Riata (Key Lento, Southwind, distributore abbandonato delle Shoeless Keys), 4 per la '64 Mamba GT (tra Port Gellhorn, Ambrosia, lo stagno del Thrillbilly Mud Club e il ponte rotto di Moreau), 5 per la Reynolds Kit Car (Salton, Rialto Islands, spiaggia di Wild Hog Point, Watson Bay, una villa di Capri)."
       ],

@@ -142,7 +142,7 @@ function page(n) {
     // Voci senza sottocategorie (Attrezzatura, Contatti, Rapine): si spunta o si conta dal tassello, la «i» apre due righe di spiegazione
     if (c.single && !c.single.met) { const i = c.single, l = leaf(i, st), kk = k++;
       const [dk, dv] = i.owned ? ['owned', i.owned] : i.met ? ['met', i.met] : i.collected ? ['coll', i.collected] : ['check', i.check || ''];
-      const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto';
+      const label = i.met ? 'Incontrato' : i.owned ? 'In possesso' : 'Fatto';
       return `<div class="scat ptile3 ptile3--act ${done ? 'is-full' : ''}" style="--h:${hueOf(n, kk)}">
         ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
         ${cupMark(i.trophies, st)}
@@ -201,7 +201,7 @@ function sheet(n, c) {
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
     body = `<div class="pbig"><button type="button" data-prog-step="${k}" data-d="-1" data-max="${max}" aria-label="Uno in meno">−</button><b>${l.n}${max ? `<span> / ${max}</span>` : ''}</b><button type="button" data-prog-step="${k}" data-d="1" data-max="${max}" aria-label="Uno in più">+</button></div>`; }
   else if (c.single) { const i = c.single, l = leaf(i, st); const [k, v] = i.owned ? ['owned', i.owned] : i.collected ? ['coll', i.collected] : i.met ? ['met', i.met] : ['check', i.check];
-    const label = i.met ? 'Incontrato' : i.owned ? 'Ce l’ho' : 'Fatto'; const to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
+    const label = i.met ? 'Incontrato' : i.owned ? 'In possesso' : 'Fatto'; const to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
     body = `<ul class="slist">${tick(l.on, `data-prog-${k}="${esc(v)}"`, label)}</ul>${to ? `<a class="pcf__link" href="${to}">Apri la scheda ›</a>` : ''}`; }
   else if (c.items?.some((i) => i.found)) { const f = (i) => !!(st.checks?.[i.found] || st.checks?.[i.check]);
     body = `<p class="opsum"><span>Scoperte <b>${c.items.filter(f).length}</b> / ${c.items.length}</span><span>Smantellate <b>${r.done}</b> / ${r.total}</span></p>

@@ -66,10 +66,10 @@ export function bind(root, rerender, { applyTheme, checkUpdate }) {
       const blob = new Blob([progress.exportJSON()], { type: 'application/json' });
       const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `leonida-backup-${new Date().toISOString().slice(0, 10)}.json` });
       document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-      toast('Backup scaricato'); return;
+      toast('Copia salvata'); return;
     }
     if (e.target.closest('[data-reset]')) {
-      if (confirm('Azzerare TUTTI i progressi e gli appunti su questo dispositivo? Non si può annullare.')) { await progress.resetAll(); applyTheme(); rerender(); toast('Progressi azzerati'); }
+      if (confirm('Azzerare TUTTI i progressi e gli appunti su questo telefono? Non si può annullare.')) { await progress.resetAll(); applyTheme(); rerender(); toast('Progressi azzerati'); }
       return;
     }
     if (e.target.closest('[data-check-update]')) { checkUpdate(); }
@@ -83,14 +83,14 @@ export function bind(root, rerender, { applyTheme, checkUpdate }) {
         const text = await inp.files[0].text();
         const { state, summary } = progress.previewImport(text);
         const body = document.createElement('div');
-        body.innerHTML = `<p>Questo backup contiene:</p><dl class="facts">
+        body.innerHTML = `<p>Questa copia contiene:</p><dl class="facts">
           <dt>Missioni completate</dt><dd>${summary.missioni}</dd><dt>Collezionabili</dt><dd>${summary.collezionabili}</dd>
           <dt>Appunti</dt><dd>${summary.appunti}</dd><dt>Esportato il</dt><dd>${summary.esportato ? new Date(summary.esportato).toLocaleString('it-IT') : '—'}</dd></dl>
-          <p class="callout callout--warn" style="margin-top:var(--s-4)"><strong>Attenzione:</strong> sostituirà tutti i progressi presenti su questo dispositivo.</p>
-          <button class="btn btn--accent btn--block" type="button" data-confirm-import>Sostituisci e importa</button>`;
-        body.querySelector('[data-confirm-import]').onclick = async () => { await progress.importState(state); closeSheet(); applyTheme(); rerender(); toast('Progressi importati'); };
-        showSheet({ title: 'Importa backup', body });
-      } catch (err) { toast('Importazione fallita: ' + err.message, { ms: 5000 }); }
+          <p class="callout callout--warn" style="margin-top:var(--s-4)"><strong>Attenzione:</strong> sostituirà tutti i progressi presenti su questo telefono.</p>
+          <button class="btn btn--accent btn--block" type="button" data-confirm-import>Sostituisci e ripristina</button>`;
+        body.querySelector('[data-confirm-import]').onclick = async () => { await progress.importState(state); closeSheet(); applyTheme(); rerender(); toast('Copia ripristinata'); };
+        showSheet({ title: 'Ripristina una copia', body });
+      } catch (err) { toast('Non riesco a ripristinare: ' + err.message, { ms: 5000 }); }
       inp.value = '';
     }
   });

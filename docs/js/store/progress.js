@@ -143,7 +143,7 @@ export function previewImport(text) {
   const parsed = JSON.parse(text);
   const incoming = parsed.state || parsed;
   if (!incoming || typeof incoming !== 'object' || !('missions' in incoming)) {
-    throw new Error('Il file non sembra un backup di Leonida.');
+    throw new Error('Il file non sembra una copia di Leonida.');
   }
   const m = migrate(JSON.parse(JSON.stringify(incoming)));
   return {

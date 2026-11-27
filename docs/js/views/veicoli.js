@@ -175,7 +175,7 @@ async function addSheet(name = '', preset = '') {
 async function mineSheet(id, rerender) {
   const m = (progress.get().myVehicles || {})[id]; if (!m) return;
   const { showSheet } = await import('../ui/sheet.js');
-  const sh = showSheet({ title: m.name, body: `<p>${esc(classLabel(m.cls))} · aggiunto da te il ${new Date(m.at).toLocaleDateString('it-IT')}.</p><p class="small muted">Non è ancora nella guida: arriva con il prossimo Pacchetto per Claude.</p><div class="actions"><button class="btn btn--ghost" type="button" data-mine-del>Toglilo</button></div>` });
+  const sh = showSheet({ title: m.name, body: `<p>${esc(classLabel(m.cls))} · aggiunto da te il ${new Date(m.at).toLocaleDateString('it-IT')}.</p><p class="small muted">Non è ancora nella guida.</p><div class="actions"><button class="btn btn--ghost" type="button" data-mine-del>Toglilo</button></div>` });
   sh.el.querySelector('[data-mine-del]').onclick = () => { progress.removeMyVehicle(id); sh.close(); rerender(); };
 }
 
