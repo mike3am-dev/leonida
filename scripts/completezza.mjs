@@ -68,7 +68,6 @@ const contatti = (prog.tree.find((g) => g.id === 'contatti')?.groups || []).flat
 add('Progressi', 'Contatti con le righe del menu del gioco', contatti.filter((c) => c.menuChecked).length, contatti.length || 10);
 const ops = pois.filter((p) => p.gang && p.id !== 'poi-ptt-compound');
 add('Progressi', 'Operazioni: oggetti di valore certi', ops.filter((p) => p.valuables != null && !p.valuablesNote).length, 39);
-add('Progressi', 'Bancomat: totale del menu', 0, 1, 'nessuna fonte lo pubblica: forse il menu non ha un totale');
 // Cose che si leggono solo nel gioco italiano di Mike (le fonti esterne non le hanno): fuori dalla media
 const extra = [];
 const addX = (nome, n, t, nota) => extra.push({ gruppo: 'Solo dal gioco di Mike (fuori media)', nome, n, t, pct: pct(n, t), nota, fuori: true });

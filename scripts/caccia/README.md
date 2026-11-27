@@ -7,6 +7,12 @@
 ## MENU PROGRESSO DAL GIOCO DI MIKE (25/11 notte) — intoccabile
 111 foto trascritte in `scripts/caccia/foto-progressi.md` (riepilogo in `gioco-mike.md`, «secondo invio»): nomi e testi delle 80 sfide, righe delle attività, ordine dei tesori di Kenton e testi delle bande vengono dal gioco di Mike e non si sostituiscono con le guide; nelle ricerche si usano i nomi italiani di lì. Da cercare fuori restano solo: 12 prove a tempo, droni Top Fun, 6 bande bloccate, bancomat (righe «solo dalle foto di Mike» di `completezza.mjs`). Ogni squadra riceve questa regola da `BRIEF.md`.
 
+## DA CONTROLLARE NEI PROSSIMI GIRI (Mike, 27/11: «cercalo tu, appuntatelo»; non chiederli a lui)
+- Nome del covo M7 di Hamlet: «M7 Compound» (mappa) o «Nova Auto Junkyard» (IGN, Game8)? Serve una schermata del riquadro dopo la visita.
+- Weed Grow degli M7 (Lummox): 3 o 4 oggetti di valore? (Game Rant e altre due guide dicono 4.)
+- Cappello: si gira con L1 e poi → sulla croce?
+- **Bancomat: NON se ne parla più** (Mike, 27/11): nessun totale nel menu, tolto dal report.
+
 ## LEZIONE DEL 27/11 (Mike: «le righe in basso del report sono ferme da giorni»)
 - Le righe di `completezza.mjs` si **calcolano dai dati**, mai numeri scritti a mano (erano ferme anche quando i dati erano già pieni: droni 42/42, prove a tempo 13/13). Ogni campo nuovo che una caccia riempie (`valuables`, `menuRows`, `counters`…) ha la sua riga calcolata.
 - Le cose che si leggono **solo nel gioco italiano di Mike** (testi delle bande bloccate, nomi italiani delle prove, ordine dei droni) stanno nel gruppo «Solo dal gioco di Mike (fuori media)»: la caccia non le può chiudere e non devono abbassare la media.
