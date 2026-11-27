@@ -10,8 +10,9 @@ import { byId } from '../data.js';
 const section = sectionOf('trofei');
 /* Trofei nascosti: anche il nome può svelare la storia (nomi delle missioni) → inchiostro */
 /* …ma quando lo hai preso si vede in chiaro: nome, descrizione e coppa (Mike, 25/11) */
-const secret = (t) => spoiler.isHidden(t) && !progress.get().trophies?.[t.id];
-const stext = (t, s) => (secret(t) ? spoiler.text(t, s) : esc(s));
+/* `hidden` (28, come su PS5; caccia del 28/11): nascosto finché non lo prendi, a qualunque capitolo tu sia */
+const secret = (t) => (t.hidden || spoiler.isHidden(t)) && !progress.get().trophies?.[t.id];
+const stext = (t, s) => (secret(t) ? spoiler.ink(esc(s), { inline: true }) : esc(s));
 /* «Mostra i nomi nascosti» (interruttore in bacheca, Mike 28/11): scopre solo i NOMI; le descrizioni restano coperte */
 const names = () => !!progress.settings().trophyNames;
 const plainName = (t) => (secret(t) && !names() ? 'Trofeo nascosto' : t.name);
@@ -74,7 +75,7 @@ export function render(params, query = {}) {
     </div>
     ${(db.roadmap || []).length ? `<details class="card roadmap"><summary><span class="kicker kicker--accent">Da non perdere per il Platino</span><span class="small muted">${db.roadmap.length} punti</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><ul>${db.roadmap.map((r) => `<li>${esc(r.text)}${r.trophy ? ` <span class="small muted">· «${esc(r.trophy)}»</span>` : ''}</li>`).join('')}</ul></details>` : ''}
     <div class="showcase"><div class="showcase__head"><span class="kicker">La tua bacheca</span><span class="small muted">${done ? `${done} ${done === 1 ? 'trofeo ottenuto' : 'trofei ottenuti'}` : 'Vuota: tocca un trofeo per segnarlo'}</span></div>
-      ${all.some((t) => spoiler.isHidden(t) && !st[t.id]) ? `<div class="switch-row showcase__names"><div>Mostra i nomi nascosti</div><button class="switch" role="switch" aria-checked="${names()}" data-trophy-names aria-label="Mostra i nomi dei trofei nascosti"></button></div>` : ''}
+      ${all.some((t) => secret(t)) ? `<div class="switch-row showcase__names"><div>Mostra i nomi nascosti</div><button class="switch" role="switch" aria-checked="${names()}" data-trophy-names aria-label="Mostra i nomi dei trofei nascosti"></button></div>` : ''}
       ${['platino', 'oro', 'argento', 'bronzo'].map((tier) => { const l = all.filter((t) => t.tier === tier); return l.length ? `<div class="shelf shelf--${tier}"><div class="shelf__cups">${l.map((t) => `<button type="button" class="shelfcup ${st[t.id] ? 'is-lit' : ''}" data-trophy-open="${esc(t.id)}" aria-pressed="${!!st[t.id]}" aria-label="${esc(plainName(t))}">${cup(tier, tier === 'platino' ? 52 : 36)}<span class="shelfcup__name">${esc(plainName(t))}</span></button>`).join('')}</div><span class="shelf__glass"></span><span class="shelf__label">${TIER[tier]} · ${l.filter((t) => st[t.id]).length}/${l.length}</span></div>` : ''; }).join('')}</div>
     ${official ? '' : `<div class="callout callout--warn"><strong>Lista ufficiale non ancora pubblicata.</strong> Rockstar la rilascia di solito a ridosso del lancio (per GTA V arrivò pochi giorni prima). Questo è uno schema ricostruito da GTA V e RDR2 per prepararti: nomi e requisiti cambieranno. Appena esce la lista vera, la sostituisco e i tuoi spunti restano.</div>`}
     ${q ? '' : cats.map((c) => { const list = all.filter((t) => t.category === c); const d = list.filter((t) => st[t.id]).length; return `<div class="block">${acc(`${CAT[c] || c} · ${d}/${list.length}`, list.map(row).join(''), false)}</div>`; }).join('')}`;
