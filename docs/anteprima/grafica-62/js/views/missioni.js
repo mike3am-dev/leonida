@@ -323,7 +323,7 @@ function chapterMissables(a, st, shield, cur = false, { title = 'Da non perdere'
     due.push({ kind: DNP_KIND[x.kind] ? x.kind : 'bonus', title: x.title || '', body: dnpText(x.text), done: progress.isChecked(key), check: key });
   });
   for (const t of vis(db.trophies || []).filter((x) => x.timing?.until === n)) {
-    due.push({ kind: 'trofeo', title: spoiler.isHidden(t) ? 'Un trofeo' : t.name, href: '#/trofei', body: dnpText(t.timing.note || 'Va ottenuto entro la fine di questo capitolo.'), done: !!st.trophies?.[t.id] });
+    due.push({ kind: 'trofeo', title: (t.hidden || spoiler.isHidden(t)) && !progress.get().trophies?.[t.id] ? 'Un trofeo' : t.name, href: '#/trofei', body: dnpText(t.timing.note || 'Va ottenuto entro la fine di questo capitolo.'), done: !!st.trophies?.[t.id] });
   }
   const groups = new Map();
   for (const c of vis(db.collectibles || []).filter((x) => x.missable && Number(x.chapter) === n)) {
@@ -392,7 +392,7 @@ function beforeChapterEnds(a, st, shield, cur, nx) {
     due.push({ kind: DNP_KIND[x.kind] ? x.kind : 'bonus', title: esc(x.title || ''), sub: esc(x.text), done: progress.isChecked(key), tick: `data-dnp-check="${esc(key)}"` });
   });
   for (const t of vis(db.trophies || []).filter((x) => x.timing?.until === n)) {
-    const hid = spoiler.isHidden(t) && !st.trophies?.[t.id];
+    const hid = (t.hidden || spoiler.isHidden(t)) && !st.trophies?.[t.id];
     due.push({ kind: 'trofeo', title: hid ? 'Un trofeo nascosto' : esc(t.name), sub: esc(t.timing.note || 'Va ottenuto entro la fine di questo capitolo.'), done: !!st.trophies?.[t.id], tick: `data-pcf-trophy="${esc(t.id)}"` });
   }
   const groups = new Map();
