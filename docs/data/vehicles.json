@@ -411,24 +411,27 @@
     },
     {
       "id": "veh-shitzu-squalo",
-      "name": "Shitzu Typhoon Squalo",
+      "name": "Shitzu Squalo",
       "manufacturer": "Shitzu",
       "class": "imbarcazioni",
-      "description": "Motoscafo dell'Ultimate Edition.",
-      "howToGet": "Ultimate Edition.",
+      "description": "Motoscafo. La versione con la livrea tropicale dell'Ultimate Edition è un Veicolo di spicco a parte (Typhoon Squalo).",
+      "howToGet": "Da verificare.",
       "image": "assets/img/veicoli/veh-shitzu-squalo.png",
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/media/screenshots",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://gta.wiki/images/thumb/Squalo-GTAVI-Trailer2.png/600px-Squalo-GTAVI-Trailer2.png?b0c33",
       "imageCredit": "gta.wiki / Rockstar Games",
       "realModel": "Chris-Craft Stinger 390x",
       "seats": 2,
       "drivetrain": null,
-      "whereToFind": "Ormeggiato a Washington Beach, solo durante il capitolo 4. Ha a bordo una cassa di armi ed esplosivi."
+      "whereToFind": "Ormeggiato a Washington Beach, solo durante il capitolo 4. Ha a bordo una cassa di armi ed esplosivi.",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/vehicles/typhoon-squalo"
+      ]
     },
     {
       "id": "veh-dinka-enduro",
@@ -721,12 +724,13 @@
       "sourceUrl": "https://gtabase.com/gta-6/vehicles/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/stallion.jpg",
       "imageCredit": "gtabase.com",
       "moreSources": [
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 5.5,
@@ -736,7 +740,8 @@
         "strength": 3.0
       },
       "price": "Registrazione 10.650 $ · venduta rende circa 3.190 $",
-      "rating": "323/492"
+      "rating": "323/492",
+      "whereToFind": "Capri: vicino al distributore Xero (segnalata dalla mappa della comunità)."
     },
     {
       "id": "veh-vapid-hustler",
@@ -951,7 +956,7 @@
       "sourceUrl": "https://playday.one/2026/11/18/every-car-in-gta-6/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/polaris-ranger.jpg",
       "imageCredit": "gtabase.com",
       "realModel": "Polaris Ranger",
@@ -959,7 +964,8 @@
         "https://gta.wiki/w/Blast",
         "https://gtabase.com/gta-6/vehicles/",
         "https://game8.co/games/GTA-6/archives/640654",
-        "https://www.ign.com/wikis/gta-6/Off-Road_Vehicles"
+        "https://www.ign.com/wikis/gta-6/Off-Road_Vehicles",
+        "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
       ],
       "stats": {
         "speed": 2.0,
@@ -969,7 +975,7 @@
         "strength": 3.5
       },
       "rating": "516/283",
-      "whereToFind": "Port Gellhorn: accanto alla pista sterrata in mezzo al paese. Non c'è sempre: se manca, salva, ricarica e torna.",
+      "whereToFind": "Port Gellhorn: accanto alla pista sterrata in mezzo al paese. Non c'è sempre: se manca, salva, ricarica e torna. Un altro esemplare è a Capri est, sotto una tettoia nel labirinto di mais.",
       "price": "Venduta rende circa 1.430 $"
     },
     {
@@ -1853,7 +1859,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-karin-sultan",
       "name": "Emperor Sultan",
       "manufacturer": "Emperor",
@@ -1870,7 +1876,8 @@
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
         "https://gta.wiki/w/Sultan",
         "https://game8.co/games/GTA-6/archives/639774",
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "rating": "352/528",
       "stats": {
@@ -1880,7 +1887,8 @@
         "speed": 4.9,
         "strength": 3.0
       },
-      "price": "Registrazione 5.400 $ · venduta rende circa 1.595 $"
+      "price": "Registrazione 5.400 $ · venduta rende circa 1.595 $",
+      "whereToFind": "Crosstown (Vice City): vicino a Kirkwood Distribution ne compare una con la targa SPD DMN (segnalata dalla mappa della comunità)."
     },
     {
       "image": "assets/img/veicoli/veh-albany-v-str.png",
@@ -2405,7 +2413,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-vapid-slamvan",
       "name": "Vapid Slamvan '56",
       "manufacturer": "Vapid",
@@ -2427,9 +2435,12 @@
         "strength": 3.0
       },
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://game8.co/games/GTA-6/archives/640772",
+        "https://github.com/fbritoferreira/gta6"
       ],
-      "rating": "198/323"
+      "rating": "198/323",
+      "whereToFind": "Gellhorn Raceway, a sud di Port Gellhorn: nell'area d'attesa delle gare ce ne sono già elaborate, a volte lasciate aperte. Dipende dalla gara in corso: se non c'è, torna un'altra volta."
     },
     {
       "image": "assets/img/veicoli/veh-declasse-tulip.png",
@@ -2712,7 +2723,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-bermacht-sentinel-classic",
       "name": "Übermacht Sentinel '85",
       "manufacturer": "Übermacht",
@@ -2728,7 +2739,8 @@
       "moreSources": [
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
         "https://game8.co/games/GTA-6/archives/639144",
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 4.7,
@@ -2738,7 +2750,8 @@
         "strength": 3.7
       },
       "price": "Registrazione 6.000 $ · venduta rende circa 1.760 $",
-      "rating": "256/460"
+      "rating": "256/460",
+      "whereToFind": "Capri: ne compare una elaborata, con fanali posteriori bianchi e sospensioni ad aria, vicino al Brewtiful Coffee Co. (segnalata dalla mappa della comunità)."
     },
     {
       "image": "assets/img/veicoli/veh-bermacht-zion.jpg",
@@ -3399,7 +3412,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-canis-mesa",
       "name": "Canis Mesa",
       "manufacturer": "Canis",
@@ -3415,7 +3428,8 @@
       "moreSources": [
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
         "https://gta.wiki/w/Mesa",
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 4.4,
@@ -3425,7 +3439,8 @@
         "strength": 3.0
       },
       "rating": "623/441",
-      "price": "Registrazione 8.000 $ · venduta rende circa 2.365 $"
+      "price": "Registrazione 8.000 $ · venduta rende circa 2.365 $",
+      "whereToFind": "Key Lento: davanti al locale Leroy's ne compare una gialla con il teschio sulla fiancata. Un'altra, senza localizzatore, vicino al cantiere Opulence Construction nel Decor District di Vice City (mappa della comunità)."
     },
     {
       "image": "assets/img/veicoli/veh-vapid-montagne.jpg",
@@ -3601,11 +3616,11 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-bravado-bison-900-95-monster-truck",
       "name": "Bravado Bison 900 '95 (rialzato)",
       "manufacturer": "Bravado",
-      "class": "sp-mudder",
+      "class": "fuori-elenco",
       "description": "La versione rialzata del pick-up Bison 900 del 1995, con sospensioni alte e gomme enormi (bianca a strisce nere): nel gioco è un Veicolo di spicco, non un fuoristrada normale. Classe Mudder dedotta (da verificare).",
       "howToGet": "Da verificare.",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Vehicles",
@@ -3625,7 +3640,9 @@
       "rating": "618/360",
       "moreSources": [
         "https://github.com/fbritoferreira/gta6",
-        "https://gta.wiki/w/Bison_900_%28monster_truck%29"
+        "https://gta.wiki/w/Bison_900_%28monster_truck%29",
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://www.gtabase.com/gta-6/vehicles/gator-shack-bison"
       ],
       "whereToFind": "Può comparire nel nord di Port Gellhorn quando Moses ti chiede la prima auto (capitolo 2)."
     },
@@ -3771,7 +3788,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-27",
       "id": "veh-nagasaki-outlaw",
       "name": "Mer-Can Outlaw",
       "manufacturer": "Mer-Can",
@@ -3788,7 +3805,8 @@
       "moreSources": [
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
         "https://gta.wiki/w/Outlaw",
-        "https://www.ign.com/wikis/gta-6/Off-Road_Vehicles"
+        "https://www.ign.com/wikis/gta-6/Off-Road_Vehicles",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 3.3,
@@ -3798,7 +3816,8 @@
         "strength": 3.5
       },
       "rating": "727/433",
-      "price": "Registrazione 8.150 $ · venduta rende circa 2.420 $"
+      "price": "Registrazione 8.150 $ · venduta rende circa 2.420 $",
+      "whereToFind": "Capri: dietro la casa rotonda rosa ne compare uno viola (segnalato dalla mappa della comunità)."
     },
     {
       "image": "assets/img/veicoli/veh-declasse-rancher.png",
@@ -3990,7 +4009,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-dinka-verus",
       "name": "Dinka Verus",
       "manufacturer": "Dinka",
@@ -4006,7 +4025,9 @@
       "moreSources": [
         "https://playday.one/2026/11/18/every-bike-in-gta-6/",
         "https://gta.wiki/w/Verus",
-        "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/dinka-verus/"
+        "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/dinka-verus/",
+        "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+        "https://www.gtabase.com/gta-6/vehicles/verus"
       ],
       "stats": {
         "speed": 2.8,
@@ -4016,7 +4037,8 @@
         "strength": 4.0
       },
       "rating": "620/379",
-      "whereToFind": "Mount Kalaga National Park (Lummox County): vicino a Lovers Lookout."
+      "whereToFind": "Mount Kalaga National Park (Lummox County): vicino a Lovers Lookout.",
+      "price": "Registrazione 3.500 $ · venduta rende tra 605 e 1.045 $ (le guide danno cifre diverse)"
     },
     {
       "image": "assets/img/veicoli/veh-declasse-walton-l35.png",
@@ -4239,7 +4261,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-western-sovereign",
       "name": "Western Sovereign 107",
       "manufacturer": "Western",
@@ -4251,7 +4273,8 @@
       "imageCredit": "GTA Wiki (gta.fandom.com) / Rockstar Games",
       "moreSources": [
         "https://playday.one/2026/11/18/every-bike-in-gta-6/",
-        "https://game8.co/games/GTA-6/archives/640175"
+        "https://game8.co/games/GTA-6/archives/640175",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "rating": "183/568",
       "stats": {
@@ -4260,7 +4283,8 @@
         "offroad": 3.1,
         "speed": 4.9,
         "strength": 4.0
-      }
+      },
+      "whereToFind": "Key Lento: dietro il cancello chiuso del noleggio Canoes and Kayaks (segnalato dalla mappa della comunità)."
     },
     {
       "image": "assets/img/veicoli/veh-western-zombie-chopper.png",
@@ -4669,7 +4693,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "id": "veh-jobuilt-mammatus",
       "name": "Lapwing Mammatus",
       "manufacturer": "Lapwing",
@@ -4683,8 +4707,10 @@
       "seats": 4,
       "drivetrain": null,
       "moreSources": [
-        "https://playday.one/2026/11/18/every-aircraft-in-gta-6/"
-      ]
+        "https://playday.one/2026/11/18/every-aircraft-in-gta-6/",
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "whereToFind": "Southpoint Airfield (Mariana County, verso Hamlet): segnalato dalla mappa della comunità."
     },
     {
       "image": "assets/img/veicoli/veh-buckingham-nimbus.png",
@@ -4804,7 +4830,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "id": "veh-sea-sparrow",
       "name": "Nagasaki Sea Sparrow",
       "manufacturer": "Nagasaki",
@@ -4819,8 +4845,10 @@
       "drivetrain": null,
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-cheats/",
-        "https://playday.one/2026/11/18/every-cheat-code-in-gta-6/"
-      ]
+        "https://playday.one/2026/11/18/every-cheat-code-in-gta-6/",
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "whereToFind": "Accanto al Mariana County Airfield (Watson Bay), e aperto sull'acqua vicino a un pontile corto dalle parti del Lake Leonida (segnalati dalla mappa della comunità)."
     },
     {
       "image": "assets/img/veicoli/veh-buckingham-supervolito.png",
@@ -4828,7 +4856,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "id": "veh-buckingham-supervolito",
       "name": "Buckingham SuperVolito",
       "manufacturer": "Buckingham",
@@ -4843,8 +4871,10 @@
       "drivetrain": null,
       "moreSources": [
         "https://playday.one/2026/11/18/every-aircraft-in-gta-6/",
-        "https://gta.wiki/w/SuperVolito"
-      ]
+        "https://gta.wiki/w/SuperVolito",
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "whereToFind": "Hamlet: sull'eliporto (segnalato dalla mappa della comunità: c'era 3 volte su 4)."
     },
     {
       "image": "assets/img/veicoli/veh-buckingham-swift.png",
@@ -5283,7 +5313,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-27",
       "id": "veh-jacksheepe-excavator",
       "name": "B3000 Excavator",
       "manufacturer": "Jack Sheepe",
@@ -5295,8 +5325,10 @@
       "imageCredit": "gtabase.com",
       "moreSources": [
         "https://playday.one/2026/11/18/every-service-and-utility-vehicle-in-gta-6/",
-        "https://gta.wiki/w/B3000_Excavator"
-      ]
+        "https://gta.wiki/w/B3000_Excavator",
+        "https://game8.co/games/GTA-6/archives/640763"
+      ],
+      "whereToFind": "North Mariana County: nei cantieri e nelle zone industriali, dove si costruisce di continuo."
     },
     {
       "image": "assets/img/veicoli/veh-jobuilt-flatbed.png",
@@ -5321,7 +5353,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-jobuilt-rubble",
       "name": "JoBuilt Rubble",
       "manufacturer": "JoBuilt",
@@ -5340,8 +5372,10 @@
       },
       "rating": "145/250",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Vehicles"
-      ]
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://game8.co/games/GTA-6/archives/640776"
+      ],
+      "whereToFind": "North Mariana County: nei cantieri e nelle zone industriali, dove si costruisce di continuo."
     },
     {
       "image": "assets/img/veicoli/veh-vapid-benson.jpg",
@@ -5378,7 +5412,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "id": "veh-hvy-biff",
       "name": "Cartright Biff",
       "manufacturer": "Cartright",
@@ -5390,7 +5424,8 @@
       "imageCredit": "gtabase.com",
       "moreSources": [
         "https://playday.one/2026/11/18/every-service-and-utility-vehicle-in-gta-6/",
-        "https://www.ign.com/wikis/gta-6/Vehicles"
+        "https://www.ign.com/wikis/gta-6/Vehicles",
+        "https://game8.co/games/GTA-6/archives/640778"
       ],
       "stats": {
         "speed": 2.2,
@@ -5399,7 +5434,8 @@
         "offroad": 2.7,
         "strength": 3.0
       },
-      "rating": "136/223"
+      "rating": "136/223",
+      "whereToFind": "North Mariana County: nei cantieri e nelle zone industriali, dove si costruisce di continuo."
     },
     {
       "image": "assets/img/veicoli/veh-jobuilt-hauler.png",
@@ -5601,7 +5637,7 @@
       "source": "trailer",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "id": "veh-brute-boxville",
       "name": "Brute Boxville",
       "manufacturer": "Brute",
@@ -5617,7 +5653,9 @@
       "seenIn": "Ambrosia 02",
       "moreSources": [
         "https://playday.one/2026/11/18/every-car-in-gta-6/",
-        "https://gta.wiki/w/Boxville"
+        "https://gta.wiki/w/Boxville",
+        "https://www.ign.com/wikis/gta-6/Brute_Boxville",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 2.6,
@@ -5626,7 +5664,8 @@
         "offroad": 3.4,
         "strength": 3.0
       },
-      "rating": "189/276"
+      "rating": "189/276",
+      "whereToFind": "Vinewood Beach, al centro: nel parcheggio davanti all'agenzia funebre Harper Crematorium & Funeral Homes. Ha l'allarme."
     },
     {
       "image": "assets/img/veicoli/veh-declasse-burrito.png",
@@ -6353,12 +6392,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Vehicles",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/unknown/cadillac-eldorado.jpg",
       "realModel": "Cadillac Coupe de Ville (1959)",
       "moreSources": [
         "https://gta.wiki/w/DeVanity",
-        "https://www.gtabase.com/vehicles/gta-6/cadillac-eldorado-1959"
+        "https://www.gtabase.com/vehicles/gta-6/cadillac-eldorado-1959",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 4.4,
@@ -6368,7 +6408,8 @@
         "strength": 3.0
       },
       "price": "Registrazione 21.750 $ · venduta rende circa 6.490 $",
-      "rating": "287/407"
+      "rating": "287/407",
+      "whereToFind": "Key Lento: vicino al Keyline Paint Shop (segnalata dalla mappa della comunità)."
     },
     {
       "id": "veh-declasse-granger-3600lx",
@@ -6753,15 +6794,17 @@
       "sourceUrl": "https://gta.wiki/w/Sedna",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/unknown/sea-doo.png",
       "realModel": "Sea-Doo RXT-X 300",
       "moreSources": [
-        "https://www.gtabase.com/vehicles/gta-6/sea-doo-rxt-x-300"
+        "https://www.gtabase.com/vehicles/gta-6/sea-doo-rxt-x-300",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "facts": [
         "Il nome del gioco viene da gta.wiki; nessuna guida lo conferma ancora."
-      ]
+      ],
+      "whereToFind": "Lummox County, lungo il Moreau River: al pontile delle case isolate, insieme a un Nagasaki Tao e a una Seashark Hydroblast (segnalato dalla mappa della comunità)."
     },
     {
       "id": "veh-motoscafo-stile-crownline-275-ss",
@@ -6776,13 +6819,15 @@
       "sourceUrl": "https://playday.one/2026/11/18/every-watercraft-in-gta-6/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/unknown/yamaha-255xd.png",
       "realModel": "Crownline 275 SS",
       "moreSources": [
         "https://gta.wiki/w/Tao_(boat)",
-        "https://www.gtabase.com/vehicles/gta-6/crownline-275-ss"
-      ]
+        "https://www.gtabase.com/vehicles/gta-6/crownline-275-ss",
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "whereToFind": "Lummox County, lungo il Moreau River: al pontile delle case isolate, insieme a due moto d'acqua (segnalato dalla mappa della comunità). Spesso gira anche su un carrello trainato."
     },
     {
       "id": "veh-motoscafo-cabinato-stile-azimut-atlantis",
@@ -6927,12 +6972,14 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Vehicles",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/unknown/ford-f-series-3rd.jpg",
       "realModel": "Ford F-Series (terza generazione)",
       "moreSources": [
         "https://gta.wiki/w/Bobcat_500",
-        "https://www.gtabase.com/vehicles/gta-6/ford-f-series-3rd-gen"
+        "https://www.gtabase.com/vehicles/gta-6/ford-f-series-3rd-gen",
+        "https://game8.co/games/GTA-6/archives/640773",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 3.0,
@@ -6942,7 +6989,8 @@
         "strength": 3.0
       },
       "price": "Registrazione 14.750 $ · venduta rende circa 4.400 $",
-      "rating": "152/296"
+      "rating": "152/296",
+      "whereToFind": "Gellhorn Raceway, a sud di Port Gellhorn: nell'area d'attesa delle gare, a volte già aperto. Dipende dalla gara in corso: se non c'è, torna un'altra volta. Altri due punti segnati dalla mappa della comunità: a Capri (con la livrea Jack Sheepe) e accanto al Mariana County Airfield (Watson Bay)."
     },
     {
       "id": "veh-pick-up-con-cassone-piatto-stile-ford-f-",
@@ -7197,12 +7245,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Vehicles",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/temp/le-baron.jpg",
       "realModel": "Chrysler LeBaron Town & Country (1986-1988)",
       "moreSources": [
         "https://gta.wiki/w/Woodland",
-        "https://www.gtabase.com/vehicles/gta-6/chrysler-lebaron-town-country"
+        "https://www.gtabase.com/vehicles/gta-6/chrysler-lebaron-town-country",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 3.8,
@@ -7212,7 +7261,8 @@
         "strength": 3.0
       },
       "price": "Registrazione 7.400 $ · venduta rende circa 2.200 $",
-      "rating": "188/352"
+      "rating": "188/352",
+      "whereToFind": "Buckskin: davanti all'insegna, vicino al ponte (segnalato dalla mappa della comunità)."
     },
     {
       "id": "veh-vapid-caracara-4x4",
@@ -7623,13 +7673,15 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-cheats/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-27",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-cheats/",
-        "https://playday.one/2026/11/18/every-cheat-code-in-gta-6/"
+        "https://playday.one/2026/11/18/every-cheat-code-in-gta-6/",
+        "https://game8.co/games/GTA-6/archives/640764"
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-service-industrial-vehicles-1-768x432.jpg",
-      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)"
+      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)",
+      "whereToFind": "North Mariana County: nei cantieri e nelle zone industriali, dove si costruisce di continuo."
     },
     {
       "id": "veh-brimstone-golfer",
@@ -8541,7 +8593,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "image": "assets/img/veicoli/veh-taci-ragno.png",
       "id": "veh-taci-ragno",
       "name": "Taci Ragno",
@@ -8562,11 +8614,13 @@
         "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle",
         "https://game8.co/games/GTA-6/archives/640399",
         "https://github.com/fbritoferreira/gta6",
-        "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/"
+        "https://www.powerpyx.com/gta-6-all-bikes-motorcycles/",
+        "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
       ],
       "whereToFind": "Port Gellhorn: davanti al negozio Burnout Scooters, di fronte a un'officina. La Open GTA 6 Map ne segna un'altra a Waning Sands.",
       "imageUrl": "https://gta.wiki/images/thumb/Ragno-GTAVI-FrontQuarter.png/600px-Ragno-GTAVI-FrontQuarter.png?3463d",
-      "imageCredit": "gta.wiki (CC BY-SA)"
+      "imageCredit": "gta.wiki (CC BY-SA)",
+      "price": "Registrazione 2.250 $ · venduta rende circa 660 $"
     },
     {
       "status": "verificato",
@@ -8937,7 +8991,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "image": "assets/img/veicoli/veh-declasse-yosemite-67.jpg",
       "id": "veh-declasse-yosemite-67",
       "name": "Declasse Yosemite '67",
@@ -8957,10 +9011,12 @@
       "price": "Registrazione 6.250 $ · venduta rende circa 1.870 $",
       "moreSources": [
         "https://game8.co/games/GTA-6/archives/639221",
-        "https://www.gtabase.com/gta-6/vehicles/yosemite-67"
+        "https://www.gtabase.com/gta-6/vehicles/yosemite-67",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-cars-muscle-cars-23-768x432.jpg",
-      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)"
+      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)",
+      "whereToFind": "Kelly County: in un punto dove compare una Yosemite '67 azzurra con la livrea di un caseificio (segnalato dalla mappa della comunità)."
     },
     {
       "status": "verificato",
@@ -12672,13 +12728,15 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "image": "assets/img/veicoli/veh-vapid-marshall.jpg",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/vapid-marshall/",
       "moreSources": [
         "https://www.gtabase.com/gta-6/vehicles/marshall",
         "https://www.ign.com/wikis/gta-6/Vehicles",
-        "https://www.powerpyx.com/gta-6-all-off-road-vehicles/"
+        "https://www.powerpyx.com/gta-6-all-off-road-vehicles/",
+        "https://github.com/fbritoferreira/gta6",
+        "https://game8.co/games/GTA-6/archives/640771"
       ],
       "stats": {
         "speed": 3.3,
@@ -12689,7 +12747,9 @@
       },
       "rating": "600/344",
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-cars-off-road-5-768x432.jpg",
-      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)"
+      "imageCredit": "PowerPyx (schermata del menu Progressi del gioco)",
+      "whereToFind": "Port Gellhorn: in un punto vicino al canale segnato dalla mappa della comunità.",
+      "howToGet": "Si ruba. Serve la chiave clonata (Key Cloner) per avviarla: si sblocca andando avanti nel capitolo 3."
     },
     {
       "id": "veh-bravado-swamp-blaster",
@@ -12964,11 +13024,12 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-27",
       "image": "assets/img/veicoli/veh-sp-declasse-gravekeeper-walton.jpg",
       "sourceUrl": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/demolition-derby/gravekeeper-walton/",
       "moreSources": [
-        "https://www.dexerto.com/wikis/gta-6/vehicles"
+        "https://www.dexerto.com/wikis/gta-6/vehicles",
+        "https://www.gtabase.com/gta-6/vehicles/gravekeeper-walton"
       ],
       "stats": {
         "speed": 4.6,
@@ -12979,7 +13040,8 @@
       },
       "rating": "328/444",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gravekeeper-walton.jpg",
-      "imageCredit": "Rockstar Games via gtabase.com"
+      "imageCredit": "Rockstar Games via gtabase.com",
+      "price": "Venduta rende circa 670 $"
     },
     {
       "id": "veh-sp-declasse-blue-silk-walton",
@@ -15122,17 +15184,19 @@
       "name": "Bravado DriveShaft Gauntlet",
       "manufacturer": "Bravado",
       "class": "sp-pistoni-ardenti",
-      "description": "Gauntlet Custom del '69 arrugginita, cimelio di famiglia.",
-      "whereToFind": "Grayson: a casa di Sid Thompson.",
-      "status": "da verificare",
-      "source": "community",
+      "description": "Gauntlet Custom del '69 azzurro sbiadito, mangiato dalla ruggine, con un grosso compressore che spunta dal cofano: un cimelio di famiglia. In rete la chiamano «l'auto di Dom» di Fast & Furious, ma la carrozzeria è quella di una Challenger, non di una Charger, e Rockstar non l'ha mai collegata al film (HotCars).",
+      "whereToFind": "Grayson (Lummox County): dietro la casa di legno di Sid Thompson, a nord-est del centro del paese, vicino ai binari lungo la San Malo Bay. È sotto una tettoia.",
+      "status": "verificato",
+      "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-27",
       "image": "assets/img/veicoli/veh-sp-bravado-driveshaft-gauntlet.jpg",
-      "sourceUrl": "https://github.com/fbritoferreira/gta6",
+      "sourceUrl": "https://beebom.com/gta-6-doms-charger-location/",
       "moreSources": [
-        "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet"
+        "https://www.gtabase.com/gta-6/vehicles/driveshaft-gauntlet",
+        "https://www.hotcars.com/gta-6s-doms-charger-is-actually-a-dodge-challenger/",
+        "https://github.com/fbritoferreira/gta6"
       ],
       "stats": {
         "speed": 6.3,
@@ -15143,7 +15207,8 @@
       },
       "rating": "272/532",
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/driveshaft-gauntlet.jpg",
-      "imageCredit": "Rockstar Games via gtabase.com"
+      "imageCredit": "Rockstar Games via gtabase.com",
+      "howToGet": "Si prende gratis sul posto. Per tenerla registrala all'officina di Moses, che si apre nel capitolo 2 (da lui la prima registrazione è gratis, se non l'hai già usata; serve un posto libero in garage). Per il look del film riverniciala di nero a un Pay 'n' Spray."
     },
     {
       "id": "veh-sp-bravado-driveshaft-youga",
@@ -16153,6 +16218,957 @@
       ],
       "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/military/ridgway.jpg",
       "imageCredit": "gtabase.com"
+    },
+    {
+      "id": "veh-sp-grotti-1010-cheetah",
+      "name": "Grotti 1010 Cheetah",
+      "manufacturer": "Grotti",
+      "class": "sp-ultra-lusso",
+      "description": "Cheetah '95 dipinta dall'artista 1010: il premio dei suoi murales.",
+      "whereToFind": "Vice City, a est dell'aeroporto: nel garage Southside Storage, accanto a Slator Towing Inc. Il garage non è segnato sulla mappa.",
+      "howToGet": "Premio dei 5 murales 1010: dopo l'ultimo ti arriva un indizio. Al garage c'è un tastierino: il codice è ⟦1010⟧. L'auto è gratis e il garage diventa tuo (un posto auto). Per avviarla serve la chiave clonata (Key Cloner).",
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-grotti-1010-cheetah.jpg",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/1010_Murals",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/vehicles/1010-cheetah",
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/1010-cheetah.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 7.7,
+        "accel": 7.1,
+        "handling": 6.6,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "rating": "283/708"
+    },
+    {
+      "id": "veh-sp-dinka-ahol-blista",
+      "name": "Dinka Ahol Blista",
+      "manufacturer": "Dinka",
+      "class": "sp-belle-arti",
+      "description": "Blista '85 decorata da Ahol Sniffs Glue, l'artista della street art «Geographies of Trash».",
+      "howToGet": "Premio per aver trovato tutta la street art AHOL (Geographies of Trash): non è in un posto fisso.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-dinka-ahol-blista.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/ahol-blista",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ahol-blista.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 5.6,
+        "accel": 6.0,
+        "handling": 3.9,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "rating": "310/516"
+    },
+    {
+      "id": "veh-sp-calder-ambergris-torlan",
+      "name": "Calder Ambergris Torlan",
+      "manufacturer": "Calder",
+      "class": "sp-scintillanti",
+      "description": "Torlan con scafo e finiture dorate.",
+      "whereToFind": "Waning Sands: dentro una rimessa per barche.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-calder-ambergris-torlan.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/ambergris-torlan",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/ambergris-torlan.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 1
+    },
+    {
+      "id": "veh-sp-declasse-applesauce-bobcat",
+      "name": "Declasse Applesauce Bobcat",
+      "manufacturer": "Declasse",
+      "class": "sp-retro",
+      "description": "Bobcat 500 '55 unico, bianco e rosso.",
+      "whereToFind": "Port Gellhorn: in un garage vicino al frutteto Farmer Scrumpy's Apple Orchard.",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-declasse-applesauce-bobcat.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/applesauce-bobcat",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/applesauce-bobcat.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 3.9,
+        "accel": 5.1,
+        "handling": 3.1,
+        "offroad": 4.6,
+        "strength": 3.0
+      },
+      "rating": "321/412"
+    },
+    {
+      "id": "veh-sp-maibatsu-audacity-sanchez",
+      "name": "Maibatsu AudaCity Sanchez",
+      "manufacturer": "Maibatsu",
+      "class": "sp-leonidiani",
+      "description": "Sanchez con la livrea promozionale DacityCoin, usata in un'acrobazia di Papa AudaCity.",
+      "howToGet": "Legata alle acrobazie di Papa AudaCity del capitolo 3.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-maibatsu-audacity-sanchez.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/audacity-sanchez",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/audacity-sanchez.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 4.7,
+        "accel": 6.9,
+        "handling": 5.2,
+        "offroad": 7.7,
+        "strength": 4.0
+      },
+      "rating": "774/581"
+    },
+    {
+      "id": "veh-sp-vapid-audacity-sandking",
+      "name": "Vapid AudaCity Sandking",
+      "manufacturer": "Vapid",
+      "class": "sp-leonidiani",
+      "description": "Sandking XL coperto di marchi AudaCity.",
+      "howToGet": "Disponibile dopo una missione di Papa AudaCity del capitolo 3. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-vapid-audacity-sandking.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/audacity-sandking",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/audacity-sandking.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 4,
+      "stats": {
+        "speed": 3.3,
+        "accel": 4.1,
+        "handling": 3.0,
+        "offroad": 6.7,
+        "strength": 3.2
+      },
+      "rating": "544/358"
+    },
+    {
+      "id": "veh-sp-buckingham-avalanche-supervolito",
+      "name": "Buckingham Avalanche SuperVolito",
+      "manufacturer": "Buckingham",
+      "class": "sp-ultra-lusso",
+      "description": "SuperVolito unico con una livrea tutta sua.",
+      "whereToFind": "Tequesta: sul tetto del palazzo Neo Paloma.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-buckingham-avalanche-supervolito.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/avalanche-supervolito",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/avalanche-supervolito.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 4
+    },
+    {
+      "id": "veh-sp-dundreary-beast-chino",
+      "name": "Dundreary Beast Chino",
+      "manufacturer": "Dundreary",
+      "class": "sp-retro",
+      "description": "Chino '65 modificata per proteggere chi ci sta dentro.",
+      "whereToFind": "Lake Tallaloko: in un resort di lusso sulla riva del lago.",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-dundreary-beast-chino.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/beast-chino",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/beast-chino.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 4.8,
+        "accel": 5.3,
+        "handling": 3.3,
+        "offroad": 4.5,
+        "strength": 4.9
+      },
+      "rating": "321/447"
+    },
+    {
+      "id": "veh-sp-karin-brets-rebel",
+      "name": "Karin Bret's Rebel",
+      "manufacturer": "Karin",
+      "class": "sp-fuoristrada",
+      "description": "Rebel '84 preparato per la caccia da Bret Vogel.",
+      "howToGet": "Regalo di Bret Vogel (Killtelligence Provisions) per i lavori di caccia fatti per lui.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 2,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-karin-brets-rebel.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/brets-rebel",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/brets-rebel.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 4.6,
+        "accel": 5.7,
+        "handling": 3.2,
+        "offroad": 7.3,
+        "strength": 4.5
+      },
+      "rating": "713/455"
+    },
+    {
+      "id": "veh-sp-bravado-bullion-gauntlet",
+      "name": "Bravado Bullion Gauntlet",
+      "manufacturer": "Bravado",
+      "class": "sp-pompati",
+      "description": "Gauntlet Custom '69 con potenziamenti moderni.",
+      "whereToFind": "Millport: dentro un container per le spedizioni.",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-bravado-bullion-gauntlet.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/bullion-gauntlet",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/bullion-gauntlet.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 5.5,
+        "accel": 5.3,
+        "handling": 3.6,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "rating": "334/474"
+    },
+    {
+      "id": "veh-sp-ubermacht-burning-cypher",
+      "name": "Übermacht Burning Cypher",
+      "manufacturer": "Übermacht",
+      "class": "sp-stock-car",
+      "description": "Cypher con modifiche da pista e una livrea tutta sua.",
+      "whereToFind": "Port Gellhorn: dentro un container per le spedizioni.",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-ubermacht-burning-cypher.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/burning-cypher",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/burning-cypher.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 8.0,
+        "accel": 8.3,
+        "handling": 5.2,
+        "offroad": 2.4,
+        "strength": 3.0
+      },
+      "rating": "124/707"
+    },
+    {
+      "id": "veh-sp-nagasaki-chrome-street-blazer",
+      "name": "Nagasaki Chrome Street Blazer",
+      "manufacturer": "Nagasaki",
+      "class": "sp-fuoristrada",
+      "description": "Street Blazer cromato.",
+      "whereToFind": "Port Gellhorn: in un container SCOOP nel cantiere vicino al salto Gellhorn Roadworks East. Per aprirlo serve l'attrezzo da taglio (si ottiene nel capitolo 3).",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-nagasaki-chrome-street-blazer.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/chrome-street-blazer",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/chrome-street-blazer.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 2.8,
+        "accel": 5.4,
+        "handling": 3.4,
+        "offroad": 7.5,
+        "strength": 4.0
+      },
+      "rating": "665/417"
+    },
+    {
+      "id": "veh-sp-albany-cuban-hermes",
+      "name": "Albany Cuban Hermes",
+      "manufacturer": "Albany",
+      "class": "sp-nostalgia",
+      "description": "Hermes '50 unica in stile cubano.",
+      "whereToFind": "Port Gellhorn, al porto dei container (vicino alle gru): dentro un container SCOOP giallo. Prima spingi via con un veicolo il container rosso che lo blocca; per aprirlo serve l'attrezzo da taglio (si ottiene nel capitolo 3).",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "price": "Registrazione 21.650 $ · venduta rende circa 5.850 $",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-albany-cuban-hermes.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/cuban-hermes",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/cuban-hermes.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 5.5,
+        "accel": 6.1,
+        "handling": 3.8,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "rating": "347/515"
+    },
+    {
+      "id": "veh-sp-ubermacht-dogfight-fcr",
+      "name": "Übermacht Dogfight FCR",
+      "manufacturer": "Übermacht",
+      "class": "sp-retro",
+      "description": "FCR 1000 con una grafica da aviazione d'epoca.",
+      "whereToFind": "All'aeroporto internazionale di Vice City (VCIA): presso una scuola di volo.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-ubermacht-dogfight-fcr.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/dogfight-fcr",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/dogfight-fcr.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 1,
+      "stats": {
+        "speed": 6.3,
+        "accel": 7.7,
+        "handling": 6.5,
+        "offroad": 2.3,
+        "strength": 4.0
+      },
+      "rating": "119/701"
+    },
+    {
+      "id": "veh-sp-dinka-donk-verus",
+      "name": "Dinka Donk Verus",
+      "manufacturer": "Dinka",
+      "class": "sp-leonidiani",
+      "description": "Quad Verus rialzato con ruote enormi.",
+      "whereToFind": "Rockridge: dentro un container per le spedizioni.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-dinka-donk-verus.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/donk-verus",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/donk-verus.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 1,
+      "stats": {
+        "speed": 3.1,
+        "accel": 5.6,
+        "handling": 3.3,
+        "offroad": 4.2,
+        "strength": 4.0
+      },
+      "rating": "286/428"
+    },
+    {
+      "id": "veh-sp-dinka-flipside-enduro",
+      "name": "Dinka Flipside Enduro",
+      "manufacturer": "Dinka",
+      "class": "sp-fuoristrada",
+      "description": "Enduro '72 con una grafica rétro.",
+      "whereToFind": "Vicino al Mount Kalaga: dentro un container per le spedizioni.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-dinka-flipside-enduro.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/flipside-enduro",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/flipside-enduro.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 3.9,
+        "accel": 5.7,
+        "handling": 5.2,
+        "offroad": 7.6,
+        "strength": 4.0
+      },
+      "rating": "706/519"
+    },
+    {
+      "id": "veh-sp-bravado-gator-shack-bison",
+      "name": "Bravado Gator Shack Bison",
+      "manufacturer": "Bravado",
+      "class": "sp-palude",
+      "description": "Bison 900 '95 del ristorante di carne d'alligatore Gator Shack, usato per consegne e pubblicità.",
+      "whereToFind": "Big Pine: parcheggiato davanti al ristorante Gator Shack.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-bravado-gator-shack-bison.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/gator-shack-bison",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/gator-shack-bison.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 4.1,
+        "accel": 4.6,
+        "handling": 2.8,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "rating": "580/386"
+    },
+    {
+      "id": "veh-sp-maibatsu-highwayman-sanchez",
+      "name": "Maibatsu Highwayman Sanchez",
+      "manufacturer": "Maibatsu",
+      "class": "sp-moto-gara",
+      "description": "Sanchez con livrea e modifiche su misura, data da Billy per un colpo in velocità.",
+      "howToGet": "Te la procura Billy in una delle sue missioni.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 2,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-maibatsu-highwayman-sanchez.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/highwayman-sanchez",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/highwayman-sanchez.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 3.9,
+        "accel": 5.9,
+        "handling": 5.2,
+        "offroad": 7.7,
+        "strength": 4.0
+      },
+      "rating": "715/524"
+    },
+    {
+      "id": "veh-sp-pfister-hornet-growler",
+      "name": "Pfister Hornet Growler",
+      "manufacturer": "Pfister",
+      "class": "sp-gara-strada",
+      "description": "Growler preparata per le corse.",
+      "whereToFind": "Vice Beach, nella parte sud: al secondo piano di un parcheggio multipiano, nella parte centrale.",
+      "howToGet": "Serve la chiave clonata (Key Cloner) per avviarla: si sblocca andando avanti nel capitolo 3.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-pfister-hornet-growler.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/hornet-growler",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/hornet-growler.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 6.6,
+        "accel": 7.6,
+        "handling": 7.0,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "rating": "279/719"
+    },
+    {
+      "id": "veh-sp-maibatsu-independence-boomazoom",
+      "name": "Maibatsu Independence Boomazoom",
+      "manufacturer": "Maibatsu",
+      "class": "sp-patriottici",
+      "description": "Boomazoom avvolto nella bandiera americana.",
+      "whereToFind": "Lake Leonida: parcheggiato davanti a un bar sulla riva.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-maibatsu-independence-boomazoom.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/independence-boomazoom",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/independence-boomazoom.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 1,
+      "stats": {
+        "speed": 0.3,
+        "accel": 0.1,
+        "handling": 0.3,
+        "offroad": 0.4,
+        "strength": 4.0
+      },
+      "rating": "20/19"
+    },
+    {
+      "id": "veh-sp-bravado-interdimensional-youga",
+      "name": "Bravado Interdimensional Youga",
+      "manufacturer": "Bravado",
+      "class": "sp-belle-arti",
+      "description": "Youga '74 con una verniciatura psichedelica.",
+      "whereToFind": "Mount Kalaga National Park: abbandonato nel parco.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-bravado-interdimensional-youga.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/interdimensional-youga",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/interdimensional-youga.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 3.0,
+        "accel": 2.6,
+        "handling": 3.2,
+        "offroad": 3.1,
+        "strength": 3.0
+      },
+      "rating": "173/296"
+    },
+    {
+      "id": "veh-sp-buckingham-lacewing-maverick",
+      "name": "Buckingham Lacewing Maverick",
+      "manufacturer": "Buckingham",
+      "class": "sp-forze-ordine",
+      "description": "Maverick rara con una livrea tutta sua.",
+      "whereToFind": "Crosstown (Vice City): sul tetto di un palazzo.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-buckingham-lacewing-maverick.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/lacewing-maverick",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lacewing-maverick.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 4
+    },
+    {
+      "id": "veh-sp-benefactor-lagoon-schafter",
+      "name": "Benefactor Lagoon Schafter",
+      "manufacturer": "Benefactor",
+      "class": "sp-gara-strada",
+      "description": "Schafter S preparata per le corse, con verniciatura su misura.",
+      "whereToFind": "Vice Beach, nella parte sud: dentro un container per le spedizioni.",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-benefactor-lagoon-schafter.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/lagoon-schafter",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/lagoon-schafter.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 4,
+      "stats": {
+        "speed": 7.6,
+        "accel": 7.5,
+        "handling": 4.5,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "rating": "278/639"
+    },
+    {
+      "id": "veh-sp-mer-can-love-buggy-outlaw",
+      "name": "Mer-Can Love Buggy Outlaw",
+      "manufacturer": "Mer-Can",
+      "class": "sp-mudder",
+      "description": "Outlaw unico con una livrea tutta sua.",
+      "whereToFind": "Port Gellhorn: dentro un garage.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-mer-can-love-buggy-outlaw.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/love-buggy-outlaw",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/love-buggy-outlaw.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 3.4,
+        "accel": 5.8,
+        "handling": 3.3,
+        "offroad": 8.2,
+        "strength": 3.5
+      },
+      "rating": "694/439"
+    },
+    {
+      "id": "veh-sp-karin-monster-futo",
+      "name": "Karin Monster Futo",
+      "manufacturer": "Karin",
+      "class": "sp-leonidiani",
+      "description": "Futo '85 con gomme enormi e fari in più.",
+      "whereToFind": "Port Gellhorn: dentro un container per le spedizioni.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-karin-monster-futo.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/monster-futo",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/monster-futo.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 4.0,
+        "accel": 4.6,
+        "handling": 3.0,
+        "offroad": 6.9,
+        "strength": 3.5
+      },
+      "rating": "583/391"
+    },
+    {
+      "id": "veh-sp-bf-muckspreader-bandito",
+      "name": "BF Muckspreader Bandito",
+      "manufacturer": "BF",
+      "class": "sp-fuoristrada",
+      "description": "Bandito '77 con gomme posteriori enormi.",
+      "whereToFind": "Hamlet: dentro un container in uno sfasciacarrozze.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-bf-muckspreader-bandito.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/muckspreader-bandito",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/muckspreader-bandito.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 1,
+      "stats": {
+        "speed": 3.6,
+        "accel": 6.0,
+        "handling": 3.5,
+        "offroad": 7.5,
+        "strength": 3.5
+      },
+      "rating": "713/459"
+    },
+    {
+      "id": "veh-sp-invetero-rauls-coquette-classic",
+      "name": "Invetero Raul's Coquette Classic",
+      "manufacturer": "Invetero",
+      "class": "sp-retro",
+      "description": "Coquette '64 rifatta da Raul per stile e velocità.",
+      "whereToFind": "Vice Beach, nella parte sud: in un porticciolo.",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-invetero-rauls-coquette-classic.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/rauls-coquette-classic",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/rauls-coquette-classic.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 5.9,
+        "accel": 5.8,
+        "handling": 3.3,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "rating": "362/492"
+    },
+    {
+      "id": "veh-sp-western-sandblasted-cliffhanger",
+      "name": "Western Sandblasted Cliffhanger",
+      "manufacturer": "Western",
+      "class": "sp-fuoristrada",
+      "description": "Cliffhanger '72 spinta al massimo, con finitura in metallo spazzolato.",
+      "whereToFind": "Breakwater Quarry: dentro un container per le spedizioni.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-western-sandblasted-cliffhanger.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/sandblasted-cliffhanger",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sandblasted-cliffhanger.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 5.3,
+        "accel": 6.2,
+        "handling": 5.4,
+        "offroad": 7.7,
+        "strength": 4.0
+      },
+      "rating": "744/574"
+    },
+    {
+      "id": "veh-sp-nagasaki-smokescreen-carbon-rs",
+      "name": "Nagasaki Smokescreen Carbon RS",
+      "manufacturer": "Nagasaki",
+      "class": "sp-moto-gara",
+      "description": "Carbon RS potenziata con una livrea tutta sua.",
+      "whereToFind": "Port Gellhorn: in un container SCOOP in un cantiere, vicino al salto del Center of Praise & Purpose. Per arrivarci usa il bulldozer lì vicino; per aprirlo serve l'attrezzo da taglio (si ottiene nel capitolo 3).",
+      "howToGet": "Si prende sul posto: è un esemplare unico. Può servire la chiave clonata (Key Cloner).",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-nagasaki-smokescreen-carbon-rs.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/smokescreen-carbon-rs",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/smokescreen-carbon-rs.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 7.0,
+        "accel": 8.0,
+        "handling": 7.6,
+        "offroad": 2.3,
+        "strength": 4.0
+      },
+      "rating": "120/768"
+    },
+    {
+      "id": "veh-sp-maibatsu-sunset-sanchez",
+      "name": "Maibatsu Sunset Sanchez",
+      "manufacturer": "Maibatsu",
+      "class": "sp-mudder",
+      "description": "Sanchez da gara con una livrea tutta sua.",
+      "whereToFind": "Grayson, sulla costa: davanti a una casa.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-maibatsu-sunset-sanchez.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/sunset-sanchez",
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/sunset-sanchez.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 3.9,
+        "accel": 5.9,
+        "handling": 5.2,
+        "offroad": 8.1,
+        "strength": 4.0
+      },
+      "rating": "728/523"
+    },
+    {
+      "id": "veh-sp-gallivanter-pink-sunset-baller",
+      "name": "Gallivanter Pink Sunset Baller",
+      "manufacturer": "Gallivanter",
+      "class": "sp-scintillanti",
+      "description": "Baller con una finitura oro rosa.",
+      "whereToFind": "Belville: nel garage di una casa di periferia.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-gallivanter-pink-sunset-baller.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/pink-sunset-baller",
+      "moreSources": [
+        "https://www.dexerto.com/wikis/gta-6/vehicles/standout/blinged-up/pink-sunset-baller/",
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/pink-sunset-baller.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 4,
+      "stats": {
+        "speed": 5.1,
+        "accel": 6.2,
+        "handling": 4.6,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "rating": "353/541"
+    },
+    {
+      "id": "veh-sp-grotti-preziosa-cheetah",
+      "name": "Grotti Preziosa Cheetah",
+      "manufacturer": "Grotti",
+      "class": "sp-ultra-lusso",
+      "description": "Cheetah '95 unica con un disegno rétro, dell'Ultimate Edition.",
+      "whereToFind": "Tequesta Retreat (Vice City): nel parcheggio sotterraneo dei Pegassi Residences, sotto l'attico di Giorgio.",
+      "howToGet": "Ultimate Edition. Serve la chiave clonata (Key Cloner) per avviarla: si sblocca andando avanti nel capitolo 3.",
+      "price": "Registrazione 32.750 $ · venduta rende circa 16.775 $",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-grotti-preziosa-cheetah.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/preziosa-cheetah",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/preziosa-cheetah.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 6.6,
+        "accel": 5.9,
+        "handling": 6.5,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "rating": "350/633"
+    },
+    {
+      "id": "veh-sp-shitzu-typhoon-squalo",
+      "name": "Shitzu Typhoon Squalo",
+      "manufacturer": "Shitzu",
+      "class": "sp-ultra-lusso",
+      "description": "Squalo con una livrea tropicale rosa e azzurra, dell'Ultimate Edition.",
+      "whereToFind": "Vice Beach, verso Washington Beach: segnato dalla mappa della comunità vicino all'Hotel Valetta.",
+      "howToGet": "Ultimate Edition: la livrea rosa e azzurra arriva con l'edizione.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-shitzu-typhoon-squalo.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/typhoon-squalo",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/typhoon-squalo.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 3
+    },
+    {
+      "id": "veh-sp-nagasaki-tormentor-street-blazer",
+      "name": "Nagasaki Tormentor Street Blazer",
+      "manufacturer": "Nagasaki",
+      "class": "sp-mudder",
+      "description": "Quad Street Blazer con una livrea infernale.",
+      "whereToFind": "Bonanza (Lummox County, vicino al faro): nel capanno di una vecchia baracca da pesca.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-nagasaki-tormentor-street-blazer.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/tormentor-street-blazer",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/tormentor-street-blazer.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 2,
+      "stats": {
+        "speed": 2.8,
+        "accel": 5.4,
+        "handling": 3.4,
+        "offroad": 7.5,
+        "strength": 4.0
+      },
+      "rating": "663/414"
+    },
+    {
+      "id": "veh-sp-maibatsu-yesteryear-boomazoom",
+      "name": "Maibatsu Yesteryear Boomazoom",
+      "manufacturer": "Maibatsu",
+      "class": "sp-leonidiani",
+      "description": "Boomazoom rétro, consumato dall'uso.",
+      "whereToFind": "Port Gellhorn: dietro un negozio dell'usato, nella zona di Dirt Merchants e Bargain World.",
+      "howToGet": "Si prende sul posto: è un esemplare unico.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-27",
+      "image": "assets/img/veicoli/veh-sp-maibatsu-yesteryear-boomazoom.jpg",
+      "sourceUrl": "https://www.gtabase.com/gta-6/vehicles/yesteryear-boomazoom",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/vehicles/standouts/yesteryear-boomazoom.jpg",
+      "imageCredit": "gtabase.com",
+      "seats": 1,
+      "stats": {
+        "speed": 0.3,
+        "accel": 0.1,
+        "handling": 0.3,
+        "offroad": 0.4,
+        "strength": 4.0
+      },
+      "rating": "20/19"
     }
   ]
 }
