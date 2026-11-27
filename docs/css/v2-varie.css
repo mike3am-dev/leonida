@@ -74,3 +74,16 @@ span.wfound__open { padding-left: 30px; }
 .wzaino__h { justify-content: flex-start; }
 .wzaino__h > span:last-child { margin-left: auto; }
 .wlegend .wundo { margin-left: 0; }
+/* Armi: arancione = scoperta (occhio), verde acqua = in possesso (spunta), uguali in elenco, legenda e scheda */
+.wlegend { justify-content: flex-end; align-items: center; margin: var(--s-3) 0 var(--s-3); }
+.wlegend i { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; color: #0b0a0f; }
+.wlegend i svg { width: 12px; height: 12px; }
+.wlegend__f i { background: var(--orange); } .wlegend__o i { background: var(--teal); }
+.wlegend .wundo { margin-right: 4px; }
+.wzaino__h .wundo { margin-left: auto; margin-right: 10px; }
+.wzaino__h > span:last-child { margin-left: 0; }
+.wstate.is-on { color: #0b0a0f; }
+.wstate--found.is-on { background: var(--orange); border-color: var(--orange); }
+.wstate--own.is-on { background: var(--teal); border-color: var(--teal); }
+.wstate--found:not(.is-on) svg { color: var(--orange); } .wstate--own:not(.is-on) svg { color: var(--teal); }
+.wlist + .pgroup, .wlegend + .pgroup { margin-top: var(--s-3); }

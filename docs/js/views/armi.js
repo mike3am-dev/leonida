@@ -113,7 +113,7 @@ function compareSheet(start, { cat = '' } = {}) {
     body.innerHTML = `<div class="cmp__heads">${ws.map((w, i) => `<div class="cmp__head cmp--${i}">
         <button type="button" class="cmp__x" data-cmp-del="${esc(w.id)}" aria-label="Togli ${esc(w.name)} dal confronto"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
         <a href="#/armi/${esc(w.id)}"><span class="cmp__img">${w.image ? `<img src="${esc(w.image)}" ${w.imageUrl ? `data-fallback="${esc(w.imageUrl)}"` : ''} alt="">` : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span>
-        <b>${esc(shortName(w))}</b><span class="small muted">${esc(w.manufacturer || '')}${o[w.id] ? ' · ce l’hai' : ''}</span></a></div>`).join('')}
+        <b>${esc(shortName(w))}</b><span class="small muted">${esc(w.manufacturer || '')}${o[w.id] ? ' · in possesso' : ''}</span></a></div>`).join('')}
       ${ws.length < CMP_MAX ? `<button type="button" class="cmp__head cmp__addcard ${adding ? 'is-on' : ''}" data-cmp-toggle aria-expanded="${adding}"><span class="cmp__img"><svg aria-hidden="true"><use href="#i-plus"/></svg></span><b>${ws.length ? 'Aggiungi' : 'Scegli un\'arma'}</b><span class="small muted">${ws.length ? `fino a ${CMP_MAX}` : 'per cominciare'}</span></button>` : ''}</div>
       ${adding && ws.length < CMP_MAX ? pickerHtml() : ''}
       ${ws.length === 1 && !adding ? '<p class="cmp__verdict">Aggiungi un\'altra arma per il confronto.</p>' : ''}
@@ -159,8 +159,8 @@ function detail(it) {
     ${backLink('/armi', 'Armi')}
     ${hero(it, { kicker: `${(SLICES.find(([k]) => k === it.class) || [])[1] || 'Equipaggiamento'}${it.manufacturer ? ' · ' + it.manufacturer : ''}`, title: it.name, chips: statusChip(it) })}
     <div class="actions actions--w">
-      <button class="btn ${fnd1 ? 'btn--accent' : 'btn--ghost'} own-btn" type="button" role="checkbox" aria-checked="${fnd1}" data-found="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-eye"/></svg>${fnd1 ? 'Scoperta ✓' : 'Scoperta'}</button>
-      <button class="btn ${own ? 'btn--accent' : 'btn--ghost'} own-btn" type="button" role="checkbox" aria-checked="${own}" data-own="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-pack"/></svg>${own ? 'Ce l’ho ✓' : 'Ce l’ho'}</button>
+      <button class="btn btn--ghost wstate wstate--found ${fnd1 ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${fnd1}" data-found="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button>
+      <button class="btn btn--ghost wstate wstate--own ${own ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${own}" data-own="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-check"/></svg>In possesso</button>
       ${hasStats(it) ? `<button class="icon-btn wcmp-round" type="button" data-cmp-open="${esc(it.id)}" aria-label="Confronta" title="Confronta"><svg aria-hidden="true"><use href="#i-compare"/></svg></button>` : ''}
     </div>
     <div class="prose">${spoiler.wrap(it, `<p class="dropcap">${esc(it.description || 'Scheda in arrivo.')}</p>`)}</div>
@@ -186,12 +186,12 @@ export function render(params, query) {
   const GEAR = { id: 'equip', name: 'Equipaggiamento', classes: ['equipaggiamento'] };
   const grp = query.gruppo ? [...fnd.map((f) => ({ ...f, id: f.counter.split(':').pop() })), GEAR].find((g) => g.id === query.gruppo) : null;
   // Riga di un'arma: la scheda a sinistra, a destra il segno «nell'armadietto» (si tocca) 
-  const item = (w) => `<div class="row wrow"><a class="wrow__main" href="#/armi/${esc(w.id)}">
+  const item = (w, eye = true) => `<div class="row wrow"><a class="wrow__main" href="#/armi/${esc(w.id)}">
       <span class="row__thumb">${w.image ? thumbImg(w.image, w.imageUrl, 'mini') : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span>
       <span><span class="row__title">${esc(w.name)}</span><span class="row__meta">${esc(w.manufacturer || classLabel(w))}${w.realModel ? ' · ' + esc(w.realModel) : ''}${srcBadge(w)}</span></span></a>
-      <span class="wrow__marks"><button type="button" class="wrow__have wrow__have--eye ${favs[w.id] || chk[FOUND + w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!(favs[w.id] || chk[FOUND + w.id])}" data-found="${esc(w.id)}" aria-label="Scoperta"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-eye"/></svg></span></button>
-      <button type="button" class="wrow__have ${favs[w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!favs[w.id]}" data-own="${esc(w.id)}" aria-label="Ce l'ho"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button></span></div>`;
-  const list = (arr) => arr.map(item).join('');
+      <span class="wrow__marks">${!eye ? '' : `<button type="button" class="wrow__have wrow__have--eye ${favs[w.id] || chk[FOUND + w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!(favs[w.id] || chk[FOUND + w.id])}" data-found="${esc(w.id)}" aria-label="Scoperta"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-eye"/></svg></span></button>`}
+      <button type="button" class="wrow__have ${favs[w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!favs[w.id]}" data-own="${esc(w.id)}" aria-label="In possesso"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button></span></div>`;
+  const list = (arr, eye = true) => arr.map((w) => item(w, eye)).join('');
   const tools = `<div class="wtools"><input class="input" type="search" placeholder="Cerca un'arma…" value="${esc(query.q || '')}" data-weapon-q aria-label="Cerca un'arma" autocomplete="off" autocorrect="off" enterkeyhint="search">
       <button class="btn btn--solid" type="button" data-cmp-open="" data-cmp-cat=""><svg aria-hidden="true"><use href="#i-compare"/></svg>Confronta</button></div>`;
   // Elenco di un gruppo (dal pulsante con le lineette): tutte le armi, divise per tipo, con il segno dell'armadietto
@@ -208,9 +208,9 @@ export function render(params, query) {
     const left = `<a class="vback pback" href="#/armi">‹ Armi</a>
       <header class="ghead phead2" style="--h:0"><h1>${esc(grp.name)}</h1></header>
       ${grp.counter ? `<div class="pbig pbig--tally"><button type="button" data-prog-step="${esc(grp.counter)}" data-d="-1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in meno">−</button><b>${grp.n}<span> / ${grp.total}</span></b><button type="button" data-prog-step="${esc(grp.counter)}" data-d="1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in più">+</button></div><p class="small muted ptally__note">Scoperte: copia il numero dal menu Progresso.</p>` : ''}
-      <p class="wlegend">${undoBtn()}<span><svg aria-hidden="true"><use href="#i-eye"/></svg>scoperta</span><span><svg aria-hidden="true"><use href="#i-check"/></svg>ce l'ho</span></p>
-      ${grp.classes.map((c) => { const l = ws.filter((w) => w.class === c).sort((a, b) => a.name.localeCompare(b.name, 'it')); return l.length ? `<section class="pgroup">${grp.classes.length > 1 ? `<h2 class="pgroup__h">${esc(classLabel(l[0]))}<span>${l.length}</span></h2>` : ''}<div class="wlist">${list(l)}</div></section>` : ''; }).join('')}
-      ${extra.length ? `<section class="pgroup"><h2 class="pgroup__h">Il gioco non le conta<span>${extra.length}</span></h2><div class="wlist">${list(extra)}</div></section>` : ''}`;
+      <p class="wlegend">${undoBtn()}<span class="wlegend__f"><i><svg aria-hidden="true"><use href="#i-eye"/></svg></i>scoperta</span><span class="wlegend__o"><i><svg aria-hidden="true"><use href="#i-check"/></svg></i>in possesso</span></p>
+      ${grp.classes.map((c) => { const l = ws.filter((w) => w.class === c).sort((a, b) => a.name.localeCompare(b.name, 'it')); return l.length ? `<section class="pgroup">${grp.classes.length > 1 ? `<h2 class="pgroup__h">${esc(classLabel(l[0]))}</h2>` : ''}<div class="wlist">${list(l)}</div></section>` : ''; }).join('')}
+      ${extra.length ? `<section class="pgroup"><h2 class="pgroup__h">Il gioco non le conta</h2><div class="wlist">${list(extra)}</div></section>` : ''}`;
     return { left, right: '', show: 'left', accent: section.accent, title: grp.name, fromTop: true }; }
   const found = q ? all.filter((w) => fold(`${w.name} ${w.manufacturer || ''} ${w.realModel || ''} ${classLabel(w)}`).includes(q)) : [];
   const mine = all.filter((w) => favs[w.id] && w.class !== 'equipaggiamento').sort((a, b) => a.name.localeCompare(b.name, 'it'));
@@ -221,7 +221,7 @@ export function render(params, query) {
     : `<section class="wfound"><h2 class="pgroup__h">Scoperte<span>copia i numeri dal menu Progresso</span></h2><div class="cstats" style="--h:0">${fnd.map((x) => `<div class="cstat">${0 ? '' : `<a class="cstat__name wfound__open" href="#/armi?gruppo=${esc(x.counter.split(':').pop())}"><svg aria-hidden="true"><use href="#i-list"/></svg>${esc(x.name)}</a>`}<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(x.counter)}" data-d="-1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in meno">−</button><b>${x.n}<span> / ${x.total}</span></b><button type="button" data-prog-step="${esc(x.counter)}" data-d="1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in più">+</button></span></div>`).join('')}</div></section>
     ${tools}
     <section class="wlocker"><h2 class="pgroup__h wzaino__h">Il tuo armadietto${undoBtn()}<span>${mine.length}</span></h2>
-      ${mine.length ? `<div class="wlist">${list(mine)}</div>` : '<p class="muted small">Vuoto, come appena usciti di galera. Apri un elenco qui sopra e segna i ferri che hai.</p>'}</section>`}`;
+      ${mine.length ? `<div class="wlist">${list(mine, false)}</div>` : '<p class="muted small">Vuoto, come appena usciti di galera. Apri un elenco qui sopra e segna i ferri che hai.</p>'}</section>`}`;
   return { left, right: '', show: 'left', accent: section.accent, title: 'Armi', fromTop: true };
 }
 
