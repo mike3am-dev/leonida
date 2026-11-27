@@ -31,7 +31,11 @@ function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
   tro.forEach((id, i) => { st.trophies[id] = ago(30 + i * 20); });
   (db.collectibles || []).filter((_, i) => i % Math.round(60 / extra) === 0).forEach((c, i) => { st.collectibles[c.id] = ago(4 + i); });
   (db.vehicles || []).filter((_, i) => i % Math.round(70 / extra) === 0).forEach((v) => { st.owned[v.id] = ago(40); });
-  (db.weapons || []).slice(0, 3 * extra).forEach((w) => { st.owned[w.id] = ago(40); });
+  // Armi, come in una partita vera a metà capitolo 1: nell'armadietto due pistole, un fucile a pompa, una mitraglietta e un'arma bianca;
+  // scoperte di più (anche quelle raccolte e poi lasciate), con qualche variante
+  const pick = (cls, n) => (db.weapons || []).filter((w) => w.class === cls).slice(0, n).forEach((w) => { st.owned[w.id] = ago(40); });
+  pick('pistola', 2 * extra); pick('fucile-pompa', 1); pick('mitra', 1); pick('corpo-a-corpo', 1);
+  st.counters['prog:armi:fuoco'] = 5 + 4 * extra; st.counters['prog:armi:corpo'] = 3; st.counters['prog:armi:esplosivi'] = 1; st.counters['prog:armi:varianti'] = 12 + 5 * extra;
   ['wpn-binoculars', 'wpn-flashlight', 'wpn-duffel'].forEach((id) => { st.owned[id] = ago(50); });
   (db.activities || []).filter((a) => Array.isArray(a.challenges)).slice(0, 2 * extra).forEach((c, k) => c.challenges.slice(0, 4 - k).forEach((x) => { st.checks[`sfida:${c.id}:${x.id}`] = ago(25); }));
   st.checks['prog:sport:pesca'] = ago(30); st.checks['prog:sport:basket'] = ago(28); st.counters['prog:rapine:minimarket'] = 4 * extra;
