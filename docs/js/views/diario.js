@@ -18,7 +18,7 @@ export function render(params, query) {
   const groups = new Map();
   for (const n of notes) { const k = fmtDate(n.ts, { weekday: 'long', day: 'numeric', month: 'long' }); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(n); }
   const left = `${sectionHead(section, `${notes.length} appunt${notes.length === 1 ? "o" : "i"}`)}
-    <p class="lede">Il taccuino da gioco. Scrivi mentre giochi: qui ritrovi tutto, con missione e zona già segnate.</p>
+    <p class="lede">Scrivi mentre giochi. Missione e zona le segno io.</p>
     <div class="actions">
       <button class="btn btn--solid" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Nuovo appunto</button>
  ${creator ? `<button class="btn ${pending.length ? 'btn--accent' : 'btn--ghost'}" type="button" data-action="packet" ${notes.length ? '' : 'disabled'}>Pacchetto per Claude${pending.length ? ` · ${pending.length}` : ''}</button>` : ''}

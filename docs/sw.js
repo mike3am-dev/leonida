@@ -14,7 +14,7 @@ const SHELL_FILES = [
   'css/tokens.css', 'css/base.css', 'css/layout.css', 'css/components.css', 'css/v2-profilo.css', 'css/v2-banda.css', 'css/v2-veicoli.css', 'css/v2-varie.css', 'css/v2-missioni.css', 'css/v2-sfide.css', 'css/v2-home.css', 'css/v2-progressi.css', 'css/v2-comandi.css', 'css/tipografia.css',
   'js/app.js', 'js/router.js', 'js/data.js', 'js/search.js', 'js/spoiler.js', 'js/posture.js',
   'js/store/adapter.js', 'js/store/local-adapter.js', 'js/store/migrations.js', 'js/store/progress.js', 'js/store/cloud.js',
-  'js/ui/dom.js', 'js/ui/sheet.js', 'js/ui/panzoom.js',
+  'js/ui/dom.js', 'js/ui/sheet.js', 'js/ui/morph.js', 'js/ui/panzoom.js',
   'js/views/shared.js', 'js/views/sessione.js', 'js/views/missioni.js', 'js/views/atlante.js',
   'js/views/collezionabili.js', 'js/views/editoriale.js', 'js/views/diario.js', 'js/views/impostazioni.js', 'js/views/ricerca.js', 'js/views/veicoli.js', 'js/views/novita.js', 'js/views/trofei.js', 'js/views/mapsvg.js', 'js/views/mapboard.js', 'js/views/armi.js', 'js/views/specs.js', 'js/views/meccaniche.js', 'js/views/benvenuto.js', 'js/views/comandi.js', 'js/views/profilo.js', 'js/views/playlist.js', 'js/views/radio.js', 'js/views/banda.js', 'js/views/scatti.js', 'js/views/game.js',
   'fonts/Fraunces-normal.woff2', 'fonts/Fraunces-italic.woff2', 'fonts/InterTight-normal.woff2', 'fonts/InterTight-italic.woff2', 'fonts/PermanentMarker.woff2', 'fonts/Caveat.woff2', 'fonts/Pricedown.otf', 'assets/img/sfondi/palme.jpg',

@@ -6,22 +6,22 @@ import { isOpen } from '../posture.js';
 
 // hue = colore della banda di testata (ogni sezione il suo), tagline = sottotitolo
 export const SECTIONS = [
-  { id: 'home', num: 1, title: 'Gioca', path: '/', icon: 'home', accent: 'magenta', hue: 335, tagline: 'La tua plancia di comando', tab: true },
-  { id: 'missioni', num: 2, title: 'Missioni', path: '/missioni', icon: 'flag', accent: 'teal', hue: 172, tagline: 'La storia, capitolo per capitolo', tab: true, bg: 'rapina.jpg' },
-  { id: 'meccaniche', num: 3, title: 'Come si gioca', path: '/meccaniche', icon: 'book', accent: 'teal', hue: 150, tagline: 'Ogni sistema di gioco, spiegato', tab: true, bg: 'oceandrive.jpg' },
-  { id: 'mappa', num: 4, title: 'Mappa', path: '/mappa', icon: 'map', accent: 'orange', hue: 24, tagline: 'Lo stato di Leonida, regione per regione', tab: true, bg: 'molo.jpg' },
-  { id: 'personaggi', num: 5, title: 'Personaggi', path: '/personaggi', icon: 'person', accent: 'magenta', hue: 275, tagline: 'Chi incontri a Leonida', tab: true, bg: 'oceanview-notte.jpg' },
-  { id: 'armi', num: 6, title: 'Armi', path: '/armi', icon: 'crosshair', accent: 'magenta', hue: 0, tagline: 'Quelle scoperte e quelle nel tuo armadietto', bg: 'oceanview-notte.jpg', hidden: true },
-  { id: 'garage', num: 7, title: 'Veicoli', path: '/veicoli', icon: 'car', accent: 'orange', hue: 205, tagline: 'Auto, moto, barche e velivoli, come nel gioco', bg: 'oceandrive.jpg', hidden: true },
-  { id: 'progressi', num: 8, title: 'Progressi', path: '/progressi', icon: 'star', accent: 'teal', hue: 172, tagline: 'Quello che hai fatto, e quello che ti manca', bg: 'palme.jpg' },
+  { id: 'home', num: 1, title: 'Gioca', path: '/', icon: 'home', accent: 'magenta', hue: 335, tagline: 'Dove eravamo rimasti?', tab: true },
+  { id: 'missioni', num: 2, title: 'Missioni', path: '/missioni', icon: 'flag', accent: 'teal', hue: 172, tagline: 'Un colpo che doveva essere facile', tab: true, bg: 'rapina.jpg' },
+  { id: 'meccaniche', num: 3, title: 'Come si gioca', path: '/meccaniche', icon: 'book', accent: 'teal', hue: 150, tagline: 'Rubare, sparare, scappare: come si fa', tab: true, bg: 'oceandrive.jpg' },
+  { id: 'mappa', num: 4, title: 'Mappa', path: '/mappa', icon: 'map', accent: 'orange', hue: 24, tagline: 'Dalle Keys alle paludi', tab: true, bg: 'molo.jpg' },
+  { id: 'personaggi', num: 5, title: 'Personaggi', path: '/personaggi', icon: 'person', accent: 'magenta', hue: 275, tagline: 'Amici, soci e gente da evitare', tab: true, bg: 'oceanview-notte.jpg' },
+  { id: 'armi', num: 6, title: 'Armi', path: '/armi', icon: 'crosshair', accent: 'magenta', hue: 0, tagline: 'I ferri del mestiere', bg: 'oceanview-notte.jpg', hidden: true },
+  { id: 'garage', num: 7, title: 'Veicoli', path: '/veicoli', icon: 'car', accent: 'orange', hue: 205, tagline: 'Se ha un motore, sta qui', bg: 'oceandrive.jpg', hidden: true },
+  { id: 'progressi', num: 8, title: 'Progressi', path: '/progressi', icon: 'star', accent: 'teal', hue: 172, tagline: 'Fatto, da fare e quanto manca al 100%', bg: 'palme.jpg' },
   { id: 'collezionabili', num: 8, title: 'Collezionabili', path: '/collezionabili', icon: 'star', accent: 'teal', hue: 95, tagline: 'Tutto quello che c’è da trovare', bg: 'palme.jpg', hidden: true },
-  { id: 'trofei', num: 9, title: 'Trofei', path: '/trofei', icon: 'trophy', accent: 'orange', hue: 44, tagline: 'La strada verso il Platino', bg: 'palme.jpg' },
-  { id: 'sfide', num: 10, title: 'Sfide', path: '/sfide', icon: 'target', accent: 'orange', hue: 14, tagline: 'Le 80 sfide, categoria per categoria', bg: 'oceandrive.jpg', hidden: true },
-  { id: 'banda', num: 10, title: 'La banda', path: '/banda', icon: 'person', accent: 'magenta', hue: 300, tagline: 'Tu e i tuoi amici: chi è più avanti', bg: 'palme.jpg' },
-  { id: 'radio', num: 11, title: 'Radio', path: '/cultura', icon: 'radio', accent: 'orange', hue: 350, tagline: 'Le stazioni e la colonna sonora', bg: 'molo-album.jpg' },
-  { id: 'mondo', num: 12, title: 'Mondo', path: '/mondo', icon: 'globe', accent: 'teal', hue: 190, tagline: 'Marchi, app, gang, polizia, TV', bg: 'stripclub.jpg', hidden: true },
-  { id: 'news', num: 13, title: 'Novità', path: '/news', icon: 'bolt', accent: 'magenta', hue: 5, tagline: 'Notizie e guide, giorno per giorno', bg: 'molo.jpg' },
-  { id: 'diario', num: 14, title: 'Appunti', path: '/diario', icon: 'pen', accent: 'magenta', hue: 40, tagline: 'Il taccuino da gioco', bg: 'palme.jpg', hidden: true },
+  { id: 'trofei', num: 9, title: 'Trofei', path: '/trofei', icon: 'trophy', accent: 'orange', hue: 44, tagline: 'Il Platino non si prende da solo', bg: 'palme.jpg' },
+  { id: 'sfide', num: 10, title: 'Sfide', path: '/sfide', icon: 'target', accent: 'orange', hue: 14, tagline: 'Ottanta modi per farsi notare', bg: 'oceandrive.jpg', hidden: true },
+  { id: 'banda', num: 10, title: 'La banda', path: '/banda', icon: 'person', accent: 'magenta', hue: 300, tagline: 'Tu, i tuoi soci e chi sta davanti', bg: 'palme.jpg' },
+  { id: 'radio', num: 11, title: 'Radio', path: '/cultura', icon: 'radio', accent: 'orange', hue: 350, tagline: 'Alza il volume, abbassa il finestrino', bg: 'molo-album.jpg' },
+  { id: 'mondo', num: 12, title: 'Mondo', path: '/mondo', icon: 'globe', accent: 'teal', hue: 190, tagline: 'Marchi, gang, sbirri e TV spazzatura', bg: 'stripclub.jpg', hidden: true },
+  { id: 'news', num: 13, title: 'Novità', path: '/news', icon: 'bolt', accent: 'magenta', hue: 5, tagline: 'Cosa si dice in giro', bg: 'molo.jpg' },
+  { id: 'diario', num: 14, title: 'Appunti', path: '/diario', icon: 'pen', accent: 'magenta', hue: 40, tagline: 'Scrivilo, prima di dimenticarlo', bg: 'palme.jpg', hidden: true },
 ];
 
 export function sectionOf(id) { return SECTIONS.find((s) => s.id === id); }

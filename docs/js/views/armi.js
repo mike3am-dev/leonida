@@ -6,7 +6,7 @@ import { showSheet } from '../ui/sheet.js';
 import { sectionHead, backLink, hero, galleryHtml, vis, sectionOf, extrasHtml, haveFilter, passHave, thumbImg } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { specSheet, WEAPON_AXES } from './specs.js';
-import { armiFound } from './punteggio.js';
+import { armiFound, variantKey } from './punteggio.js';
 
 const section = sectionOf('armi');
 // Ordine della ruota (in senso orario dall'alto): come la ruota delle armi di GTA
@@ -64,6 +64,8 @@ const classLabel = (w) => (SLICES.find(([k]) => k === w.class) || [])[1] || 'Equ
 /** Nome corto per le righe del confronto: senza il produttore davanti */
 const shortName = (w) => (w.manufacturer && w.name.startsWith(w.manufacturer + ' ') ? w.name.slice(w.manufacturer.length + 1) : w.name);
 const owned = () => progress.get().owned || {};
+/** «Scoperta» di una singola arma (checks['arma:<id>']); chi ce l'ha l'ha per forza scoperta */
+const FOUND = 'arma:';
 const byDamage = (a, b) => b.stats.damage - a.stats.damage;
 const pool = () => vis(db.weapons).filter(hasStats);
 
@@ -87,7 +89,7 @@ function compareSheet(start, { cat = '' } = {}) {
   const pickerHtml = () => {
     const o = owned(); const ref = sel[0]?.class || cat;
     const cand = pool().filter((w) => !sel.includes(w) && (!q || fold(`${w.name} ${w.manufacturer || ''} ${w.realModel || ''} ${classLabel(w)}`).includes(fold(q))));
-    const groups = [['Nel tuo armadietto', cand.filter((w) => o[w.id]).sort((a, b) => (b.class === ref) - (a.class === ref) || byDamage(a, b))],
+    const groups = [['Quelle che hai', cand.filter((w) => o[w.id]).sort((a, b) => (b.class === ref) - (a.class === ref) || byDamage(a, b))],
       [ref ? 'Stessa categoria' : 'Tutte le armi', cand.filter((w) => !o[w.id] && (!ref || w.class === ref))],
       ['Le altre', cand.filter((w) => !o[w.id] && ref && w.class !== ref)]];
     const item = (w) => `<button type="button" class="cmp__opt" data-cmp-add="${esc(w.id)}"><span class="cmp__optimg">${w.image ? thumbImg(w.image, w.imageUrl, 'mini') : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span><span><b>${esc(w.name)}</b><span class="small muted">${esc(classLabel(w))} · danno ${num(w.stats.damage)}</span></span><svg class="cmp__plus" aria-hidden="true"><use href="#i-plus"/></svg></button>`;
@@ -107,7 +109,7 @@ function compareSheet(start, { cat = '' } = {}) {
     body.innerHTML = `<div class="cmp__heads">${ws.map((w, i) => `<div class="cmp__head cmp--${i}">
         <button type="button" class="cmp__x" data-cmp-del="${esc(w.id)}" aria-label="Togli ${esc(w.name)} dal confronto"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
         <a href="#/armi/${esc(w.id)}"><span class="cmp__img">${w.image ? `<img src="${esc(w.image)}" ${w.imageUrl ? `data-fallback="${esc(w.imageUrl)}"` : ''} alt="">` : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span>
-        <b>${esc(shortName(w))}</b><span class="small muted">${esc(w.manufacturer || '')}${o[w.id] ? ' · nell’armadietto' : ''}</span></a></div>`).join('')}
+        <b>${esc(shortName(w))}</b><span class="small muted">${esc(w.manufacturer || '')}${o[w.id] ? ' · ce l’hai' : ''}</span></a></div>`).join('')}
       ${ws.length < CMP_MAX ? `<button type="button" class="cmp__head cmp__addcard ${adding ? 'is-on' : ''}" data-cmp-toggle aria-expanded="${adding}"><span class="cmp__img"><svg aria-hidden="true"><use href="#i-plus"/></svg></span><b>${ws.length ? 'Aggiungi' : 'Scegli un\'arma'}</b><span class="small muted">${ws.length ? `fino a ${CMP_MAX}` : 'per cominciare'}</span></button>` : ''}</div>
       ${adding && ws.length < CMP_MAX ? pickerHtml() : ''}
       ${ws.length === 1 && !adding ? '<p class="cmp__verdict">Aggiungi un\'altra arma per il confronto.</p>' : ''}
@@ -148,14 +150,14 @@ function variantsHtml(it) {
     <p class="source-line">Elenco di <a href="${esc(it.variantsSource || '')}" target="_blank" rel="noopener">IGN</a>; non si modificano e, una volta prese, le hanno sia Jason sia Lucia. ▲▼ rispetto all'arma base; nel gioco sono 130.</p></details>`;
 }
 function detail(it) {
-  const own = progress.isOwned(it.id);
+  const own = progress.isOwned(it.id), fnd1 = own || !!progress.get().checks?.[FOUND + it.id];
   return `
-    ${backLink('/armi' + (it.class && it.class !== 'equipaggiamento' ? '?cat=' + it.class : ''), 'Armi')}
+    ${backLink('/armi', 'Armi')}
     ${hero(it, { kicker: `${(SLICES.find(([k]) => k === it.class) || [])[1] || 'Equipaggiamento'}${it.manufacturer ? ' · ' + it.manufacturer : ''}`, title: it.name, chips: statusChip(it) })}
-    <div class="actions">
-      <button class="btn ${own ? 'btn--accent' : 'btn--solid'} own-btn" type="button" data-own="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-pack"/></svg>${own ? 'Nell’armadietto ✓' : 'Mettila nell’armadietto'}</button>
-      ${hasStats(it) ? `<button class="btn btn--solid" type="button" data-cmp-open="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-compare"/></svg>Confronta</button>` : ''}
-      <button class="btn btn--ghost" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto</button>
+    <div class="actions actions--w">
+      <button class="btn ${fnd1 ? 'btn--accent' : 'btn--ghost'} own-btn" type="button" role="checkbox" aria-checked="${fnd1}" data-found="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-eye"/></svg>${fnd1 ? 'Scoperta ✓' : 'Scoperta'}</button>
+      <button class="btn ${own ? 'btn--accent' : 'btn--ghost'} own-btn" type="button" role="checkbox" aria-checked="${own}" data-own="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-pack"/></svg>${own ? 'Ce l’ho ✓' : 'Ce l’ho'}</button>
+      ${hasStats(it) ? `<button class="icon-btn wcmp-round" type="button" data-cmp-open="${esc(it.id)}" aria-label="Confronta" title="Confronta"><svg aria-hidden="true"><use href="#i-compare"/></svg></button>` : ''}
     </div>
     <div class="prose">${spoiler.wrap(it, `<p class="dropcap">${esc(it.description || 'Scheda in arrivo.')}</p>`)}</div>
     ${extrasHtml(it)}
@@ -174,45 +176,59 @@ export function render(params, query) {
   const it = params.id ? byId(params.id) : null;
   if (it) return { left: '', right: detail(it), show: 'right', accent: section.accent, title: it.name };
   const all = vis(db.weapons);
-  const favs = owned();
+  const favs = owned(), chk = progress.get().checks || {};
   const q = fold(query.q).trim();
   const fnd = armiFound(progress.get());
   const GEAR = { id: 'equip', name: 'Equipaggiamento', classes: ['equipaggiamento'] };
-  const grp = query.gruppo ? [...fnd.map((f) => ({ ...f, id: f.counter.split(':').pop() })), GEAR].find((g) => g.id === query.gruppo && !g.extra) : null;
+  const grp = query.gruppo ? [...fnd.map((f) => ({ ...f, id: f.counter.split(':').pop() })), GEAR].find((g) => g.id === query.gruppo) : null;
   // Riga di un'arma: la scheda a sinistra, a destra il segno «nell'armadietto» (si tocca) 
   const item = (w) => `<div class="row wrow"><a class="wrow__main" href="#/armi/${esc(w.id)}">
       <span class="row__thumb">${w.image ? thumbImg(w.image, w.imageUrl, 'mini') : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span>
       <span><span class="row__title">${esc(w.name)}</span><span class="row__meta">${esc(w.manufacturer || classLabel(w))}${w.realModel ? ' · ' + esc(w.realModel) : ''}${srcBadge(w)}</span></span></a>
-      <button type="button" class="wrow__have ${favs[w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!favs[w.id]}" data-own="${esc(w.id)}" aria-label="Nell'armadietto"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button></div>`;
+      <span class="wrow__marks"><button type="button" class="wrow__have wrow__have--eye ${favs[w.id] || chk[FOUND + w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!(favs[w.id] || chk[FOUND + w.id])}" data-found="${esc(w.id)}" aria-label="Scoperta"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-eye"/></svg></span></button>
+      <button type="button" class="wrow__have ${favs[w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!favs[w.id]}" data-own="${esc(w.id)}" aria-label="Ce l'ho"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button></span></div>`;
   const list = (arr) => arr.map(item).join('');
   const tools = `<div class="wtools"><input class="input" type="search" placeholder="Cerca un'arma…" value="${esc(query.q || '')}" data-weapon-q aria-label="Cerca un'arma" autocomplete="off" autocorrect="off" enterkeyhint="search">
       <button class="btn btn--solid" type="button" data-cmp-open="" data-cmp-cat=""><svg aria-hidden="true"><use href="#i-compare"/></svg>Confronta</button></div>`;
   // Elenco di un gruppo (dal pulsante con le lineette): tutte le armi, divise per tipo, con il segno dell'armadietto
+  // Varianti uniche: tutte quelle che la guida conosce, arma per arma, da spuntare quando le trovi
+  if (grp?.extra && !q) { const ws = all.filter((w) => (w.variants || []).length).sort((a, b) => a.name.localeCompare(b.name, 'it'));
+    const left = `<a class="vback pback" href="#/armi">‹ Armi</a>
+      <header class="ghead phead2" style="--h:0"><h1>${esc(grp.name)}</h1></header>
+      <div class="pbig pbig--tally"><button type="button" data-prog-step="${esc(grp.counter)}" data-d="-1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in meno">−</button><b>${grp.n}<span> / ${grp.total}</span></b><button type="button" data-prog-step="${esc(grp.counter)}" data-d="1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in più">+</button></div><p class="small muted ptally__note">Copia il numero dal menu Progresso, o spunta quelle che trovi.</p>
+      ${ws.map((w) => `<section class="pgroup"><h2 class="pgroup__h"><a href="#/armi/${esc(w.id)}">${esc(w.name)}</a><span>${w.variants.length}</span></h2><ul class="slist">${w.variants.map((v) => { const k = variantKey(w, v), on = !!chk[k];
+        return `<li class="sitem ${on ? 'is-done' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" data-prog-check="${esc(k)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${esc(v.name)}</span>${v.howToGet ? `<span class="srow__todo">${esc(v.howToGet)}</span>` : ''}</span></button></li>`; }).join('')}</ul></section>`).join('')}`;
+    return { left, right: '', show: 'left', accent: section.accent, title: grp.name, fromTop: true }; }
   if (grp && !q) { const ws = all.filter((w) => grp.classes.includes(w.class)); const have = ws.filter((w) => favs[w.id]).length;
     const left = `<a class="vback pback" href="#/armi">‹ Armi</a>
-      <header class="ghead phead2" style="--h:0"><h1>${esc(grp.name)}</h1><span class="phead2__n"><b>${have}</b> / ${ws.length}</span></header>
-      <p class="lede">Tocca il cerchio per metterla nel tuo armadietto.</p>
+      <header class="ghead phead2" style="--h:0"><h1>${esc(grp.name)}</h1></header>
+      ${grp.counter ? `<div class="pbig pbig--tally"><button type="button" data-prog-step="${esc(grp.counter)}" data-d="-1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in meno">−</button><b>${grp.n}<span> / ${grp.total}</span></b><button type="button" data-prog-step="${esc(grp.counter)}" data-d="1" data-max="${grp.total}" data-min="${grp.min}" aria-label="Uno in più">+</button></div><p class="small muted ptally__note">Scoperte: copia il numero dal menu Progresso.</p>` : ''}
+      <p class="wlegend"><span><svg aria-hidden="true"><use href="#i-eye"/></svg>scoperta</span><span><svg aria-hidden="true"><use href="#i-check"/></svg>ce l'ho</span></p>
       ${grp.classes.map((c) => { const l = ws.filter((w) => w.class === c).sort((a, b) => a.name.localeCompare(b.name, 'it')); return l.length ? `<section class="pgroup">${grp.classes.length > 1 ? `<h2 class="pgroup__h">${esc(classLabel(l[0]))}<span>${l.length}</span></h2>` : ''}<div class="wlist">${list(l)}</div></section>` : ''; }).join('')}`;
-    return { left, right: '', show: 'left', accent: section.accent, title: grp.name }; }
+    return { left, right: '', show: 'left', accent: section.accent, title: grp.name, fromTop: true }; }
   const found = q ? all.filter((w) => fold(`${w.name} ${w.manufacturer || ''} ${w.realModel || ''} ${classLabel(w)}`).includes(q)) : [];
   const mine = all.filter((w) => favs[w.id] && w.class !== 'equipaggiamento').sort((a, b) => a.name.localeCompare(b.name, 'it'));
   const base = fnd.filter((x) => !x.extra);
   const left = `<a class="vback pback" href="#/progressi">‹ Progressi</a>${sectionHead(section, `${base.reduce((a, x) => a + x.n, 0)} / ${base.reduce((a, x) => a + x.total, 0)} scoperte`)}
     ${q ? `${tools}<div class="wheel-panel wresults"><span class="kicker kicker--accent">${found.length === 1 ? '1 arma trovata' : `${found.length} armi trovate`}</span>
         ${list(found) || `<p class="muted small">Niente con «${esc(query.q)}». Si cerca nel nome, nel produttore e nella categoria.</p>`}</div>`
-    : `<section class="wfound"><h2 class="pgroup__h">Scoperte<span>dal menu Progresso del gioco</span></h2><div class="cstats" style="--h:0">${fnd.map((x) => `<div class="cstat"><span class="cstat__name">${esc(x.name)}</span><span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(x.counter)}" data-d="-1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in meno">−</button><b>${x.n}<span> / ${x.total}</span></b><button type="button" data-prog-step="${esc(x.counter)}" data-d="1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in più">+</button></span>${x.extra ? '<span></span>' : `<a class="ptile3__i ptile3__list wfound__list" href="#/armi?gruppo=${esc(x.counter.split(':').pop())}" aria-label="Apri l'elenco: ${esc(x.name)}"><svg aria-hidden="true"><use href="#i-more"/></svg></a>`}</div>`).join('')}</div></section>
+    : `<section class="wfound"><h2 class="pgroup__h">Scoperte<span>copia i numeri dal menu Progresso</span></h2><div class="cstats" style="--h:0">${fnd.map((x) => `<div class="cstat">${0 ? '' : `<a class="cstat__name wfound__open" href="#/armi?gruppo=${esc(x.counter.split(':').pop())}"><svg aria-hidden="true"><use href="#i-list"/></svg>${esc(x.name)}</a>`}<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(x.counter)}" data-d="-1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in meno">−</button><b>${x.n}<span> / ${x.total}</span></b><button type="button" data-prog-step="${esc(x.counter)}" data-d="1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in più">+</button></span></div>`).join('')}</div></section>
     ${tools}
     <section class="wlocker"><h2 class="pgroup__h wzaino__h">Il tuo armadietto<span>${mine.length}</span></h2>
-      <p class="lede">Le armi che hai davvero, come nell'armadietto di Ammu-Nation. Lo vedi solo tu.</p>
-      ${mine.length ? `<div class="wlist">${list(mine)}</div>` : '<p class="muted small">Ancora vuoto. Apri un elenco dal pulsante con le lineette e tocca il cerchio accanto alle armi che hai.</p>'}
+      ${mine.length ? `<div class="wlist">${list(mine)}</div>` : '<p class="muted small">Vuoto, come appena usciti di galera. Apri un elenco qui sopra e segna i ferri che hai.</p>'}
       <a class="pcf__link" href="#/armi?gruppo=equip">Equipaggiamento ›</a></section>`}`;
-  return { left, right: '', show: 'left', accent: section.accent, title: 'Armi' };
+  return { left, right: '', show: 'left', accent: section.accent, title: 'Armi', fromTop: true };
 }
 
 export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
     const f = e.target.closest('[data-own]');
-    if (f && location.hash.startsWith('#/armi')) { progress.toggleOwned(f.dataset.own); rerender(); return; }
+    // «Ce l'ho» vuol dire anche scoperta; togliere «Scoperta» toglie anche «Ce l'ho»
+    if (f && location.hash.startsWith('#/armi')) { const id = f.dataset.own; progress.toggleOwned(id); if (progress.isOwned(id)) progress.update((s) => { s.checks = s.checks || {}; s.checks[FOUND + id] = true; }); rerender(); return; }
+    const fd = e.target.closest('[data-found]');
+    if (fd) { const id = fd.dataset.found, on = progress.isOwned(id) || !!progress.get().checks?.[FOUND + id];
+      if (on && progress.isOwned(id)) progress.toggleOwned(id);
+      progress.update((s) => { s.checks = s.checks || {}; if (on) delete s.checks[FOUND + id]; else s.checks[FOUND + id] = true; }); rerender(); return; }
     const c = e.target.closest('[data-cmp-open]');
     if (c) {
       e.preventDefault();

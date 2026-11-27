@@ -3,7 +3,7 @@ import { db } from '../data.js';
 import { esc } from '../ui/dom.js';
 import { sectionHead, sectionOf } from './shared.js';
 
-const section = { ...sectionOf('meccaniche'), title: 'Comandi', tagline: 'Ogni tasto, situazione per situazione' };
+const section = { ...sectionOf('meccaniche'), title: 'Comandi', tagline: 'Che tasto era? Eccolo' };
 const EMOJI = { 'A piedi': '🚶', 'Corpo a corpo': '🥊', 'Armi e mira': '🎯', 'In auto': '🚗', 'Moto e bici': '🏍️', 'Barche e acqua': '🚤', 'Aerei ed elicotteri': '🚁', 'Paracadute e nuoto': '🪂', Partner: '🤝', 'Telefono e WAiNK': '📱', Mappa: '🗺️', 'Attività': '🎳', 'Menu e foto': '📸', 'Impostazioni utili': '⚙️' };
 const FACE = { '○': 'o', '△': 't', '□': 'q', '✕': 'x' };
 const KEY = /(○|△|□|✕|\bX\b|\b[LR][123]\b|↑|↓|←|→|Touchpad|Options|[Ll]evetta sinistra|[Ll]evetta destra|[Ll]evette)/g;

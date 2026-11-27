@@ -138,7 +138,7 @@ export function renderMondo(params, query = {}) {
     body = keys.map((k) => `<div class="acc mondo-cat"><button class="acc__btn mondo-cat__btn" type="button"><span class="group-head__emoji" aria-hidden="true">${EMOJI[k] || '•'}</span><span class="mondo-cat__text"><b>${esc(k)}</b></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button><div class="acc__body"><div class="brandgrid brandgrid--compact">${[...groups[k]].sort(byName).map(brandCard).join('')}</div></div></div>`).join('');
   }
   const left = `${sectionHead(secM, `${all.length} voci`)}
-    <p class="lede">Marchi, app, gang, polizia, TV: tutto ciò che fa di Leonida un posto vero.</p>
+    <p class="lede">Tutto quello che rende Leonida un posto vero. O quasi.</p>
     <input class="input" type="search" placeholder="Cerca un marchio, un locale, un'app…" value="${esc(query.q || '')}" data-mondo-q aria-label="Cerca nel Mondo" style="margin-bottom:var(--s-3)">
     ${body}`;
   return { left, right: '', show: 'left', accent: secM.accent, title: 'Mondo' };

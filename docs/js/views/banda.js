@@ -68,7 +68,7 @@ export function render() {
       <span class="brow__who"><span class="brow__name"><b>${esc(r.nick)}</b>${r.sei_tu ? '<span class="chip chip--tu">tu</span>' : ''}${criminale.tag(crimeOf(r))}${fin(r.s) ? '<span class="chip chip--fine">🏁 Storia finita</span>' : ''}</span><span class="small muted">${fin(r.s) ? '' : r.s.cap ? `Capitolo ${r.s.cap} · ` : 'Non ha ancora iniziato · '}🏆 ${r.s.tro}/${r.s.troTot}${hoursOf(r) ? ` · ${hoursOf(r)} h di gioco` : ''} · aggiornato ${esc(when(r.aggiornato))}</span>${bar(r.s.pct, 100)}</span>
       <span class="brow__pct">${pctLabel(r.s.pct)}%</span></button>`).join('');
   const left = `${head}
-    <div class="binfo"><p class="lede">Chi è più avanti? Tocca un amico per confrontarti.</p><button type="button" class="info-btn" data-banda-info aria-label="Come si calcola la percentuale">i</button></div>
+    <div class="binfo"><p class="lede">Tocca un socio e guarda chi ha combinato di più.</p><button type="button" class="info-btn" data-banda-info aria-label="Come si calcola la percentuale">i</button></div>
     ${!nick ? `<p class="callout small">Scegli un nick in <a href="#/impostazioni">Impostazioni › Profilo</a>, così gli altri ti riconoscono.</p>` : ''}
     ${off ? `<p class="callout small">Non sei visibile nella banda: lo cambi in <a href="#/impostazioni">Impostazioni › Profilo</a>.</p>` : ''}
     ${error ? `<p class="callout callout--warn small">${esc(error)}</p>` : ''}

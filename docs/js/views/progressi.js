@@ -153,7 +153,7 @@ function page(n) {
     // Elenchi lunghi (carte, esplorazione, acrobazie): si conta con − e +, l'elenco resta dietro il pulsante in alto
     if (c.tally) return `<div class="scat ptile3 ptile3--act ${done ? 'is-full' : ''}" style="--h:${hueOf(n, k++)}">
         <span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '⭐')}</span>${cupMark(c.trophies, st)}
-        <a class="ptile3__i ptile3__list" href="#/progressi/${esc(n.id)}/${esc(c.id)}" aria-label="Apri l'elenco"><svg aria-hidden="true"><use href="#i-more"/></svg></a>
+        <a class="ptile3__i ptile3__list" href="#/progressi/${esc(n.id)}/${esc(c.id)}" aria-label="Apri l'elenco"><svg aria-hidden="true"><use href="#i-list"/></svg></a>
         <span class="scat__name">${esc(c.name)}</span>
         ${stepper(c.tally, r.done, r.total, r.ticked)}</div>`;
     const ops = c.items?.some((i) => i.found) ? c.items : null;
@@ -209,7 +209,7 @@ function sheet(n, c) {
         return `<li class="sitem op ${on ? 'is-done' : ''}"><span class="op__name">${esc(i.name)}</span><span class="op__btns"><button type="button" class="cpill ${fo ? 'is-on' : ''}" role="checkbox" aria-checked="${fo}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="found"><svg aria-hidden="true"><use href="#i-check"/></svg>Scoperta</button><button type="button" class="cpill ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="done"><svg aria-hidden="true"><use href="#i-check"/></svg>Smantellata</button></span></li>`; }).join('')}</ul>`; }
   else if (c.items) body = `<ul class="slist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met]; return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name)); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
-    body = `${c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Conta con − e +, come nel menu del gioco. L'elenco sotto è per chi vuole sapere dove sono.</p>` : ''}<ul class="slist">${listOf(c.list).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), x.directions || '', x.id)).join('')}</ul>`; }
+    body = `${c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}<ul class="slist">${listOf(c.list).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), x.directions || '', x.id)).join('')}</ul>`; }
   const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
   const face = c.single?.met ? byId(c.single.met) : null;
   return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a>
