@@ -97,7 +97,9 @@
       "example": false,
       "updatedAt": "2026-11-19",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
-      "total": 15
+      "total": 15,
+      "totalGame": 5,
+      "totalNote": "Il menu conta 5 auto; le voci sono i rottami di 4 auto (campo `car`); la quinta, Born Free Deviant, non ha ancora rottami nei dati."
     },
     {
       "id": "cat-rifugi",
@@ -268,7 +270,8 @@
       "moreSources": [
         "https://gta.wiki/w/100%25_Completion_in_GTA_VI",
         "https://www.gamesource.it/trucchi/gta-6-guida-100-percento-checklist/"
-      ]
+      ],
+      "totalGame": 2
     },
     {
       "id": "cat-stili",
@@ -1309,7 +1312,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-28",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chihuahua.jpg",
       "group": "domestici",
       "emoji": "🐕",
@@ -1476,7 +1479,9 @@
         "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/",
         "https://gta.wiki/w/Animals_in_GTA_VI"
       ],
-      "gameGroup": "cani-gatti"
+      "gameGroup": "cani-gatti",
+      "menu": false,
+      "menuNote": "Voce di gruppo (più razze): nel menu contano le singole razze."
     },
     {
       "id": "col-fauna-gatto",
@@ -1491,7 +1496,7 @@
       "sourceUrl": "https://gtabase.com/gta-6/animals/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-28",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chat.jpg",
       "group": "domestici",
       "emoji": "🐈",
@@ -1609,7 +1614,9 @@
           "note": "Pelo lungo e folto, carattere tranquillo: il gatto dei padroni con gusti di lusso"
         }
       ],
-      "gameGroup": "cani-gatti"
+      "gameGroup": "cani-gatti",
+      "menu": false,
+      "menuNote": "Voce di gruppo: nel menu contano i singoli gatti."
     },
     {
       "id": "col-fauna-fenicottero",
@@ -2689,7 +2696,7 @@
       "sourceUrl": "https://vice-central.com/tous-les-animaux-de-gta-vi-la-faune-de-leonida-recensee/#habitat-le-monde-marin",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-07",
+      "updatedAt": "2026-11-28",
       "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-activite-plongee-hd.jpg",
       "group": "marini",
       "emoji": "🐠",
@@ -2712,7 +2719,9 @@
         "dis-keys"
       ],
       "protectedReal": "no",
-      "gameGroup": "acquatici"
+      "gameGroup": "acquatici",
+      "menu": false,
+      "menuNote": "Voce di gruppo: nel menu contano le singole specie."
     },
     {
       "id": "col-fauna-conigli",
@@ -6061,8 +6070,10 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
-      "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+      "menu": false,
+      "menuNote": "Seconda locandina della stessa playlist: nel menu la playlist vale 1."
     },
     {
       "id": "col-playlist-3",
@@ -6074,8 +6085,10 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
-      "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+      "menu": false,
+      "menuNote": "Terza locandina della stessa playlist: nel menu la playlist vale 1."
     },
     {
       "id": "col-playlist-4",
@@ -6087,8 +6100,10 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
-      "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+      "menu": false,
+      "menuNote": "Quarta locandina della stessa playlist: nel menu la playlist vale 1."
     },
     {
       "id": "col-playlist-5",
@@ -7163,7 +7178,8 @@
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
-      ]
+      ],
+      "car": "'70 Riata"
     },
     {
       "id": "col-wyman-2",
@@ -7179,7 +7195,8 @@
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
-      ]
+      ],
+      "car": "'70 Riata"
     },
     {
       "id": "col-wyman-3",
@@ -7195,7 +7212,8 @@
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
-      ]
+      ],
+      "car": "'67 Transgressor"
     },
     {
       "id": "col-wyman-4",
@@ -7211,7 +7229,8 @@
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
-      ]
+      ],
+      "car": "'67 Transgressor"
     },
     {
       "id": "col-wyman-5",
@@ -7227,7 +7246,8 @@
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
-      ]
+      ],
+      "car": "Reynolds Kit Car"
     },
     {
       "id": "col-canestri-4",
@@ -18315,7 +18335,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "'67 Transgressor"
     },
     {
       "id": "col-wyman-7",
@@ -18328,7 +18349,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "'70 Riata"
     },
     {
       "id": "col-wyman-8",
@@ -18341,7 +18363,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "'64 Mamba GT"
     },
     {
       "id": "col-wyman-9",
@@ -18354,7 +18377,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "'64 Mamba GT"
     },
     {
       "id": "col-wyman-10",
@@ -18367,7 +18391,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "'64 Mamba GT"
     },
     {
       "id": "col-wyman-11",
@@ -18380,7 +18405,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "'64 Mamba GT"
     },
     {
       "id": "col-wyman-12",
@@ -18393,7 +18419,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "Reynolds Kit Car"
     },
     {
       "id": "col-wyman-13",
@@ -18406,7 +18433,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "Reynolds Kit Car"
     },
     {
       "id": "col-wyman-14",
@@ -18419,7 +18447,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "Reynolds Kit Car"
     },
     {
       "id": "col-wyman-15",
@@ -18432,7 +18461,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "car": "Reynolds Kit Car"
     },
     {
       "id": "col-relitti-1",
@@ -22235,14 +22265,16 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-28",
       "treasures": [
         "Ancient Bracelet",
         "Ancient Ingot",
         "Avian Plate",
         "Golden Fish",
         "Lover's Grail"
-      ]
+      ],
+      "menu": false,
+      "menuNote": "Sito d'immersione di Kenton: nel menu non conta tra le Scoperte subacquee (33)."
     },
     {
       "categoryId": "cat-relitti",
@@ -22258,7 +22290,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-28",
       "treasures": [
         "Astrolabe",
         "Captain's Whistle",
@@ -22266,7 +22298,9 @@
         "Ivory Sundial",
         "Naval Hourglass",
         "Pirate's Buckle"
-      ]
+      ],
+      "menu": false,
+      "menuNote": "Sito d'immersione di Kenton: nel menu non conta tra le Scoperte subacquee (33)."
     },
     {
       "categoryId": "cat-fauna",
@@ -22770,7 +22804,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-11-28",
       "actions": [
         "Studiare"
       ],
@@ -22784,7 +22818,9 @@
       "sourceUrl": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "habitat": "Sud di Leonida",
       "protectedReal": "no (specie introdotta)",
-      "gameGroup": "uccelli"
+      "gameGroup": "uccelli",
+      "menu": false,
+      "menuNote": "Non è tra i 255 animali del menu."
     },
     {
       "categoryId": "cat-fauna",
