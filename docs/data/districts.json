@@ -2477,8 +2477,10 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-altri-criminali"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-altri-criminali",
+          "valuables": 1,
+          "valuablesNote": "una sola fonte (PowerPyx): da confermare nel gioco"
         },
         {
           "id": "poi-banca-lombank-peacock-bay",
@@ -4587,8 +4589,10 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-final-chapter"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-final-chapter",
+          "valuables": 3,
+          "valuablesNote": "una sola fonte (PowerPyx): da confermare nel gioco"
         },
         {
           "id": "poi-banca-druthers-state-bank",
@@ -5293,7 +5297,7 @@
         },
         {
           "id": "poi-gang-exotic-animals-front",
-          "name": "Exotic Animals Front",
+          "name": "Facciata per il traffico di animali esotici",
           "kind": "Operazione di gang",
           "description": "Key Lento, nel retro del Three Sheets Liquor: il commesso è distratto da qualcosa dietro. Traffico di animali esotici. Bottino 5.000–7.000 $. Banda: Altri criminali.\n\nIGN: il bottino in contanti è di 1.366 $, dentro la grata del condotto d'aria. Fai prima la commissione di Shirley: dopo la sparatoria il negozio resta chiuso per un po'.",
           "status": "verificato",
@@ -5302,11 +5306,14 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Exotic_Animals_Front"
           ],
-          "gang": "brd-altri-criminali"
+          "gang": "brd-altri-criminali",
+          "nameEn": "Exotic Animals Front",
+          "valuables": 1,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-banca-fleeca-key-lento",
@@ -5887,11 +5894,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Fishing_Shacks"
           ],
-          "gang": "brd-kingfishers"
+          "gang": "brd-kingfishers",
+          "valuables": 1,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-gang-sunrise-rv-park",
@@ -5908,11 +5917,17 @@
           ],
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Sunrise_RV_Park"
           ],
-          "gang": "brd-kingfishers"
+          "gang": "brd-kingfishers",
+          "valuables": 3,
+          "valuablesList": [
+            "Cassaforte con contanti: nell'ufficio, primo edificio a sinistra entrando dal cancello",
+            "Cassaforte grande con contanti: nel capannone sul molo, a sud",
+            "Revolver unico Kingfisher Akulus: sul letto del camper arancione e bianco, appena a nord del molo"
+          ]
         },
         {
           "id": "poi-gang-palmer-fishing-warehouse",
@@ -5925,8 +5940,10 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-la-polilla-negra"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-la-polilla-negra",
+          "valuables": 3,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-gang-gas-station-meth-front",
@@ -6091,11 +6108,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
           ],
-          "gang": "brd-altri-criminali"
+          "gang": "brd-altri-criminali",
+          "valuables": 3,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-gang-manatee-motel",
@@ -6108,11 +6127,16 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Manatee_Motel"
           ],
-          "gang": "brd-kingfishers"
+          "gang": "brd-kingfishers",
+          "valuables": 2,
+          "valuablesList": [
+            "Cassaforte con contanti: edificio principale, a destra della scritta «SPEED LIVE»",
+            "Fucile di precisione unico Kingfisher Laird 350: edificio principale, a sinistra della scritta"
+          ]
         },
         {
           "id": "poi-sahara-network-data-center",
@@ -6196,11 +6220,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.gtasixmap.com/guides/gang-hideouts"
           ],
-          "gang": "brd-la-polilla-negra"
+          "gang": "brd-la-polilla-negra",
+          "valuables": 4,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-gang-mill-station-radar-base",
@@ -6883,11 +6909,17 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Kingpin_Bowling"
           ],
-          "gang": "brd-kolts-associates"
+          "gang": "brd-kolts-associates",
+          "valuables": 3,
+          "valuablesList": [
+            "Cassaforte con contanti: ufficio sul retro, nel corridoio a nord-est",
+            "Fucile a pompa unico Gutterball Moreland 850: sul tavolo nell'angolo nord-est",
+            "Orologio di lusso Crowex Octane «Orca»: nella stanza sul lato sud-est"
+          ]
         },
         {
           "id": "poi-gang-june-warehouse",
@@ -6917,11 +6949,17 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/La_Cascara_Motel"
           ],
-          "gang": "brd-kolts-associates"
+          "gang": "brd-kolts-associates",
+          "valuables": 3,
+          "valuablesList": [
+            "Vapid Firebug Dominator (veicolo di spicco): parcheggiata davanti, sul lato est",
+            "Cassaforte grande con contanti: all'ultimo piano",
+            "Mitra unico Scrapper VF5C: all'ultimo piano, subito dopo la cassaforte"
+          ]
         },
         {
           "id": "poi-gang-brooks-boatworks",
@@ -6934,11 +6972,18 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Brooks_Boatworks"
           ],
-          "gang": "brd-kolts-associates"
+          "gang": "brd-kolts-associates",
+          "valuables": 4,
+          "valuablesList": [
+            "Cassaforte grande con contanti: al piano di sopra del magazzino principale",
+            "Cassaforte piccola con contanti: nell'edificio verde di legno a ovest",
+            "Vapid Smuggler Caracara (veicolo di spicco): davanti all'edificio verde; conta solo se ci sali",
+            "Fucile d'assalto unico Clunker 556: nell'edificio a est"
+          ]
         },
         {
           "id": "poi-gang-covo-di-port-gellhorn",
@@ -6951,11 +6996,13 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-19",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
           ],
-          "gang": "brd-kolts-associates"
+          "gang": "brd-kolts-associates",
+          "valuables": 2,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-gang-backroom-weed-front",
@@ -6968,11 +7015,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Backroom_Weed_Front"
           ],
-          "gang": "brd-altri-criminali"
+          "gang": "brd-altri-criminali",
+          "valuables": 1,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-smash-avery-pawn",
@@ -7557,8 +7606,10 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-final-chapter"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-final-chapter",
+          "valuables": 1,
+          "valuablesNote": "una sola fonte (PowerPyx): da confermare nel gioco"
         },
         {
           "id": "poi-banca-shorefront-ambrosia",
@@ -10070,11 +10121,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-19",
+          "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Nova_Auto_Junkyard"
           ],
-          "gang": "brd-m7"
+          "gang": "brd-m7",
+          "valuables": 3,
+          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
         },
         {
           "id": "poi-prestiti-quick-buck-hamlet",
