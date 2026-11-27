@@ -40,7 +40,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova grafica-53';
+window.__LEONIDA_VERSION__ = 'prova grafica-54';
 
 const $ = (id) => document.getElementById(id);
 // iPhone/iPad: classe «ios» sulla pagina, per togliere gli effetti che su Safari costano centinaia di MB (29/11)
@@ -396,7 +396,7 @@ async function checkUpdate() {
 (async function main() {
   await progress.init();
   applyTheme();
-  cloud.start({ applied: () => { progressi.migrate(); applyTheme(); currentRender?.(); } });
+  cloud.start({ applied: () => { progressi.migrate(); veicoli.migrate(); applyTheme(); currentRender?.(); } });
   startPosture();
   try {
     await loadAll();
@@ -405,7 +405,7 @@ async function checkUpdate() {
     return;
   }
   if (prova.PROVA) { await progress.importState(prova.state(progress.get())); document.documentElement.dataset.prova = '1'; }   // ?prova: giocatore finto, niente di vero viene toccato
-  progressi.migrate();
+  progressi.migrate(); veicoli.migrate();
   buildIndex();
   bindGlobal();
   router.start(render);

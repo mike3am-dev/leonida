@@ -30,7 +30,10 @@ function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
   side().filter((x) => x.actId === 'act-1').slice(0, s).forEach((x, i) => { st.missions[x.id] = { state: 'completata', at: ago(20 + i * 7), extras: {} }; });
   tro.forEach((id, i) => { st.trophies[id] = ago(30 + i * 20); });
   (db.collectibles || []).filter((_, i) => i % Math.round(60 / extra) === 0).forEach((c, i) => { st.collectibles[c.id] = ago(4 + i); });
-  (db.vehicles || []).filter((_, i) => i % Math.round(70 / extra) === 0).forEach((v) => { st.owned[v.id] = ago(40); });
+  // Veicoli, come in una partita vera: una ventina scoperti in giro, tre parcheggiati nel garage, i contatori un po' più avanti
+  st.checks['veh:v2'] = true;
+  (db.vehicles || []).filter((v) => v.class !== 'fuori-elenco').filter((_, i) => i % Math.round(28 / extra) === 0).forEach((v, k) => { st.checks['veh:' + v.id] = ago(40); if (k % 7 === 2) st.owned[v.id] = ago(30); });
+  st.counters['prog:veicoli:auto'] = 14 * extra; st.counters['prog:veicoli:speciali'] = 6 * extra;
   // Armi, come in una partita vera a metà capitolo 1: nell'armadietto due pistole, un fucile a pompa, una mitraglietta e un'arma bianca;
   // scoperte di più (anche quelle raccolte e poi lasciate), con qualche variante
   const pick = (cls, n) => (db.weapons || []).filter((w) => w.class === cls).slice(0, n).forEach((w) => { st.owned[w.id] = ago(40); });
