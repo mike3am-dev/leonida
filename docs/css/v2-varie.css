@@ -96,3 +96,12 @@ span.wfound__open { padding-left: 30px; }
 .actions--w2 { grid-template-columns: 1fr 1fr; }
 .whead--legend { justify-content: flex-end; min-height: 0; margin: var(--s-2) 0 0; }
 .whead .pstep--tile { flex: none; width: 150px; }
+/* Impostazioni snellite (28/11) */
+.setmore > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 44px; }
+.setmore > summary::-webkit-details-marker { display: none; }
+.setmore > summary::after { content: "+"; font: 400 var(--fs-lg) var(--font-text); color: var(--ink-3); }
+.setmore[open] > summary::after { content: "−"; }
+/* Veicoli a caselle (28/11): foto della classe nel tondo */
+.vtile__face { display: block; overflow: hidden; padding: 0; }
+.vtile__face img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vtiles { margin-bottom: var(--s-4); }

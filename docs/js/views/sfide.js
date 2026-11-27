@@ -1,5 +1,5 @@
 /**
- * Sfide: le 80 sfide del gioco (Progressi › Sfide), 8 categorie da 10. Sezione propria dal 25/11 (Mike: «non nel manuale, nessuno le cercherebbe lì»).
+ * Sfide: le 80 sfide del gioco (Progresso › Sfide), 8 categorie da 10. Sezione propria dal 25/11 (Mike: «non nel manuale, nessuno le cercherebbe lì»).
  * Dati: activities.json → voci con `challenges` (id, name, todo), `short`, `emoji`, `hue`, `milestones` (premi a 5 e a 10).
  * I traguardi generali (trofeo, 100%, jet) stanno nella voce con `challengeHub` (`goals`). Le spunte sono `progress.checks['sfida:<categoria>:<sfida>']`.
  */
@@ -32,7 +32,7 @@ function goalsHtml(done, total) {
 function index() {
   const cs = categories(), { done, total } = counts();
   if (!cs.length) return `${sectionHead(section)}<div class="placeholder"><strong>Nessuna sfida ancora</strong>L'elenco non si è caricato. Chiudi e riapri la guida.</div>`;
-  return `<a class="vback pback" href="#/progressi">‹ Progressi</a>${sectionHead(section, `${done} / ${total} fatte`)}
+  return `<a class="vback pback" href="#/progressi">‹ Progresso</a>${sectionHead(section, `${done} / ${total} fatte`)}
     ${goalsHtml(done, total)}
     <div class="scats">${cs.map((c) => { const n = doneIn(c), t = c.challenges.length; return `<a class="scat ${n >= t ? 'is-full' : ''}" href="#/sfide/${esc(c.id)}" style="--h:${Number(c.hue) || 0}">
         <span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '🎯')}</span>
@@ -40,7 +40,7 @@ function index() {
         <span class="scat__name">${esc(c.short || c.name)}</span>
         ${bar(n, t, (c.milestones || []).map((m) => m.at).filter((m) => m < t))}
         <span class="scat__prizes">${(c.milestones || []).map((m) => `<span class="${n >= m.at ? 'is-on' : ''}"><i>${m.at}</i>${esc(m.text)}</span>`).join('')}</span></a>`; }).join('')}</div>
-    ${hub().description ? `<p class="small muted" style="margin-top:var(--s-4)">${esc(hub().description)} Nel gioco le trovi in Progressi › Sfide.</p>` : ''}`;
+    ${hub().description ? `<p class="small muted" style="margin-top:var(--s-4)">${esc(hub().description)} Nel gioco le trovi in Progresso › Sfide.</p>` : ''}`;
 }
 
 function detail(c) {

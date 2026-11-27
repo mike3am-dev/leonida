@@ -20,11 +20,11 @@ export function render() {
     <button class="switch" role="switch" aria-checked="${!!s[key]}" data-switch="${key}" aria-label="${esc(label)}"></button></div>`;
   const can = [
     ['🎯', 'Missioni', 'Cosa fare, passo passo. E cosa non perderti prima che il capitolo si chiuda.', 330],
-    ['📊', 'Progressi', 'Lo stesso menu del gioco: spunti, conti e punti dritto al 100%.', 265],
+    ['📊', 'Progresso', 'Il menu del gioco, uguale: armi, veicoli, bande, rapine. Copi i numeri e punti al 100%.', 265],
     ['😈', 'Profilo criminale', 'Che tipo sei con Jason, che tipo con Lucia. E quante ore ci hai buttato.', 10],
     ['🤝', 'Banda', 'Classifica, confronto con gli amici e avvisi quando qualcuno si muove.', 175],
     ['📸', 'Scatti', 'Carica le tue foto migliori. Se è spoiler, resta sfocata.', 40],
-    ['🏆', 'Trofei e Guida', 'Platino, trucchi, mappa, armi e veicoli: tutto a portata di pollice.', 210],
+    ['🏆', 'Trofei e Guida', 'Platino, mappa, trucchi e tutti i comandi: a portata di pollice.', 210],
   ];
   const left = `<header class="chapter-head"><span class="kicker">Prima di partire</span><h1>Benvenuto a Leonida</h1>
       <p class="lede">Tu giochi, lei tiene i conti. Senza rovinarti la storia.</p></header>

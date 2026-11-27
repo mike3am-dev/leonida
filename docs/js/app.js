@@ -70,7 +70,7 @@ function navHtml(activePath, forRail) {
     // Telefono: cinque voci fisse (dal 25/11). «Game» raccoglie le sezioni del gioco (pagina a tasselli), «Progressi» sta in mezzo:
     // è dove si compila quello che si è fatto, con il gioco aperto davanti; «Social» è La banda con gli Scatti
     const four = [['/', 'home', 'Gioca', activePath === '/'], ['/game', 'meccaniche', 'Guida', game.isGamePath(activePath) && !progressi.isProgressPath(activePath, true)],
-      ['/progressi', 'progressi', 'Progressi', progressi.isProgressPath(activePath, true)],
+      ['/progressi', 'progressi', 'Progresso', progressi.isProgressPath(activePath, true)],
       ['/banda', 'banda', 'Banda', activePath.startsWith('/banda') || activePath.startsWith('/scatti')], ['/news', 'news', 'Novità', activePath.startsWith('/news')]];
     return four.map(([path, icon, label, on]) => `<a class="tab tab--four ${path === '/' ? 'tab--home' : ''}" href="#${path}" ${on ? 'aria-current="page"' : ''}><span class="tab__pill"><svg aria-hidden="true"><use href="#n-${icon}"/></svg></span><span>${label}</span></a>`).join('');
   }
@@ -123,7 +123,7 @@ function gameBack(path) {
   const prog = progressi.isProgressPath(path, true) && path !== '/progressi';
   const show = !isOpen() && (prog || (path !== '/game' && game.isGamePath(path)));
   if (show && !b) { b = document.createElement('a'); b.className = 'mh-back'; mh.prepend(b); }
-  if (b && show) { b.href = prog ? '#/progressi' : '#/game'; b.innerHTML = `<svg aria-hidden="true"><use href="#i-back"/></svg><span>${prog ? 'Progressi' : 'Guida'}</span>`; }
+  if (b && show) { b.href = prog ? '#/progressi' : '#/game'; b.innerHTML = `<svg aria-hidden="true"><use href="#i-back"/></svg><span>${prog ? 'Progresso' : 'Guida'}</span>`; }
   if (b) b.hidden = !show;
   mh.classList.toggle('has-back', show);
 }
