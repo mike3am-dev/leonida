@@ -132,4 +132,6 @@ html[data-posture="closed"] .sitem.op { grid-template-columns: minmax(0, 1fr); }
 .back-link { font-weight: 600; color: var(--ink-2); gap: 0; min-height: 40px; }
 .back-link svg { display: none; }
 .back-link::before { content: "‹\00a0"; }
-/* Pulsanti pieni colorati: testo sempre scuro (il bianco su rosa si leggeva peggio ed era usato solo in due punti) */
+/* Pulsanti pieni: sul rosa il testo è BIANCO (Mike, 28/11) */
+.btn--accent { color: #fff; }   /* l'accento dei pulsanti è sempre il rosa: `:root { --accent }` in tokens.css vince sulle sezioni */
+.btn--accent svg { color: inherit; }

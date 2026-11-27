@@ -1787,7 +1787,7 @@ body.has-map-full .masthead, body.has-map-full .tabbar, body.has-map-full #follo
 .passed { margin: var(--s-4) 0; padding: var(--s-4); border-radius: var(--radius); background: #120c18; color: #fff; text-align: center; box-shadow: 0 0 0 1px rgba(255,61,139,.35), 0 10px 30px rgba(18,12,24,.35); }
 .passed__title { display: block; font-family: var(--font-gta); font-size: 2.3rem; line-height: 1; color: #ffd166; text-shadow: 0 2px 0 #7a4a00, 0 0 18px rgba(255,209,102,.45); margin-bottom: var(--s-3); }
 .passed .actions { justify-content: center; }
-.passed .btn--solid { background: #ff3d8b; border-color: #ff3d8b; color: #120c14; }
+.passed .btn--solid { background: #ff3d8b; border-color: #ff3d8b; color: #fff; }
 .passed .btn--ghost { color: #fff; border-color: rgba(255,255,255,.3); }
 .passed__more { margin: var(--s-2) 0 0; font-size: var(--fs-sm); color: rgba(255,255,255,.6); }
 .passed .linkbtn { color: rgba(255,255,255,.7); }
@@ -1822,7 +1822,7 @@ body.has-map-full .masthead, body.has-map-full .tabbar, body.has-map-full #follo
 .tro-hint__row .pq__chip { flex: none; }
 .tro-hint .linkbtn { color: #ff7ab0; }
 .tro-hint__more { color: rgba(255,255,255,.6); margin: 2px 0 0 42px; }
-.btn--neon { background: #ff3d8b; border-color: #ff3d8b; color: #120c14; box-shadow: 0 0 18px rgba(255,61,139,.55); }
+.btn--neon { background: #ff3d8b; border-color: #ff3d8b; color: #fff; box-shadow: 0 0 18px rgba(255,61,139,.55); }
 .btn--dark { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); color: #fff; }
 
 /* ---------- v0.25 · Home: dove sei nella storia, in una riga ---------- */
