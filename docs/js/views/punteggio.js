@@ -45,8 +45,11 @@ export function armiFound(st) {
 export function veicoliFound(st) {
   const vs = vis(db.vehicles || []), mine = Object.values(st.myVehicles || {});
   return (db.vehicleGroups || []).map((g) => { const ids = g.classes.map((c) => c.id), total = g.classes.reduce((a, c) => a + c.total, 0), counter = `prog:veicoli:${g.id}`;
-    const min = Math.min(total, vs.filter((v) => ids.includes(v.class) && (st.owned?.[v.id] || st.checks?.['veh:' + v.id])).length + mine.filter((m) => ids.includes(m.cls)).length);
-    return { id: g.id, name: g.name, total, counter, min, n: Math.min(total, Math.max(min, Number(st.counters?.[counter]) || 0)), classes: g.classes }; });
+    // dentro la scheda ogni classe ha il suo contatore (`prog:veicoli:c:<classe>`): la scheda vale almeno la somma delle sue classi
+    const classes = g.classes.map((c) => { const k = `prog:veicoli:c:${c.id}`, m = Math.min(c.total, vs.filter((v) => v.class === c.id && (st.owned?.[v.id] || st.checks?.['veh:' + v.id])).length + mine.filter((x) => x.cls === c.id).length);
+      return { ...c, counter: k, min: m, n: Math.min(c.total, Math.max(m, Number(st.counters?.[k]) || 0)) }; });
+    const min = Math.min(total, classes.reduce((a, c) => a + c.n, 0));
+    return { id: g.id, name: g.name, total, counter, min, n: Math.min(total, Math.max(min, Number(st.counters?.[counter]) || 0)), classes }; });
 }
 /** Quanto è completa una voce di Progressi, da 0 a 1 */
 export function nodeFrac(id, st) {

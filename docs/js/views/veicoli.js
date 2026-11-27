@@ -82,13 +82,14 @@ export function render(params, query) {
 
   // Elenco di una scheda (dall'icona elenco): contatore grande in alto, sotto i veicoli divisi per classe
   const g = query.gruppo ? fnd.find((x) => x.id === query.gruppo) : null;
-  if (g) { let first = 0; const myList = Object.entries(mine);
+  if (g) { const myList = Object.entries(mine);
     const legend = `<p class="wlegend">${undoBtn()}<span class="wlegend__f"><i><svg aria-hidden="true"><use href="#i-eye"/></svg></i>scoperto</span><span class="wlegend__o"><i><svg aria-hidden="true"><use href="#i-check"/></svg></i>nel garage</span></p>`;
     const left = `<a class="vback pback" href="#/veicoli">‹ Veicoli</a>
       <header class="ghead phead2" style="--h:205"><h1>${esc(g.name)}</h1></header>
       ${stepper(g, true)}
+      ${g.classes.length > 1 ? `<div class="whead whead--legend">${legend}</div>` : ''}
       ${g.classes.map((c) => { const l = all.filter((v) => v.class === c.id).sort((a, b) => a.name.localeCompare(b.name, 'it')), my = myList.filter(([, m]) => m.cls === c.id);
-        return `<section class="pgroup"><div class="whead"><h2 class="pgroup__h">${g.classes.length > 1 ? esc(c.name) : ''}</h2>${first++ ? '' : legend}</div>${l.length || my.length ? `<div class="wlist">${l.map((x) => item(x)).join('')}${my.map(mineRow).join('')}</div>` : '<p class="muted small">Nella guida non ce n\'è ancora nessuno.</p>'}</section>`; }).join('')}
+        return `<section class="pgroup"><div class="whead"><h2 class="pgroup__h">${g.classes.length > 1 ? esc(c.name) : ''}</h2>${g.classes.length > 1 ? stepper(c) : legend}</div>${l.length || my.length ? `<div class="wlist">${l.map((x) => item(x)).join('')}${my.map(mineRow).join('')}</div>` : '<p class="muted small">Nella guida non ce n\'è ancora nessuno.</p>'}</section>`; }).join('')}
       <button class="btn btn--ghost vadd" type="button" data-vadd="" data-vadd-cls="${esc(g.classes[0].id)}"><svg aria-hidden="true"><use href="#i-key"/></svg>Aggiungi un veicolo che non c'è</button>`;
     return { left, right: '', show: 'left', accent: section.accent, title: g.name, fromTop: true }; }
 
