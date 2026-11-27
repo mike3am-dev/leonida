@@ -35,6 +35,9 @@ function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
   ['wpn-binoculars', 'wpn-flashlight', 'wpn-duffel'].forEach((id) => { st.owned[id] = ago(50); });
   (db.activities || []).filter((a) => Array.isArray(a.challenges)).slice(0, 2 * extra).forEach((c, k) => c.challenges.slice(0, 4 - k).forEach((x) => { st.checks[`sfida:${c.id}:${x.id}`] = ago(25); }));
   st.checks['prog:sport:pesca'] = ago(30); st.checks['prog:sport:basket'] = ago(28); st.counters['prog:rapine:minimarket'] = 4 * extra;
+  // 27/11: contatti a mano, operazioni scoperte/smantellate, contatori accanto agli elenchi
+  st.checks['prog:contatti:v2'] = true; st.checks['prog:contatto:chr-brian'] = ago(40); st.checks['prog:opf:poi-gang-fishing-shacks'] = ago(20); st.checks['prog:opf:poi-gang-manatee-motel'] = ago(18);
+  st.counters['prog:n:salti'] = 11 * extra; st.counters['prog:n:carte:vice-city-flamingos'] = 6 * extra;
   return st;
 }
 
