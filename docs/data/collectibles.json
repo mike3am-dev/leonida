@@ -90,16 +90,20 @@
       "id": "cat-wyman",
       "name": "Le auto di Wyman",
       "icon": "car",
-      "description": "Solo con la Ultimate Edition. Wyman lo conosci al motel nel capitolo 2; più avanti ti scrive e ti fa ritirare la Vapid Dominator Buggy '67 al garage del Paradise RV Park. Poi ti chiede di ritrovare i rottami di 4 auto d'epoca e di scansionarli: la '67 Transgressor (3 rottami, a Port Gellhorn), la '70 Riata (3, nelle Keys), la '64 Mamba GT (4, tra la contea di Kelly e Moreau) e la Reynolds Kit Car (5, sparsi per la Leonida). Le 15 voci qui sotto sono i rottami. Per ogni auto Wyman chiede 1.500 $ di manodopera con BuckMe e dopo un po' la ritiri alla sua officina (simbolo W). Finite le quattro, ti regala la '72 Born Free Deviant (sempre 1.500 $). Le auto sono 5. Non sono una voce del 100%, ma ogni missione conta tra i 100 incarichi opzionali.",
-      "status": "da verificare",
+      "description": "Solo con la Ultimate Edition. Wyman lo conosci al motel nel capitolo 2; più avanti ti scrive e ti fa ritirare la Vapid Dominator Buggy '67 al garage del Paradise RV Park. Poi ti chiede di ritrovare i rottami di 4 auto d'epoca e di scansionarli con WAiNK (50 $ per ogni scansione): la '67 Transgressor (3 rottami, a Port Gellhorn), la '70 Riata (3, nelle Keys), la '64 Mamba GT (4, tra la contea di Kelly e Moreau) e la Reynolds Kit Car (5, sparsi per la Leonida). Per ogni auto Wyman chiede 1.500 $ di manodopera con BuckMe e dopo un po' la ritiri alla sua officina (simbolo W). Finite le quattro, ti chiama per la '72 Born Free Deviant: niente rottami, paghi un'ultima volta (1.000 $ secondo Push Square e Game Rant, 1.500 $ secondo IGN) e la ritiri da lui. Le auto sono 5: le prime 15 voci sono i rottami, l'ultima è il ritiro della Deviant. Non sono una voce del 100%, ma ogni missione conta tra i 100 incarichi opzionali.",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
-      "total": 15,
+      "total": 16,
       "totalGame": 5,
-      "totalNote": "Il menu conta 5 auto; le voci sono i rottami di 4 auto (campo `car`); la quinta, Born Free Deviant, non ha ancora rottami nei dati."
+      "totalNote": "Il menu conta 5 auto; 15 voci sono i rottami delle prime 4 (campo `car`), la sedicesima è il ritiro della Born Free Deviant, che non ha rottami.",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+        "https://gamerant.com/gta-6-find-cars-wyman-classic-car-locations/"
+      ]
     },
     {
       "id": "cat-rifugi",
@@ -7174,10 +7178,11 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
+        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
       ],
       "car": "'70 Riata"
     },
@@ -7191,10 +7196,11 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
+        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
       ],
       "car": "'70 Riata"
     },
@@ -7208,10 +7214,11 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
+        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
       ],
       "car": "'67 Transgressor"
     },
@@ -7225,10 +7232,11 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
+        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
       ],
       "car": "'67 Transgressor"
     },
@@ -7242,10 +7250,11 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
-        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
+        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
       ],
       "car": "Reynolds Kit Car"
     },
@@ -18329,28 +18338,34 @@
       "categoryId": "cat-wyman",
       "name": "'67 Transgressor · rottame 1 (Port Gellhorn)",
       "districtId": "dis-port-gellhorn",
-      "directions": "Port Gellhorn, centro: dal piazzale di McCarthy's Fresh Fruit & Veg sulla US-9 passa a destra dell'edificio verso il parcheggio di roulotte; il rottame è su una soletta di cemento all'ombra degli alberi, dopo una roulotte e un maialino.",
-      "status": "da verificare",
+      "directions": "Port Gellhorn, centro: il parcheggio di roulotte su Tanglewood Ln, appena a nord di Sarena's Bargain Store. Dal piazzale di McCarthy's Fresh Fruit & Veg sulla US-9 passa a destra dell'edificio; il rottame è su una soletta di cemento all'ombra degli alberi, dopo una roulotte e i maiali.",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "'67 Transgressor"
+      "updatedAt": "2026-11-28",
+      "car": "'67 Transgressor",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-7",
       "categoryId": "cat-wyman",
       "name": "'70 Riata · rottame 2 (Southwind)",
       "districtId": "dis-keys",
-      "directions": "Southwind: dal distributore Xero sulla strada principale svolta a destra e vai fino all'acqua; il rottame è nel posto auto sotto una casa.",
-      "status": "da verificare",
+      "directions": "Southwind (a est della Mile Zero Air Station): dal distributore Xero sulla strada principale prendi Cangrejo St fino in fondo, sull'acqua; il rottame è nel posto auto sotto una casa.",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "'70 Riata"
+      "updatedAt": "2026-11-28",
+      "car": "'70 Riata",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-8",
@@ -18358,13 +18373,16 @@
       "name": "'64 Mamba GT · rottame 1 (Gellhorn)",
       "districtId": "dis-port-gellhorn",
       "directions": "Gellhorn: a nord della Leonida State Prison, all'incrocio con la sede Gruppe Sechs svolta a sinistra verso la casa sulla collina; il rottame è nel garage staccato.",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "'64 Mamba GT"
+      "updatedAt": "2026-11-28",
+      "car": "'64 Mamba GT",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-9",
@@ -18372,13 +18390,16 @@
       "name": "'64 Mamba GT · rottame 2 (Ambrosia)",
       "districtId": "dis-ambrosia",
       "directions": "Ambrosia: dietro il distributore Xero sotto il cartellone arcobaleno di Tiny Frank, prendi il vicolo dietro la fila di negozi; a metà c'è un piccolo garage accanto a una roulotte verde.",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "'64 Mamba GT"
+      "updatedAt": "2026-11-28",
+      "car": "'64 Mamba GT",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-10",
@@ -18386,27 +18407,33 @@
       "name": "'64 Mamba GT · rottame 3 (Thrillbilly Mud Club)",
       "districtId": "dis-port-gellhorn",
       "directions": "Thrillbilly Mud Club: entra sotto l'insegna, poi due volte a sinistra sulla pista sterrata; il rottame è nello stagno a sinistra della pista.",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "'64 Mamba GT"
+      "updatedAt": "2026-11-28",
+      "car": "'64 Mamba GT",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-11",
       "categoryId": "cat-wyman",
       "name": "'64 Mamba GT · rottame 4 (Moreau)",
       "districtId": "dis-mount-kalaga",
-      "directions": "Moreau, nord: vicino al confine est di Bonanza, sotto il vecchio ponte crollato, tra i resti nell'acqua della palude.",
-      "status": "da verificare",
+      "directions": "Moreau, nord: il vecchio ponte crollato a nord del Buck Creek Country Store, vicino al confine est di Bonanza; scendi dal sentiero fino all'acqua: il rottame è tra i pezzi del ponte nella palude.",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "'64 Mamba GT"
+      "updatedAt": "2026-11-28",
+      "car": "'64 Mamba GT",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-12",
@@ -18414,13 +18441,16 @@
       "name": "Reynolds Kit Car · rottame 1 (Salton)",
       "districtId": "dis-vice-city",
       "directions": "Salton, sud: a ovest del parcheggio multipiano verde, verso la superstrada, l'officina arancione e blu Willie's Service Center; sfonda la porta laterale del garage.",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "Reynolds Kit Car"
+      "updatedAt": "2026-11-28",
+      "car": "Reynolds Kit Car",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-13",
@@ -18428,27 +18458,33 @@
       "name": "Reynolds Kit Car · rottame 2 (Casanova Island)",
       "districtId": "dis-vice-beach",
       "directions": "Casanova Island: sulla strada nord, l'edificio a sinistra del lotto vuoto; apri il portone del vialetto.",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "Reynolds Kit Car"
+      "updatedAt": "2026-11-28",
+      "car": "Reynolds Kit Car",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-14",
       "categoryId": "cat-wyman",
       "name": "Reynolds Kit Car · rottame 3 (Wild Hog Point)",
       "districtId": "dis-port-gellhorn",
-      "directions": "Wild Hog Point: in fondo alla pista d'atterraggio prendi lo sterrato a destra fino alla spiaggia; apri con la smerigliatrice il container arancione isolato tra quelli abbandonati in riva al mare.",
-      "status": "da verificare",
+      "directions": "Wild Hog Point: in fondo alla pista d'atterraggio prendi lo sterrato a destra fino alla spiaggia; tra i container abbandonati in riva al mare apri con il Cut-Off Tool il container Scoop isolato.",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "Reynolds Kit Car"
+      "updatedAt": "2026-11-28",
+      "car": "Reynolds Kit Car",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-wyman-15",
@@ -18456,13 +18492,16 @@
       "name": "Reynolds Kit Car · rottame 4 (Watson Bay)",
       "districtId": "dis-grassrivers",
       "directions": "Watson Bay, sud: su Seabell Ave, di fronte al grande motel sull'acqua (vicino ad Ammu-Nation e Pay 'n' Spray), dietro l'officina Donnie's Auto Repair.",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
-      "car": "Reynolds Kit Car"
+      "updatedAt": "2026-11-28",
+      "car": "Reynolds Kit Car",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations"
+      ]
     },
     {
       "id": "col-relitti-1",
@@ -29454,6 +29493,24 @@
       "image": "assets/img/vice/collezionabili/col-meteoriti-112.webp",
       "imageUrl": "https://raw.githubusercontent.com/fbritoferreira/gta6/main/public/screenshots/gta6-meteorite-106.webp",
       "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+    },
+    {
+      "id": "col-wyman-16",
+      "categoryId": "cat-wyman",
+      "name": "Born Free Deviant · ritiro da Wyman (Ambrosia)",
+      "districtId": "dis-ambrosia",
+      "directions": "Ambrosia: nessun rottame da scansionare. Ricostruite le altre quattro, aspetta la chiamata di Wyman, paga la manodopera con BuckMe e vai al suo sfasciacarrozze (simbolo W): l'auto non è nel vialetto, interagisci con la porta del fienile.",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+      "moreSources": [
+        "https://www.pushsquare.com/guides/gta-6-wymans-classic-car-locations",
+        "https://gamerant.com/gta-6-find-cars-wyman-classic-car-locations/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "car": "Born Free Deviant"
     }
   ],
   "cento": [
