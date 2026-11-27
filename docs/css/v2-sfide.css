@@ -12,8 +12,8 @@
 .sgoal__num span { margin-left: 6px; font-size: var(--fs-tl); color: var(--ink-3); }
 .sgoal__say { margin: 0; color: var(--ink-2); }
 .sgoal__track { position: relative; margin: var(--s-4) 0 26px; }
-.sgoal__track .sbar { height: 10px; border-radius: 5px; background: color-mix(in srgb, var(--ink) 10%, transparent); }
-.sgoal__track .sbar > i { border-radius: 5px; }
+.sgoal__track .sbar { height: 10px; border-radius: var(--radius-xs); background: color-mix(in srgb, var(--ink) 10%, transparent); }
+.sgoal__track .sbar > i { border-radius: var(--radius-xs); }
 .sgoal__mark { position: absolute; top: -4px; transform: translateX(-50%); display: grid; justify-items: center; gap: 3px; }
 .sgoal__mark i { width: 18px; height: 18px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink-3); }
 .sgoal__mark small { font: 700 var(--fs-xs) var(--font-ui, inherit); color: var(--ink-3); }
@@ -47,7 +47,7 @@
 .shead .sbar, .shead .scat__prizes { grid-column: 1 / -1; }
 .shead .scat__prizes { font-size: var(--fs-sm); }
 .slist { list-style: none; margin: 0 0 var(--s-3); padding: 0; display: grid; gap: 8px; }
-.srow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--s-3); align-items: center; width: 100%; padding: 12px var(--s-3); border-radius: 14px; border: var(--hair) solid var(--rule); background: var(--paper); color: var(--ink); text-align: left; font: inherit; cursor: pointer; }
+.srow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--s-3); align-items: center; width: 100%; padding: 12px var(--s-3); border-radius: var(--radius); border: var(--hair) solid var(--rule); background: var(--paper); color: var(--ink); text-align: left; font: inherit; cursor: pointer; }
 .srow__tick { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--orange); color: #0b0a0f; }
 .srow__tick svg { width: 17px; height: 17px; opacity: 0; }
 .srow__main { display: grid; gap: 2px; min-width: 0; }

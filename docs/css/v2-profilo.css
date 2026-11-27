@@ -3,7 +3,7 @@
 /* ---------- Profilo criminale (Home, banda) ---------- */
 .crim { margin-top: var(--s-4); padding: var(--s-4); border-radius: var(--radius); background: var(--paper); border: var(--hair) solid var(--rule); box-shadow: var(--shadow); }
 .crim__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-2); }
-.crim__opt { display: grid; justify-items: center; align-content: start; gap: 6px; padding: var(--s-3) 4px; border-radius: 14px; border: var(--hair) solid var(--rule); background: var(--paper-2); color: var(--ink-3); text-align: center; line-height: 1.15; }
+.crim__opt { display: grid; justify-items: center; align-content: start; gap: 6px; padding: var(--s-3) 4px; border-radius: var(--radius); border: var(--hair) solid var(--rule); background: var(--paper-2); color: var(--ink-3); text-align: center; line-height: 1.15; }
 .crim__opt b { font-size: var(--fs-sm); font-weight: 600; }
 .crim__opt .devil { filter: grayscale(1); opacity: .45; transition: filter .2s, opacity .2s, transform .2s; }
 .crim__opt.is-on { color: var(--ink); border-color: var(--c); background: color-mix(in srgb, var(--c) 14%, var(--paper)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--c) 35%, transparent), 0 0 18px color-mix(in srgb, var(--c) 30%, transparent); }
@@ -52,7 +52,7 @@ html[data-posture="closed"] .crim .crim__grid { gap: 4px; }
 .crimduo > span { display: inline-flex; align-items: center; gap: 5px; }
 /* Profilo criminale: due schede, Jason e Lucia, ognuna col suo profilo scritto sotto il nome */
 .crim__who { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0; border: 0; border-radius: 0; }
-.crim__who button, .crim__who button:first-child { justify-content: flex-start; gap: 10px; min-height: 48px; padding: 6px 12px; border-radius: 14px; border: 1.5px solid var(--rule-strong); text-align: left; }
+.crim__who button, .crim__who button:first-child { justify-content: flex-start; gap: 10px; min-height: 48px; padding: 6px 12px; border-radius: var(--radius); border: 1.5px solid var(--rule-strong); text-align: left; }
 .crim__who button span { display: grid; line-height: 1.15; }
 .crim__who button small { font-weight: 400; font-size: var(--fs-xs); color: var(--ink-3); }
 .crim__who button[aria-selected="true"] { background: color-mix(in srgb, var(--magenta) 14%, var(--paper)); border-color: var(--magenta); color: var(--ink); }

@@ -27,7 +27,7 @@ html[data-posture="open"] .ggrid--prog { grid-template-columns: repeat(3, minmax
 html[data-posture="closed"] .pback { display: none; }
 /* sui telefoni c'è già «‹ Progressi» in alto */
 .ptls { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-.ptl { --c: hsl(var(--h) 78% 56%); position: relative; display: grid; gap: 6px; align-content: space-between; min-height: 96px; padding: 12px; border-radius: 16px; text-decoration: none; color: var(--ink); background: linear-gradient(150deg, color-mix(in srgb, var(--c) 20%, var(--paper)), var(--paper) 72%); border: 1px solid color-mix(in srgb, var(--c) 38%, var(--rule)); box-shadow: var(--shadow); }
+.ptl { --c: hsl(var(--h) 78% 56%); position: relative; display: grid; gap: 6px; align-content: space-between; min-height: 96px; padding: 12px; border-radius: var(--radius); text-decoration: none; color: var(--ink); background: linear-gradient(150deg, color-mix(in srgb, var(--c) 20%, var(--paper)), var(--paper) 72%); border: 1px solid color-mix(in srgb, var(--c) 38%, var(--rule)); box-shadow: var(--shadow); }
 .ptl .pbar { height: 4px; }
 .ptl .pbar i { background: var(--c); }
 .ptl.is-full { border-color: var(--gold); }
@@ -36,7 +36,7 @@ html[data-posture="closed"] .ptls { grid-template-columns: 1fr 1fr; }
 .pbig b { font: italic 600 3rem var(--font-display); }
 .pbig b span { font-size: .5em; color: var(--ink-3); }
 .pbig button { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--rule-strong, var(--ink-3)); background: transparent; color: var(--ink); font: 600 2rem var(--font-ui, inherit); line-height: 1; cursor: pointer; }
-.sitem { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-radius: 14px; border: var(--hair) solid var(--rule); background: var(--paper); overflow: hidden; }
+.sitem { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-radius: var(--radius); border: var(--hair) solid var(--rule); background: var(--paper); overflow: hidden; }
 .sitem .srow { border: 0; border-radius: 0; background: transparent; }
 .sitem.is-done { background: color-mix(in srgb, var(--teal) 9%, var(--paper)); border-color: color-mix(in srgb, var(--teal) 40%, var(--rule)); }
 .sitem__pin { display: grid; place-items: center; width: 44px; height: 44px; margin-right: 6px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-3); cursor: pointer; }
@@ -81,7 +81,7 @@ span.cpill { cursor: default; }
 .pgroup .sbar { margin-bottom: var(--s-3); }
 .cjobs .srow__todo { font-size: var(--fs-sm); color: var(--ink-3); }
 .cstats { display: grid; gap: 8px; }
-.cstat { --c: hsl(var(--h) 78% 56%); display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: var(--s-3); align-items: center; padding: 10px var(--s-3); border-radius: 14px; background: var(--paper); border: var(--hair) solid var(--rule); }
+.cstat { --c: hsl(var(--h) 78% 56%); display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: var(--s-3); align-items: center; padding: 10px var(--s-3); border-radius: var(--radius); background: var(--paper); border: var(--hair) solid var(--rule); }
 .cstat__name { font-weight: 600; }
 /* «Ce l'ho» sul tassello: lo stesso cerchio delle righe da spuntare, niente pillola (27/11) */
 .ptile3__have { justify-content: flex-start; gap: 10px; min-height: 0; padding: 0; border: 0; background: transparent; font: 600 var(--fs-md) var(--font-ui, inherit); color: var(--ink-2); }
@@ -97,7 +97,7 @@ span.cpill { cursor: default; }
 .ptile3__cup { filter: grayscale(1); opacity: .55; }
 .ptile3__cup.is-on { filter: none; opacity: 1; }
 .ptile3__cup--l { right: auto; left: 62px; top: 14px; }
-.pcup { display: flex; gap: 8px; align-items: baseline; margin: 0 0 var(--s-3); padding: 8px 12px; border-radius: 12px; background: color-mix(in srgb, var(--gold) 12%, var(--paper)); border: var(--hair) solid color-mix(in srgb, var(--gold) 45%, var(--rule)); font-size: var(--fs-sm); line-height: 1.35; color: var(--ink-2); }
+.pcup { display: flex; gap: 8px; align-items: baseline; margin: 0 0 var(--s-3); padding: 8px 12px; border-radius: var(--radius); background: color-mix(in srgb, var(--gold) 12%, var(--paper)); border: var(--hair) solid color-mix(in srgb, var(--gold) 45%, var(--rule)); font-size: var(--fs-sm); line-height: 1.35; color: var(--ink-2); }
 .pcup > span:first-child { filter: grayscale(1); opacity: .6; }
 .pcup b { color: var(--ink); }
 .pcup.is-on > span:first-child { filter: none; opacity: 1; }
@@ -106,7 +106,7 @@ span.cpill { cursor: default; }
 .pcup + .pcup { margin-top: calc(-1 * var(--s-2)); }
 .pstep--time { grid-template-columns: 36px minmax(84px, auto) 36px; gap: 6px; }
 .pstep--time > button:not(.crim__hours) { width: 36px; height: 36px; }
-.pstep .crim__hours { width: auto; height: auto; min-height: 36px; padding: 0 6px; border: 0; border-radius: 8px; background: transparent; font-size: var(--fs-sm); }
+.pstep .crim__hours { width: auto; height: auto; min-height: 36px; padding: 0 6px; border: 0; border-radius: var(--radius-sm); background: transparent; font-size: var(--fs-sm); }
 
 /* ---------- 27/11: contatori accanto agli elenchi, operazioni delle bande con due segni ---------- */
 .ptile3__list { display: grid; place-items: center; text-decoration: none; }

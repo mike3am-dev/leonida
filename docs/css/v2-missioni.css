@@ -5,7 +5,7 @@
 .pcf--done { border-color: color-mix(in srgb, var(--teal) 55%, var(--rule)); box-shadow: var(--shadow); }
 .pcf__head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 6px var(--s-3); align-items: center; padding: var(--s-3) var(--s-4); list-style: none; cursor: pointer; }
 .pcf__head::-webkit-details-marker { display: none; }
-.pcf__mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: color-mix(in srgb, var(--orange) 20%, transparent); color: var(--orange); }
+.pcf__mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius); background: color-mix(in srgb, var(--orange) 20%, transparent); color: var(--orange); }
 .pcf--done .pcf__mark { background: color-mix(in srgb, var(--teal) 20%, transparent); color: var(--teal); }
 .pcf__mark svg { width: 22px; height: 22px; }
 .pcf__headtext { display: grid; gap: 2px; min-width: 0; }
