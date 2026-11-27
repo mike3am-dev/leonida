@@ -6,6 +6,7 @@ import { showSheet } from '../ui/sheet.js';
 import { sectionHead, backLink, hero, galleryHtml, vis, sectionOf, extrasHtml, haveFilter, passHave, thumbImg } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { specSheet, WEAPON_AXES } from './specs.js';
+import { armiFound } from './punteggio.js';
 
 const section = sectionOf('armi');
 // Ordine della ruota (in senso orario dall'alto): come la ruota delle armi di GTA
@@ -177,7 +178,7 @@ export function render(params, query) {
   const cat = query.cat || '';
   const have = query.have || '';
   const q = fold(query.q).trim();
-  const nOwn = all.filter((w) => favs[w.id]).length;
+  const nOwn = all.filter((w) => favs[w.id]).length; const fnd = armiFound(progress.get());
   const hv = (v) => { const p = new URLSearchParams(); if (cat) p.set('cat', cat); if (v) p.set('have', v); return `#/armi${p.toString() ? '?' + p : ''}`; };
   // La ruota conta quello che stai guardando: tutte, solo lo zaino, solo quelle che mancano
   const counts = {}, fc = {};
@@ -194,11 +195,12 @@ export function render(params, query) {
   const found = q ? all.filter((w) => fold(`${w.name} ${w.manufacturer || ''} ${w.realModel || ''} ${classLabel(w)}`).includes(q)) : [];
   const tools = `<div class="wtools"><input class="input" type="search" placeholder="Cerca un'arma…" value="${esc(query.q || '')}" data-weapon-q aria-label="Cerca un'arma" autocomplete="off" autocorrect="off" enterkeyhint="search">
       <button class="btn btn--solid" type="button" data-cmp-open="" data-cmp-cat="${esc(cat)}"><svg aria-hidden="true"><use href="#i-compare"/></svg>Confronta</button></div>`;
-  const left = `<a class="vback pback" href="#/progressi">‹ Progressi</a>${sectionHead(section, `${nOwn} / ${all.length} nello zaino`)}
+  const left = `<a class="vback pback" href="#/progressi">‹ Progressi</a>${sectionHead(section, `${fnd.filter((x) => !x.extra).reduce((a, x) => a + x.n, 0)} / ${fnd.filter((x) => !x.extra).reduce((a, x) => a + x.total, 0)} scoperte`)}
+    ${q || !fnd.length ? '' : `<section class="wfound"><h2 class="pgroup__h">Scoperte<span>dal menu Progresso del gioco</span></h2><div class="cstats" style="--h:0">${fnd.map((x) => `<div class="cstat"><span class="cstat__name">${esc(x.name)}</span><span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(x.counter)}" data-d="-1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in meno">−</button><b>${x.n}<span> / ${x.total}</span></b><button type="button" data-prog-step="${esc(x.counter)}" data-d="1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in più">+</button></span></div>`).join('')}</div></section>`}
     ${tools}
     ${q ? `<div class="wheel-panel wresults"><span class="kicker kicker--accent">${found.length === 1 ? '1 arma trovata' : `${found.length} armi trovate`}</span>
         ${list(found) || `<p class="muted small">Niente con «${esc(query.q)}». Si cerca nel nome, nel produttore e nella categoria.</p>`}</div>`
-    : `<p class="lede">Scegli uno spicchio, come nel gioco. Le armi che metti nello zaino riempiono lo spicchio.</p>
+    : `<h2 class="pgroup__h wzaino__h">Il tuo zaino<span>${nOwn}</span></h2><p class="lede">Quelle che hai addosso adesso: lo vedi solo tu. Scegli uno spicchio, come nel gioco.</p>
     ${haveFilter(have, hv, { yes: 'Nello zaino', no: 'Mi mancano' })}
     <div class="wheel-wrap">
       <div class="wheel-stage">${wheel(counts, cat, fc)}<p class="small muted wheel-hint">${cat ? 'Tocca il centro per tornare a tutte' : 'Tocca uno spicchio'}</p></div>

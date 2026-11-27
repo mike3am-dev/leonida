@@ -9,7 +9,7 @@ import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { byId } from '../data.js';
 import { vis, isMet, mini, sectionHead, sectionOf, pctLabel } from './shared.js';
-import { score } from './punteggio.js';
+import { score, armiFound } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
 import { showSheet } from '../ui/sheet.js';
 import { vehicleCounts } from './veicoli.js';
@@ -56,6 +56,7 @@ function count(n, st = progress.get()) {
   const c = n.count; let r = null;
   if (c?.type === 'vehicles') { const v = vehicleCounts(); r = { done: v.found, total: v.total }; }
   else if (c?.type === 'sfide') r = sfideCounts();
+  else if (c?.type === 'armi') { const f = armiFound(st).filter((x) => !x.extra); r = { done: f.reduce((a, x) => a + x.n, 0), total: f.reduce((a, x) => a + x.total, 0) }; }
   else if (c?.type === 'trophies') { const l = vis(db.trophies || []); r = { done: l.filter((t) => st.trophies?.[t.id]).length, total: l.length }; }
   else if (c?.type === 'missions' || c?.type === 'side') { const l = vis((c.type === 'side' ? db.sideMissions : db.missions) || []); r = { done: l.filter((m) => st.missions[m.id]?.state === 'completata').length, total: l.length }; }
   else if (c?.type === 'owned') { const l = vis(db[c.of] || []); r = { done: l.filter((x) => st.owned?.[x.id]).length, total: l.length }; }

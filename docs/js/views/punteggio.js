@@ -27,13 +27,23 @@ function item(i, st) {
 }
 const group = (g, st) => mean(g.items.map((i) => item(i, st)));
 
+/** Armi scoperte (Mike, 27/11): i contatori del menu Progresso. Vale il più alto tra il numero messo a mano e le armi nello zaino di quelle classi.
+ *  → [{ name, counter, total, n, min, extra }] ; `extra` (Varianti) non entra nel totale «x / 66» */
+export function armiFound(st) {
+  const node = (db.progressi || []).find((x) => x.id === 'armi'); const ws = vis(db.weapons || []);
+  const out = (node?.found || []).map((f) => { const min = Math.min(f.total, ws.filter((w) => f.classes.includes(w.class) && st.owned?.[w.id]).length);
+    return { ...f, min, n: Math.min(f.total, Math.max(min, Number(st.counters?.[f.counter]) || 0)) }; });
+  // le varianti non possono essere meno delle armi scoperte
+  const base = out.filter((x) => !x.extra).reduce((a, x) => a + x.n, 0);
+  return out.map((x) => (x.extra ? { ...x, min: Math.min(x.total, Math.max(x.min, base)), n: Math.min(x.total, Math.max(x.n, base)) } : x));
+}
 /** Quanto è completa una voce di Progressi, da 0 a 1 */
 export function nodeFrac(id, st) {
   const n = (db.progressi || []).find((x) => x.id === id); if (!n) return 0;
   const list = (l) => (l.length ? l.filter((m) => done(st, m)).length / l.length : 0);
   if (id === 'missioni') return list(vis(db.missions || []));
   if (id === 'opzionali') return list(vis(db.sideMissions || []));
-  if (id === 'armi') { const l = vis(db.weapons || []); return l.length ? l.filter((x) => st.owned?.[x.id]).length / l.length : 0; }
+  if (id === 'armi') { const f = armiFound(st); return f.length ? mean(f.map((x) => x.n / x.total)) : 0; }
   if (id === 'sfide') { const all = vis(db.activities || []).filter((a) => Array.isArray(a.challenges)).flatMap((c) => c.challenges.map((x) => `sfida:${c.id}:${x.id}`)); return all.length ? all.filter((k) => st.checks?.[k]).length / all.length : 0; }
   if (id === 'veicoli') { const per = {};
     for (const v of vis(db.vehicles || [])) if (st.owned?.[v.id] && v.class !== 'fuori-elenco') per[v.class] = (per[v.class] || 0) + 1;

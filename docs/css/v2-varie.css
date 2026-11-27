@@ -41,3 +41,9 @@
 .wcan__i b { font-size: var(--fs-md); line-height: 1.15; }
 .wcan__i span:last-child { font-size: var(--fs-sm); line-height: 1.35; color: var(--ink-2); }
 html:not([data-posture="closed"]) .wcan { grid-template-columns: repeat(3, 1fr); }
+
+/* Armi (27/11): «Scoperte» = i contatori del menu Progresso; «Il tuo zaino» = le spunte, solo di chi gioca */
+.wfound { margin: 0 0 var(--s-4); }
+.wfound .pgroup__h, .wzaino__h { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-2); }
+.wfound .pgroup__h span { text-transform: none; letter-spacing: 0; font: 400 var(--fs-xs) var(--font-text); color: var(--ink-3); }
+.wzaino__h { margin-top: var(--s-4); }
