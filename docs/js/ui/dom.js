@@ -30,7 +30,7 @@ export function statusChip(item) {
   // Etichetta principale: Ufficiale (verificato) | Stampa | Community | Rumor | Leak | Da verificare | Segnaposto
   // Se la scheda contiene anche informazioni non ufficiali (campo extras) compare una seconda etichetta.
   const XL = { community: 'Community', rumor: 'Rumor', leak: 'Leak', stampa: 'Stampa' };
-  const second = [...new Set((item.extras || []).map((e) => e.source))].filter((s) => !(item.status !== 'verificato' && s === item.source)).map((s) => `<span class="chip chip--src-${s}">${XL[s] || ''}</span>`).join('');
+  const second = [...new Set((item.extras || []).map((e) => e.source))].filter((s) => XL[s] && !(item.status !== 'verificato' && s === item.source)).map((s) => `<span class="chip chip--src-${s}">${XL[s]}</span>`).join('');
   return statusChip1(item) + second;
 }
 function statusChip1(item) {

@@ -105,3 +105,24 @@ span.wfound__open { padding-left: 30px; }
 .vtile__face { display: block; overflow: hidden; padding: 0; }
 .vtile__face img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .vtiles { margin-bottom: var(--s-4); }
+
+/* ---------- Controllo prima della 3.0 (squadra stile, 28/11) ---------- */
+/* Bande sul telefono: il nome dell'operazione sopra, i due pulsanti sotto (prima il nome restava in 60 px) */
+html[data-posture="closed"] .sitem.op { grid-template-columns: minmax(0, 1fr); }
+.cpill[data-op="found"].is-on { background: var(--orange); border-color: var(--orange); }
+/* Testata sui telefoni stretti: con «‹ Progresso» usciva di 2-3 px e la pagina scorreva di lato */
+.masthead__tools { min-width: 0; }
+@media (max-width: 400px) { .masthead.has-back .masthead__ver { display: none; } }
+/* Il cerchio vuoto di «in possesso / nel garage» è verde acqua (l'arancione è di «scoperto») */
+.wrow__have:not(.wrow__have--eye) .srow__tick { border-color: color-mix(in srgb, var(--teal) 60%, var(--rule-strong)); }
+.setmore > summary.kicker { display: flex; justify-content: space-between; align-items: center; }
+.segmented > * { white-space: nowrap; }
+@media (max-width: 400px) { .segmented > * { font-size: var(--fs-sm); padding-left: 10px; padding-right: 10px; } }
+/* Bersagli piccoli: l'area di tocco arriva almeno a 44 px senza cambiare il disegno */
+.ptile3__i::after, .info-btn::after, .avvisi__x::after { content: ""; position: absolute; inset: -8px; }
+.info-btn, .avvisi__x { position: relative; }
+.vback { display: inline-flex; align-items: center; min-height: 40px; margin-bottom: 0; }
+.linkbtn { padding: 8px 2px; margin: -8px 0; }
+.pgroup__h a { display: inline-block; padding: 8px 0; margin: -8px 0; }
+.uvars__sum { min-height: 44px; }
+.ptile3__have { min-height: 40px; }

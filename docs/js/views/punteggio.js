@@ -35,7 +35,7 @@ export function armiFound(st) {
   const out = (node?.found || []).map((f) => { const min = Math.min(f.total, ws.filter((w) => f.classes.includes(w.class) && (st.owned?.[w.id] || st.checks?.['arma:' + w.id])).length);
     return { ...f, min, n: Math.min(f.total, Math.max(min, Number(st.counters?.[f.counter]) || 0)) }; });
   // le Varianti uniche sono un conto a parte: il minimo sono quelle spuntate nell'elenco (checks['variante:<arma>:<nome>'])
-  const vs = ws.flatMap((w) => (w.variants || []).map((v) => variantKey(w, v))).filter((k) => st.checks?.[k]).length;
+  const vs = vis(db.weapons || []).flatMap((w) => (w.variants || []).map((v) => variantKey(w, v))).filter((k) => st.checks?.[k]).length;   // anche quelle delle armi fuori menu (la mazza): il gioco le conta nelle 130
   return out.map((x) => (x.extra ? { ...x, min: Math.min(x.total, vs), n: Math.min(x.total, Math.max(vs, Number(st.counters?.[x.counter]) || 0)) } : x));
 }
 /** Veicoli scoperti (Mike, 28/11, come le armi): un contatore per scheda del gioco (Auto, Motocicli…, Speciali).

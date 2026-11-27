@@ -52,3 +52,6 @@ html .tl-hot__kicker, html .chapcard__kicker, html .frontpage__kicker, html .hom
   font-family: var(--font-text); font-style: normal; font-weight: 600; text-transform: uppercase; letter-spacing: .12em;
 }
 html .pgroup__h span { text-transform: none; }
+html .mhero h1 { font-size: 1.8rem; line-height: 1.1; }
+html .title-en { font-size: var(--fs-xs); }
+html .scat__n span, html .vclass__n span, html .pstep--tile b span { font-size: var(--fs-sm); }

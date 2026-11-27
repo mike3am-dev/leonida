@@ -173,7 +173,7 @@ export function extrasHtml(item) {
 }
 export function extraChips(item) {
   const set = [...new Set((item?.extras || []).map((e) => e.source))];
-  return set.map((s) => `<span class="chip chip--src-${esc(s)}">${esc(XLAB[s] || '')}</span>`).join('');
+  return set.filter((s) => XLAB[s]).map((s) => `<span class="chip chip--src-${esc(s)}">${esc(XLAB[s])}</span>`).join('');
 }
 export { isOpen, actNum };
 

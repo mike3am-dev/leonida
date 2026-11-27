@@ -18,6 +18,7 @@ def tag(t):
     for w in WORDS:
         t = re.sub(r'(?<!⟦)(' + w + r')(?!⟧)', r'⟦\1⟧', t)
     def num(m):
+        if m.group(0) == '1922': return m.group(0)   # Duke 1922, Russo's 1922…: è il nome della pistola, non un codice
         s = m.start(); before = t[max(0, s - 70):s]; after = t[m.end():m.end() + 3]
         if '$' in after or re.match(r'[.,]\d', after) or t[s - 1:s] in '.$': return m.group(0)
         if not KW.search(before): return m.group(0)

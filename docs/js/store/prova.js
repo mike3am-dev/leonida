@@ -33,11 +33,11 @@ function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
   // Veicoli, come in una partita vera: una ventina scoperti in giro, tre parcheggiati nel garage, i contatori un po' più avanti
   st.checks['veh:v2'] = true;
   (db.vehicles || []).filter((v) => v.class !== 'fuori-elenco').filter((_, i) => i % Math.round(28 / extra) === 0).forEach((v, k) => { st.checks['veh:' + v.id] = ago(40); if (k % 7 === 2) st.owned[v.id] = ago(30); });
-  st.counters['prog:veicoli:c:coupe'] = 3 * extra; st.counters['prog:veicoli:c:muscle'] = 5 * extra; st.counters['prog:veicoli:c:berlina'] = 4 * extra; st.counters['prog:veicoli:speciali'] = 6 * extra;
+  st.counters['prog:veicoli:c:coupe'] = 3 * extra; st.counters['prog:veicoli:c:muscle'] = 5 * extra; st.counters['prog:veicoli:c:berlina'] = 4 * extra; st.counters['prog:veicoli:c:sp-retro'] = 3 * extra;
   // Armi, come in una partita vera a metà capitolo 1: nell'armadietto due pistole, un fucile a pompa, una mitraglietta e un'arma bianca;
   // scoperte di più (anche quelle raccolte e poi lasciate), con qualche variante
   const pick = (cls, n) => (db.weapons || []).filter((w) => w.class === cls).slice(0, n).forEach((w) => { st.owned[w.id] = ago(40); });
-  pick('pistola', 2 * extra); pick('fucile-pompa', 1); pick('mitra', 1); pick('corpo-a-corpo', 1);
+  pick('pistola', 2 * extra); pick('fucile-pompa', 1); pick('mitra', 1); (db.weapons || []).filter((w) => w.class === 'corpo-a-corpo' && w.menu !== false).slice(0, 1).forEach((w) => { st.owned[w.id] = ago(40); });
   (db.weapons || []).filter((w) => w.class === 'cecchino' || w.class === 'lancio').slice(0, 2).forEach((w) => { st.checks['arma:' + w.id] = ago(30); });   // viste e lasciate lì
   st.counters['prog:armi:fuoco'] = 5 + 4 * extra; st.counters['prog:armi:corpo'] = 3; st.counters['prog:armi:esplosivi'] = 1; st.counters['prog:armi:varianti'] = 4 + 2 * extra;
   ['wpn-binoculars', 'wpn-flashlight', 'wpn-duffel'].forEach((id) => { st.owned[id] = ago(50); });

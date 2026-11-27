@@ -406,6 +406,7 @@ async function checkUpdate() {
   }
   if (prova.PROVA) { await progress.importState(prova.state(progress.get())); document.documentElement.dataset.prova = '1'; }   // ?prova: giocatore finto, niente di vero viene toccato
   progressi.migrate(); veicoli.migrate();
+  document.addEventListener('leonida:migra', () => { progressi.migrate(); veicoli.migrate(); });   // dopo aver ripristinato una copia vecchia
   buildIndex();
   bindGlobal();
   router.start(render);

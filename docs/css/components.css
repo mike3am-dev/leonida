@@ -447,7 +447,7 @@ mark { background: color-mix(in srgb, var(--accent) 35%, transparent); color: in
 
 /* Statistiche in griglia */
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--s-3); }
-.stats .card { padding: var(--s-4); }
+.stats .card { padding: var(--s-4); margin: 0; }
 .stats .stat { border: 0; padding: 0; }
 
 /* Avviso spoiler: pannello chiuso, non sfocatura */

@@ -88,7 +88,7 @@ export function bind(root, rerender, { applyTheme, checkUpdate }) {
           <dt>Appunti</dt><dd>${summary.appunti}</dd><dt>Esportato il</dt><dd>${summary.esportato ? new Date(summary.esportato).toLocaleString('it-IT') : '—'}</dd></dl>
           <p class="callout callout--warn" style="margin-top:var(--s-4)"><strong>Attenzione:</strong> sostituirà tutti i progressi presenti su questo telefono.</p>
           <button class="btn btn--accent btn--block" type="button" data-confirm-import>Sostituisci e ripristina</button>`;
-        body.querySelector('[data-confirm-import]').onclick = async () => { await progress.importState(state); closeSheet(); applyTheme(); rerender(); toast('Copia ripristinata'); };
+        body.querySelector('[data-confirm-import]').onclick = async () => { await progress.importState(state); document.dispatchEvent(new CustomEvent('leonida:migra')); closeSheet(); applyTheme(); rerender(); toast('Copia ripristinata'); };
         showSheet({ title: 'Ripristina una copia', body });
       } catch (err) { toast('Non riesco a ripristinare: ' + err.message, { ms: 5000 }); }
       inp.value = '';

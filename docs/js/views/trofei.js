@@ -61,7 +61,7 @@ export function render(params, query = {}) {
           <div class="chips" style="margin-top:4px">${statusChip(t)}</div></div>
       </div>`; };
   const left = `${sectionHead(section, `${done} / ${all.length}`)}
-    <input class="input" type="search" placeholder="Cerca un trofeo per nome…" value="${esc(q)}" data-trophy-q aria-label="Cerca un trofeo" style="margin:var(--s-4) 0 var(--s-3)">
+    <input class="input" type="search" placeholder="Cerca un trofeo per nome…" value="${esc(q)}" data-trophy-q aria-label="Cerca un trofeo" style="margin:0 0 var(--s-3)">
     ${q ? `<div class="block trophy-results"><span class="kicker">${found.length ? (found.length === 1 ? '1 trofeo trovato' : `${found.length} trofei trovati`) : 'Nessun trofeo trovato'}</span>
       ${found.length ? found.map(row).join('') : `<p class="muted">Niente con «${esc(query.q)}». Prova con un'altra parola: si cerca nel nome, nella descrizione e nel consiglio.</p>`}</div>` : ''}
     <div class="trophy-board">
