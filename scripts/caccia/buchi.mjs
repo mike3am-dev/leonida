@@ -28,7 +28,10 @@ const w = D('weapons').items.filter((x) => x.class !== 'equipaggiamento');
 hole('Armi', 'senza statistiche', w.filter((x) => !['corpo-a-corpo', 'lancio'].includes(x.class) && (!x.stats || !Object.keys(x.stats).length)).map((x) => x.id), w.length);
 hole('Armi', 'senza prezzo', w.filter((x) => x.price == null).map((x) => x.id), w.length);
 const v = D('vehicles').items;
-hole('Veicoli', 'senza dove trovarlo', v.filter((x) => !x.whereToFind).map((x) => x.id), v.length);
+const nd = (x, f) => (x.noData || []).includes(f);
+hole('Veicoli', 'senza dove trovarlo', v.filter((x) => !x.whereToFind && !nd(x, 'whereToFind')).map((x) => x.id), v.length);
+hole('Veicoli', 'senza prezzo', v.filter((x) => !x.price && !nd(x, 'price')).map((x) => x.id), v.length);
+hole('Veicoli', 'senza barre', v.filter((x) => !x.stats && !nd(x, 'stats')).map((x) => x.id), v.length);
 hole('Veicoli', 'senza foto', v.filter((x) => !x.image && !x.imageUrl).map((x) => x.id), v.length);
 
 const co = D('collectibles');
