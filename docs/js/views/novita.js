@@ -62,7 +62,7 @@ function article(it) {
   const isTip = it._type === 'tip', isGuide = it._type === 'guida';
   const kicker = isGuide ? 'Guida · gtasixmap.com' : isTip ? `Guida · ${CAT_LABEL[it.category] || it.category}` : `${fmtDate(it.date, { day: 'numeric', month: 'long', year: 'numeric' })} · ${TOPIC_LABEL[it.topic] || it.topic}${it.outlet ? ' · ' + it.outlet : ''}`;
   const im = newsImage(it);
-  const fb = isGuide ? (it.blocks || []).find((x) => x.t === 'img')?.src : null;
+  const fb = isGuide ? (it.blocks || []).find((x) => x.t === 'img')?.src : (it.imageUrl || null);
   return `
     ${backLink('/news', 'Novità')}
     <div class="hero">${im ? `<img src="${esc(im)}" ${fb && fb !== im ? `data-fallback="${esc(fb)}"` : ''} alt=""><div class="hero__veil"></div>` : ''}
@@ -84,7 +84,7 @@ function paras(body = '') {
 /** <img> con ripiego online per le guide le cui foto non sono ancora state scaricate */
 /** size: 'mini-m' nelle schede piccole, 'mini-l' nelle aperture grandi (29/11: con le foto intere la pagina arrivava a ~190 MB) */
 export function newsImgTag(x, size = 'mini-m') {
-  const src = newsImage(x); const fb = x._type === 'guida' ? (x.blocks || []).find((b) => b.t === 'img')?.src : null;
+  const src = newsImage(x); const fb = x._type === 'guida' ? (x.blocks || []).find((b) => b.t === 'img')?.src : (x.imageUrl || null); // foto locale non ancora scaricata: si ripiega sull'originale
   const chain = [mini(src, size), src, fb].filter((u, i, a) => u && a.indexOf(u) === i);
   return `<img src="${esc(chain[0])}" ${chain.length > 1 ? `data-fallback="${esc(chain.slice(1).join('|'))}"` : ''} alt="" loading="lazy" decoding="async">`;
 }
