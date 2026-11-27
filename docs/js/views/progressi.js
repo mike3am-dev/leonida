@@ -120,7 +120,7 @@ const hueOf = (n, k) => PAL[(Math.max(0, PAL.indexOf(n.hue)) + k) % PAL.length];
 /** I collezionabili di una categoria-elenco */
 const az = (a, b) => String(a).localeCompare(String(b), 'it', { sensitivity: 'base', numeric: true });
 /** In ordine alfabetico (Mike, 27/11): è più facile trovare la riga da spuntare */
-const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value)).sort((a, b) => (a.menuPos != null || b.menuPos != null ? (a.menuPos ?? 9999) - (b.menuPos ?? 9999) : 0) || az(a.name, b.name));   // con `menuPos` (Animali) l'ordine è quello del menu del gioco: così «5/61» torna
+const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value)).sort((a, b) => az(a.name, b.name));   // sempre in ordine alfabetico (Mike, 27/11); l'ordine del gioco resta nei dati (`menuPos`)   // con `menuPos` (Animali) l'ordine è quello del menu del gioco: così «5/61» torna
 /** Le righe del gioco nella scheda di un animale (campi della caccia del 28/11): si vedono aprendo la riga col segnaposto */
 const gameInfo = (x) => { const r = [['Classe', x.gameClass], ['Arma consigliata', x.weapon], ['Habitat', x.habitat], ['Dimensioni', x.size], ['Pelle', x.pelt && typeof x.pelt === 'object' ? Object.entries(x.pelt).map(([k, v]) => `${k} ${v}`).join(' · ') : x.pelt], ['Mazzo di Bret', x.bretDeck]].filter(([, v]) => v);
   return `${x.directions ? `<span>${esc(x.directions)}</span>` : ''}${r.length ? `<span class="sitem__facts">${r.map(([k, v]) => `<span><i>${k}</i> ${esc(String(v))}</span>`).join('')}</span>` : ''}`; };

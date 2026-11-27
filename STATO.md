@@ -579,3 +579,6 @@ Dopo la Mappa (5p), Mike: che non succeda nelle altre sezioni (veicoli, armi, pe
 
 ## Per la chat Bug (dalla Pubblicazione della 2.2.0, 26/11)
 - **Miniature chieste ma mai create**: il controllo delle pagine trova 23 immagini 404, quasi tutte `mini-m` (loghi Radio, che `miniature.py` fa solo in `mini-a`; foto delle guide dei luoghi; alcune di Mondo; `the-score.jpg`, `radio-cocoteo.jpg`) e una `mini-l`. L'app ripiega sull'originale, quindi si vede tutto, ma ogni foto fa una richiesta in più. Da allineare le taglie chieste dal codice (`thumbImg`/`newsImgTag`/`face`) con le liste di `scripts/miniature.py`. Elenco: `node scripts/controlli/pagine.cjs` → campo `img404`.
+
+## Animali in ordine alfabetico (chat Pubblicazione, 27/11 sera, dopo la 3.0.1)
+Mike: «gli animali non sono in ordine alfabetico!». La caccia del 27/11 li aveva messi nell'ordine del menu del gioco (`menuPos`, solo `cat-fauna`). `listOf` in `progressi.js` torna a ordinare sempre per nome; `menuPos` resta nei dati. **Regola: gli elenchi da spuntare sono in ordine alfabetico.** Su `sviluppo`, esce con la prossima versione (3.0.2).
