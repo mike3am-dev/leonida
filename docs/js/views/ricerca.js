@@ -10,7 +10,7 @@ const section = { id: 'ricerca', num: 0, title: 'Ricerca', accent: 'magenta' };
 export function render(params, query) {
   const q = query.q || '';
   const results = q ? search(q, { showExamples: showEx() }) : [];
-  const left = `<header class="chapter-head"><span class="kicker">Cerca in tutta la guida</span><h1>Ricerca</h1></header>
+  const left = `<header class="chapter-head"><h1>Ricerca</h1></header>
     <form class="search-box" data-search-form role="search">
       <svg aria-hidden="true"><use href="#i-search"/></svg>
       <input class="input" type="search" name="q" value="${esc(q)}" placeholder="Missioni, luoghi, personaggi, radio…" autocomplete="off" autocorrect="off" enterkeyhint="search" aria-label="Cerca">

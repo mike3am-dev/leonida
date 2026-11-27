@@ -26,7 +26,7 @@ export function render() {
     ['📸', 'Scatti', 'Carica le tue foto migliori. Se è spoiler, resta sfocata.', 40],
     ['🏆', 'Trofei e Guida', 'Platino, mappa, trucchi e tutti i comandi: a portata di pollice.', 210],
   ];
-  const left = `<header class="chapter-head"><span class="kicker">Prima di partire</span><h1>Benvenuto a Leonida</h1>
+  const left = `<header class="chapter-head"><h1>Benvenuto a Leonida</h1>
       <p class="lede">Tu giochi, lei tiene i conti. Senza rovinarti la storia.</p></header>
     <ul class="wcan">${can.map(([e, t, d, h]) => `<li class="wcan__i" style="--h:${h}"><span class="wcan__e" aria-hidden="true">${e}</span><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join('')}</ul>
     <ol class="welcome">

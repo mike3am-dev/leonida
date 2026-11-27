@@ -79,7 +79,7 @@ function navHtml(activePath, forRail) {
 
 function renderAltro() {
   const SEC = SECTIONS.filter((s) => s.id !== 'collezionabili');
-  const left = `<header class="chapter-head"><span class="kicker">Indice generale</span><h1>Altro</h1></header>
+  const left = `<header class="chapter-head"><h1>Altro</h1></header>
     <ol class="toc">${SEC.map((s, i) => `<li><a class="toc__row ${s.disabled ? 'is-disabled' : ''}" href="#${s.path}"><span class="toc__num">${String(i + 1).padStart(2, '0')}</span><span class="toc__title">${esc(s.title)}${s.disabled ? ' <span class="soon">v2</span>' : ''}</span><span class="toc__end"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>`).join('')}
     <li><a class="toc__row" href="#/impostazioni"><span class="toc__num">${String(SEC.length + 1).padStart(2, '0')}</span><span class="toc__title">Impostazioni</span><span class="toc__end"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
     <li><a class="toc__row" href="#/ricerca"><span class="toc__num">${String(SEC.length + 2).padStart(2, '0')}</span><span class="toc__title">Ricerca</span><span class="toc__end"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>

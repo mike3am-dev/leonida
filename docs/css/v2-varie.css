@@ -126,3 +126,10 @@ html[data-posture="closed"] .sitem.op { grid-template-columns: minmax(0, 1fr); }
 .pgroup__h a { display: inline-block; padding: 8px 0; margin: -8px 0; }
 .uvars__sum { min-height: 44px; }
 .ptile3__have { min-height: 40px; }
+
+/* ---------- Scelte di coerenza prima della 3.0 (Mike: «falle tu») ---------- */
+/* Un solo «indietro»: «‹ Nome» in grassetto, nelle liste e nelle schede (prima le schede avevano una freccia disegnata e il testo leggero) */
+.back-link { font-weight: 600; color: var(--ink-2); gap: 0; min-height: 40px; }
+.back-link svg { display: none; }
+.back-link::before { content: "‹\00a0"; }
+/* Pulsanti pieni colorati: testo sempre scuro (il bianco su rosa si leggeva peggio ed era usato solo in due punti) */
