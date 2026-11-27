@@ -14,49 +14,44 @@ export function render() {
   const sw = (key, label, desc) => `<div class="switch-row"><div><div>${esc(label)}</div>${desc ? `<p>${esc(desc)}</p>` : ''}</div>
     <button class="switch" role="switch" aria-checked="${!!s[key]}" data-switch="${key}" aria-label="${esc(label)}"></button></div>`;
 
-  const left = `<header class="chapter-head"><span class="kicker">La tua guida</span><h1>Impostazioni</h1></header>
+  const act = currentAct();
+  const left = `<header class="chapter-head"><h1>Impostazioni</h1></header>
     <div class="block" id="profilo"><span class="kicker">Profilo</span>
       ${panelHtml()}
     </div>
-    <div class="block"><span class="kicker">Aspetto</span>
-      <div class="switch-row"><div><div>Promemoria</div><p>Una riga in cima a Gioca quando c'è qualcosa da segnare: ore di gioco, trofei, cose che scadono.</p></div>
-        <button class="switch" role="switch" aria-checked="${s.promemoria !== false}" data-switch="promemoria" aria-label="Promemoria"></button></div>
-      <div class="switch-row"><div>Tema</div>
-        <div class="segmented" role="group" aria-label="Tema">
-          ${['dark', 'light', 'auto'].map((t) => `<button type="button" aria-pressed="${s.theme === t}" data-theme-set="${t}">${{ dark: 'Scuro', light: 'Chiaro', auto: 'Auto' }[t]}</button>`).join('')}
-        </div></div>
-    </div>
     <div class="block"><span class="kicker">Spoiler</span>
-      ${sw('spoilerShield', 'Scudo spoiler', 'Nasconde le missioni che non hai ancora iniziato e sfoca i contenuti oltre il punto della storia in cui sei. Si rivelano con un tocco.')}
-      ${sw('virginMode', 'Modalità vergine', 'Per chi non ha visto i trailer: nasconde anche i personaggi che non hai ancora incontrato, le teorie e gli estratti della ricerca.')}
-      <div class="switch-row switch-row--select"><div><div>Capitolo raggiunto</div><p>Di solito segue le missioni che segni. Oggi: ${currentAct() === 0 ? 'Prologo' : `capitolo ${currentAct()}`}.</p></div>
+      ${sw('spoilerShield', 'Scudo spoiler', 'Copre quello che viene dopo il punto in cui sei.')}
+      ${sw('virginMode', 'Modalità vergine', 'Per chi non ha visto nemmeno i trailer.')}
+      <div class="switch-row switch-row--select"><div><div>A che capitolo sei</div><p>Lo capisco dalle missioni: ${act === 0 ? 'Prologo' : `capitolo ${act}`}.</p></div>
         <select class="select" data-manual-act aria-label="Capitolo raggiunto">
           <option value="" ${s.manualAct === null ? 'selected' : ''}>Automatico</option>
           ${db.acts.map((a) => `<option value="${a.number}" ${s.manualAct === a.number ? 'selected' : ''}>${esc(a.title)}</option>`).join('')}
         </select></div>
     </div>
-    <div class="block"><span class="kicker">Contenuti</span>
-      ${sw('creatorTools', 'Strumenti del curatore', 'Mostra il «Pacchetto per Claude» negli Appunti: serve solo a chi aggiorna la guida.')}
+    <div class="block"><span class="kicker">Aspetto</span>
+      <div class="switch-row"><div>Tema</div>
+        <div class="segmented" role="group" aria-label="Tema">
+          ${['dark', 'light', 'auto'].map((t) => `<button type="button" aria-pressed="${s.theme === t}" data-theme-set="${t}">${{ dark: 'Scuro', light: 'Chiaro', auto: 'Auto' }[t]}</button>`).join('')}
+        </div></div>
+      <div class="switch-row"><div><div>Promemoria</div><p>Una riga in cima a Gioca quando c'è qualcosa da segnare.</p></div>
+        <button class="switch" role="switch" aria-checked="${s.promemoria !== false}" data-switch="promemoria" aria-label="Promemoria"></button></div>
     </div>
-    <div class="block"><span class="kicker">Progressi</span>
-      <p class="small muted">${cloud.account() ? 'Sono su questo telefono e online, nel tuo profilo.' : 'Sono solo su questo telefono: entra con la tua email per salvarli anche online.'} Su iPhone la web app installata ha una memoria separata da Safari. Una copia ogni tanto non fa male.</p>
+    <div class="block"><span class="kicker">La guida</span>
+      <div class="btn-row"><a class="btn btn--ghost" href="#/benvenuto">Come funziona</a>
+        <button class="btn btn--ghost" type="button" data-check-update>Cerca aggiornamenti</button></div>
+      <p class="small muted" style="margin-top:var(--s-2)">Versione ${esc(window.__LEONIDA_VERSION__ || '')} · dati del ${esc(db.meta.updatedAt)}</p>
+    </div>
+    <details class="block setmore"><summary class="kicker">Copie e cose da esperti</summary>
+      <p class="small muted">${cloud.account() ? 'I tuoi segni sono su questo telefono e online, nel profilo.' : 'I tuoi segni sono solo su questo telefono: entra con l’email per salvarli online.'}</p>
       <div class="btn-row">
-        <button class="btn btn--solid" type="button" data-export>Salva una copia dei progressi</button>
-        <label class="btn" style="cursor:pointer">Ripristina una copia<input type="file" accept="application/json,.json" data-import hidden></label>
+        <button class="btn btn--ghost" type="button" data-export>Salva una copia</button>
+        <label class="btn btn--ghost" style="cursor:pointer">Ripristina una copia<input type="file" accept="application/json,.json" data-import hidden></label>
         <button class="btn btn--ghost" type="button" data-reset style="color:var(--orange)">Azzera tutto</button>
       </div>
-    </div>
-    <div class="block"><span class="kicker">Informazioni</span>
-      <dl class="facts">
-        <dt>Versione</dt><dd>${esc(window.__LEONIDA_VERSION__ || '')} · contenuti aggiornati il ${esc(db.meta.updatedAt)}</dd>
-      </dl>
-      <div class="btn-row" style="margin-top:var(--s-3)"><a class="btn btn--ghost" href="#/benvenuto">Come funziona</a>
-      <button class="btn btn--ghost" type="button" data-check-update>Cerca aggiornamenti</button></div>
-    </div>`;
-
-  const right = `<div class="chapter-head"><span class="kicker">Cosa è cambiato</span><h1>Novità</h1></div>
-    ${(db.meta.changelog || []).map((c) => `<div class="card"><div class="kicker kicker--accent">${esc(c.date)}</div><ul class="prose small" style="margin:var(--s-2) 0 0">${c.changes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}
-    <div class="block prose small muted"><p>Leonida è una guida personale, non ufficiale e non affiliata a Rockstar Games o Take-Two Interactive. Grand Theft Auto è un marchio dei rispettivi proprietari.</p></div>`;
+      ${sw('creatorTools', 'Strumenti del curatore', 'Il «Pacchetto per Claude» negli Appunti. Serve solo a chi aggiorna la guida.')}
+    </details>
+    <p class="small muted" style="margin-top:var(--s-4)">Guida personale, non ufficiale. Grand Theft Auto è un marchio di Rockstar Games e Take-Two.</p>`;
+  const right = '';
 
   return { left, right, show: 'left', accent: section.accent, title: 'Impostazioni' };
 }

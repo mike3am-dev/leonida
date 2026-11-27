@@ -215,7 +215,7 @@ export function render(params, query) {
   const found = q ? all.filter((w) => fold(`${w.name} ${w.manufacturer || ''} ${w.realModel || ''} ${classLabel(w)}`).includes(q)) : [];
   const mine = all.filter((w) => favs[w.id] && w.class !== 'equipaggiamento').sort((a, b) => a.name.localeCompare(b.name, 'it'));
   const base = fnd.filter((x) => !x.extra);
-  const left = `<a class="vback pback" href="#/progressi">‹ Progressi</a>${sectionHead(section, `${base.reduce((a, x) => a + x.n, 0)} / ${base.reduce((a, x) => a + x.total, 0)} scoperte`)}
+  const left = `<a class="vback pback" href="#/progressi">‹ Progresso</a>${sectionHead(section, `${base.reduce((a, x) => a + x.n, 0)} / ${base.reduce((a, x) => a + x.total, 0)} scoperte`)}
     ${q ? `${tools}<div class="wheel-panel wresults"><span class="kicker kicker--accent">${found.length === 1 ? '1 arma trovata' : `${found.length} armi trovate`}</span>
         ${list(found) || `<p class="muted small">Niente con «${esc(query.q)}». Si cerca nel nome, nel produttore e nella categoria.</p>`}</div>`
     : `<section class="wfound"><h2 class="pgroup__h">Scoperte</h2><div class="cstats" style="--h:0">${fnd.map((x) => `<div class="cstat">${0 ? '' : `<a class="cstat__name wfound__open" href="#/armi?gruppo=${esc(x.counter.split(':').pop())}"><svg aria-hidden="true"><use href="#i-list"/></svg>${esc(x.name)}</a>`}<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(x.counter)}" data-d="-1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in meno">−</button><b>${x.n}<span> / ${x.total}</span></b><button type="button" data-prog-step="${esc(x.counter)}" data-d="1" data-max="${x.total}" data-min="${x.min}" aria-label="Uno in più">+</button></span></div>`).join('')}</div></section>

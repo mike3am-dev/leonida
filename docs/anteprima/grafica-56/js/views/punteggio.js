@@ -49,7 +49,7 @@ export function veicoliFound(st) {
     const classes = g.classes.map((c) => { const k = `prog:veicoli:c:${c.id}`, m = Math.min(c.total, vs.filter((v) => v.class === c.id && (st.owned?.[v.id] || st.checks?.['veh:' + v.id])).length + mine.filter((x) => x.cls === c.id).length);
       return { ...c, counter: k, min: m, n: Math.min(c.total, Math.max(m, Number(st.counters?.[k]) || 0)) }; });
     const min = Math.min(total, classes.reduce((a, c) => a + c.n, 0));
-    return { id: g.id, name: g.name, total, counter, min, n: Math.min(total, Math.max(min, Number(st.counters?.[counter]) || 0)), classes }; });
+    return { id: g.id, name: g.name, total, counter, min, n: min, classes }; });
 }
 /** Quanto è completa una voce di Progressi, da 0 a 1 */
 export function nodeFrac(id, st) {

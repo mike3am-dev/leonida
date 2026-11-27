@@ -123,3 +123,4 @@ span.cpill { cursor: default; }
 .op__btns { display: flex; flex-wrap: wrap; gap: 8px; }
 .op__btns .cpill { min-height: 36px; }
 html:not([data-posture="closed"]) .op { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+.ptile3--go { cursor: pointer; }

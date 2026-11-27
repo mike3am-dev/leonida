@@ -151,7 +151,7 @@ function page(n) {
         ${i.counter ? `<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(i.counter)}" data-d="-1" data-max="${i.total || ''}" aria-label="Uno in meno">−</button><b>${l.n}${i.total ? `<span> / ${i.total}</span>` : ''}</b><button type="button" data-prog-step="${esc(i.counter)}" data-d="1" data-max="${i.total || ''}" aria-label="Uno in più">+</button></span>`
           : `<button type="button" class="ptile3__have ${l.on ? 'is-on' : ''}" role="checkbox" aria-checked="${l.on}" data-prog-${dk}="${esc(dv)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>${label}</button>`}</div>`; }
     // Elenchi lunghi (carte, esplorazione, acrobazie): si conta con − e +, l'elenco resta dietro il pulsante in alto
-    if (c.tally) return `<div class="scat ptile3 ptile3--act ${done ? 'is-full' : ''}" style="--h:${hueOf(n, k++)}">
+    if (c.tally) return `<div class="scat ptile3 ptile3--act ptile3--go ${done ? 'is-full' : ''}" data-tile-href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
         <span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '⭐')}</span>${cupMark(c.trophies, st)}
         <a class="ptile3__i ptile3__list" href="#/progressi/${esc(n.id)}/${esc(c.id)}" aria-label="Apri l'elenco"><svg aria-hidden="true"><use href="#i-list"/></svg></a>
         <span class="scat__name">${esc(c.name)}</span>
@@ -164,7 +164,7 @@ function page(n) {
         <span class="scat__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
         ${ops ? `<span class="ptile3__two"><span>Scoperte <b>${ops.filter((i) => st.checks?.[i.found] || st.checks?.[i.check]).length}</b> / ${ops.length}</span><span>Smantellate <b>${r.done}</b> / ${r.total}</span></span>` : ''}
         ${r.single || !r.total ? '<span class="sbar sbar--off"></span>' : `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>`}</a>`; };
-  return `<a class="vback pback" href="#/progressi">‹ Progressi</a>
+  return `<a class="vback pback" href="#/progressi">‹ Progresso</a>
     <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>${cupLine(n.trophies, st)}
     ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>${cupLine(s.trophies, st)}` : ''}<div class="scats ptls3">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
 }
@@ -224,11 +224,13 @@ export function render(params) {
   const n = params.id ? (db.progressi || []).find((x) => x.id === params.id && (x.groups || x.catsFrom)) : null;
   const c = n && params.cat ? sections(n).flatMap((s) => s.cats).find((x) => x.id === params.cat) : null;
   if (c) return { left: '', right: sheet(n, c), show: 'right', accent: 'teal', title: c.name };
-  return { left: n ? page(n) : index(), right: '', show: 'left', accent: 'teal', title: n ? n.name : 'Progressi' };
+  return { left: n ? page(n) : index(), right: '', show: 'left', accent: 'teal', title: n ? n.name : 'Progresso' };
 }
 
 export function bind(root, rerender) {
   root.addEventListener('click', (e) => {
+    // Caselle con il contatore: tutta la casella apre l'elenco (Mike, 28/11), tranne − e +
+    const tl = e.target.closest('[data-tile-href]'); if (tl && !e.target.closest('button, a')) { location.hash = tl.dataset.tileHref; return; }
     const inf = e.target.closest('[data-prog-info]');
     if (inf) { const [nid, cid] = inf.dataset.progInfo.split('/'); const n = (db.progressi || []).find((x) => x.id === nid); const c = n && sections(n).flatMap((x) => x.cats).find((x) => x.id === cid); if (!c) return;
       const i = c.single || {}, to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
