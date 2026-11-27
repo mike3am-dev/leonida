@@ -29,13 +29,14 @@ const group = (g, st) => mean(g.items.map((i) => item(i, st)));
 
 /** Armi scoperte (Mike, 27/11): i contatori del menu Progresso. Vale il più alto tra il numero messo a mano e le armi nello zaino di quelle classi.
  *  → [{ name, counter, total, n, min, extra }] ; `extra` (Varianti) non entra nel totale «x / 66» */
+export const variantKey = (w, v) => `variante:${w.id}:${String(v.name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
 export function armiFound(st) {
   const node = (db.progressi || []).find((x) => x.id === 'armi'); const ws = vis(db.weapons || []);
-  const out = (node?.found || []).map((f) => { const min = Math.min(f.total, ws.filter((w) => f.classes.includes(w.class) && st.owned?.[w.id]).length);
+  const out = (node?.found || []).map((f) => { const min = Math.min(f.total, ws.filter((w) => f.classes.includes(w.class) && (st.owned?.[w.id] || st.checks?.['arma:' + w.id])).length);
     return { ...f, min, n: Math.min(f.total, Math.max(min, Number(st.counters?.[f.counter]) || 0)) }; });
-  // le varianti non possono essere meno delle armi scoperte
-  const base = out.filter((x) => !x.extra).reduce((a, x) => a + x.n, 0);
-  return out.map((x) => (x.extra ? { ...x, min: Math.min(x.total, Math.max(x.min, base)), n: Math.min(x.total, Math.max(x.n, base)) } : x));
+  // le Varianti uniche sono un conto a parte: il minimo sono quelle spuntate nell'elenco (checks['variante:<arma>:<nome>'])
+  const vs = ws.flatMap((w) => (w.variants || []).map((v) => variantKey(w, v))).filter((k) => st.checks?.[k]).length;
+  return out.map((x) => (x.extra ? { ...x, min: Math.min(x.total, vs), n: Math.min(x.total, Math.max(vs, Number(st.counters?.[x.counter]) || 0)) } : x));
 }
 /** Quanto è completa una voce di Progressi, da 0 a 1 */
 export function nodeFrac(id, st) {

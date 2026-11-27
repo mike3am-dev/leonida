@@ -35,7 +35,8 @@ function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
   // scoperte di più (anche quelle raccolte e poi lasciate), con qualche variante
   const pick = (cls, n) => (db.weapons || []).filter((w) => w.class === cls).slice(0, n).forEach((w) => { st.owned[w.id] = ago(40); });
   pick('pistola', 2 * extra); pick('fucile-pompa', 1); pick('mitra', 1); pick('corpo-a-corpo', 1);
-  st.counters['prog:armi:fuoco'] = 5 + 4 * extra; st.counters['prog:armi:corpo'] = 3; st.counters['prog:armi:esplosivi'] = 1; st.counters['prog:armi:varianti'] = 12 + 5 * extra;
+  (db.weapons || []).filter((w) => w.class === 'cecchino' || w.class === 'lancio').slice(0, 2).forEach((w) => { st.checks['arma:' + w.id] = ago(30); });   // viste e lasciate lì
+  st.counters['prog:armi:fuoco'] = 5 + 4 * extra; st.counters['prog:armi:corpo'] = 3; st.counters['prog:armi:esplosivi'] = 1; st.counters['prog:armi:varianti'] = 4 + 2 * extra;
   ['wpn-binoculars', 'wpn-flashlight', 'wpn-duffel'].forEach((id) => { st.owned[id] = ago(50); });
   (db.activities || []).filter((a) => Array.isArray(a.challenges)).slice(0, 2 * extra).forEach((c, k) => c.challenges.slice(0, 4 - k).forEach((x) => { st.checks[`sfida:${c.id}:${x.id}`] = ago(25); }));
   st.checks['prog:sport:pesca'] = ago(30); st.checks['prog:sport:basket'] = ago(28); st.counters['prog:rapine:minimarket'] = 4 * extra;

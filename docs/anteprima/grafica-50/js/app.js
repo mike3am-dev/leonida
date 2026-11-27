@@ -31,6 +31,7 @@ import * as avvisi from './views/avvisi.js';
 import * as prova from './store/prova.js';
 import * as promemoria from './views/promemoria.js';
 import * as benvenuto from './views/benvenuto.js';
+import { morph, remember } from './ui/morph.js';
 import * as comandi from './views/comandi.js';
 import * as profilo from './views/profilo.js';
 import * as playlistView from './views/playlist.js';
@@ -39,7 +40,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova grafica-49';
+window.__LEONIDA_VERSION__ = 'prova grafica-50';
 
 const $ = (id) => document.getElementById(id);
 // iPhone/iPad: classe «ios» sulla pagina, per togliere gli effetti che su Safari costano centinaia di MB (29/11)
@@ -142,7 +143,7 @@ function closeAllDossier() { const n = curPos - dossierStart + 1; if (n >= 1) hi
 const sectionOfPath = (p) => SECTIONS.find((s) => p === s.path || (s.path !== '/' && p.startsWith(s.path)));
 
 /* ---------- Fascicolo: la scheda scivola da destra sopra l'indice, che resta dov'è ---------- */
-function openDossier(html, { replace = false, keepScroll = replace } = {}) {
+function openDossier(html, { replace = false, keepScroll = replace, soft = false } = {}) {
   let d = $('dossier');
   if (!d) {
     d = document.createElement('aside'); d.id = 'dossier'; d.className = 'dossier';
@@ -152,7 +153,7 @@ function openDossier(html, { replace = false, keepScroll = replace } = {}) {
   }
   const inner = d.querySelector('.dossier__inner');
   const keep = replace && keepScroll ? d.querySelector('.dossier__panel').scrollTop : 0;   // scheda nuova (per esempio «Inizia la prossima»): si riparte dall'inizio
-  inner.innerHTML = html;
+  if (soft && inner.firstChild) morph(inner, html); else { inner.innerHTML = html; remember(inner); }   // ridisegno della stessa scheda: niente lampi
   const panel = d.querySelector('.dossier__panel'); panel.scrollTop = keep;
   if (!replace) { dossierStart = curPos; d.classList.remove('is-closing'); void d.offsetWidth; d.classList.add('is-open'); }
   document.body.classList.add('has-dossier'); kickImages();
@@ -192,21 +193,25 @@ function render(match, { dir, refresh } = {}) {
     openDossier(`<div class="page__inner">${out.right || ''}</div>`, { replace: !!dossierPath, keepScroll: dossierPath === match.path });
     dossierPath = match.path; lastMatch = match; followBar(); return;
   }
-  if (detail && refresh && dossierPath) { openDossier(`<div class="page__inner">${out.right || ''}</div>`, { replace: true }); followBar(); return; }
+  if (detail && refresh && dossierPath) { openDossier(`<div class="page__inner">${out.right || ''}</div>`, { replace: true, soft: true }); followBar(); return; }
 
   // Si torna all'indice da un fascicolo: lo chiudo e l'indice resta fermo dov'era (ridisegnato per i progressi)
   const closing = !detail && dossierPath;
   if (closing) { closeDossier(); dossierPath = null; }
   const samePage = lastMatch && lastMatch.path === match.path && !detail;
-  const keepScroll = (refresh || closing || samePage) ? spread.scrollTop : null;
+  const keepScroll = (refresh || closing || (samePage && !out.fromTop)) ? spread.scrollTop : null;
 
   const isOpener = (h) => !h || /class="opener"/.test(h);
   $('page-top').innerHTML = !detail && out.top ? `<div class="page__inner">${out.top}</div>` : '';
   // Se l'indice sotto non è cambiato (chiusura di una scheda senza modifiche) non lo ridisegno: niente lampo delle foto
   const newLeft = !detail ? `<div class="page__inner">${out.left || ''}</div>` : '';
   const leftChanged = newLeft !== lastLeftHtml || !left.innerHTML;
-  if (leftChanged) { left.innerHTML = newLeft; lastLeftHtml = newLeft; }
-  right.innerHTML = detail ? `<div class="page__inner">${out.right || ''}</div>` : (isOpener(out.right) ? '' : `<div class="page__inner">${out.right}</div>`);
+  // Ridisegno della stessa pagina (una spunta, un contatore): si cambia solo ciò che è diverso, così le foto non lampeggiano.
+  // La mappa no: monta i suoi pezzi a mano dopo ogni disegno.
+  const soft = refresh && lastMatch && lastMatch.path === match.path && !match.path.startsWith('/mappa');
+  const put = (el, html) => { if (soft && el.firstChild && html) morph(el, html); else { el.innerHTML = html; remember(el); } };
+  if (leftChanged) { put(left, newLeft); lastLeftHtml = newLeft; }
+  put(right, detail ? `<div class="page__inner">${out.right || ''}</div>` : (isOpener(out.right) ? '' : `<div class="page__inner">${out.right}</div>`));
   spread.dataset.show = out.show || 'left';
   spread.scrollTop = keepScroll !== null ? keepScroll : 0;
 
