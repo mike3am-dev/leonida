@@ -338,7 +338,7 @@
       "directions": "Comunissimo nelle zone paludose, soprattutto a Grassrivers e nella Buckskin Swamp.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-alligatore.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -405,14 +405,14 @@
       "gameGroup": "caccia",
       "nameEn": "American Alligator",
       "menuPos": 2,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Shrewsbury SM-69",
       "menuCerto": true,
       "pelt": {
         "perfetta": "450–570 $",
         "buona": "260–325 $"
-      }
+      },
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-iguana",
@@ -578,7 +578,7 @@
       "directions": "Mariana e Kelly County: Grassrivers, Pelican Valley, vicino a Emerald Springs e Manifest Canyon.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-puma.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -630,14 +630,14 @@
       "gameGroup": "caccia",
       "nameEn": "Leonida Panther",
       "menuPos": 28,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "menuCerto": true,
       "pelt": {
         "perfetta": "1.300 $",
         "buona": "720 $"
-      }
+      },
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-volpe",
@@ -647,7 +647,7 @@
       "directions": "Ovest e nord della Leonida: sud-ovest della Lummox County e Gellhorn.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-volpe.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -710,14 +710,14 @@
       "gameGroup": "caccia",
       "nameEn": "American Red Fox",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "menuCerto": true,
       "pelt": {
         "perfetta": "450 $",
         "buona": "260 $"
-      }
+      },
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-orso-nero",
@@ -727,7 +727,7 @@
       "directions": "Lato ovest della Leonida, soprattutto a nord-ovest del Kalaga National Park (Lummox County). Mazzo 8 di Bret.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-orso-nero.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -771,7 +771,6 @@
       "gameGroup": "caccia",
       "nameEn": "American Black Bear",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "menuCerto": true,
@@ -780,7 +779,8 @@
         "perfetta": "840 $",
         "buona": "480 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/a/a2/American_Black_Bear.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/a/a2/American_Black_Bear.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cinghiale",
@@ -857,7 +857,7 @@
       "directions": "Mariana County (Bobcat Key, a est di Port Gellhorn) e le Frampton Islands, nel nord della East Lummox County.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-lince.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -906,7 +906,6 @@
       "gameGroup": "caccia",
       "nameEn": "Leonida Bobcat",
       "menuPos": 24,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "menuCerto": true,
@@ -914,7 +913,8 @@
         "perfetta": "700 $",
         "buona": "400 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/03/Leonida_Bobcat.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/03/Leonida_Bobcat.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-armadillo",
@@ -924,7 +924,7 @@
       "directions": "Nord della Mariana County, Kelly County e Lummox County. Mazzo 4 di Bret.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-armadillo.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -954,7 +954,6 @@
       "gameGroup": "caccia",
       "nameEn": "Nine-Banded Armadillo",
       "menuPos": 35,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "menuCerto": true,
@@ -963,7 +962,8 @@
         "perfetta": "255 $",
         "buona": "145 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/fb/Nine-Banded_Armadillo.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/fb/Nine-Banded_Armadillo.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-lontra",
@@ -973,7 +973,7 @@
       "directions": "Grassrivers (Mariana County), Buckskin Swamp e i corsi d'acqua lungo Manifest Canyon verso North Leonard County.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-lontra.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -1007,7 +1007,6 @@
       "gameGroup": "caccia",
       "nameEn": "North American River Otter",
       "menuPos": 36,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "menuCerto": true,
@@ -1015,7 +1014,8 @@
         "perfetta": "310 $",
         "buona": "180 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/c/ca/North_American_River_Otter.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/c/ca/North_American_River_Otter.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-procione",
@@ -1090,7 +1090,7 @@
       "directions": "Ovunque tranne gran parte di Vice-Dale. Mazzo 8 di Bret.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-opossum.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -1110,7 +1110,6 @@
       "gameGroup": "caccia",
       "nameEn": "Gloriana Opossum",
       "menuPos": 18,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "moreSources": [
@@ -1126,7 +1125,8 @@
         "perfetta": "280 $",
         "buona": "160 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/5/5d/Gloriana_Opossum.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/5/5d/Gloriana_Opossum.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-moffetta",
@@ -1136,7 +1136,7 @@
       "directions": "Ovunque tranne Key Lento e gran parte di Vice-Dale. Mazzo 2 di Bret.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-moffetta.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -1166,7 +1166,6 @@
       "gameGroup": "caccia",
       "nameEn": "Eastern Spotted Skunk",
       "menuPos": 17,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "menuCerto": true,
@@ -1176,7 +1175,8 @@
         "perfetta": "290 $",
         "buona": "165 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/8/8d/Eastern_Spotted_Skunk.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/8/8d/Eastern_Spotted_Skunk.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-macaco",
@@ -1186,7 +1186,7 @@
       "directions": "In cattività (zoo e strutture private).",
       "reward": null,
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
       "spoilerLevel": 0,
@@ -1209,8 +1209,8 @@
       "gameGroup": "mammiferi",
       "nameEn": "Rhesus Macaque",
       "menuPos": 15,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-rospo",
@@ -1220,7 +1220,7 @@
       "directions": "Mariana County, Buckskin Swamp e le zone paludose della Kelly County. Mazzo 3 di Bret.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-rospo.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -1250,7 +1250,6 @@
       "gameGroup": "caccia",
       "nameEn": "Cane Toad",
       "menuPos": 11,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Anfibio",
       "weapon": "Wortham W-22",
       "menuCerto": true,
@@ -1259,7 +1258,8 @@
         "perfetta": "220 $",
         "buona": "160 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/17/Cane_Toad.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/17/Cane_Toad.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-serpente",
@@ -1269,7 +1269,7 @@
       "directions": "Belpoint, Bobcat Key, Kelly County e East Lummox County.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-serpente-del-grano.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -1357,7 +1357,6 @@
       "gameGroup": "caccia",
       "nameEn": "Corn Snake",
       "menuPos": 12,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "menuCerto": true,
@@ -1365,7 +1364,8 @@
       "pelt": {
         "perfetta": "170 $",
         "buona": "135 $"
-      }
+      },
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tartaruga",
@@ -1375,7 +1375,7 @@
       "directions": "Colline sabbiose e zone costiere.",
       "reward": null,
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Reptiles_and_Amphibians",
       "spoilerLevel": 0,
@@ -1391,13 +1391,13 @@
       "gameGroup": "rettili-anfibi",
       "nameEn": "Gopher Tortoise",
       "menuPos": 2,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-reptiles-amphibians/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-scoiattolo",
@@ -1406,7 +1406,7 @@
       "districtId": null,
       "directions": "Ovunque nella Leonida.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -1442,7 +1442,6 @@
       "image": "assets/img/vice/fauna/col-fauna-scoiattolo.jpg",
       "nameEn": "Eastern Gray Squirrel",
       "menuPos": 16,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "menuCerto": true,
@@ -1450,7 +1449,8 @@
       "pelt": {
         "perfetta": "140 $",
         "buona": "115 $"
-      }
+      },
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-ratto",
@@ -1459,7 +1459,7 @@
       "districtId": null,
       "directions": "Ovunque, soprattutto in città e vicino alle case.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
       "spoilerLevel": 0,
@@ -1489,13 +1489,13 @@
       "image": "assets/img/vice/fauna/col-fauna-ratto.jpg",
       "nameEn": "Brown Rat",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-mucca",
@@ -1861,7 +1861,7 @@
       "directions": "Ogni tanto nelle zone palustri.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-fenicottero.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -1892,13 +1892,13 @@
       "gameGroup": "uccelli",
       "nameEn": "American Flamingo",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pellicano",
@@ -1908,7 +1908,7 @@
       "directions": "Costa, anche in città.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-pellicano.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -1960,8 +1960,8 @@
       "gameGroup": "uccelli",
       "nameEn": "Eastern Brown Pelican",
       "menuPos": 20,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-airone",
@@ -1970,7 +1970,7 @@
       "districtId": "dis-grassrivers",
       "directions": "Zone palustri, costa e fiumi.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -2007,8 +2007,8 @@
       "image": "assets/img/vice/fauna/col-fauna-airone.jpg",
       "nameEn": "Great Blue Heron",
       "menuPos": 24,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-spatola",
@@ -2018,7 +2018,7 @@
       "directions": "Zone palustri.",
       "reward": null,
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -2046,13 +2046,13 @@
       "gameGroup": "uccelli",
       "nameEn": "Roseate Spoonbill",
       "menuPos": 48,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-gru",
@@ -2062,7 +2062,7 @@
       "directions": "Zone palustri e costa del nord.",
       "reward": null,
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -2095,8 +2095,8 @@
       "gameGroup": "uccelli",
       "nameEn": "Whooping Crane",
       "menuPos": 58,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-picchio",
@@ -2106,7 +2106,7 @@
       "directions": "Sugli alberi in tutta la Leonida.",
       "reward": null,
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -2140,8 +2140,8 @@
       "gameGroup": "uccelli",
       "nameEn": "Red-Bellied Woodpecker",
       "menuPos": 42,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-anatra",
@@ -2226,7 +2226,7 @@
       "districtId": null,
       "directions": "In città vicino all'acqua.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -2262,8 +2262,8 @@
       "gameGroup": "uccelli",
       "nameEn": "Herring Gull",
       "menuPos": 26,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-piccione",
@@ -2272,7 +2272,7 @@
       "districtId": "dis-vice-city",
       "directions": "Ovunque, soprattutto in città.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -2306,13 +2306,13 @@
       "image": "assets/img/vice/fauna/col-fauna-piccione.jpg",
       "nameEn": "Rock Pigeon",
       "menuPos": 47,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-delfino",
@@ -2322,7 +2322,7 @@
       "directions": "In mare aperto lungo le coste.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-delfino.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
       "spoilerLevel": 0,
@@ -2376,8 +2376,8 @@
       "gameGroup": "mammiferi",
       "nameEn": "Bottlenose Dolphin",
       "menuPos": 5,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-lamantino",
@@ -2386,7 +2386,7 @@
       "districtId": null,
       "directions": "Acque costiere, soprattutto nel sud caldo.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
       "spoilerLevel": 0,
@@ -2425,13 +2425,13 @@
       "image": "assets/img/vice/fauna/col-fauna-lamantino.jpg",
       "nameEn": "Leonida Manatee",
       "menuPos": 12,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-squalo",
@@ -2441,7 +2441,7 @@
       "directions": "In tutti i mari della Leonida, di notte.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-squalo.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
       "spoilerLevel": 0,
@@ -2509,8 +2509,8 @@
       "gameGroup": "acquatici",
       "nameEn": "Tiger Shark",
       "menuPos": 17,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-manta",
@@ -2520,7 +2520,7 @@
       "directions": "Key Lento: barriere e relitti a sud; acque costiere a nord e a ovest.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-manta.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
       "spoilerLevel": 0,
@@ -2551,13 +2551,13 @@
       "gameGroup": "acquatici",
       "nameEn": "Atlantic Stingray",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tartaruga-marina",
@@ -2567,7 +2567,7 @@
       "directions": "Barriere coralline e acque costiere (nuotando vicino).",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-tartaruga-marina.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Reptiles_and_Amphibians",
       "spoilerLevel": 0,
@@ -2613,8 +2613,8 @@
       "gameGroup": "rettili-anfibi",
       "nameEn": "Green Sea Turtle",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-medusa",
@@ -2624,7 +2624,7 @@
       "directions": "Acque profonde; a volte lungo la costa.",
       "reward": null,
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
       "spoilerLevel": 0,
@@ -2655,8 +2655,8 @@
       "gameGroup": "acquatici",
       "nameEn": "Moon Jellyfish",
       "menuPos": 12,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-anguilla",
@@ -2666,7 +2666,7 @@
       "directions": "Esca grande d'acqua salata; Millport Basin, al largo della costa est della Lummox County.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-anguilla.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
       "spoilerLevel": 0,
@@ -2708,9 +2708,9 @@
       "gameGroup": "pesci",
       "nameEn": "Green Moray Eel",
       "menuPos": 16,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-balena",
@@ -2720,7 +2720,7 @@
       "directions": "Vice City Oceanarium.",
       "reward": null,
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
       "spoilerLevel": 0,
@@ -2739,16 +2739,16 @@
       "gameGroup": "mammiferi",
       "nameEn": "Orca",
       "menuPos": 13,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "image": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -2776,14 +2776,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Indian Peacock",
       "menuPos": 29,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://gta.wiki/wiki/Indian_Peacock",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "image": "assets/img/fauna/col-fauna-coccodrillo.png",
@@ -2919,7 +2919,7 @@
       "districtId": "dis-grassrivers",
       "directions": "Zone palustri.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -2949,13 +2949,13 @@
       "image": "assets/img/vice/fauna/col-fauna-anhinga.jpg",
       "nameEn": "American Anhinga",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cormorano",
@@ -2965,7 +2965,7 @@
       "directions": "Zone palustri, fiumi e costa, soprattutto al sud.",
       "reward": null,
       "image": "assets/img/vice/fauna/col-fauna-cormorano.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -3000,13 +3000,13 @@
       "gameGroup": "uccelli",
       "nameEn": "Double-Crested Cormorant",
       "menuPos": 19,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-corvo",
@@ -3015,7 +3015,7 @@
       "districtId": "dis-grassrivers",
       "directions": "Ovunque, su alberi e tetti.",
       "reward": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -3047,8 +3047,8 @@
       "gameGroup": "uccelli",
       "nameEn": "American Crow",
       "menuPos": 3,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-oca",
@@ -3146,7 +3146,7 @@
       "directions": "Ovunque, tranne gran parte di Vice-Dale.",
       "reward": null,
       "image": "assets/img/fauna/col-fauna-conigli.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -3195,7 +3195,6 @@
       "gameGroup": "caccia",
       "nameEn": "Eastern Cottontail Rabbit",
       "menuPos": 14,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "menuCerto": true,
@@ -3203,7 +3202,8 @@
         "perfetta": "200 $",
         "buona": "140 $"
       },
-      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/e/ec/Eastern_Cottontail_Rabbit.png?width=640"
+      "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/e/ec/Eastern_Cottontail_Rabbit.png?width=640",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pesce-leone",
@@ -3217,7 +3217,7 @@
       "temperament": "innocuo",
       "habitat": "Marino",
       "protectedReal": "no (invasivo, la pesca è incoraggiata)",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
       "spoilerLevel": 0,
@@ -3238,9 +3238,9 @@
       "gameGroup": "pesci",
       "nameEn": "Red Lionfish",
       "menuPos": 25,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-varano",
@@ -3254,7 +3254,7 @@
       "temperament": "territoriale",
       "habitat": "Palustre",
       "protectedReal": "no (invasivo)",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -3275,7 +3275,6 @@
       "gameGroup": "caccia",
       "nameEn": "Nile Monitor",
       "menuPos": 34,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "directions": "Pelican Valley, Grassrivers e Buckskin Swamp. Mazzo 3 di Bret.",
@@ -3284,7 +3283,8 @@
       "pelt": {
         "perfetta": "440 $",
         "buona": "255 $"
-      }
+      },
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cicogna",
@@ -3298,7 +3298,7 @@
       "temperament": "innocuo",
       "habitat": "Acque basse di Grassrivers",
       "protectedReal": "sì (minacciata)",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -3315,9 +3315,9 @@
       "gameGroup": "uccelli",
       "nameEn": "Wood Stork",
       "menuPos": 59,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Costa del nord e zone palustri.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-falco-pescatore",
@@ -3331,7 +3331,7 @@
       "temperament": "predatore",
       "habitat": "Spiaggia di Vice Beach",
       "protectedReal": "sì (rapace protetto)",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "spoilerLevel": 0,
@@ -3343,14 +3343,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Western Osprey",
       "menuPos": 57,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Vicino all'acqua.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-carte-1",
@@ -7789,7 +7789,7 @@
       "id": "col-fauna-coyote",
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -7829,7 +7829,6 @@
       "gameGroup": "caccia",
       "nameEn": "Northern Coyote",
       "menuPos": 39,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "directions": "Quasi ovunque, tranne Key Lento e Vice-Dale County.",
@@ -7839,13 +7838,14 @@
         "buona": "240 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/2/2c/Northern_Coyote.png?width=640",
-      "image": "assets/img/fauna/col-fauna-coyote.png"
+      "image": "assets/img/fauna/col-fauna-coyote.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-nutria",
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -7869,7 +7869,6 @@
       "gameGroup": "caccia",
       "nameEn": "Nutria",
       "menuPos": 42,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "directions": "Grassrivers e Buckskin Swamp. Mazzo 3 di Bret.",
@@ -7887,7 +7886,8 @@
         "buona": "180 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/7/76/Nutria.png?width=640",
-      "image": "assets/img/fauna/col-fauna-nutria.png"
+      "image": "assets/img/fauna/col-fauna-nutria.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tacchino",
@@ -7948,7 +7948,7 @@
       "id": "col-fauna-tartaruga-scatola",
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -7988,7 +7988,6 @@
       "gameGroup": "caccia",
       "nameEn": "Box Turtle",
       "menuPos": 9,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "directions": "Comune quasi ovunque, ma non nelle zone costruite come Vice-Dale e Capri.",
@@ -7999,13 +7998,14 @@
         "buona": "140 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/7/72/Box_Turtle.png?width=640",
-      "image": "assets/img/fauna/col-fauna-tartaruga-scatola.png"
+      "image": "assets/img/fauna/col-fauna-tartaruga-scatola.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tartaruga-azzannatrice",
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -8029,7 +8029,6 @@
       "gameGroup": "caccia",
       "nameEn": "Snapping Turtle",
       "menuPos": 45,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "directions": "Grassrivers e Buckskin Swamp.",
@@ -8045,13 +8044,14 @@
         "buona": "180 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/b/b2/Snapping_Turtle.png?width=640",
-      "image": "assets/img/fauna/col-fauna-tartaruga-azzannatrice.png"
+      "image": "assets/img/fauna/col-fauna-tartaruga-azzannatrice.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-topo-muschiato",
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
       "spoilerLevel": 0,
@@ -8075,7 +8075,6 @@
       "gameGroup": "caccia",
       "nameEn": "Round-Tailed Muskrat",
       "menuPos": 44,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "directions": "Grassrivers, Buckskin Swamp e i corsi d'acqua tra Manifest Canyon e North Leonard County. Mazzo 10 di Bret.",
@@ -8093,7 +8092,8 @@
         "buona": "180 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/d/d9/Round-Tailed_Muskrat.png?width=640",
-      "image": "assets/img/fauna/col-fauna-topo-muschiato.png"
+      "image": "assets/img/fauna/col-fauna-topo-muschiato.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-snook",
@@ -21527,7 +21527,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21537,7 +21537,6 @@
       "gameGroup": "pesci",
       "nameEn": "American Eel",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21547,7 +21546,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/4/40/American_Eel.png?width=640",
-      "image": "assets/img/fauna/col-fauna-anguilla-americana.png"
+      "image": "assets/img/fauna/col-fauna-anguilla-americana.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-atlantic-spadefish",
@@ -21632,7 +21632,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21642,7 +21642,6 @@
       "gameGroup": "pesci",
       "nameEn": "Atlantic Tarpon",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21651,7 +21650,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/1e/Atlantic_Tarpon.png?width=640",
-      "image": "assets/img/fauna/col-fauna-tarpone.png"
+      "image": "assets/img/fauna/col-fauna-tarpone.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-thread-herring",
@@ -21668,7 +21668,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21678,7 +21678,6 @@
       "gameGroup": "pesci",
       "nameEn": "Atlantic Thread Herring",
       "menuPos": 5,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21688,7 +21687,8 @@
       "menuCerto": true,
       "sizeNote": "dedotte da esca IGN / gta.wiki, da confermare",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/3/33/Atlantic_Thread_Herring.png?width=640",
-      "image": "assets/img/fauna/col-fauna-thread-herring.png"
+      "image": "assets/img/fauna/col-fauna-thread-herring.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-bluegill",
@@ -21705,7 +21705,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21715,7 +21715,6 @@
       "gameGroup": "pesci",
       "nameEn": "Bluegill",
       "menuPos": 8,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21725,7 +21724,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/a/a2/Bluegill.png?width=640",
-      "image": "assets/img/fauna/col-fauna-bluegill.png"
+      "image": "assets/img/fauna/col-fauna-bluegill.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-candy-fish",
@@ -21742,7 +21742,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21751,7 +21751,6 @@
       "gameGroup": "pesci",
       "nameEn": "Candy Fish",
       "menuPos": 10,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
@@ -21761,7 +21760,8 @@
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "sizeNote": "non indicate dalle guide",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/d/df/Candy_Fish.png?width=640",
-      "image": "assets/img/fauna/col-fauna-candy-fish.png"
+      "image": "assets/img/fauna/col-fauna-candy-fish.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pesce-gatto",
@@ -21778,7 +21778,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21788,7 +21788,6 @@
       "gameGroup": "pesci",
       "nameEn": "Channel Catfish",
       "menuPos": 11,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21798,7 +21797,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/2/2a/Channel_Catfish_%282%29.png?width=640",
-      "image": "assets/img/fauna/col-fauna-pesce-gatto.png"
+      "image": "assets/img/fauna/col-fauna-pesce-gatto.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-lake-chubsucker",
@@ -21815,7 +21815,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21825,7 +21825,6 @@
       "gameGroup": "pesci",
       "nameEn": "Lake Chubsucker",
       "menuPos": 18,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21835,7 +21834,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/d/d4/Lake_Chubsucker.png?width=640",
-      "image": "assets/img/fauna/col-fauna-lake-chubsucker.png"
+      "image": "assets/img/fauna/col-fauna-lake-chubsucker.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-ricciola",
@@ -21852,7 +21852,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21862,7 +21862,6 @@
       "gameGroup": "pesci",
       "nameEn": "Greater Amberjack",
       "menuPos": 15,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21872,7 +21871,8 @@
       "menuCerto": true,
       "sizeNote": "dedotte da esca IGN / gta.wiki, da confermare",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/f3/Greater_Amberjack.png?width=640",
-      "image": "assets/img/fauna/col-fauna-ricciola.png"
+      "image": "assets/img/fauna/col-fauna-ricciola.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-barracuda",
@@ -21889,7 +21889,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21899,7 +21899,6 @@
       "gameGroup": "pesci",
       "nameEn": "Great Barracuda",
       "menuPos": 14,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21908,7 +21907,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/8/81/Great_Barracuda.png?width=640",
-      "image": "assets/img/fauna/col-fauna-barracuda.png"
+      "image": "assets/img/fauna/col-fauna-barracuda.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-persico-trota",
@@ -21925,7 +21925,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21935,7 +21935,6 @@
       "gameGroup": "pesci",
       "nameEn": "Largemouth Bass",
       "menuPos": 19,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21945,7 +21944,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/11/Largemouth_Bass.png?width=640",
-      "image": "assets/img/fauna/col-fauna-persico-trota.png"
+      "image": "assets/img/fauna/col-fauna-persico-trota.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-rock-sea-bass",
@@ -21962,7 +21962,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -21972,7 +21972,6 @@
       "gameGroup": "pesci",
       "nameEn": "Rock Sea Bass",
       "menuPos": 28,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -21981,7 +21980,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/a/ad/Rock_Sea_Bass.png?width=640",
-      "image": "assets/img/fauna/col-fauna-rock-sea-bass.png"
+      "image": "assets/img/fauna/col-fauna-rock-sea-bass.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-spigola-striata",
@@ -21998,7 +21998,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22008,7 +22008,6 @@
       "gameGroup": "pesci",
       "nameEn": "Striped Bass",
       "menuPos": 32,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22017,7 +22016,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/9/95/Striped_Bass.png?width=640",
-      "image": "assets/img/fauna/col-fauna-spigola-striata.png"
+      "image": "assets/img/fauna/col-fauna-spigola-striata.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cobia",
@@ -22034,7 +22034,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22044,7 +22044,6 @@
       "gameGroup": "pesci",
       "nameEn": "Cobia",
       "menuPos": 12,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22053,7 +22052,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/3/37/Cobia.png?width=640",
-      "image": "assets/img/fauna/col-fauna-cobia.png"
+      "image": "assets/img/fauna/col-fauna-cobia.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-black-drum",
@@ -22070,7 +22070,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22080,7 +22080,6 @@
       "gameGroup": "pesci",
       "nameEn": "Black Drum",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22090,7 +22089,8 @@
       "menuCerto": true,
       "sizeNote": "dedotte da esca IGN / gta.wiki, da confermare",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/8/83/Black_Drum_%282%29.png?width=640",
-      "image": "assets/img/fauna/col-fauna-black-drum.png"
+      "image": "assets/img/fauna/col-fauna-black-drum.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-murena-maculata",
@@ -22107,7 +22107,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22117,14 +22117,14 @@
       "gameGroup": "pesci",
       "nameEn": "Spotted Moray Eel",
       "menuPos": 30,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/collections/fishing"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-leonida-gar",
@@ -22141,7 +22141,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22150,7 +22150,6 @@
       "gameGroup": "pesci",
       "nameEn": "Leonida Gar",
       "menuPos": 20,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22160,7 +22159,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/19/Leonida_Gar.png?width=640",
-      "image": "assets/img/fauna/col-fauna-leonida-gar.png"
+      "image": "assets/img/fauna/col-fauna-leonida-gar.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cernia-nera",
@@ -22177,7 +22177,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22187,7 +22187,6 @@
       "gameGroup": "pesci",
       "nameEn": "Black Grouper",
       "menuPos": 7,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22196,7 +22195,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/6/66/Black_Grouper.png?width=640",
-      "image": "assets/img/fauna/col-fauna-cernia-nera.png"
+      "image": "assets/img/fauna/col-fauna-cernia-nera.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cernia-tigre",
@@ -22213,7 +22213,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22223,7 +22223,6 @@
       "gameGroup": "pesci",
       "nameEn": "Tiger Grouper",
       "menuPos": 33,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22232,7 +22231,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/6/64/Tiger_Grouper.png?width=640",
-      "image": "assets/img/fauna/col-fauna-cernia-tigre.png"
+      "image": "assets/img/fauna/col-fauna-cernia-tigre.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-bluestriped-grunt",
@@ -22249,7 +22249,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22259,7 +22259,6 @@
       "gameGroup": "pesci",
       "nameEn": "Bluestriped Grunt",
       "menuPos": 9,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22268,7 +22267,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/7/7a/Bluestriped_Grunt.png?width=640",
-      "image": "assets/img/fauna/col-fauna-bluestriped-grunt.png"
+      "image": "assets/img/fauna/col-fauna-bluestriped-grunt.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-hogfish",
@@ -22285,7 +22285,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22295,7 +22295,6 @@
       "gameGroup": "pesci",
       "nameEn": "Hogfish",
       "menuPos": 17,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22304,7 +22303,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/5/5a/Hogfish.png?width=640",
-      "image": "assets/img/fauna/col-fauna-hogfish.png"
+      "image": "assets/img/fauna/col-fauna-hogfish.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-lampuga",
@@ -22321,7 +22321,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22331,7 +22331,6 @@
       "gameGroup": "pesci",
       "nameEn": "Mahi-Mahi",
       "menuPos": 22,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22340,7 +22339,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/00/Mahi_Mahi.png?width=640",
-      "image": "assets/img/fauna/col-fauna-lampuga.png"
+      "image": "assets/img/fauna/col-fauna-lampuga.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pesce-pappagallo",
@@ -22391,7 +22391,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22401,7 +22401,6 @@
       "gameGroup": "pesci",
       "nameEn": "Permit",
       "menuPos": 24,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22410,7 +22409,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/f5/Permit.png?width=640",
-      "image": "assets/img/fauna/col-fauna-permit.png"
+      "image": "assets/img/fauna/col-fauna-permit.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-redfin-pickerel",
@@ -22427,7 +22427,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22437,7 +22437,6 @@
       "gameGroup": "pesci",
       "nameEn": "Redfin Pickerel",
       "menuPos": 27,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22447,7 +22446,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/9/97/Redfin_Pickerel.png?width=640",
-      "image": "assets/img/fauna/col-fauna-redfin-pickerel.png"
+      "image": "assets/img/fauna/col-fauna-redfin-pickerel.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-littlehead-porgy",
@@ -22464,7 +22464,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22474,7 +22474,6 @@
       "gameGroup": "pesci",
       "nameEn": "Littlehead Porgy",
       "menuPos": 21,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22483,7 +22482,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/0a/Littlehead_Porgy.png?width=640",
-      "image": "assets/img/fauna/col-fauna-littlehead-porgy.png"
+      "image": "assets/img/fauna/col-fauna-littlehead-porgy.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-salt-fish",
@@ -22500,7 +22500,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22509,7 +22509,6 @@
       "gameGroup": "pesci",
       "nameEn": "Salt Fish",
       "menuPos": 29,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Medie",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22519,7 +22518,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/e/e2/Salt_Fish.png?width=640",
-      "image": "assets/img/fauna/col-fauna-salt-fish.png"
+      "image": "assets/img/fauna/col-fauna-salt-fish.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-red-snapper",
@@ -22570,7 +22570,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22580,7 +22580,6 @@
       "gameGroup": "pesci",
       "nameEn": "Yellowtail Snapper",
       "menuPos": 35,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22589,7 +22588,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/19/Yellowtail_Snapper.png?width=640",
-      "image": "assets/img/fauna/col-fauna-yellowtail-snapper.png"
+      "image": "assets/img/fauna/col-fauna-yellowtail-snapper.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-redbreast-sunfish",
@@ -22606,7 +22606,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22616,7 +22616,6 @@
       "gameGroup": "pesci",
       "nameEn": "Redbreast Sunfish",
       "menuPos": 26,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Piccole",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22626,7 +22625,8 @@
       "menuCerto": true,
       "habitatNote": "«Acqua dolce» da confermare (nel gioco visto solo «Marino»)",
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/c/c4/Redbreast_Sunfish.png?width=640",
-      "image": "assets/img/fauna/col-fauna-redbreast-sunfish.png"
+      "image": "assets/img/fauna/col-fauna-redbreast-sunfish.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tonno-pinna-gialla",
@@ -22643,7 +22643,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-fish-fishing/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22653,7 +22653,6 @@
       "gameGroup": "pesci",
       "nameEn": "Yellowfin Tuna",
       "menuPos": 34,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i 5 nomi visti da Mike nel gioco)",
       "size": "Grandi",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Fishing",
@@ -22662,7 +22661,8 @@
       ],
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/5/56/Yellowfin_Tuna_%281%29.png?width=640",
-      "image": "assets/img/fauna/col-fauna-tonno-pinna-gialla.png"
+      "image": "assets/img/fauna/col-fauna-tonno-pinna-gialla.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-carte-480",
@@ -22898,7 +22898,7 @@
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22924,14 +22924,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Bald Eagle",
       "menuPos": 10,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In tutta la Leonida, in volo.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22952,19 +22952,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Great Egret",
       "menuPos": 25,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri, a volte la costa.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -22985,19 +22985,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Tricolored Heron",
       "menuPos": 54,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23029,14 +23029,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Leghorn Chicken",
       "menuPos": 32,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Nelle fattorie.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23067,7 +23067,6 @@
       "gameGroup": "caccia",
       "nameEn": "Spectacled Caiman",
       "menuPos": 48,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Shrewsbury SM-69",
       "directions": "Grassrivers e Buckskin Swamp.",
@@ -23080,12 +23079,13 @@
       "pelt": {
         "perfetta": "1.800 $",
         "buona": "1.050 $"
-      }
+      },
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": "dis-grassrivers",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23119,14 +23119,14 @@
       "gameGroup": "mammiferi",
       "nameEn": "Bengal Tiger",
       "menuPos": 3,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Parchi faunistici e zoo privati illegali.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23149,15 +23149,15 @@
       "menuPos": 19,
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23183,14 +23183,14 @@
       "gameGroup": "rettili-anfibi",
       "nameEn": "American Bullfrog",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Paludi e rive dei fiumi nel nord della Leonida.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23211,19 +23211,19 @@
       "gameGroup": "acquatici",
       "nameEn": "Atlantic Goliath Grouper",
       "menuPos": 2,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Key Lento: barriere a sud dell'isola.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23244,14 +23244,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Spotted Eagle Ray",
       "menuPos": 16,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Key Lento: acque a sud-est, vicino al relitto sui banchi di sabbia.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-garage-gta-plus",
@@ -23412,7 +23412,7 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "id": "col-fauna-sterna-maggiore",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23420,14 +23420,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Caspian Tern",
       "menuPos": 15,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Lungo tutta la costa.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -23444,7 +23444,7 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "id": "col-fauna-ibis-bianco",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23452,14 +23452,14 @@
       "gameGroup": "uccelli",
       "nameEn": "American White Ibis",
       "menuPos": 8,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Acque dolci della costa e zone palustri.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -23476,7 +23476,7 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
       "id": "col-fauna-avvoltoio-nero",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23484,19 +23484,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Black Vulture",
       "menuPos": 12,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Qua e là in varie zone della Leonida.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23517,19 +23517,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Common Loon",
       "menuPos": 16,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri e specchi d'acqua dolce.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23550,18 +23550,18 @@
       "gameGroup": "uccelli",
       "nameEn": "Purple Gallinule",
       "menuPos": 41,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23582,7 +23582,6 @@
       "gameGroup": "uccelli",
       "nameEn": "Trumpeter Swan",
       "menuPos": 55,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Laghetti e stagni ornamentali (anche al Wildland Zoo).",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
@@ -23590,12 +23589,13 @@
         "https://gta.wiki/wiki/Trumpeter_Swan",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23621,14 +23621,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Turkey Vulture",
       "menuPos": 56,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In tutta la Leonida, più spesso al nord.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23649,19 +23649,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Magnificent Frigatebird",
       "menuPos": 33,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Costa.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": "dis-keys",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23687,14 +23687,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Monk Parakeet",
       "menuPos": 34,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Città del sud.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23715,19 +23715,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Northern Cardinal",
       "menuPos": 36,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Boschi e sempre più spesso in città.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23748,19 +23748,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Northern Gannet",
       "menuPos": 37,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Specchi d'acqua della Leonida.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23786,14 +23786,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Sanderling",
       "menuPos": 49,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Spiagge sabbiose.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23814,19 +23814,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Scrub Jay",
       "menuPos": 51,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri e costa.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": "dis-vice-city",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23852,14 +23852,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Spot-Breasted Oriole",
       "menuPos": 52,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Quartieri periferici di Vice City.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23885,14 +23885,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Spotted Sandpiper",
       "menuPos": 53,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Spiagge sabbiose.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": "dis-keys",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23913,19 +23913,19 @@
       "gameGroup": "uccelli",
       "nameEn": "House Sparrow",
       "menuPos": 28,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Ovunque, soprattutto in città.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23946,19 +23946,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Glossy Ibis",
       "menuPos": 22,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri e costa.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": "dis-mount-kalaga",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -23979,19 +23979,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Golden Eagle",
       "menuPos": 23,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Montagne del nord.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24012,19 +24012,19 @@
       "gameGroup": "uccelli",
       "nameEn": "Black-Capped Chickadee",
       "menuPos": 11,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Montagne del nord.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24045,19 +24045,19 @@
       "gameGroup": "uccelli",
       "nameEn": "New World Oriole",
       "menuPos": 35,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Boschi, a volte in città.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24078,14 +24078,14 @@
       "gameGroup": "uccelli",
       "nameEn": "American Robin",
       "menuPos": 7,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Ogni tanto in città e in campagna.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24115,7 +24115,7 @@
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24136,18 +24136,18 @@
       "gameGroup": "uccelli",
       "nameEn": "American Barn Owl",
       "menuPos": 2,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In tutta la Leonida, più spesso al nord; di notte.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24168,19 +24168,19 @@
       "gameGroup": "mammiferi",
       "nameEn": "Big Brown Bat",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Di notte, in molti ambienti diversi.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24201,19 +24201,19 @@
       "gameGroup": "mammiferi",
       "nameEn": "American Quarter Horse",
       "menuPos": 2,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Pascoli dei ranch nella Leonida rurale.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24234,18 +24234,18 @@
       "gameGroup": "mammiferi",
       "nameEn": "Gulf Coast Sheep",
       "menuPos": 8,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Fattorie e campagne.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24266,18 +24266,18 @@
       "gameGroup": "mammiferi",
       "nameEn": "Chimpanzee",
       "menuPos": 7,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Centri di ricerca e zoo esotici.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24298,18 +24298,18 @@
       "gameGroup": "mammiferi",
       "nameEn": "White-Headed Capuchin",
       "menuPos": 18,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In cattività (zoo e strutture private).",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24330,19 +24330,19 @@
       "gameGroup": "rettili-anfibi",
       "nameEn": "Green Tree Frog",
       "menuPos": 3,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Paludi della Leonida, di notte.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-reptiles-amphibians/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24363,19 +24363,19 @@
       "gameGroup": "rettili-anfibi",
       "nameEn": "Southern Leopard Frog",
       "menuPos": 5,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Paludi, di notte.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-reptiles-amphibians/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24396,19 +24396,19 @@
       "gameGroup": "rettili-anfibi",
       "nameEn": "Southern Toad",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Paludi e campagne coltivate, di notte.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-reptiles-amphibians/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24430,7 +24430,6 @@
       "gameGroup": "caccia",
       "nameEn": "Softshell Turtle",
       "menuPos": 46,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "directions": "Grassrivers, Buckskin Swamp e le acque della North Leonard County. Mazzo 11 di Bret.",
@@ -24447,12 +24446,13 @@
         "buona": "140 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/a/a0/Softshell_Turtle.png?width=640",
-      "image": "assets/img/fauna/col-fauna-tartaruga-guscio-molle.png"
+      "image": "assets/img/fauna/col-fauna-tartaruga-guscio-molle.png",
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
       "districtId": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -24473,14 +24473,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Blue Land Crab",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Tutte le spiagge sabbiose tranne Vice City; tanti nei Keys vicino alla Mile Zero Air Station.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-salti-130",
@@ -24657,21 +24657,21 @@
       ],
       "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
       "id": "col-fauna-ghiandaia-azzurra",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Blue Jay",
       "menuPos": 13,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Boschi, a volte in città.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24689,14 +24689,13 @@
       ],
       "protectedReal": "no (specie esotica)",
       "id": "col-fauna-ara-gialloblu",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Blue-and-Yellow Macaw",
       "menuPos": 14,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Wildland Zoo (voliera dei pappagalli).",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
@@ -24704,7 +24703,8 @@
         "https://gta.wiki/wiki/Blue-and-Yellow_Macaw",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24722,21 +24722,21 @@
       ],
       "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
       "id": "col-fauna-caracara",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Crested Caracara",
       "menuPos": 17,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Boschi e montagne del nord.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24754,21 +24754,21 @@
       ],
       "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
       "id": "col-fauna-corriere-vociferante",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Killdeer",
       "menuPos": 30,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Costa.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24786,21 +24786,21 @@
       ],
       "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
       "id": "col-fauna-mimo-poliglotta",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Northern Mockingbird",
       "menuPos": 38,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Boschi, soprattutto al nord.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24818,21 +24818,21 @@
       ],
       "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
       "id": "col-fauna-ittero-frutteti",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Orchard Oriole",
       "menuPos": 39,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Montagne del nord.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24850,14 +24850,13 @@
       ],
       "protectedReal": "no (specie introdotta)",
       "id": "col-fauna-amazzone-fronterossa",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Red-Crowned Parrot",
       "menuPos": 44,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Wildland Zoo (voliera dei pappagalli).",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
@@ -24865,7 +24864,8 @@
         "https://gta.wiki/wiki/Red-Crowned_Parrot",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24883,21 +24883,21 @@
       ],
       "protectedReal": "sì (protetto dalla legge federale sugli uccelli migratori)",
       "id": "col-fauna-poiana-codarossa",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "uccelli",
       "nameEn": "Red-Tailed Hawk",
       "menuPos": 46,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Soprattutto nei boschi.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24915,19 +24915,19 @@
       ],
       "protectedReal": "no (estinto nella realtà)",
       "id": "col-fauna-dodo",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "altri",
       "nameEn": "Dodo",
       "menuPos": 7,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24944,19 +24944,19 @@
         "Studiare (tieni R1)"
       ],
       "id": "col-fauna-ride-em-chihuahua",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "altri",
       "nameEn": "Ride 'Em Chihuahua",
       "menuPos": 2,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fauna",
@@ -24973,19 +24973,19 @@
         "Studiare (tieni R1)"
       ],
       "id": "col-fauna-diva-poodle",
-      "status": "da verificare",
+      "status": "verificato",
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-28",
       "gameGroup": "altri",
       "nameEn": "Diva Poodle",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "categoryId": "cat-fenicotteri",
@@ -25519,7 +25519,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -25527,14 +25527,14 @@
       "gameGroup": "mammiferi",
       "nameEn": "House Mouse",
       "menuPos": 10,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Centri urbani, di notte.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-maiale",
@@ -25552,7 +25552,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -25560,14 +25560,14 @@
       "gameGroup": "mammiferi",
       "nameEn": "American Yorkshire Pig",
       "menuPos": 14,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Aie e fattorie.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cardellino-americano",
@@ -25585,7 +25585,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -25593,14 +25593,14 @@
       "gameGroup": "uccelli",
       "nameEn": "American Goldfinch",
       "menuPos": 5,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Soprattutto nei boschi del nord.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fenicotteri-51",
@@ -26074,7 +26074,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26088,7 +26088,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique Swamp Alligator",
       "menuPos": 54,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Palustre",
@@ -26098,7 +26097,8 @@
         "buona": "7.900 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/9/95/Snapmatic-Swamp-Alligator-MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unico-alligatore.jpg"
+      "image": "assets/img/fauna/col-fauna-unico-alligatore.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-unico-orso",
@@ -26114,7 +26114,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26128,7 +26128,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique Black Bear",
       "menuPos": 55,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Urbano, Palustre",
@@ -26138,7 +26137,8 @@
         "buona": "6.800 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/5/5e/Snapmatic-Black-Bear-MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unico-orso.jpg"
+      "image": "assets/img/fauna/col-fauna-unico-orso.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-unico-cinghiale",
@@ -26154,7 +26154,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26168,7 +26168,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique Wild Boar",
       "menuPos": 56,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Costiero",
@@ -26178,7 +26177,8 @@
         "buona": "10.500 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/c/c8/Snapmatic-Wild-Boar-MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unico-cinghiale.jpg"
+      "image": "assets/img/fauna/col-fauna-unico-cinghiale.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-unico-coyote",
@@ -26194,7 +26194,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26208,7 +26208,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique Coyote",
       "menuPos": 57,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Urbano",
@@ -26219,7 +26218,8 @@
         "buona": "9.500 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/2/26/Snapmatic-Coyote-MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unico-coyote.jpg"
+      "image": "assets/img/fauna/col-fauna-unico-coyote.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-unico-coccodrillo",
@@ -26235,7 +26235,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26249,7 +26249,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique Crocodile",
       "menuPos": 58,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Costiero",
@@ -26259,7 +26258,8 @@
         "buona": "16.250 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/1b/Snapmatic-Crocodile-MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unico-coccodrillo.jpg"
+      "image": "assets/img/fauna/col-fauna-unico-coccodrillo.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-unico-cervo",
@@ -26275,7 +26275,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26289,7 +26289,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique Buck",
       "menuPos": 59,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Costiero, Boschivo",
@@ -26299,7 +26298,8 @@
         "buona": "6.400 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/12/Snapmatic-Buck-MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unico-cervo.jpg"
+      "image": "assets/img/fauna/col-fauna-unico-cervo.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-unico-volpe-bianca",
@@ -26314,7 +26314,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26328,7 +26328,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique White Fox",
       "menuPos": 60,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Boschivo, Palustre",
@@ -26339,7 +26338,8 @@
         "buona": "10.500 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/a/af/Snapmatic-White-Fox--MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unico-volpe-bianca.jpg"
+      "image": "assets/img/fauna/col-fauna-unico-volpe-bianca.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-unica-pantera",
@@ -26355,7 +26355,7 @@
         "Cacciare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-hunting-animals/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26369,7 +26369,6 @@
       "gameGroup": "caccia",
       "nameEn": "Unique Panther",
       "menuPos": 61,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Boschivo",
@@ -26380,7 +26379,8 @@
         "buona": "8.600 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/1d/Snapmatic-Panther-MAP.jpg?width=640",
-      "image": "assets/img/fauna/col-fauna-unica-pantera.jpg"
+      "image": "assets/img/fauna/col-fauna-unica-pantera.jpg",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-capra-alpina",
@@ -26397,7 +26397,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26405,14 +26405,14 @@
       "gameGroup": "mammiferi",
       "nameEn": "Alpine Goat",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Fattorie e campagne della Leonida.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-megattera",
@@ -26429,7 +26429,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26437,13 +26437,13 @@
       "gameGroup": "mammiferi",
       "nameEn": "Humpback Whale",
       "menuPos": 11,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In mare aperto, acque profonde.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-capodoglio",
@@ -26460,7 +26460,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Mammals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26468,13 +26468,13 @@
       "gameGroup": "mammiferi",
       "nameEn": "Sperm Whale",
       "menuPos": 17,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Acque profonde al largo della Leonida.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-anatra-pechino",
@@ -26490,7 +26490,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26498,13 +26498,13 @@
       "gameGroup": "uccelli",
       "nameEn": "American Pekin Duck",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Nelle fattorie.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-gufo-virginia",
@@ -26521,7 +26521,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26529,13 +26529,13 @@
       "gameGroup": "uccelli",
       "nameEn": "Eastern Great Horned Owl",
       "menuPos": 21,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In tutta la Leonida, anche in città; di notte.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-ciuffolotto-messicano",
@@ -26552,7 +26552,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26560,13 +26560,13 @@
       "gameGroup": "uccelli",
       "nameEn": "House Finch",
       "menuPos": 27,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Boschi del nord e città.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-falco-pellegrino",
@@ -26583,7 +26583,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26591,13 +26591,13 @@
       "gameGroup": "uccelli",
       "nameEn": "Peregrine Falcon",
       "menuPos": 40,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In città.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-poiana-spallerosse",
@@ -26614,7 +26614,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26622,13 +26622,13 @@
       "gameGroup": "uccelli",
       "nameEn": "Red-Shouldered Hawk",
       "menuPos": 45,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri e boschi.",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-ara-macao",
@@ -26645,7 +26645,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26653,14 +26653,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Scarlet Macaw",
       "menuPos": 50,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Wildland Zoo (voliera dei pappagalli).",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Scarlet_Macaw",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cacatua",
@@ -26677,7 +26677,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-birds/",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26685,14 +26685,14 @@
       "gameGroup": "uccelli",
       "nameEn": "Yellow-Crested Cockatoo",
       "menuPos": 60,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Wildland Zoo (voliera dei pappagalli).",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://gta.wiki/wiki/Yellow-Crested_Cockatoo",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tonno-rosso",
@@ -26709,7 +26709,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26717,14 +26717,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Atlantic Bluefin Tuna",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Oceano profondo attorno alla Leonida.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pesce-vela",
@@ -26741,7 +26741,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26749,14 +26749,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Atlantic Sailfish",
       "menuPos": 3,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Acque fredde e profonde a est della Leonida.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-manta-gigante",
@@ -26773,7 +26773,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26781,14 +26781,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Giant Oceanic Manta Ray",
       "menuPos": 8,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Key Lento: oceano profondo a ovest, spesso a sud del relitto della storia.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-koi",
@@ -26805,7 +26805,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26813,14 +26813,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Koi",
       "menuPos": 10,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Catalan Key: vasca rotonda del Vice City Oceanarium; anche nel laghetto del Farmer Scrumpy's Red Apple Orchard (SR-73, Manifest Canyon).",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-granchio-pietra",
@@ -26836,7 +26836,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26844,14 +26844,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Leonida Stone Crab",
       "menuPos": 11,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Solo sui banchi di sabbia a ovest di Port Gellhorn e Capri.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pesce-spada",
@@ -26868,7 +26868,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26876,14 +26876,14 @@
       "gameGroup": "acquatici",
       "nameEn": "North Atlantic Swordfish",
       "menuPos": 13,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Tutt'intorno alla Leonida, soprattutto in oceano profondo.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-damigella-codagialla",
@@ -26900,7 +26900,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Aquatic_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26908,14 +26908,14 @@
       "gameGroup": "acquatici",
       "nameEn": "Yellowtail Damselfish",
       "menuPos": 18,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Key Lento: barriere e relitti a sud-ovest, in acque più profonde.",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-aquatic-animals/",
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-patriot-cat",
@@ -26929,7 +26929,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26937,12 +26937,12 @@
       "gameGroup": "altri",
       "nameEn": "Patriot Cat",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pitone-birmano",
@@ -26956,7 +26956,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26968,10 +26968,10 @@
       "menuCerto": false,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/01/GTA6_BurmesePython1.jpg?width=640",
       "image": "assets/img/fauna/col-fauna-pitone-birmano.jpg",
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-alien-frenchie",
@@ -26985,7 +26985,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -26993,12 +26993,12 @@
       "gameGroup": "altri",
       "nameEn": "Alien Frenchie",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-rainbow-poodle",
@@ -27012,7 +27012,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27020,12 +27020,12 @@
       "gameGroup": "altri",
       "nameEn": "Rainbow Poodle",
       "menuPos": 8,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-gertrude",
@@ -27039,7 +27039,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27047,12 +27047,12 @@
       "gameGroup": "altri",
       "nameEn": "Gertrude",
       "menuPos": 9,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-karkinos",
@@ -27067,7 +27067,7 @@
       ],
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27079,8 +27079,8 @@
       "gameGroup": "altri",
       "nameEn": "Karkinos",
       "menuPos": 10,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
-      "menuCerto": false
+      "menuCerto": false,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-snowbird-raccoon",
@@ -27094,7 +27094,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27102,12 +27102,12 @@
       "gameGroup": "altri",
       "nameEn": "Snowbird Racoon",
       "menuPos": 11,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pretty-pig",
@@ -27121,7 +27121,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27129,12 +27129,12 @@
       "gameGroup": "altri",
       "nameEn": "Pretty Pig",
       "menuPos": 12,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-gomez",
@@ -27148,7 +27148,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27156,12 +27156,12 @@
       "gameGroup": "altri",
       "nameEn": "Gomez",
       "menuPos": 13,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-baby-bonnet-cat",
@@ -27175,7 +27175,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27183,12 +27183,12 @@
       "gameGroup": "altri",
       "nameEn": "Baby Bonnet Cat",
       "menuPos": 14,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-coccodrillo-mutante",
@@ -27202,7 +27202,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27210,14 +27210,14 @@
       "gameGroup": "altri",
       "nameEn": "Mutated American Crocodile",
       "menuPos": 15,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Centrale elettrica di Tortoise Head, a sud-est di Hamlet: zona d'acqua bassa con animali mutati.",
       "menuCerto": false,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/5/5c/GTA6_MutatedCrocodile1.jpg?width=640",
       "image": "assets/img/fauna/col-fauna-coccodrillo-mutante.jpg",
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pellicano-mutante",
@@ -27231,7 +27231,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27239,14 +27239,14 @@
       "gameGroup": "altri",
       "nameEn": "Mutated Eastern Brown Pelican",
       "menuPos": 16,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Centrale elettrica di Tortoise Head, a sud-est di Hamlet.",
       "menuCerto": false,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/9/9c/GTA6_MutatedPelican1.jpg?width=640",
       "image": "assets/img/fauna/col-fauna-pellicano-mutante.jpg",
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-gabbiano-mutante",
@@ -27260,7 +27260,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27268,14 +27268,14 @@
       "gameGroup": "altri",
       "nameEn": "Mutated American Herring Gull",
       "menuPos": 17,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Centrale elettrica di Tortoise Head, a sud-est di Hamlet.",
       "menuCerto": false,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/0b/GTA6_MutatedGull1.jpg?width=640",
       "image": "assets/img/fauna/col-fauna-gabbiano-mutante.jpg",
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-anatra-mutante",
@@ -27289,7 +27289,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27297,14 +27297,14 @@
       "gameGroup": "altri",
       "nameEn": "Mutated Mottled Duck",
       "menuPos": 18,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Stagno «Vibrant Pond» (pesci morti, cartelli sui batteri) all'estremità sud di Gullet Marsh; anche al Waste Services Transfer Site a sud di Belville.",
       "menuCerto": false,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/e/eb/GTA6_MutatedDuck1.jpg?width=640",
       "image": "assets/img/fauna/col-fauna-anatra-mutante.jpg",
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-police-poodle",
@@ -27318,7 +27318,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27326,12 +27326,12 @@
       "gameGroup": "altri",
       "nameEn": "Police Poodle",
       "menuPos": 21,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-bob-cut-maltese",
@@ -27345,7 +27345,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27353,12 +27353,12 @@
       "gameGroup": "altri",
       "nameEn": "Bob-Cut Maltese",
       "menuPos": 22,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-star-spangled-raccoon",
@@ -27372,7 +27372,7 @@
         "Studiare"
       ],
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Other_Animals",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -27380,12 +27380,12 @@
       "gameGroup": "altri",
       "nameEn": "Star-Spangled Raccoon",
       "menuPos": 23,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
       "menuCerto": false,
       "moreSources": [
         "https://wikily.gg/it/gta-6/animals"
-      ]
+      ],
+      "nameSource": "wikily"
     },
     {
       "id": "col-relitti-9",
@@ -28596,7 +28596,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28604,7 +28604,6 @@
       "gameGroup": "caccia",
       "nameEn": "Albino American Alligator",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Palustre",
@@ -28616,7 +28615,8 @@
         "buona": "2.100 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/6/6e/Albino_American_Alligator.png?width=640",
-      "image": "assets/img/fauna/col-fauna-alligatore-albino.png"
+      "image": "assets/img/fauna/col-fauna-alligatore-albino.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-caimano-albino",
@@ -28637,7 +28637,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28645,7 +28645,6 @@
       "gameGroup": "caccia",
       "nameEn": "Albino Spectacled Caiman",
       "menuPos": 3,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Palustre",
@@ -28657,7 +28656,8 @@
         "buona": "1.300 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/4/4e/Albino_Spectacled_Caiman.png?width=640",
-      "image": "assets/img/fauna/col-fauna-caimano-albino.png"
+      "image": "assets/img/fauna/col-fauna-caimano-albino.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-volpe-grigia",
@@ -28678,7 +28678,7 @@
         "https://playday.one/2026/11/18/gta-6-hunting-guide-animals-locations/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28686,7 +28686,6 @@
       "gameGroup": "caccia",
       "nameEn": "Gray Fox",
       "menuPos": 20,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Boschivo, Palustre",
@@ -28697,7 +28696,8 @@
         "buona": "260 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/e/ef/Gray_Fox.png?width=640",
-      "image": "assets/img/fauna/col-fauna-volpe-grigia.png"
+      "image": "assets/img/fauna/col-fauna-volpe-grigia.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-volpe-nera",
@@ -28718,7 +28718,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28726,7 +28726,6 @@
       "gameGroup": "caccia",
       "nameEn": "Black Fox",
       "menuPos": 7,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Boschivo",
@@ -28738,7 +28737,8 @@
         "buona": "1.050 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/b/be/Black_Fox.png?width=640",
-      "image": "assets/img/fauna/col-fauna-volpe-nera.png"
+      "image": "assets/img/fauna/col-fauna-volpe-nera.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-volpe-dorata",
@@ -28759,7 +28759,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28767,7 +28767,6 @@
       "gameGroup": "caccia",
       "nameEn": "Golden Fox",
       "menuPos": 19,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Boschivo, Palustre",
@@ -28779,7 +28778,8 @@
         "buona": "1.350 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/c/c0/Golden_Fox.png?width=640",
-      "image": "assets/img/fauna/col-fauna-volpe-dorata.png"
+      "image": "assets/img/fauna/col-fauna-volpe-dorata.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-iguana-blu",
@@ -28801,7 +28801,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28809,7 +28809,6 @@
       "gameGroup": "caccia",
       "nameEn": "Blue Axanthic Iguana",
       "menuPos": 8,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "habitat": "Costiero, Urbano",
@@ -28821,7 +28820,8 @@
         "buona": "665 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/0/0a/Blue_Axanthic_Iguana.png?width=640",
-      "image": "assets/img/fauna/col-fauna-iguana-blu.png"
+      "image": "assets/img/fauna/col-fauna-iguana-blu.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-iguana-rossa",
@@ -28842,7 +28842,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28850,7 +28850,6 @@
       "gameGroup": "caccia",
       "nameEn": "Super Red Iguana",
       "menuPos": 50,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "habitat": "Palustre",
@@ -28862,7 +28861,8 @@
         "buona": "865 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/14/Super_Red_Iguana.png?width=640",
-      "image": "assets/img/fauna/col-fauna-iguana-rossa.png"
+      "image": "assets/img/fauna/col-fauna-iguana-rossa.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-serpente-corallo",
@@ -28882,7 +28882,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28890,14 +28890,14 @@
       "gameGroup": "caccia",
       "nameEn": "Eastern Coral Snake",
       "menuPos": 13,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "habitat": "Costiero, Boschivo",
       "directions": "Corsair Key, Riquezas Keys, Bobcat Key, Belpoint e Wild Hog Point.",
       "menuCerto": true,
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/2/24/Eastern_Coral_Snake.png?width=640",
-      "image": "assets/img/fauna/col-fauna-serpente-corallo.png"
+      "image": "assets/img/fauna/col-fauna-serpente-corallo.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-crotalo-diamantino",
@@ -28919,7 +28919,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28927,7 +28927,6 @@
       "gameGroup": "caccia",
       "nameEn": "Eastern Diamondback Rattlesnake",
       "menuPos": 15,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "habitat": "Costiero, Boschivo",
@@ -28939,7 +28938,8 @@
         "buona": "165 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/7/7c/Eastern_Diamondback_Rattlesnake.png?width=640",
-      "image": "assets/img/fauna/col-fauna-crotalo-diamantino.png"
+      "image": "assets/img/fauna/col-fauna-crotalo-diamantino.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-mocassino-acquatico",
@@ -28961,7 +28961,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -28969,7 +28969,6 @@
       "gameGroup": "caccia",
       "nameEn": "Leonida Cottonmouth",
       "menuPos": 26,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "habitat": "Costiero, Palustre",
@@ -28981,7 +28980,8 @@
         "buona": "180 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/9/9b/Leonia_Cottonmouth.png?width=640",
-      "image": "assets/img/fauna/col-fauna-mocassino-acquatico.png"
+      "image": "assets/img/fauna/col-fauna-mocassino-acquatico.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-serpente-reale",
@@ -29001,7 +29001,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29009,7 +29009,6 @@
       "gameGroup": "caccia",
       "nameEn": "Leonida Kingsnake",
       "menuPos": 27,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "directions": "Ovunque tranne Lummox e Vice-Dale.",
@@ -29020,7 +29019,8 @@
         "buona": "135 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/f6/Leonida_Kingsnake.png?width=640",
-      "image": "assets/img/fauna/col-fauna-serpente-reale.png"
+      "image": "assets/img/fauna/col-fauna-serpente-reale.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tartaruga-scatola-gulf",
@@ -29041,7 +29041,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29049,7 +29049,6 @@
       "gameGroup": "caccia",
       "nameEn": "Gulf Coast Box Turtle",
       "menuPos": 22,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Rettile",
       "weapon": "Wortham W-22",
       "directions": "Solo vicino a Bobcat Key e Riquezas Key. Mazzo 9 di Bret.",
@@ -29061,7 +29060,8 @@
         "buona": "1.050 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/f4/Gulf_Coast_Box_Turtle.png?width=640",
-      "image": "assets/img/fauna/col-fauna-tartaruga-scatola-gulf.png"
+      "image": "assets/img/fauna/col-fauna-tartaruga-scatola-gulf.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-lince-nera",
@@ -29082,7 +29082,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29090,7 +29090,6 @@
       "gameGroup": "caccia",
       "nameEn": "Leonida Black Bobcat",
       "menuPos": 23,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Boschivo, Palustre",
@@ -29102,7 +29101,8 @@
         "buona": "1.150 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/f/fd/Leonida_Black_Bobcat.png?width=640",
-      "image": "assets/img/fauna/col-fauna-lince-nera.png"
+      "image": "assets/img/fauna/col-fauna-lince-nera.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pantera-nera",
@@ -29123,7 +29123,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29131,7 +29131,6 @@
       "gameGroup": "caccia",
       "nameEn": "Leonida Black Panther",
       "menuPos": 25,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Boschivo",
@@ -29143,7 +29142,8 @@
         "buona": "1.950 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/b/b3/Leonida_Black_Panther.png?width=640",
-      "image": "assets/img/fauna/col-fauna-pantera-nera.png"
+      "image": "assets/img/fauna/col-fauna-pantera-nera.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-tacchino-bianco",
@@ -29204,7 +29204,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29212,7 +29212,6 @@
       "gameGroup": "caccia",
       "nameEn": "Marsh Rabbit",
       "menuPos": 31,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "habitat": "Costiero",
@@ -29224,7 +29223,8 @@
         "buona": "145 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/13/Marsh_Rabbit.png?width=640",
-      "image": "assets/img/fauna/col-fauna-coniglio-palude.png"
+      "image": "assets/img/fauna/col-fauna-coniglio-palude.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-coniglio-macchiato",
@@ -29245,7 +29245,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29253,7 +29253,6 @@
       "gameGroup": "caccia",
       "nameEn": "Soot-Spotted Cottontail Rabbit",
       "menuPos": 47,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "habitat": "Boschivo, Palustre",
@@ -29265,7 +29264,8 @@
         "buona": "1.050 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/4/47/Soot-Spotted_Cottontail_Rabbit.png?width=640",
-      "image": "assets/img/fauna/col-fauna-coniglio-macchiato.png"
+      "image": "assets/img/fauna/col-fauna-coniglio-macchiato.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-anatra-mosaico",
@@ -29324,7 +29324,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29332,7 +29332,6 @@
       "gameGroup": "caccia",
       "nameEn": "Northern Albino Raccoon",
       "menuPos": 37,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "directions": "Raro: pochi punti vicino a Frogswater e al Thrillbilly Mud Club. Mazzo 7 di Bret.",
@@ -29344,7 +29343,8 @@
         "buona": "910 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/7/7e/Northern_Albino_Racoon.png?width=640",
-      "image": "assets/img/fauna/col-fauna-procione-albino.png"
+      "image": "assets/img/fauna/col-fauna-procione-albino.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-coyote-nero",
@@ -29365,7 +29365,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29373,7 +29373,6 @@
       "gameGroup": "caccia",
       "nameEn": "Northern Black Coyote",
       "menuPos": 38,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Boschivo, Palustre",
@@ -29385,7 +29384,8 @@
         "buona": "1.450 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/a/a4/Northern_Black_Coyote.png?width=640",
-      "image": "assets/img/fauna/col-fauna-coyote-nero.png"
+      "image": "assets/img/fauna/col-fauna-coyote-nero.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-coyote-argentato",
@@ -29406,7 +29406,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29414,7 +29414,6 @@
       "gameGroup": "caccia",
       "nameEn": "Northern Silver Coyote",
       "menuPos": 41,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Hawk & Little Mediator",
       "habitat": "Boschivo, Palustre",
@@ -29426,7 +29425,8 @@
         "buona": "1.650 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/6/63/Northern_Silver_Coyote.png?width=640",
-      "image": "assets/img/fauna/col-fauna-coyote-argentato.png"
+      "image": "assets/img/fauna/col-fauna-coyote-argentato.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cervo-pezzato",
@@ -29487,7 +29487,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29495,7 +29495,6 @@
       "gameGroup": "caccia",
       "nameEn": "Spotted Wild Boar",
       "menuPos": 49,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Shrewsbury SM-69",
       "habitat": "Boschivo, Palustre",
@@ -29507,7 +29506,8 @@
         "buona": "1.450 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/7/77/Spotted_Wild_Boar.png?width=640",
-      "image": "assets/img/fauna/col-fauna-cinghiale-maculato.png"
+      "image": "assets/img/fauna/col-fauna-cinghiale-maculato.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-lontra-bianca",
@@ -29529,7 +29529,7 @@
         "https://gta.wiki/wiki/Target_Decks",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29537,7 +29537,6 @@
       "gameGroup": "caccia",
       "nameEn": "White River Otter",
       "menuPos": 51,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "gameClass": "Mammifero",
       "weapon": "Wortham W-22",
       "habitat": "Palustre",
@@ -29549,7 +29548,8 @@
         "buona": "1.050 $"
       },
       "imageUrl": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/5/51/White_River_Otter.png?width=640",
-      "image": "assets/img/fauna/col-fauna-lontra-bianca.png"
+      "image": "assets/img/fauna/col-fauna-lontra-bianca.png",
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-delfino-comune",
@@ -29567,7 +29567,7 @@
         "https://www.powerpyx.com/gta-6-all-mammals/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29575,9 +29575,9 @@
       "gameGroup": "mammiferi",
       "nameEn": "Short-Beaked Common Dolphin",
       "menuPos": 16,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Al largo delle coste della Leonida.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-american-foxhound",
@@ -29598,7 +29598,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29606,9 +29606,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "American Foxhound",
       "menuPos": 19,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pitbull",
@@ -29629,7 +29629,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29637,9 +29637,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "American Pit Bull Terrier",
       "menuPos": 18,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pastore-australiano",
@@ -29660,7 +29660,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29668,9 +29668,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Australian Shepherd",
       "menuPos": 20,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-malinois",
@@ -29691,7 +29691,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29699,9 +29699,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Belgian Malinois",
       "menuPos": 21,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-border-collie",
@@ -29722,7 +29722,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29730,9 +29730,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Border Collie",
       "menuPos": 22,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-boxer",
@@ -29752,7 +29752,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29760,9 +29760,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Boxer",
       "menuPos": 23,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-catahoula",
@@ -29811,7 +29811,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29819,9 +29819,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Chihuahua",
       "menuPos": 25,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-dobermann",
@@ -29842,7 +29842,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29850,9 +29850,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Doberman Pinscher",
       "menuPos": 26,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-bulldog-francese",
@@ -29873,7 +29873,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29881,9 +29881,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "French Bulldog",
       "menuPos": 27,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-pastore-tedesco",
@@ -29903,7 +29903,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29911,9 +29911,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "German Shepherd",
       "menuPos": 28,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-gloriana-dog",
@@ -29963,7 +29963,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -29971,9 +29971,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Labrador Retriever",
       "menuPos": 30,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-maltese",
@@ -29993,7 +29993,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30001,9 +30001,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Maltese Dog",
       "menuPos": 31,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-rottweiler",
@@ -30024,7 +30024,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30032,9 +30032,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Rottweiler",
       "menuPos": 32,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-barboncino",
@@ -30055,7 +30055,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30063,9 +30063,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Standard Poodle",
       "menuPos": 33,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-yorkshire",
@@ -30085,7 +30085,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30093,9 +30093,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Yorkshire Terrier",
       "menuPos": 34,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Cani: città e quartieri abitati, spesso al guinzaglio o come cani da guardia (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-american-shorthair",
@@ -30115,7 +30115,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30123,9 +30123,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "American Shorthair",
       "menuPos": 1,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-balinese",
@@ -30145,7 +30145,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30153,9 +30153,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Balinese",
       "menuPos": 2,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-bengal",
@@ -30176,7 +30176,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30184,9 +30184,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Bengal",
       "menuPos": 3,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-blotched-tabby",
@@ -30207,7 +30207,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30215,9 +30215,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Blotched Tabby",
       "menuPos": 4,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-bombay",
@@ -30238,7 +30238,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30246,9 +30246,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Bombay",
       "menuPos": 5,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-bullworth-longhair",
@@ -30269,7 +30269,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30277,9 +30277,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Bullworth Longhair",
       "menuPos": 6,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-calico",
@@ -30300,7 +30300,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30308,9 +30308,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Calico",
       "menuPos": 7,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-chocolate-longhair",
@@ -30330,7 +30330,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30338,9 +30338,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Chocolate Longhair",
       "menuPos": 8,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cream-longhair",
@@ -30360,7 +30360,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30368,9 +30368,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Cream Longhair",
       "menuPos": 9,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-ginger-longhair",
@@ -30420,7 +30420,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30428,9 +30428,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Ginger Tabby",
       "menuPos": 11,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-mackerel-tabby",
@@ -30451,7 +30451,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30459,9 +30459,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Mackerel Tabby",
       "menuPos": 12,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-persiano",
@@ -30481,7 +30481,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30489,9 +30489,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Persian",
       "menuPos": 13,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-ragdoll",
@@ -30511,7 +30511,7 @@
         "https://www.powerpyx.com/gta-6-all-cats-dogs/",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30519,9 +30519,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Ragdoll",
       "menuPos": 14,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-red-tabby",
@@ -30542,7 +30542,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30550,9 +30550,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Red Tabby",
       "menuPos": 15,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-blu-di-russia",
@@ -30573,7 +30573,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30581,9 +30581,9 @@
       "gameGroup": "cani-gatti",
       "nameEn": "Russian Blue",
       "menuPos": 16,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Gatti: città e quartieri abitati, vicino alle case (comparse casuali).",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-striped-tabby",
@@ -30631,7 +30631,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30639,9 +30639,9 @@
       "gameGroup": "uccelli",
       "nameEn": "American White Pelican",
       "menuPos": 9,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Zone palustri, fiumi e costa.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cubalaya",
@@ -30660,7 +30660,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30668,9 +30668,9 @@
       "gameGroup": "uccelli",
       "nameEn": "Cubalaya Chicken",
       "menuPos": 18,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In alcune zone urbane, soprattutto al sud.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-gabbiano-sghignazzante",
@@ -30689,7 +30689,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30697,9 +30697,9 @@
       "gameGroup": "uccelli",
       "nameEn": "Laughing Gull",
       "menuPos": 31,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Costa e città.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-picchio-coccarda",
@@ -30717,7 +30717,7 @@
         "https://www.ign.com/wikis/gta-6/Birds",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30725,9 +30725,9 @@
       "gameGroup": "uccelli",
       "nameEn": "Red-Cockaded Woodpecker",
       "menuPos": 43,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Grandi alberi in tutta la Leonida.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-squalo-pinna-nera",
@@ -30746,7 +30746,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30754,9 +30754,9 @@
       "gameGroup": "acquatici",
       "nameEn": "Blacktip Shark",
       "menuPos": 5,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Key Lento: barriere e banchi di sabbia a sud; oceano a ovest.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-squalo-leuca",
@@ -30775,7 +30775,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30783,9 +30783,9 @@
       "gameGroup": "acquatici",
       "nameEn": "Bull Shark",
       "menuPos": 7,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "In tutte le acque attorno alla Leonida.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-squalo-martello",
@@ -30804,7 +30804,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30812,9 +30812,9 @@
       "gameGroup": "acquatici",
       "nameEn": "Great Hammerhead Shark",
       "menuPos": 9,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Key Lento: acque a sud-est, vicino al relitto sui banchi di sabbia.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-squalo-nutrice",
@@ -30833,7 +30833,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30841,9 +30841,9 @@
       "gameGroup": "acquatici",
       "nameEn": "Nurse Shark",
       "menuPos": 14,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Barriere coralline; di notte in gruppi vicino alla costa.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-caravella-portoghese",
@@ -30862,7 +30862,7 @@
         "https://gta.wiki/wiki/Animals_in_GTA_VI",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30870,9 +30870,9 @@
       "gameGroup": "acquatici",
       "nameEn": "Portuguese Man O' War",
       "menuPos": 15,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Superficie dell'oceano, da sud-est a nord-ovest.",
-      "menuCerto": true
+      "menuCerto": true,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-cartoon-labrador",
@@ -30890,7 +30890,7 @@
         "https://www.ign.com/wikis/gta-6/Animals",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30898,9 +30898,9 @@
       "gameGroup": "altri",
       "nameEn": "Cartoon Labrador",
       "menuPos": 5,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
-      "menuCerto": false
+      "menuCerto": false,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fauna-festive-poodle",
@@ -30918,7 +30918,7 @@
         "https://www.ign.com/wikis/gta-6/Animals",
         "https://wikily.gg/it/gta-6/animals"
       ],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
@@ -30926,9 +30926,9 @@
       "gameGroup": "altri",
       "nameEn": "Festive Poodle",
       "menuPos": 20,
-      "nameNote": "nome italiano da Wikily (versione italiana, concorda con i nomi visti da Mike nel gioco)",
       "directions": "Animale speciale: le guide non indicano ancora dove trovarlo.",
-      "menuCerto": false
+      "menuCerto": false,
+      "nameSource": "wikily"
     },
     {
       "id": "col-fenicotteri-60",
