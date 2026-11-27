@@ -130,7 +130,8 @@ Mike compila i Progressi dal suo gioco: i nomi che dà sono `gioco-mike`.
 
 ### ARMI: «SCOPERTE» E «IL TUO ZAINO» SEPARATI (27/11, chat Grafica) — **sul ramo di sessione `claude/great-turing-94rkcc`, in attesa dell'OK di Mike** (schermate mandate)
 - Dal menu Progresso di Mike: **Armi da fuoco 53 · Corpo a corpo 9 · Esplosivi 4 · Varianti 130**. Sono quattro contatori − / + in cima alla pagina Armi (`progressi.json → armi.found`, chiavi `prog:armi:fuoco|corpo|esplosivi|varianti`; calcolo in `punteggio.js → armiFound`). Fuori (Progressi, testata di Armi) si legge «x / 66 scoperte» (53+9+4; le Varianti a parte). La percentuale di Armi = media dei quattro.
-- **Lo zaino** (`owned`, le spunte «Metti nello zaino») resta com'era ma è **solo di chi gioca** (Mike: «niente banda») e non conta più da solo; fa da minimo: un'arma nello zaino è per forza scoperta, quindi nessuno parte da zero e il − non scende sotto. Le Varianti non scendono sotto la somma delle altre tre.
+- **Pagina Armi semplificata (Mike, 27/11 pomeriggio)**: via la ruota e i filtri. In alto «Scoperte» (i quattro contatori; il pulsante con le lineette apre l'elenco del gruppo, `#/armi?gruppo=fuoco|corpo|esplosivi|equip`, diviso per tipo, col cerchio per l'armadietto); sotto «Il tuo armadietto» = le armi che hai davvero (parola di Ammu-Nation; prima «zaino»). La funzione `wheel()` resta nel file ma non è più usata.
+- **L'armadietto** (`owned`, prima «zaino») è **solo di chi gioca** (Mike: «niente banda») e non conta più da solo; fa da minimo: un'arma nello zaino è per forza scoperta, quindi nessuno parte da zero e il − non scende sotto. Le Varianti non scendono sotto la somma delle altre tre.
 - Veicoli: ancora da fare (nota qui sotto).
 
 ### DA DECIDERE CON MIKE (26/11 sera, chat Grafica; «ci pensiamo domattina», NON fatto): veicoli e armi, «scoperti» e «miei» sono due cose

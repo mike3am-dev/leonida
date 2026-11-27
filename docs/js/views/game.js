@@ -4,6 +4,7 @@
  * Dentro ogni sezione, in alto a sinistra, il pulsante «‹ Game» riporta qui (app.js, `gameBack`). Sul Duo aperto resta la fila a sinistra.
  * (Proposta di Lollo, 19/11; in anteprima dalla 1.1.)
  */
+import { armiFound } from './punteggio.js';
 import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
 import { db } from '../data.js';
@@ -23,7 +24,7 @@ function numbers() {
     meccaniche: `${vis(db.meccaniche || []).filter((m) => m.id !== 'mec-trucchi').length} schede`,   // i Trucchi hanno la loro pagina: stesso conto della pagina Come si gioca
     mappa: `${vis(db.districts || []).filter((d) => d.id !== 'dis-da-collocare').length} regioni`,
     personaggi: `${chars.filter(isMet).length} / ${chars.length} incontrati`,
-    armi: `${vis(db.weapons || []).filter((w) => st.owned?.[w.id]).length} / ${vis(db.weapons || []).length} nello zaino`,
+    armi: (() => { const f = armiFound(st).filter((x) => !x.extra); return `${f.reduce((a, x) => a + x.n, 0)} / ${f.reduce((a, x) => a + x.total, 0)} scoperte`; })(),
     garage: (() => { const c = vehicleCounts(); return `${c.found} / ${c.total} scoperti`; })(),
     collezionabili: `${s.collectibles.done} / ${s.collectibles.total} trovati`,
     trofei: `${vis(db.trophies || []).filter((t) => st.trophies?.[t.id]).length} / ${vis(db.trophies || []).length}`,
