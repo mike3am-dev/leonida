@@ -1,10 +1,22 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2.2.0",
-  "updatedAt": "2026-11-26",
+  "dataVersion": "3.0.0",
+  "updatedAt": "2026-11-27",
   "releaseDate": "2026-11-19",
   "mapImage": null,
   "changelog": [
+    {
+      "version": "3.0.0",
+      "date": "2026-11-27",
+      "changes": [
+        "Armi rifatte: quattro contatori come nel menu del gioco (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130). Ogni arma ha due segni: «scoperta» (arancione) e «in possesso» (verde). C'è «Il tuo armadietto», con «Annulla» per l'ultimo tocco.",
+        "Veicoli rifatti allo stesso modo: le sei schede del gioco a caselle, una casella per classe, e per ogni veicolo «scoperto» e «nel garage». I veicoli che avevi segnato diventano «scoperti» e il garage riparte vuoto: non perdi punti.",
+        "«Progresso» si chiama come nel gioco. Gli elenchi contano come il menu del gioco (le auto di Wyman per auto, le playlist 2) e le voci in più stanno a parte. Nuovi gli oggetti di valore delle 40 operazioni delle bande e tutte le righe dei Contatti.",
+        "Scatti: l'admin può segnare una foto come spoiler di un capitolo o per tutti.",
+        "Grafica più ordinata: angoli arrotondati tutti uguali, foto che non lampeggiano più quando spunti qualcosa, un solo «indietro», testo bianco sui pulsanti rosa, impostazioni più corte, benvenuto e sottotitoli riscritti.",
+        "Dati (caccia del 27/11): Veicoli di spicco 280 su 280, fenicotteri 88, meteoriti 113, 61 trucchi, foto nuove per armi, veicoli e notizie, nomi del gioco (Spadino, Borsone, Cuffie…), 19 notizie."
+      ]
+    },
     {
       "version": "2.2.0",
       "date": "2026-11-26",

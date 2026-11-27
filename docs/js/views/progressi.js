@@ -9,7 +9,7 @@ import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { byId } from '../data.js';
 import { vis, isMet, mini, sectionHead, sectionOf, pctLabel } from './shared.js';
-import { score, armiFound } from './punteggio.js';
+import { score, armiFound, collTally } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
 import { showSheet } from '../ui/sheet.js';
 import { vehicleCounts } from './veicoli.js';
@@ -60,7 +60,7 @@ function count(n, st = progress.get()) {
   else if (c?.type === 'trophies') { const l = vis(db.trophies || []); r = { done: l.filter((t) => st.trophies?.[t.id]).length, total: l.length }; }
   else if (c?.type === 'missions' || c?.type === 'side') { const l = vis((c.type === 'side' ? db.sideMissions : db.missions) || []); r = { done: l.filter((m) => st.missions[m.id]?.state === 'completata').length, total: l.length }; }
   else if (c?.type === 'owned') { const l = vis(db[c.of] || []); r = { done: l.filter((x) => st.owned?.[x.id]).length, total: l.length }; }
-  else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = { done: l.filter((x) => st.collectibles?.[x.id]).length, total: l.length }; if (n.tally) r.done = tallyN(n.tally, r.done, st); }
+  else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = collTally(l, st); if (n.tally) r.done = tallyN(n.tally, r.done, st); }
   else if (n.groups) {
     const items = n.groups.filter((g) => !g.extra).flatMap((g) => g.items);
     if (n.sum) { const all = items.map((i) => (i.counter ? (i.total ? { done: Math.min(Number(st.counters?.[i.counter]) || 0, i.total), total: i.total } : { done: 0, total: 0 }) : count(i, st) || { done: 0, total: i.total || 0 })); r = { done: all.reduce((a, x) => a + x.done, 0), total: all.reduce((a, x) => a + x.total, 0) }; }
@@ -123,7 +123,7 @@ const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === 
 function catCount(c, st) {
   if (c.single) { const l = leaf(c.single, st); return i18n(l, c.single); }
   if (c.items) return { done: c.items.filter((i) => full(i, st)).length, total: c.items.length };
-  const l = listOf(c.list), ticked = l.filter((x) => st.collectibles?.[x.id]).length, total = c.total || (c.tally ? 0 : l.length);
+  const l = listOf(c.list), ct = collTally(l, st), ticked = ct.done, total = c.total || (c.tally ? 0 : ct.total);   // come il menu del gioco: niente voci menu:false, auto di Wyman per auto
   const done = c.tally ? tallyN(c.tally, ticked, st) : ticked;
   return { done: total ? Math.min(done, total) : done, total, ticked };
 }

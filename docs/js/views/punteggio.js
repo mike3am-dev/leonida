@@ -22,13 +22,20 @@ function item(i, st) {
   if (i.collected) return st.collectibles?.[i.collected] ? 1 : 0;
   if (i.met) { const c = byId(i.met); return st.discovered?.[i.met] || (c?.firstMissionId && st.missions?.[c.firstMissionId]?.state) ? 1 : 0; }
   if (i.counter) return i.total ? clamp((Number(st.counters?.[i.counter]) || 0) / i.total) : null;
-  if (i.count?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === i.count.cat && (!i.count.prefix || x.name.startsWith(i.count.prefix + ' · '))); const t = i.total || l.length; const n = Math.max(l.filter((x) => st.collectibles?.[x.id]).length, i.tally ? Number(st.counters?.[i.tally]) || 0 : 0); return t ? clamp(n / t) : null; }
+  if (i.count?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === i.count.cat && (!i.count.prefix || x.name.startsWith(i.count.prefix + ' · '))); const c = collTally(l, st); const t = i.total || c.total; const n = Math.max(c.done, i.tally ? Number(st.counters?.[i.tally]) || 0 : 0); return t ? clamp(n / t) : null; }
   return null;
 }
 const group = (g, st) => mean(g.items.map((i) => item(i, st)));
 
 /** Armi scoperte (Mike, 27/11): i contatori del menu Progresso. Vale il più alto tra il numero messo a mano e le armi nello zaino di quelle classi.
  *  → [{ name, counter, total, n, min, extra }] ; `extra` (Varianti) non entra nel totale «x / 66» */
+/** Collezionabili contati come nel menu del gioco (Pubblicazione 3.0, 27/11): le voci `menu: false` non contano;
+ *  se le voci hanno `car` (auto di Wyman) conta l'auto, fatta quando tutti i suoi rottami sono spuntati. */
+export function collTally(l, st) {
+  const c = l.filter((x) => x.menu !== false), got = (x) => !!st.collectibles?.[x.id];
+  if (c.some((x) => x.car)) { const g = {}; c.forEach((x) => { const k = x.car || x.id; (g[k] = g[k] || []).push(x); }); const cars = Object.values(g); return { done: cars.filter((a) => a.every(got)).length, total: cars.length }; }
+  return { done: c.filter(got).length, total: c.length };
+}
 export const variantKey = (w, v) => `variante:${w.id}:${String(v.name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
 export function armiFound(st) {
   const node = (db.progressi || []).find((x) => x.id === 'armi'); const ws = vis(db.weapons || []).filter((w) => w.menu !== false);
@@ -60,7 +67,7 @@ export function nodeFrac(id, st) {
   if (id === 'armi') { const f = armiFound(st); return f.length ? mean(f.map((x) => x.n / x.total)) : 0; }
   if (id === 'sfide') { const all = vis(db.activities || []).filter((a) => Array.isArray(a.challenges)).flatMap((c) => c.challenges.map((x) => `sfida:${c.id}:${x.id}`)); return all.length ? all.filter((k) => st.checks?.[k]).length / all.length : 0; }
   if (id === 'veicoli') { const f = veicoliFound(st), tot = f.reduce((a, x) => a + x.total, 0); return tot ? f.reduce((a, x) => a + x.n, 0) / tot : 0; }
-  if (n.catsFrom) { const l = vis(db.collectibles || []).filter((x) => x.categoryId === n.catsFrom.cat); const t = n.total || l.length; return t ? clamp(l.filter((x) => st.collectibles?.[x.id]).length / t) : 0; }
+  if (n.catsFrom) { const l = vis(db.collectibles || []).filter((x) => x.categoryId === n.catsFrom.cat && x.menu !== false); const t = n.total || l.length; return t ? clamp(l.filter((x) => st.collectibles?.[x.id]).length / t) : 0; }
   const gs = (n.groups || []).filter((g) => !g.extra);
   // Collezioni: ogni categoria vale uguale (un set di carte quanto i tesori di Kenton); le altre voci: media dei loro gruppi
   if (n.sum) return mean(gs.flatMap((g) => (g.items.every((i) => !i.count) ? [group(g, st)] : g.items.map((i) => item(i, st)))));
