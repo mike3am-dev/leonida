@@ -112,7 +112,7 @@ function cover(c) {
 const whereOpen = new Set();
 /** Trofei collegati: la coppa sul tassello (accesa se l'hai preso) e una riga sola che dice cosa serve */
 const cupMark = (ids, st, cls = '') => ((ids || []).length ? `<span class="ptile3__cup ${cls} ${ids.every((id) => st.trophies?.[id]) ? 'is-on' : ''}" aria-label="Trofeo collegato">🏆</span>` : '');
-const cupLine = (ids, st) => (ids || []).map((id) => byId(id)).filter(Boolean).map((t) => { const on = !!st.trophies?.[t.id], hid = spoiler.isHidden(t) && !on;
+const cupLine = (ids, st) => (ids || []).map((id) => byId(id)).filter(Boolean).map((t) => { const on = !!st.trophies?.[t.id], hid = (t.hidden || spoiler.isHidden(t)) && !on;
   return `<p class="pcup ${on ? 'is-on' : ''}"><span aria-hidden="true">🏆</span><span><b>${hid ? 'Un trofeo nascosto' : esc(t.name)}</b>${hid ? '' : ` · ${esc(t.description || '')}`}</span></p>`; }).join('');
 /** Colori dei tasselli: la tavolozza dell'app, a rotazione, partendo dal colore della voce (niente muri di un colore solo) */
 const PAL = [335, 24, 44, 130, 172, 205, 265, 300, 0, 95];
@@ -120,7 +120,10 @@ const hueOf = (n, k) => PAL[(Math.max(0, PAL.indexOf(n.hue)) + k) % PAL.length];
 /** I collezionabili di una categoria-elenco */
 const az = (a, b) => String(a).localeCompare(String(b), 'it', { sensitivity: 'base', numeric: true });
 /** In ordine alfabetico (Mike, 27/11): è più facile trovare la riga da spuntare */
-const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value)).sort((a, b) => az(a.name, b.name));
+const listOf = (l) => vis(db.collectibles || []).filter((x) => x.categoryId === l.cat && (!l.prefix || x.name.startsWith(l.prefix + ' · ')) && (!l.by || x[l.by] === l.value)).sort((a, b) => (a.menuPos != null || b.menuPos != null ? (a.menuPos ?? 9999) - (b.menuPos ?? 9999) : 0) || az(a.name, b.name));   // con `menuPos` (Animali) l'ordine è quello del menu del gioco: così «5/61» torna
+/** Le righe del gioco nella scheda di un animale (campi della caccia del 28/11): si vedono aprendo la riga col segnaposto */
+const gameInfo = (x) => { const r = [['Classe', x.gameClass], ['Arma consigliata', x.weapon], ['Habitat', x.habitat], ['Dimensioni', x.size], ['Pelle', x.pelt && typeof x.pelt === 'object' ? Object.entries(x.pelt).map(([k, v]) => `${k} ${v}`).join(' · ') : x.pelt], ['Mazzo di Bret', x.bretDeck]].filter(([, v]) => v);
+  return `${x.directions ? `<span>${esc(x.directions)}</span>` : ''}${r.length ? `<span class="sitem__facts">${r.map(([k, v]) => `<span><i>${k}</i> ${esc(String(v))}</span>`).join('')}</span>` : ''}`; };
 /** { done, total, on, n } di una categoria */
 function catCount(c, st) {
   if (c.single) { const l = leaf(c.single, st); return i18n(l, c.single); }
@@ -197,7 +200,7 @@ function contactSheet(n, c, st) {
 /** Terzo livello: la scheda che entra da destra, con le cose da spuntare. Solo nomi: niente muri di parole. */
 function sheet(n, c) {
   const st = progress.get(), r = catCount(c, st);
-  const tick = (on, attr, name, where = '', id = '') => `<li class="sitem ${on ? 'is-done' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${esc(where)}</p>` : ''}</li>`;
+  const tick = (on, attr, name, where = '', id = '') => `<li class="sitem ${on ? 'is-done' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`;
   let body;
   if (c.single?.met) return contactSheet(n, c, st);
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
@@ -211,7 +214,8 @@ function sheet(n, c) {
         return `<li class="sitem op ${on ? 'is-done' : ''}"><span class="op__name">${esc(i.name)}</span><span class="op__btns"><button type="button" class="cpill ${fo ? 'is-on' : ''}" role="checkbox" aria-checked="${fo}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="found"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button><button type="button" class="cpill ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="done"><svg aria-hidden="true"><use href="#i-check"/></svg>Smantellata</button></span></li>`; }).join('')}</ul>`; }
   else if (c.items) body = `<ul class="slist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met]; return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name)); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
-    body = `${c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}<ul class="slist">${listOf(c.list).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), x.directions || '', x.id)).join('')}</ul>`; }
+    body = `${c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}<ul class="slist">${listOf(c.list).filter((x) => x.menu !== false).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>
+      ${(() => { const off = listOf(c.list).filter((x) => x.menu === false); return off.length ? `<h2 class="pgroup__h">Il gioco non le conta</h2><ul class="slist">${off.map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>` : ''; })()}`; }
   const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
   const face = c.single?.met ? byId(c.single.met) : null;
   return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a>
@@ -237,7 +241,7 @@ export function bind(root, rerender) {
     if (inf) { const [nid, cid] = inf.dataset.progInfo.split('/'); const n = (db.progressi || []).find((x) => x.id === nid); const c = n && sections(n).flatMap((x) => x.cats).find((x) => x.id === cid); if (!c) return;
       const i = c.single || {}, to = i.met ? `#/personaggi/${esc(i.met)}` : i.owned ? `#/armi/${esc(i.owned)}` : '';
       const body = document.createElement('div');
-      const cups = (i.trophies || []).map((id) => byId(id)).filter(Boolean).map((t) => `<p class="pinfo pinfo--cup"><span class="pinfo__e" aria-hidden="true">🏆</span><span><b>${spoiler.isHidden(t) ? 'Un trofeo nascosto' : `Trofeo «${esc(t.name)}»`}</b>${spoiler.isHidden(t) ? '' : `<br>${esc(t.description || '')}`}</span></p>`).join('');
+      const cups = (i.trophies || []).map((id) => byId(id)).filter(Boolean).map((t) => `<p class="pinfo pinfo--cup"><span class="pinfo__e" aria-hidden="true">🏆</span><span><b>${(t.hidden || spoiler.isHidden(t)) && !progress.get().trophies?.[t.id] ? 'Un trofeo nascosto' : `Trofeo «${esc(t.name)}»`}</b>${(t.hidden || spoiler.isHidden(t)) && !progress.get().trophies?.[t.id] ? '' : `<br>${esc(t.description || '')}`}</span></p>`).join('');
       body.innerHTML = `<p class="pinfo"><span class="pinfo__e" aria-hidden="true">${esc(c.emoji || '')}</span>${esc(c.desc || '')}</p>${cups}${to ? `<div class="actions" style="margin-bottom:0"><a class="btn btn--ghost" href="${to}">Scheda completa</a></div>` : ''}`;
       body.addEventListener('click', (ev) => { if (ev.target.closest('a')) setTimeout(() => document.querySelector('.sheet-backdrop')?.click(), 0); });
       showSheet({ title: c.name, body }); return; }

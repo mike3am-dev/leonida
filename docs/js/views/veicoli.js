@@ -67,7 +67,7 @@ export function render(params, query) {
   const tools = `<div class="wtools wtools--one"><input class="input" type="search" placeholder="Cerca un veicolo…" value="${esc(query.q || '')}" data-vehicle-q aria-label="Cerca un veicolo" autocomplete="off" autocorrect="off" enterkeyhint="search"></div>`;
   const head = '<a class="vback pback" href="#/progressi">‹ Progressi</a>' + sectionHead(section, `${found} / ${total} scoperti`);
   // trofei collegati ai veicoli: una riga sola ciascuno, come nelle altre pagine di Progressi (progressi.json → veicoli.trophies)
-  const cups = ((db.progressi || []).find((n) => n.id === 'veicoli')?.trophies || []).map((id) => byId(id)).filter(Boolean).map((t) => { const on = !!st.trophies?.[t.id], hid = spoiler.isHidden(t) && !on; return `<p class="pcup ${on ? 'is-on' : ''}"><span aria-hidden="true">🏆</span><span><b>${hid ? 'Un trofeo nascosto' : esc(t.name)}</b>${hid ? '' : ` · ${esc(t.description || '')}`}</span></p>`; }).join('');
+  const cups = ((db.progressi || []).find((n) => n.id === 'veicoli')?.trophies || []).map((id) => byId(id)).filter(Boolean).map((t) => { const on = !!st.trophies?.[t.id], hid = (t.hidden || spoiler.isHidden(t)) && !on; return `<p class="pcup ${on ? 'is-on' : ''}"><span aria-hidden="true">🏆</span><span><b>${hid ? 'Un trofeo nascosto' : esc(t.name)}</b>${hid ? '' : ` · ${esc(t.description || '')}`}</span></p>`; }).join('');
 
   if (q) {
     const hits = all.filter((v) => fold(`${v.name} ${v.manufacturer || ''} ${v.realModel || ''} ${classLabel(v.class)}`).includes(q));
