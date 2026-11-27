@@ -233,7 +233,7 @@ export function bind(root, rerender) {
     // «Ce l'ho» vuol dire anche scoperta; togliere «Scoperta» toglie anche «Ce l'ho»
     if (f && location.hash.startsWith('#/armi')) { const id = f.dataset.own; snap(id); progress.toggleOwned(id); if (progress.isOwned(id)) progress.update((s) => { s.checks = s.checks || {}; s.checks[FOUND + id] = true; }); rerender(); return; }
     const fd = e.target.closest('[data-found]');
-    if (fd) { const id = fd.dataset.found; snap(id); const on = progress.isOwned(id) || !!progress.get().checks?.[FOUND + id];
+    if (fd && location.hash.startsWith('#/armi')) { const id = fd.dataset.found; snap(id); const on = progress.isOwned(id) || !!progress.get().checks?.[FOUND + id];
       if (on && progress.isOwned(id)) progress.toggleOwned(id);
       progress.update((s) => { s.checks = s.checks || {}; if (on) delete s.checks[FOUND + id]; else s.checks[FOUND + id] = true; }); rerender(); return; }
     const c = e.target.closest('[data-cmp-open]');

@@ -16,7 +16,8 @@ function sameImg(a, b) {
 }
 
 function attrs(a, b) {
-  for (const { name } of [...a.attributes]) if (!b.hasAttribute(name)) a.removeAttribute(name);
+  for (const { name } of [...a.attributes]) { if (a.tagName === 'DETAILS' && name === 'open') continue;   // un riquadro aperto resta aperto
+    if (!b.hasAttribute(name)) a.removeAttribute(name); }
   for (const { name, value } of [...b.attributes]) if (a.getAttribute(name) !== value) a.setAttribute(name, value);
   if (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA') { if (a !== document.activeElement && a.type !== 'file') { const v = b.getAttribute('value'); if (v !== null && a.value !== v) a.value = v; } }
 }
@@ -30,6 +31,7 @@ function kids(a, b) {
     else if (x.nodeType !== y.nodeType || x.nodeName !== y.nodeName) a.replaceChild(y, x);
     else if (x.nodeType === 3 || x.nodeType === 8) { if (x.data !== y.data) x.data = y.data; }
     else if (x.nodeName === 'IMG') { if (!sameImg(x, y)) a.replaceChild(y, x); }
+    else if (x.nodeType === 1 && x.hasAttribute('data-ink')) { if (!x.isEqualNode(y)) a.replaceChild(y, x); }   // testo coperto dallo scudo: si rimette nuovo, così la polvere si rimonta
     else if (x.namespaceURI !== 'http://www.w3.org/1999/xhtml') { if (!x.isEqualNode(y)) a.replaceChild(y, x); }   // svg: uguale o sostituito
     else if (!x.isEqualNode(y)) { attrs(x, y); kids(x, y); }
     x = nx; y = ny;

@@ -167,7 +167,7 @@ async function addSheet(name = '', preset = '') {
     const c = e.target.closest('[data-vc]'); if (!c) return;
     const inp = body.querySelector('#vadd-name'); const v = inp.value.trim();
     if (!v) { inp.focus(); inp.classList.add('is-error'); return; }
-    progress.addMyVehicle(v, c.dataset.vc); sh.close();
+    progress.addMyVehicle(v, c.dataset.vc); sh.close(); setTimeout(() => document.dispatchEvent(new CustomEvent('leonida:rerender')), 0);
     location.hash = href({ gruppo: classOf(c.dataset.vc).group.id, classe: classOf(c.dataset.vc).group.classes.length > 1 ? c.dataset.vc : '' });
   });
 }
