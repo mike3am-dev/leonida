@@ -33,7 +33,7 @@ function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
   // Veicoli, come in una partita vera: una ventina scoperti in giro, tre parcheggiati nel garage, i contatori un po' più avanti
   st.checks['veh:v2'] = true;
   (db.vehicles || []).filter((v) => v.class !== 'fuori-elenco').filter((_, i) => i % Math.round(28 / extra) === 0).forEach((v, k) => { st.checks['veh:' + v.id] = ago(40); if (k % 7 === 2) st.owned[v.id] = ago(30); });
-  st.counters['prog:veicoli:auto'] = 14 * extra; st.counters['prog:veicoli:speciali'] = 6 * extra;
+  st.counters['prog:veicoli:c:coupe'] = 3 * extra; st.counters['prog:veicoli:c:muscle'] = 5 * extra; st.counters['prog:veicoli:c:berlina'] = 4 * extra; st.counters['prog:veicoli:speciali'] = 6 * extra;
   // Armi, come in una partita vera a metà capitolo 1: nell'armadietto due pistole, un fucile a pompa, una mitraglietta e un'arma bianca;
   // scoperte di più (anche quelle raccolte e poi lasciate), con qualche variante
   const pick = (cls, n) => (db.weapons || []).filter((w) => w.class === cls).slice(0, n).forEach((w) => { st.owned[w.id] = ago(40); });
