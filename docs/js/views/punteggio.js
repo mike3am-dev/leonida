@@ -15,12 +15,14 @@ const done = (st, m) => st.missions?.[m.id]?.state === 'completata';
 
 /** Una voce-foglia: 0 o 1, oppure la frazione del contatore (null se il gioco non dà un totale) */
 function item(i, st) {
+  // contatti: a mano dal 27/11; finché un amico non ha aperto la versione nuova vale il vecchio conto (incontrato dalla storia)
+  if (i.check && i.met && !st.checks?.['prog:contatti:v2']) { const c = byId(i.met); return st.checks?.[i.check] || st.discovered?.[i.met] || (c?.firstMissionId && st.missions?.[c.firstMissionId]?.state) ? 1 : 0; }
   if (i.check) return st.checks?.[i.check] ? 1 : 0;
   if (i.owned) return st.owned?.[i.owned] ? 1 : 0;
   if (i.collected) return st.collectibles?.[i.collected] ? 1 : 0;
   if (i.met) { const c = byId(i.met); return st.discovered?.[i.met] || (c?.firstMissionId && st.missions?.[c.firstMissionId]?.state) ? 1 : 0; }
   if (i.counter) return i.total ? clamp((Number(st.counters?.[i.counter]) || 0) / i.total) : null;
-  if (i.count?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === i.count.cat && (!i.count.prefix || x.name.startsWith(i.count.prefix + ' · '))); const t = i.total || l.length; return t ? clamp(l.filter((x) => st.collectibles?.[x.id]).length / t) : null; }
+  if (i.count?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === i.count.cat && (!i.count.prefix || x.name.startsWith(i.count.prefix + ' · '))); const t = i.total || l.length; const n = Math.max(l.filter((x) => st.collectibles?.[x.id]).length, i.tally ? Number(st.counters?.[i.tally]) || 0 : 0); return t ? clamp(n / t) : null; }
   return null;
 }
 const group = (g, st) => mean(g.items.map((i) => item(i, st)));

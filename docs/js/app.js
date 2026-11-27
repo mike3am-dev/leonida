@@ -391,7 +391,7 @@ async function checkUpdate() {
 (async function main() {
   await progress.init();
   applyTheme();
-  cloud.start({ applied: () => { applyTheme(); currentRender?.(); } });
+  cloud.start({ applied: () => { progressi.migrate(); applyTheme(); currentRender?.(); } });
   startPosture();
   try {
     await loadAll();
@@ -400,6 +400,7 @@ async function checkUpdate() {
     return;
   }
   if (prova.PROVA) { await progress.importState(prova.state(progress.get())); document.documentElement.dataset.prova = '1'; }   // ?prova: giocatore finto, niente di vero viene toccato
+  progressi.migrate();
   buildIndex();
   bindGlobal();
   router.start(render);
