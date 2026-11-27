@@ -65,7 +65,7 @@ const prove = actBy['act-sfide-gara']?.menuItems || [];
 add('Progressi', 'Sfide in gara: posto e cosa fare', prove.filter((x) => x.where && x.todo).length, 13);
 const prog = D('progressi');
 const contatti = (prog.tree.find((g) => g.id === 'contatti')?.groups || []).flatMap((g) => g.items || []);
-add('Progressi', 'Contatti con i contatori del gioco', contatti.filter((c) => (c.counters || []).length && c.counters.every((k) => k.total)).length, contatti.length || 10);
+add('Progressi', 'Contatti con le righe del menu del gioco', contatti.filter((c) => c.menuChecked).length, contatti.length || 10);
 const ops = pois.filter((p) => p.gang && p.id !== 'poi-ptt-compound');
 add('Progressi', 'Operazioni: oggetti di valore certi', ops.filter((p) => p.valuables != null && !p.valuablesNote).length, 39);
 add('Progressi', 'Bancomat: totale del menu', 0, 1, 'nessuna fonte lo pubblica: forse il menu non ha un totale');
