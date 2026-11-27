@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "gioco-mike",
   "updatedAt": "2026-11-27",
-  "note": "L'albero del menu Progresso del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progresso (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta. Le armi con `menu: false` in weapons.json (Caccia, 27/11) il menu Progresso non le conta: stanno in fondo all'elenco, fuori dai contatori.",
+  "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progressi (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta. Le armi con `menu: false` in weapons.json (Caccia, 27/11) il menu Progressi non le conta: stanno in fondo all'elenco, fuori dai contatori. Dal 28/11: Animali con contatore per categoria (`catsFrom.tally` → `prog:n:fauna:<categoria>`); `sort: \"az\"` su un gruppo = caselle in ordine alfabetico (Carte); il tassello Armi mostra il totale su 196 (66 + 130 varianti).",
   "score": [
     {
       "id": "missioni",
@@ -194,7 +194,8 @@
           "uccelli": "Fenicotteri, pellicani, aironi e rapaci. Si trovano tutti da subito; i notturni escono solo col buio.",
           "acquatici": "Delfini, squali, lamantini e tartarughe: la vita al largo delle Keys e lungo la costa.",
           "altri": "Gli esemplari che non stanno in nessun'altra pagina: animali unici, vestiti, tinti o decisamente fuori posto."
-        }
+        },
+        "tally": "prog:n:fauna"
       },
       "trophies": [
         "tro-fair-game"
@@ -549,7 +550,8 @@
           ],
           "trophies": [
             "tro-don-t-touch-my-deck"
-          ]
+          ],
+          "sort": "az"
         },
         {
           "name": "Luoghi di WAiNK",

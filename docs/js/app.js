@@ -70,7 +70,7 @@ function navHtml(activePath, forRail) {
     // Telefono: cinque voci fisse (dal 25/11). «Game» raccoglie le sezioni del gioco (pagina a tasselli), «Progressi» sta in mezzo:
     // è dove si compila quello che si è fatto, con il gioco aperto davanti; «Social» è La banda con gli Scatti
     const four = [['/', 'home', 'Gioca', activePath === '/'], ['/game', 'meccaniche', 'Guida', game.isGamePath(activePath) && !progressi.isProgressPath(activePath, true)],
-      ['/progressi', 'progressi', 'Progresso', progressi.isProgressPath(activePath, true)],
+      ['/progressi', 'progressi', 'Progressi', progressi.isProgressPath(activePath, true)],
       ['/banda', 'banda', 'Banda', activePath.startsWith('/banda') || activePath.startsWith('/scatti')], ['/news', 'news', 'Novità', activePath.startsWith('/news')]];
     return four.map(([path, icon, label, on]) => `<a class="tab tab--four ${path === '/' ? 'tab--home' : ''}" href="#${path}" ${on ? 'aria-current="page"' : ''}><span class="tab__pill"><svg aria-hidden="true"><use href="#n-${icon}"/></svg></span><span>${label}</span></a>`).join('');
   }
@@ -123,7 +123,7 @@ function gameBack(path) {
   const prog = progressi.isProgressPath(path, true) && path !== '/progressi';
   const show = !isOpen() && (prog || (path !== '/game' && game.isGamePath(path)));
   if (show && !b) { b = document.createElement('a'); b.className = 'mh-back'; mh.prepend(b); }
-  if (b && show) { b.href = prog ? '#/progressi' : '#/game'; b.innerHTML = `<svg aria-hidden="true"><use href="#i-back"/></svg><span>${prog ? 'Progresso' : 'Guida'}</span>`; }
+  if (b && show) { b.href = prog ? '#/progressi' : '#/game'; b.innerHTML = `<svg aria-hidden="true"><use href="#i-back"/></svg><span>${prog ? 'Progressi' : 'Guida'}</span>`; }
   if (b) b.hidden = !show;
   mh.classList.toggle('has-back', show);
 }
@@ -374,14 +374,20 @@ async function registerSW() {
   if (!('serviceWorker' in navigator) || location.pathname.includes('/anteprima/')) return;
   try {
     swReg = await navigator.serviceWorker.register('sw.js');
+    // L'avviso «Aggiornamento disponibile» (Mike, 28/11: deve uscire a OGNI apertura se c'è una versione nuova, non «ogni tanto»):
+    // si mostra quando la versione nuova ha finito di scaricarsi e anche ogni volta che riapri l'app e ce n'è una già pronta in attesa.
+    let told = 0;
+    const offer = (w) => { if (!w || !navigator.serviceWorker.controller || Date.now() - told < 20000) return; told = Date.now();
+      toast('Aggiornamento disponibile', { action: 'Ricarica', onAction: () => { w.postMessage({ type: 'SKIP_WAITING' }); }, ms: 30000 }); };
     swReg.addEventListener('updatefound', () => {
       const nw = swReg.installing;
-      nw?.addEventListener('statechange', () => {
-        if (nw.state === 'installed' && navigator.serviceWorker.controller) {
-          toast('Aggiornamento disponibile', { action: 'Ricarica', onAction: () => { nw.postMessage({ type: 'SKIP_WAITING' }); }, ms: 15000 });
-        }
-      });
+      nw?.addEventListener('statechange', () => { if (nw.state === 'installed') offer(nw); });
     });
+    if (swReg.waiting) offer(swReg.waiting);
+    // Safari controlla da solo solo ogni tanto: lo chiediamo noi all'apertura e ogni volta che torni sull'app
+    const look = () => { swReg.update().catch(() => {}); if (swReg.waiting) offer(swReg.waiting); };
+    look();
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') look(); });
     // Si ricarica solo quando una versione nuova prende il posto di quella vecchia, non alla prima installazione
     const hadController = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) location.reload(); });

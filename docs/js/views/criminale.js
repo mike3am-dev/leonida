@@ -27,6 +27,13 @@ const duo = (a, b, size) => `<span class="crimduo2" style="--s:${size}px">${devi
 let who = 'jason', seenSplit = false;
 /** Ore di gioco dichiarate (state.playHours): le legge dal menu Statistiche del gioco e le scrive qui; la banda le vede */
 export const hours = (st = progress.get()) => Math.max(0, Math.round(Number(st.playHours) || 0));
+/** Il foglio per scrivere le ore di gioco (si apre dalla Home, dal banner «da fare» e dal confronto della banda) */
+export function openHours(rerender) {
+  const body = document.createElement('form'); body.className = 'crim__form';
+  body.innerHTML = `<p class="small muted">Lo trovi nel gioco, in Statistiche › Tempo di gioco. Scrivi solo le ore.</p><label class="field"><span>Ore di gioco</span><input class="input" name="h" type="number" inputmode="numeric" min="0" max="9999" step="1" value="${hours() || ''}" enterkeyhint="done"></label><button class="btn btn--accent btn--block" type="submit">Salva</button>`;
+  body.addEventListener('submit', (ev) => { ev.preventDefault(); setHours(body.h.value); closeSheet(); rerender?.(); });
+  showSheet({ title: 'Tempo di gioco', body }); setTimeout(() => body.h.focus(), 250);
+}
 const setHours = (v) => progress.update((s) => { const n = Math.max(0, Math.min(9999, Math.round(Number(v) || 0))); if (n) s.playHours = n; else delete s.playHours; s.playHoursAt = new Date().toISOString(); });
 
 /** Il diavoletto del gioco, ricalcato dal menu (foto di Mike, 27/11): ogni profilo ha il suo colore e la sua faccia.
@@ -105,11 +112,7 @@ export function bind(root, rerender0) {
     if (e.target.closest('[data-crim-info]')) { infoSheet(); return; }
     const h = e.target.closest('[data-hours]');
     if (h) { setHours(hours() + Number(h.dataset.hours)); rerender(); return; }
-    if (e.target.closest('[data-hours-edit]')) {
-      const body = document.createElement('form'); body.className = 'crim__form';
-      body.innerHTML = `<p class="small muted">Lo trovi nel gioco, in Statistiche › Tempo di gioco. Scrivi solo le ore.</p><label class="field"><span>Ore di gioco</span><input class="input" name="h" type="number" inputmode="numeric" min="0" max="9999" step="1" value="${hours() || ''}" enterkeyhint="done"></label><button class="btn btn--accent btn--block" type="submit">Salva</button>`;
-      body.addEventListener('submit', (ev) => { ev.preventDefault(); setHours(body.h.value); closeSheet(); rerender(); });
-      showSheet({ title: 'Tempo di gioco', body }); setTimeout(() => body.h.focus(), 250); return; }
+    if (e.target.closest('[data-hours-edit]')) { openHours(rerender); return; }
     const w = e.target.closest('[data-crim-who]');
     if (w) { who = w.dataset.crimWho; rerender(); return; }
     const b = e.target.closest('[data-crime]'); if (!b) return;
@@ -119,7 +122,8 @@ export function bind(root, rerender0) {
       if (cur === 'jason') { p.jason = id; if (!p.lucia) p.lucia = id; } else if (cur === 'lucia') { p.lucia = id; if (!p.jason) p.jason = id; }
       else if (p.jason === id && p.lucia === id) { p.jason = ''; p.lucia = ''; } else { p.jason = id; p.lucia = id; }
       if (!p.jason && !p.lucia) delete s.crime; else s.crime = join(p.jason, p.lucia);
-      s.crimeAt = new Date().toISOString(); });
+      s.crimeAt = new Date().toISOString();
+      if (cur !== 'both') { s.checks = s.checks || {}; s.checks['crim:due'] = true; } });   // dal capitolo 2: il profilo doppio è stato guardato almeno una volta
     rerender();
   });
 }

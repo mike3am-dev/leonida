@@ -67,7 +67,10 @@ export function nodeFrac(id, st) {
   if (id === 'armi') { const f = armiFound(st); return f.length ? mean(f.map((x) => x.n / x.total)) : 0; }
   if (id === 'sfide') { const all = vis(db.activities || []).filter((a) => Array.isArray(a.challenges)).flatMap((c) => c.challenges.map((x) => `sfida:${c.id}:${x.id}`)); return all.length ? all.filter((k) => st.checks?.[k]).length / all.length : 0; }
   if (id === 'veicoli') { const f = veicoliFound(st), tot = f.reduce((a, x) => a + x.total, 0); return tot ? f.reduce((a, x) => a + x.n, 0) / tot : 0; }
-  if (n.catsFrom) { const l = vis(db.collectibles || []).filter((x) => x.categoryId === n.catsFrom.cat && x.menu !== false); const t = n.total || l.length; return t ? clamp(l.filter((x) => st.collectibles?.[x.id]).length / t) : 0; }
+  if (n.catsFrom) { const f = n.catsFrom, l = vis(db.collectibles || []).filter((x) => x.categoryId === f.cat && x.menu !== false); const t = n.total || l.length;
+    // con il contatore per categoria (Animali): per ognuna vale il più alto tra il numero a mano e le spunte, fino al suo totale
+    const got = f.tally ? Object.keys(f.labels).reduce((a, k) => { const g = l.filter((x) => x[f.by] === k), tk = g.filter((x) => st.collectibles?.[x.id]).length; return a + Math.min(f.totals?.[k] || g.length, Math.max(tk, Number(st.counters?.[`${f.tally}:${k}`]) || 0)); }, 0) : l.filter((x) => st.collectibles?.[x.id]).length;
+    return t ? clamp(got / t) : 0; }
   const gs = (n.groups || []).filter((g) => !g.extra);
   // Collezioni: ogni categoria vale uguale (un set di carte quanto i tesori di Kenton); le altre voci: media dei loro gruppi
   if (n.sum) return mean(gs.flatMap((g) => (g.items.every((i) => !i.count) ? [group(g, st)] : g.items.map((i) => item(i, st)))));

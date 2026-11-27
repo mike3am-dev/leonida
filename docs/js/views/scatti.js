@@ -26,6 +26,8 @@ function finished(n) {
   return list.length > 0 && list.every((m) => st[m.id]?.state === 'completata');
 }
 const hidden = (s) => !s.mio && !revealed.has(s.id) && (Number(s.spoiler) === COVER || (s.spoiler > 0 && !finished(Number(s.spoiler))));
+/** Pallino piccolo sulla foto contrassegnata come spoiler, sempre visibile (anche sulle tue e su quelle già scoperte): così sai che gli altri la vedono coperta */
+const spDot = (s) => `<span class="shot__dot" title="${esc(spLabel(s))}" aria-label="${esc(spLabel(s))}">${Number(s.spoiler) === COVER ? '!' : esc(String(s.spoiler))}</span>`;
 const spLabel = (s) => (Number(s.spoiler) === COVER ? 'Spoiler' : `Spoiler del capitolo ${s.spoiler}`);
 /** Scelta a pastiglie al posto delle tendine di sistema (Mike non le vuole): un campo nascosto più i pulsanti */
 const picks = (name, label, opts, cur) => `<div class="field"><span>${label}</span><input type="hidden" name="${name}" value="${esc(cur)}"><div class="picks" data-picks="${name}">${opts.map(([v, l]) => `<button type="button" class="pick" data-pick="${esc(v)}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join('')}</div></div>`;
@@ -38,9 +40,14 @@ const zonaPicks = (zones, cur = '') => picks('zona', 'Zona', [['', 'Non lo dico'
 // qui si ricorda quale è stata scoperta, così resta scoperta
 document.addEventListener('click', (e) => {
   const el = e.target.closest?.('[data-shot-blur]'); if (!el) return;
-  e.preventDefault(); e.stopPropagation(); revealed.add(el.dataset.shotBlur);
-  const tile = el.closest('.shot'); tile?.classList.remove('is-spoiler'); tile?.classList.add('is-revealed'); el.removeAttribute('data-shot-blur');
-  el.removeAttribute('role'); el.removeAttribute('tabindex'); tile?.querySelector('.shot__sp')?.remove();
+  e.preventDefault(); e.stopPropagation();
+  const tile = el.closest('.shot'), lab = tile?.querySelector('.shot__sp');
+  // prima di scoprirla si chiede (Mike, 28/11)
+  if (!confirm(`${lab?.textContent || 'Spoiler'}: la vuoi vedere lo stesso?`)) return;
+  revealed.add(el.dataset.shotBlur);
+  tile?.classList.remove('is-spoiler'); tile?.classList.add('is-revealed'); el.removeAttribute('data-shot-blur');
+  el.removeAttribute('role'); el.removeAttribute('tabindex');
+  if (lab) { const d = document.createElement('span'); d.className = 'shot__dot'; d.title = lab.textContent; d.textContent = (lab.textContent.match(/\d+/) || ['!'])[0]; lab.replaceWith(d); }
 }, true);
 const revealed = new Set();
 const errMsg = (e) => (/404|PGRST202/.test(String(e?.message)) ? 'Gli Scatti non sono ancora attivi: manca un passaggio in Supabase.' : (e?.message || 'Qualcosa non ha funzionato.'));
@@ -54,7 +61,7 @@ async function load() {
 
 const tile = (s, i) => { const img = `<img src="${esc(cloud.photoUrl(s.percorso))}" alt="${esc(hidden(s) ? 'Foto coperta: spoiler' : s.didascalia || 'Scatto di ' + s.nick)}" loading="lazy">`;
   return `<button type="button" class="shot ${hidden(s) ? 'is-spoiler' : ''}" data-shot="${i}">
-    ${hidden(s) ? `<span class="shot__blur" data-shot-blur="${esc(s.id)}" role="button" tabindex="0" aria-label="Spoiler: tocca per vedere la foto">${img}</span><span class="shot__sp">${esc(spLabel(s))}</span>` : img}
+    ${hidden(s) ? `<span class="shot__blur" data-shot-blur="${esc(s.id)}" role="button" tabindex="0" aria-label="Spoiler: tocca per vedere la foto">${img}</span><span class="shot__sp">${esc(spLabel(s))}</span>` : `${img}${Number(s.spoiler) ? spDot(s) : ''}`}
     <span class="shot__foot"><b>${esc(s.nick)}</b><span>${heart(s.piace)} ${s.likes}${s.commenti ? ` · 💬 ${s.commenti}` : ''}</span></span></button>`; };
 
 /** La galleria, in fondo alla pagina della banda */

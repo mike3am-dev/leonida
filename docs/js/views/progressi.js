@@ -56,10 +56,11 @@ function count(n, st = progress.get()) {
   const c = n.count; let r = null;
   if (c?.type === 'vehicles') { const v = vehicleCounts(); r = { done: v.found, total: v.total }; }
   else if (c?.type === 'sfide') r = sfideCounts();
-  else if (c?.type === 'armi') { const f = armiFound(st).filter((x) => !x.extra); r = { done: f.reduce((a, x) => a + x.n, 0), total: f.reduce((a, x) => a + x.total, 0) }; }
+  else if (c?.type === 'armi') { const f = armiFound(st); /* tutte e quattro le righe: 53 + 9 + 4 + 130 varianti = 196 */ r = { done: f.reduce((a, x) => a + x.n, 0), total: f.reduce((a, x) => a + x.total, 0) }; }
   else if (c?.type === 'trophies') { const l = vis(db.trophies || []); r = { done: l.filter((t) => st.trophies?.[t.id]).length, total: l.length }; }
   else if (c?.type === 'missions' || c?.type === 'side') { const l = vis((c.type === 'side' ? db.sideMissions : db.missions) || []); r = { done: l.filter((m) => st.missions[m.id]?.state === 'completata').length, total: l.length }; }
   else if (c?.type === 'owned') { const l = vis(db[c.of] || []); r = { done: l.filter((x) => st.owned?.[x.id]).length, total: l.length }; }
+  else if (n.catsFrom?.tally) { const all = sections(n)[0].cats.map((x) => catCount(x, st)); r = { done: all.reduce((a, x) => a + x.done, 0), total: all.reduce((a, x) => a + x.total, 0) }; }
   else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = collTally(l, st); if (n.tally) r.done = tallyN(n.tally, r.done, st); }
   else if (n.groups) {
     const items = n.groups.filter((g) => !g.extra).flatMap((g) => g.items);
@@ -92,12 +93,13 @@ const lower = (t) => String(t).charAt(0).toUpperCase() + String(t).slice(1);
  *  un gruppo di categorie di collezionabili → un titolo con una categoria per riga (Carte, WAiNK, Esplorazione, Acrobazie). */
 function sections(n) {
   if (n.catsFrom) { const f = n.catsFrom, keys = Object.keys(f.labels);
-    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], desc: f.descs?.[k], total: f.totals?.[k], list: { cat: f.cat, by: f.by, value: k } })) }]; }
+    return [{ name: '', cats: keys.map((k) => ({ id: k, name: f.labels[k], emoji: f.emojis?.[k], desc: f.descs?.[k], total: f.totals?.[k], list: { cat: f.cat, by: f.by, value: k }, tally: f.tally ? `${f.tally}:${k}` : undefined })) }]; }
   const gs = n.groups || [];
   if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
     ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, desc: g.desc, trophies: g.trophies, items: g.items }] }
     : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count, tally: i.tally })) }))
+    .map((x, k) => (gs[k]?.sort === 'az' ? { ...x, cats: x.cats.slice().sort((a, b) => az(a.name, b.name)) } : x))
     .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
 }
 /** L'immagine di copertina di una categoria: una foto vera quando la guida ce l'ha (il personaggio, il primo animale del gruppo, l'oggetto), altrimenti null (sfondo della voce) */
@@ -164,7 +166,7 @@ function page(n) {
         <span class="scat__name">${covered ? 'Da scoprire' : esc(c.name)}</span>
         ${ops ? `<span class="ptile3__two"><span>Scoperte <b>${ops.filter((i) => st.checks?.[i.found] || st.checks?.[i.check]).length}</b> / ${ops.length}</span><span>Smantellate <b>${r.done}</b> / ${r.total}</span></span>` : ''}
         ${r.single || !r.total ? '<span class="sbar sbar--off"></span>' : `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>`}</a>`; };
-  return `<a class="vback pback" href="#/progressi">‹ Progresso</a>
+  return `<a class="vback pback" href="#/progressi">‹ Progressi</a>
     <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>${cupLine(n.trophies, st)}
     ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>${cupLine(s.trophies, st)}` : ''}<div class="scats ptls3">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
 }
@@ -224,7 +226,7 @@ export function render(params) {
   const n = params.id ? (db.progressi || []).find((x) => x.id === params.id && (x.groups || x.catsFrom)) : null;
   const c = n && params.cat ? sections(n).flatMap((s) => s.cats).find((x) => x.id === params.cat) : null;
   if (c) return { left: '', right: sheet(n, c), show: 'right', accent: 'teal', title: c.name };
-  return { left: n ? page(n) : index(), right: '', show: 'left', accent: 'teal', title: n ? n.name : 'Progresso' };
+  return { left: n ? page(n) : index(), right: '', show: 'left', accent: 'teal', title: n ? n.name : 'Progressi' };
 }
 
 export function bind(root, rerender) {

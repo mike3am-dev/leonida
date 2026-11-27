@@ -66,7 +66,7 @@ const shots = () => [
   { id: 'p1', nick: 'Dada', percorso: 'prova/1.jpg', didascalia: 'Alba sul molo di Key Lento', zona: 'Leonida Keys', spoiler: 0, creato: ago(5), mio: false, likes: 3, piace: false, commenti: 2 },
   { id: 'p2', nick: 'Lollo', percorso: 'prova/2.jpg', didascalia: 'Ocean Drive di sera', zona: 'Vice City', spoiler: 0, creato: ago(20), mio: false, likes: 1, piace: true, commenti: 0 },
   { id: 'p3', nick: 'Salvo', percorso: 'prova/3.jpg', didascalia: 'Non guardare se non ci sei arrivato', zona: 'Vice City', spoiler: 9, creato: ago(26), mio: false, likes: 0, piace: false, commenti: 1 },
-  { id: 'p4', nick: 'Mike', percorso: 'prova/4.jpg', didascalia: 'La mia prima notte a Vice Beach', zona: 'Vice Beach', spoiler: 0, creato: ago(90), mio: true, likes: 2, piace: false, commenti: 0 }];
+  { id: 'p4', nick: 'Mike', percorso: 'prova/4.jpg', didascalia: 'La mia prima notte a Vice Beach', zona: 'Vice Beach', spoiler: 2, creato: ago(90), mio: true, likes: 2, piace: false, commenti: 0 }];
 
 /** Le risposte finte al posto di Supabase */
 export async function rpc(fn, args) {

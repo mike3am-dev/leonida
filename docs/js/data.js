@@ -87,6 +87,7 @@ export const TYPE_ROUTE = {
   radio: (it) => `/cultura/${it.id}`, brand: (it) => (['Colonna sonora', 'Musica'].includes(it.category) ? `/cultura/${it.id}` : `/mondo/${it.id}`), tip: (it) => `/news/${it.id}`,
   act: (it) => `/missioni?atto=${it.id}`, category: (it) => `/collezionabili?cat=${it.id}`,
   comando: (it) => `/comandi?id=${it.id}`,
+  trophy: (it) => `/trofei?q=${encodeURIComponent(it.name)}`,
   mechanic: (it) => `/meccaniche/${it.id}`, vehicle: (it) => `/veicoli/${it.id}`, weapon: (it) => `/armi/${it.id}`, news: (it) => `/novita/${it.id}`, poi: (it) => `/mappa?punto=${encodeURIComponent('poi:' + it.id)}`,
   luogo: (it) => `/mappa/luogo/${it.slug}`, guida: (it) => `/news/${it.id}`, teoria: (it) => `/news?tipo=teorie`,
 };

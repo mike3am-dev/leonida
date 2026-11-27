@@ -72,3 +72,14 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .sheet--cmp .cmpb__n, .sheet--cmp .cmpb__n.is-win { color: var(--ink); font-weight: 600; }
 .cmpb__crime { align-items: start; }
 .brow.is-me .crimduo2 svg + svg, .crim__who button[aria-selected="true"] .crimduo2 svg + svg { filter: none; }
+.shot__dot { position: absolute; left: 8px; top: 8px; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(10, 8, 16, .62); border: 1.5px solid var(--orange); color: #fff; font: 700 var(--fs-2xs) var(--font-text); line-height: 1; pointer-events: none; }
+/* «Ti manca solo questo»: riga fissa in cima a Gioca finché non l'hai mai compilato (28/11) */
+.todo { display: grid; gap: 6px; margin-bottom: var(--s-3); padding: 12px 14px; border-radius: var(--radius); border: var(--hair) solid color-mix(in srgb, var(--magenta) 45%, var(--rule)); background: color-mix(in srgb, var(--magenta) 7%, var(--paper)); }
+.todo__row { display: grid; grid-template-columns: 28px minmax(0, 1fr) 18px; gap: 10px; align-items: center; min-height: 48px; padding: 4px 0; border: 0; background: none; color: var(--ink); text-align: left; text-decoration: none; font: inherit; cursor: pointer; }
+.todo__row + .todo__row { border-top: var(--hair) solid var(--rule); }
+.todo__e { font-size: var(--fs-tl); line-height: 1; }
+.todo__row b { display: block; font-size: var(--fs-md); }
+.todo__row small { display: block; font-size: var(--fs-sm); color: var(--ink-2); }
+.todo__row svg { width: 18px; height: 18px; color: var(--ink-3); }
+.cmpb__add { border: 0; background: none; padding: 6px 0; color: var(--magenta); font: 600 var(--fs-sm) var(--font-text); text-decoration: underline; cursor: pointer; }
+.cmpb__none { font: 400 var(--fs-xs) var(--font-text); color: var(--ink-3); }
