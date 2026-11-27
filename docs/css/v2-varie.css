@@ -93,3 +93,4 @@ span.wfound__open { padding-left: 30px; }
 .whead .wlegend { margin: 0; gap: 10px; flex: none; }
 .pbig--tally { margin: var(--s-3) 0 0; }
 .wlist .wrow__marks { margin-right: -6px; }
+.actions--w2 { grid-template-columns: 1fr 1fr; }

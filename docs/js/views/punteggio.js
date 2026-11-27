@@ -38,6 +38,16 @@ export function armiFound(st) {
   const vs = ws.flatMap((w) => (w.variants || []).map((v) => variantKey(w, v))).filter((k) => st.checks?.[k]).length;
   return out.map((x) => (x.extra ? { ...x, min: Math.min(x.total, vs), n: Math.min(x.total, Math.max(vs, Number(st.counters?.[x.counter]) || 0)) } : x));
 }
+/** Veicoli scoperti (Mike, 28/11, come le armi): un contatore per scheda del gioco (Auto, Motocicli…, Speciali).
+ *  Vale il più alto tra il numero messo a mano e i veicoli segnati: «scoperto» (checks['veh:<id>']), «nel garage» (owned) e quelli
+ *  aggiunti a mano (myVehicles). Chi non ha ancora la versione nuova ha solo `owned`: conta uguale.
+ *  → [{ id, name, total, counter, n, min, classes }] */
+export function veicoliFound(st) {
+  const vs = vis(db.vehicles || []), mine = Object.values(st.myVehicles || {});
+  return (db.vehicleGroups || []).map((g) => { const ids = g.classes.map((c) => c.id), total = g.classes.reduce((a, c) => a + c.total, 0), counter = `prog:veicoli:${g.id}`;
+    const min = Math.min(total, vs.filter((v) => ids.includes(v.class) && (st.owned?.[v.id] || st.checks?.['veh:' + v.id])).length + mine.filter((m) => ids.includes(m.cls)).length);
+    return { id: g.id, name: g.name, total, counter, min, n: Math.min(total, Math.max(min, Number(st.counters?.[counter]) || 0)), classes: g.classes }; });
+}
 /** Quanto è completa una voce di Progressi, da 0 a 1 */
 export function nodeFrac(id, st) {
   const n = (db.progressi || []).find((x) => x.id === id); if (!n) return 0;
@@ -46,11 +56,7 @@ export function nodeFrac(id, st) {
   if (id === 'opzionali') return list(vis(db.sideMissions || []));
   if (id === 'armi') { const f = armiFound(st); return f.length ? mean(f.map((x) => x.n / x.total)) : 0; }
   if (id === 'sfide') { const all = vis(db.activities || []).filter((a) => Array.isArray(a.challenges)).flatMap((c) => c.challenges.map((x) => `sfida:${c.id}:${x.id}`)); return all.length ? all.filter((k) => st.checks?.[k]).length / all.length : 0; }
-  if (id === 'veicoli') { const per = {};
-    for (const v of vis(db.vehicles || [])) if (st.owned?.[v.id] && v.class !== 'fuori-elenco') per[v.class] = (per[v.class] || 0) + 1;
-    for (const m of Object.values(st.myVehicles || {})) per[m.cls] = (per[m.cls] || 0) + 1;
-    const cls = (db.vehicleGroups || []).flatMap((g) => g.classes), tot = cls.reduce((a, c) => a + c.total, 0);
-    return tot ? cls.reduce((a, c) => a + Math.min(per[c.id] || 0, c.total), 0) / tot : 0; }
+  if (id === 'veicoli') { const f = veicoliFound(st), tot = f.reduce((a, x) => a + x.total, 0); return tot ? f.reduce((a, x) => a + x.n, 0) / tot : 0; }
   if (n.catsFrom) { const l = vis(db.collectibles || []).filter((x) => x.categoryId === n.catsFrom.cat); const t = n.total || l.length; return t ? clamp(l.filter((x) => st.collectibles?.[x.id]).length / t) : 0; }
   const gs = (n.groups || []).filter((g) => !g.extra);
   // Collezioni: ogni categoria vale uguale (un set di carte quanto i tesori di Kenton); le altre voci: media dei loro gruppi
