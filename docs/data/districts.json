@@ -1924,9 +1924,21 @@
             -1615
           ],
           "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L1491,ig.jpg",
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-11-27",
           "spoilerLevel": 3,
-          "gang": "brd-ptt-youngins"
+          "gang": "brd-ptt-youngins",
+          "valuablesList": [
+            "Moto Maibatsu Tropical Manchez: parcheggiata dentro il magazzino, vicino all'ufficio (sicura)",
+            "Mitraglietta Eris Fresh DSG: in una valigetta aperta in una stanza sul retro (forse)",
+            "Cassaforte già aperta: negli uffici (forse)"
+          ],
+          "valuablesNote": "numero non pubblicato da nessuna fonte: Covo bonus dell'Ultimate Edition (non conta per il 100%, il menu Bande ne conta solo 2 dei PTT). Insegna Krystal Inc. Electronics, SW 13th St. Sicura solo la Manchez (gta6heists: unico «Key Valuables ",
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://www.gta6heists.com/robberies/illegal-goods-store",
+            "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+          ]
         },
         {
           "id": "poi-garage-7th-avenue-garage",
@@ -2274,8 +2286,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-san4san"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-san4san",
+          "valuablesList": [
+            "Pistola San4San K17: in una valigetta aperta nel ripostiglio dell'attrezzatura accanto alla sala di registrazione",
+            "Cassaforte dell'armeria: nella sala di controllo audio, su un tavolo contro il muro (si forza, nessun codice)",
+            "Auto Buckingham Bourbon Windsor: nello studio fotografico (lato nord-ovest), sul fondale bianco davanti alla porta del garage"
+          ],
+          "valuables": 3,
+          "moreSources": [
+            "https://itemlevel.net/gta-6-sound4sound-studio-key-valuables/",
+            "https://www.gta6heists.com/robberies/sound4sound-studio",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ]
         },
         {
           "id": "poi-gang-retro-del-negozio",
@@ -2288,11 +2312,19 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/",
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-san4san-2-2.jpg"
           ],
-          "gang": "brd-san4san"
+          "gang": "brd-san4san",
+          "valuablesList": [
+            "Cassaforte: nel retrobottega del negozio Drip Drops",
+            "Seconda cassaforte: nel palazzo dall'altra parte del vicolo, al piano di sopra, terza porta da destra (il biglietto con il codice è nella prima cassaforte)"
+          ],
+          "valuables": 2,
+          "valuablesNote": "da confermare nel gioco: Una sola fonte (Output Lag: «Two safes», sicurezza bassa). Nessuna arma unica né auto di spicco risultano in questo covo (weapons.json, IGN). Da confermare."
         },
         {
           "id": "poi-gang-janjaks-garage",
@@ -2305,8 +2337,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-san4san"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-san4san",
+          "valuablesList": [
+            "Cassaforte: nell'ufficio sul retro, tra i vecchi monitor (codice sul biglietto attaccato al frigo nella stanza di fronte)",
+            "Fucile d'assalto San4San KZ-59: nella stanza più vicina al fronte del garage",
+            "Auto Declasse Pink Gin Tulip: appena dentro l'ingresso nord del garage (dal tetto si scende proprio accanto)"
+          ],
+          "valuables": 3,
+          "moreSources": [
+            "https://game8.co/games/GTA-6/archives/639479",
+            "https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ]
         },
         {
           "id": "poi-gang-palazzo-dei-san4san",
@@ -2319,11 +2363,19 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://gamerant.com/gta-6-parlor-apartments-robbery-guide-key-valuables-locations/",
+            "https://itemlevel.net/gta-6-parlor-apartments-key-valuables/",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
           ],
-          "gang": "brd-san4san"
+          "gang": "brd-san4san",
+          "valuablesList": [
+            "Fucile a pompa San4San Gorse 425: nell'appartamento 102, in una valigetta aperta sul bancone a sinistra entrando",
+            "Cassaforte: nello stesso appartamento, in fondo alla stanza a destra della TV (si forza, nessun codice)"
+          ],
+          "valuables": 2
         },
         {
           "id": "poi-gang-attivit-criminale-san4san",
@@ -2336,11 +2388,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://www.gta6heists.com/robberies/la-perle-trap-house"
           ],
-          "gang": "brd-san4san"
+          "gang": "brd-san4san",
+          "valuablesList": [
+            "Mitraglietta Chromium W-10: in camera da letto, in una valigetta aperta sul letto",
+            "Auto Pegassi Charred Toros: nel cortile davanti alla casa, aperta"
+          ],
+          "valuables": 2,
+          "valuablesNote": "da confermare nel gioco: IGN: la Toros è un oggetto di valore del covo, e il W-10 si prende qui. Nessuna cassaforte (i soldi sono sotto una piastrella della cucina). Nessuna fonte dice il numero: 2 è dedotto."
         },
         {
           "id": "poi-gang-centro-sociale-dei-ptt",
@@ -2353,11 +2414,21 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://game8.co/games/GTA-6/archives/639743",
+            "https://meowdb.com/gta6/robberies",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://www.gta6heists.com/robberies/kamar-devon-community-center"
           ],
-          "gang": "brd-ptt-youngins"
+          "gang": "brd-ptt-youngins",
+          "valuablesList": [
+            "Pistola PTT Youngin$ K17: in cucina, sul bancone",
+            "Orologio Novak Laurent Argonaut: su una scrivania nelle stanze interne"
+          ],
+          "valuables": 2,
+          "valuablesNote": "da confermare nel gioco: Game8 elenca K17 + orologio (nessuna cassaforte). gta6heists cita la sola K17 come oggetto di valore (l'orologio lo prende prima, senza dire se conta): può essere 1 o 2."
         },
         {
           "id": "poi-gang-magazzino-dei-ptt",
@@ -2370,11 +2441,17 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://itemlevel.net/gta-6-southside-trap-house-key-valuables/"
           ],
-          "gang": "brd-ptt-youngins"
+          "gang": "brd-ptt-youngins",
+          "valuablesList": [
+            "Orologio B&G Ark Royal Ashore: sul bancone della cucina (a destra entrando, vicino al doppio lavello e alla tenda rossa)"
+          ],
+          "valuables": 1,
+          "valuablesNote": "da confermare nel gioco: Una sola fonte (ItemLevel: «just one Key Valuable», nessuna cassaforte). Casa bianca a un piano, a nord del centro medico con l'eliporto."
         },
         {
           "id": "poi-gang-cantiere-dei-guardia",
@@ -2387,11 +2464,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://game8.co/games/GTA-6/archives/639770",
+            "https://www.gta6heists.com/robberies/saber-shipping-yard",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
           ],
-          "gang": "brd-guardia-brothers"
+          "gang": "brd-guardia-brothers",
+          "valuablesList": [
+            "Pistola The Guardian ES18: nel magazzino, su un banco da lavoro in una stanzetta dalle pareti rosse",
+            "Cassaforte: nell'ufficio rivestito di legno (il codice è su una mappa nello stesso ufficio)",
+            "Auto Dundreary Cherry Bomb Chino: nel cortile, appena dentro il cancello principale"
+          ],
+          "valuables": 3
         },
         {
           "id": "poi-gang-casa-guardia",
@@ -2404,8 +2490,21 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-guardia-brothers"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-guardia-brothers",
+          "valuablesList": [
+            "Orologio Crowex Ambassador: su una scrivania nell'ufficio all'ultimo piano",
+            "Cassaforte: nello stesso ufficio, vicino alle finestre e alla bandiera cubana",
+            "Fucile d'assalto Guardia Brothers FRA: al piano terra, nella zona con la gabbia",
+            "Auto Benefactor Nightlight Schafter: nell'angolo in fondo al cortile sul retro"
+          ],
+          "valuables": 4,
+          "moreSources": [
+            "https://game8.co/games/GTA-6/archives/639820",
+            "https://www.gta6heists.com/robberies/casa-guardia",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ]
         },
         {
           "id": "poi-gang-deposito-spedizioni-dei-guardia",
@@ -2418,11 +2517,21 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://game8.co/games/GTA-6/archives/640025",
+            "https://www.gta6heists.com/robberies/saber-shipping-facility",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
           ],
-          "gang": "brd-guardia-brothers"
+          "gang": "brd-guardia-brothers",
+          "valuablesList": [
+            "Mitraglietta Guardia Brothers VF5: al piano di sopra, nella valigetta della stanza subito fuori dall'ufficio",
+            "Cassaforte: già aperta, nell'ufficio rivestito di legno al piano di sopra (c'è un uomo che conta i soldi)",
+            "Orologio B&G Ark Royal Ashore: nello stesso ufficio"
+          ],
+          "valuables": 3,
+          "valuablesNote": "da confermare nel gioco: Game8 elenca 3 oggetti. gta6heists conferma VF5 e cassaforte (ognuno dà «Key Valuables Found») e nomina l'orologio nell'ufficio senza dire se conta. Si sale dal muletto/piattaforma sul tetto (muro ove"
         },
         {
           "id": "poi-gang-slator-towing-inc",
@@ -2435,8 +2544,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-altri-criminali"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Cassaforte (senza codice): nell'ufficio, sul cassettone contro gli scaffali",
+            "Imponte Bloodbath Phoenix: nel box «Service and Repairs» del piazzale, sotto la tettoia di metallo"
+          ],
+          "valuables": 2,
+          "moreSources": [
+            "https://gamerhour.net/guides/gta-6-all-key-valuables-in-the-slator-towing-inc/",
+            "https://www.gta6heists.com/robberies/slator-towing-inc",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://gta6.house/library/items/key-valuables",
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-2-2.jpg"
+          ]
         },
         {
           "id": "poi-gang-chatfield-storage-and-logistics",
@@ -2449,8 +2570,21 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-altri-criminali"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Cassaforte con codice: nell'edificio a due piani (il codice è sul portatile dentro un container rosso, vicino a una tenda verde, nella parte nord)",
+            "Quarter Mile ES9 (pistola unica): in una cassa d'armi vicino all'ufficio del deposito",
+            "Progen Purple Drank Emerus: dentro un container in fondo al piazzale, verso l'acqua (a volte davanti ai container)"
+          ],
+          "valuables": 3,
+          "moreSources": [
+            "https://game8.co/games/GTA-6/archives/640165",
+            "https://gta6.house/library/locations/chatfield-storage-logistics",
+            "https://gta6.nomanjawad.com/robberies/chatfield-storage-logistics/",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
+          ]
         },
         {
           "id": "poi-gang-leonida-carrier-warehouse",
@@ -2463,8 +2597,22 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-altri-criminali"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Cassaforte con codice: nell'ufficio dell'edificio est (scendi dalla botola sul tetto, porta alle tue spalle)",
+            "GRX 556 (fucile d'assalto unico): in una cassa aperta nella stanza a gabbia/stanza rossa a sinistra della scala, accanto al giubbotto antiproiettile",
+            "Orologio Crowex Octane 'Midas': nella scrivania del piccolo ufficio dopo la stanza della cassaforte (c'è anche il PC col codice)",
+            "Canis Gunrunner Kamacho: nel garage a sud-est, si esce dalla saracinesca (apri il cancello)"
+          ],
+          "valuables": 4,
+          "moreSources": [
+            "https://game8.co/games/GTA-6/archives/640480",
+            "https://www.gta6heists.com/robberies/leonida-carrier-warehouse",
+            "https://gta6.house/library/items/key-valuables",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
+          ]
         },
         {
           "id": "poi-gang-cigar-import-front",
@@ -2480,7 +2628,14 @@
           "updatedAt": "2026-11-27",
           "gang": "brd-altri-criminali",
           "valuables": 1,
-          "valuablesNote": "una sola fonte (PowerPyx): da confermare nel gioco"
+          "valuablesList": [
+            "Cassaforte (senza codice): nell'angolo del retrobottega del negozio di liquori"
+          ],
+          "moreSources": [
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-5-2.jpg",
+            "https://gta6.nomanjawad.com/robberies/cigar-import-front/",
+            "https://github.com/fbritoferreira/gta6"
+          ]
         },
         {
           "id": "poi-banca-lombank-peacock-bay",
@@ -4134,11 +4289,23 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-12-2.jpg",
+            "https://gta6.house/library/items/key-valuables",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://game8.co/games/GTA-6/archives/640683",
+            "https://www.gta6heists.com/robberies/vespucci-island-mansion",
+            "https://gta.wiki/api.php?action=parse&page=100%25_Completion_in_GTA_VI&prop=text&format=json"
           ],
-          "gang": "brd-altri-criminali"
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Due casseforti (senza codice, si scassinano): nell'armeria al piano di sopra, si sale dalla scala a chiocciola sul retro",
+            "Kingpin Heathen (fucile d'assalto unico): appeso al muro della stessa armeria, accanto al giubbotto antiproiettile",
+            "Progen Royal Ruby Emerus: nel piccolo garage all'ingresso, lato sud della villa"
+          ],
+          "valuables": 4
         },
         {
           "id": "poi-vice-city-hall",
@@ -4592,7 +4759,17 @@
           "updatedAt": "2026-11-27",
           "gang": "brd-final-chapter",
           "valuables": 3,
-          "valuablesNote": "una sola fonte (PowerPyx): da confermare nel gioco"
+          "valuablesList": [
+            "Fucile Throttler Verro: in una valigetta sul bancone al piano di sopra",
+            "Cassaforte: nell'ufficio al piano di sopra (il codice è su un blocco note sul banco da lavoro di sotto)",
+            "Moto Western Searing Zombie Bobber: al piano terra del capannone, lato sud-est vicino all'uscita"
+          ],
+          "moreSources": [
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-final-chapter-1-2.jpg",
+            "https://game8.co/games/GTA-6/archives/639627",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ]
         },
         {
           "id": "poi-banca-druthers-state-bank",
@@ -5299,7 +5476,7 @@
           "id": "poi-gang-exotic-animals-front",
           "name": "Facciata per il traffico di animali esotici",
           "kind": "Operazione di gang",
-          "description": "Key Lento, nel retro del Three Sheets Liquor: il commesso è distratto da qualcosa dietro. Traffico di animali esotici. Bottino 5.000–7.000 $. Banda: Altri criminali.\n\nIGN: il bottino in contanti è di 1.366 $, dentro la grata del condotto d'aria. Fai prima la commissione di Shirley: dopo la sparatoria il negozio resta chiuso per un po'.",
+          "description": "Key Lento, nel retro del Three Sheets Liquor: il commesso è distratto da qualcosa dietro. Traffico di animali esotici. Bottino 5.000–7.000 $. Banda: Altri criminali.\n\nIGN: il bottino in contanti è di 1.366 $, dentro la grata del condotto d'aria. Fai prima la commissione di Shirley: dopo la sparatoria il negozio resta chiuso per un po'.\n\nOggetto di valore del gioco: la cassaforte dietro la porta «Staff Only» (Game8, gta6heists); prendi anche i contanti nel condotto d'aria di cui parla IGN.",
           "status": "verificato",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
@@ -5308,12 +5485,17 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/Exotic_Animals_Front"
+            "https://www.ign.com/wikis/gta-6/Exotic_Animals_Front",
+            "https://game8.co/games/GTA-6/archives/639814",
+            "https://www.gta6heists.com/robberies/exotic-animals-front",
+            "https://www.ign.com/wikis/gta-6/Exotic_Animals_Front_Key_Valuable_and_Guide"
           ],
           "gang": "brd-altri-criminali",
           "nameEn": "Exotic Animals Front",
           "valuables": 1,
-          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
+          "valuablesList": [
+            "Cassaforte (senza codice, si scassina): dietro la porta «Staff Only» alle spalle del bancone del Three Sheets Liquor"
+          ]
         },
         {
           "id": "poi-banca-fleeca-key-lento",
@@ -5897,12 +6079,13 @@
           "updatedAt": "2026-11-27",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Fishing_Shacks",
-            "https://gta.wiki/wiki/100%25_Completion_in_GTA_VI"
+            "https://gta.wiki/wiki/100%25_Completion_in_GTA_VI",
+            "https://game8.co/games/GTA-6/archives/638734"
           ],
           "gang": "brd-kingfishers",
           "valuables": 1,
           "valuablesList": [
-            "Fucile unico Kingfisher W-22 (col silenziatore): nella casa grande sul pontile, nella custodia sul bancone della cucina, a sinistra del lavello"
+            "Fucile unico Kingfishers W-22 (col silenziatore): nella baracca grande collegata al pontile, nella custodia sul bancone della cucina"
           ]
         },
         {
@@ -5922,14 +6105,15 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/Sunrise_RV_Park"
+            "https://www.ign.com/wikis/gta-6/Sunrise_RV_Park",
+            "https://game8.co/games/GTA-6/archives/638745"
           ],
           "gang": "brd-kingfishers",
           "valuables": 3,
           "valuablesList": [
-            "Cassaforte con contanti: nell'ufficio, primo edificio a sinistra entrando dal cancello",
-            "Cassaforte grande con contanti: nel capannone sul molo, a sud",
-            "Revolver unico Kingfisher Akulus: sul letto del camper arancione e bianco, appena a nord del molo"
+            "Cassaforte con contanti: nell'ufficio, primo edificio a sinistra entrando dal cancello (si apre col cacciavite)",
+            "Cassaforte grande con contanti: nel capannone sul molo a sud, vicino all'insegna «LIVE BAIT & TACKLE» (il codice è sul blocco note nell'ufficio)",
+            "Revolver unico Kingfishers Akulus: sul letto del camper arancione e bianco, appena a nord del molo"
           ]
         },
         {
@@ -5946,21 +6130,41 @@
           "updatedAt": "2026-11-27",
           "gang": "brd-la-polilla-negra",
           "valuables": 3,
-          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
+          "valuablesList": [
+            "Fucile d'assalto unico La Polilla Negra KZ-59: nel grande capannone arrugginito al centro, nell'ufficio al piano di sopra, sul tavolo a nord",
+            "Orologio di lusso Crowex Octane «Elite»: stessa stanza, sul tavolino al centro",
+            "Cassaforte con contanti: stessa stanza, nell'angolo sud (il codice è nell'email sul PC sotto le scale, al piano di sotto)"
+          ],
+          "moreSources": [
+            "https://www.ign.com/wikis/gta-6/Palmer_Fishing_Warehouse",
+            "https://game8.co/games/GTA-6/archives/640026",
+            "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-kz-59/",
+            "https://gta.wiki/wiki/100%25_Completion_in_GTA_VI"
+          ]
         },
         {
           "id": "poi-gang-gas-station-meth-front",
           "name": "Gas Station Meth Front",
           "kind": "Operazione di gang",
-          "description": "Minimarket di un distributore sulla strada a ovest di Vice City, con un laboratorio di metanfetamina nel retro. Bottino 8.100–14.400 $. Banda: Altri criminali.",
+          "description": "Minimarket di un distributore a Emerald Springs, nella contea di Kelly, con un laboratorio di metanfetamina nel retro. Bottino 8.100–14.400 $. Banda: Altri criminali.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-altri-criminali"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Cassaforte (senza codice, si scassina): piccola cassaforte nera sopra uno schedario grigio nel ripostiglio (Storage), entrando dalla porta sul retro"
+          ],
+          "valuables": 1,
+          "moreSources": [
+            "https://www.gta6heists.com/robberies/247-gas-station",
+            "https://gta6.nomanjawad.com/robberies/gas-station-meth-front/",
+            "https://github.com/fbritoferreira/gta6",
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-6-2.jpg"
+          ]
         },
         {
           "id": "poi-banca-shorefront-watson-bay",
@@ -6113,11 +6317,17 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+            "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://github.com/fbritoferreira/gta6"
           ],
           "gang": "brd-altri-criminali",
           "valuables": 3,
-          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
+          "valuablesList": [
+            "Vapid Cultivator Sandking: in mezzo al capannone grande (apertura diretta sul lato nord)",
+            "Cassaforte (senza codice): nell'ufficio sul lato ovest, su per le scale in fondo alle piante",
+            "Chronic Vatra (mitra unico): sul tavolo dell'armeria a gabbia, lato est"
+          ]
         },
         {
           "id": "poi-gang-manatee-motel",
@@ -6132,13 +6342,15 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/Manatee_Motel"
+            "https://www.ign.com/wikis/gta-6/Manatee_Motel",
+            "https://game8.co/games/GTA-6/archives/638726",
+            "https://gta.wiki/wiki/100%25_Completion_in_GTA_VI"
           ],
           "gang": "brd-kingfishers",
           "valuables": 2,
           "valuablesList": [
-            "Cassaforte con contanti: edificio principale, a destra della scritta «SPEED LIVE»",
-            "Fucile di precisione unico Kingfisher Laird 350: edificio principale, a sinistra della scritta"
+            "Cassaforte con contanti: edificio principale, stanza a destra della scritta «SPEED LIVE» (occhio alla tigre)",
+            "Fucile di precisione unico Kingfishers Laird 350: edificio principale, stanza a sinistra della scritta (con due panetti di cocaina)"
           ]
         },
         {
@@ -6225,11 +6437,20 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://www.ign.com/wikis/gta-6/Watson_Bay_Safehouse",
+            "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-vf-g1/",
+            "https://www.gtabase.com/gta-6/vehicles/black-moth-kamacho",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
           ],
           "gang": "brd-la-polilla-negra",
           "valuables": 4,
-          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
+          "valuablesList": [
+            "Fucile d'assalto unico La Polilla Negra VF-G1: al piano di sopra, stanza nell'angolo sud-est (scale sul lato est, poi subito a destra)",
+            "Cassaforte con contanti: nella cucina sul lato est, appena a nord del fucile (codice nell'email sul PC a sinistra, oppure bomba adesiva)",
+            "Orologio di lusso B&G Ark Royal Quantum: sulla scrivania del computer in fondo alla casa, a nord della cassaforte",
+            "Canis Black Moth Kamacho (veicolo di spicco): al piano di sotto, nel garage sul lato ovest; aperto e senza allarme"
+          ]
         },
         {
           "id": "poi-gang-mill-station-radar-base",
@@ -6242,11 +6463,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://itemlevel.net/gta-6-how-to-clear-mill-station-radar-base-all-key-valuables-locations-safe-code/",
+            "https://gta6.house/library/locations/mill-station-radar-base",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://github.com/fbritoferreira/gta6"
           ],
-          "gang": "brd-altri-criminali"
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Hostile Super400 (fucile a pompa unico): in una cassa d'armi su uno scaffale, nel magazzino in fondo al laboratorio",
+            "Cassaforte (senza codice): nell'ufficio accanto, oltre le doppie porte"
+          ],
+          "valuables": 2
         },
         {
           "id": "poi-hog-house-bar",
@@ -6914,14 +7144,16 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/Kingpin_Bowling"
+            "https://www.ign.com/wikis/gta-6/Kingpin_Bowling",
+            "https://game8.co/games/GTA-6/archives/638837",
+            "https://gta.wiki/wiki/100%25_Completion_in_GTA_VI"
           ],
           "gang": "brd-kolts-associates",
           "valuables": 3,
           "valuablesList": [
-            "Cassaforte con contanti: ufficio sul retro, nel corridoio a nord-est",
-            "Fucile a pompa unico Gutterball Moreland 850: sul tavolo nell'angolo nord-est",
-            "Orologio di lusso Crowex Octane «Orca»: nella stanza sul lato sud-est"
+            "Cassaforte con contanti: nel piccolo ufficio sul retro (codice sulla mappa di Brooks Boatworks, oppure bomba adesiva)",
+            "Fucile a pompa unico Gutterball Moreland 850: nella custodia sul tavolo da biliardo, angolo nord-est",
+            "Orologio di lusso Crowex Octane «Orca»: nella stanza sul lato sud"
           ]
         },
         {
@@ -6935,11 +7167,18 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-21",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/June_Warehouse"
+            "https://www.ign.com/wikis/gta-6/June_Warehouse",
+            "https://game8.co/games/GTA-6/archives/639611"
           ],
-          "gang": "brd-kolts-associates"
+          "gang": "brd-kolts-associates",
+          "valuablesList": [
+            "Mitra unico Kolt & Associates Vatra: nel capannone principale, nella custodia lungo la parete di fondo",
+            "Cassaforte con contanti: subito a destra della custodia del mitra (senza codice, col cacciavite)",
+            "Pick-up Vapid Truth & Justice Caracara (veicolo di spicco): parcheggiato fuori, appena a est del capannone; aperto"
+          ],
+          "valuables": 3
         },
         {
           "id": "poi-gang-la-cascara-motel",
@@ -6954,14 +7193,16 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/La_Cascara_Motel"
+            "https://www.ign.com/wikis/gta-6/La_Cascara_Motel",
+            "https://game8.co/games/GTA-6/archives/639064",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
           ],
           "gang": "brd-kolts-associates",
           "valuables": 3,
           "valuablesList": [
-            "Vapid Firebug Dominator (veicolo di spicco): parcheggiata davanti, sul lato est",
-            "Cassaforte grande con contanti: all'ultimo piano",
-            "Mitra unico Scrapper VF5C: all'ultimo piano, subito dopo la cassaforte"
+            "Cassaforte grande con contanti: all'ultimo piano, nella stanza del capo (codice sulla mappa di Brooks Boatworks)",
+            "Mitra unico Scrapper VF5C: all'ultimo piano, subito dopo la cassaforte",
+            "Vapid Firebug Dominator rossa (veicolo di spicco): parcheggiata davanti, sul lato est (chiusa: rompi il finestrino)"
           ]
         },
         {
@@ -6977,15 +7218,16 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/Brooks_Boatworks"
+            "https://www.ign.com/wikis/gta-6/Brooks_Boatworks",
+            "https://game8.co/games/GTA-6/archives/639389"
           ],
           "gang": "brd-kolts-associates",
           "valuables": 4,
           "valuablesList": [
-            "Cassaforte grande con contanti: al piano di sopra del magazzino principale",
-            "Cassaforte piccola con contanti: nell'edificio verde di legno a ovest",
-            "Vapid Smuggler Caracara (veicolo di spicco): davanti all'edificio verde; conta solo se ci sali",
-            "Fucile d'assalto unico Clunker 556: nell'edificio a est"
+            "Cassaforte grande con contanti: al piano di sopra del magazzino principale (codice sulla mappa appesa nell'edificio a est)",
+            "Cassaforte piccola con contanti: nell'edificio verde di legno a ovest (senza codice)",
+            "Pick-up Vapid Smuggler Caracara arancione (veicolo di spicco): davanti all'edificio verde; conta solo se ci sali",
+            "Fucile d'assalto unico Clunker 556: nell'edificio a est, quello con la vetrina delle armi"
           ]
         },
         {
@@ -7001,11 +7243,16 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/"
+            "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
+            "https://game8.co/games/GTA-6/archives/640048",
+            "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/kolt-associates-556/"
           ],
           "gang": "brd-kolts-associates",
           "valuables": 2,
-          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
+          "valuablesList": [
+            "Fucile d'assalto unico Kolt & Associates 556: in cucina, sul bancone (non compare se fuori dalla casa c'è la polizia: torna più tardi)",
+            "Cassaforte con contanti: nella stanza accanto alla cucina, a sinistra della porta (senza codice, col cacciavite); dentro c'è il quaderno col codice di Brooks Boatworks"
+          ]
         },
         {
           "id": "poi-gang-backroom-weed-front",
@@ -7020,11 +7267,15 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/Backroom_Weed_Front"
+            "https://www.ign.com/wikis/gta-6/Backroom_Weed_Front",
+            "https://game8.co/games/GTA-6/archives/640527",
+            "https://www.gta6heists.com/robberies/backroom-weed-front"
           ],
           "gang": "brd-altri-criminali",
           "valuables": 1,
-          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
+          "valuablesList": [
+            "Cassaforte (senza codice): sul lato sinistro del retrobottega del Pearl House Hair Salon (entra dalla porta bianca sul retro)"
+          ]
         },
         {
           "id": "poi-smash-avery-pawn",
@@ -7267,11 +7518,19 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-13-2.jpg",
+            "https://gta6.house/library/locations/walker-farm",
+            "https://gta6.nomanjawad.com/robberies/walker-farm/",
+            "https://github.com/fbritoferreira/gta6"
           ],
-          "gang": "brd-altri-criminali"
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Cassaforte: nell'edificio principale, entra dalla porta nord e gira subito a sinistra; è su un tavolo accanto ai monitor delle telecamere"
+          ],
+          "valuables": 1
         },
         {
           "id": "poi-gellhorn-fun-fair",
@@ -7592,11 +7851,21 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://game8.co/games/GTA-6/archives/639446",
+            "https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
           ],
-          "gang": "brd-final-chapter"
+          "gang": "brd-final-chapter",
+          "valuablesList": [
+            "Cassaforte: nel salottino del club (stanza VIP), accanto al divano (codice scritto sulla bandiera nera vicino alla porta d'uscita)",
+            "Revolver Ride Free H&L .38: sotto la bandiera nera, sulla parete a destra della porta d'uscita",
+            "Moto LCC Monarch Avarus: sotto una tettoia aperta sul retro, lato nord-ovest del bar The Thirsty Wolf"
+          ],
+          "valuables": 3
         },
         {
           "id": "poi-gang-irons-building-supply",
@@ -7612,7 +7881,13 @@
           "updatedAt": "2026-11-27",
           "gang": "brd-final-chapter",
           "valuables": 1,
-          "valuablesNote": "una sola fonte (PowerPyx): da confermare nel gioco"
+          "valuablesList": [
+            "Fucile a pompa Final Chapter KVGA-12: dentro il magazzino (punto preciso non trovato)"
+          ],
+          "moreSources": [
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-final-chapter-3-2.jpg",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ]
         },
         {
           "id": "poi-banca-shorefront-ambrosia",
@@ -7829,11 +8104,21 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-final-chapter-4-2.jpg",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://www.gta6heists.com/robberies/final-chapter-clubhouse"
           ],
-          "gang": "brd-final-chapter"
+          "gang": "brd-final-chapter",
+          "valuablesList": [
+            "Auto Bravado Devil's Rope Gauntlet: in officina, appena dentro, rivolta verso la porta del garage",
+            "Fucile a canne mozze Final Chapter Shortstraw: nella sala principale, sul supporto sotto il gilet appeso",
+            "Cassaforte: nell'ufficio accanto al tavolo da gioco, in un mobile vicino al frigo (si apre senza codice, girando la levetta)"
+          ],
+          "valuables": 3
         },
         {
           "id": "poi-emerald-springs",
@@ -8130,11 +8415,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
+            "https://www.gtabase.com/gta-6/weapons/marabunta-grande-type-9",
+            "https://www.dexerto.com/wikis/gta-6/vehicles/standout/lowriders/verdant-buccaneer/"
           ],
-          "gang": "brd-m7"
+          "gang": "brd-m7",
+          "valuablesList": [
+            "Mitra unico Marabunta Grande Type 9 (placcato d'oro): dentro la piantagione, punto preciso non trovato",
+            "Albany Verdant Buccaneer (veicolo di spicco, lowrider): parcheggiata fuori dal capannone più grande"
+          ],
+          "valuablesNote": "numero non pubblicato da nessuna fonte: Il numero non c'è da nessuna parte: IGN non ha la pagina (404), Game8 non lo copre, la schermata PowerPyx è della «Robbery Opportunity» non visitata e non mostra il conteggio. Almeno 2 oggetti chiave "
         },
         {
           "id": "poi-gang-carter-mining-boathouse",
@@ -8147,8 +8441,17 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
-          "gang": "brd-altri-criminali"
+          "updatedAt": "2026-11-27",
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Cassaforte con codice: appena entri dalla porta sud-est (vicino ai binari dei carrelli) gira a sinistra oltre il muretto di mattoni; il codice è su un foglietto su un tavolo lì vicino e cambia da partita a partita"
+          ],
+          "valuables": 1,
+          "moreSources": [
+            "https://gta6.house/library/locations/carter-mining-boathouse",
+            "https://gta6.nomanjawad.com/robberies/carter-mining-boathouse/",
+            "https://game8.co/games/GTA-6/archives/640479"
+          ]
         },
         {
           "id": "poi-pns-grayson",
@@ -9719,11 +10022,20 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.gtasixmap.com/guides/gang-hideouts"
+            "https://www.gtasixmap.com/guides/gang-hideouts",
+            "https://gta6.house/library/locations/ocean-beach-lab",
+            "https://gta6.nomanjawad.com/robberies/ocean-beach-lab/",
+            "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
+            "https://github.com/fbritoferreira/gta6"
           ],
-          "gang": "brd-altri-criminali"
+          "gang": "brd-altri-criminali",
+          "valuablesList": [
+            "Zodiac Nipper .38 (pistola unica): in una cassa aperta, dritto davanti a te appena passi le doppie porte del garage",
+            "Cassaforte (senza codice): oltre il laboratorio, dalla porta a sinistra (GTA Boom la mette nell'ufficio al piano di sopra)"
+          ],
+          "valuables": 2
         },
         {
           "id": "poi-hummingbird-park",
@@ -10126,11 +10438,17 @@
           "example": false,
           "updatedAt": "2026-11-27",
           "moreSources": [
-            "https://www.ign.com/wikis/gta-6/Nova_Auto_Junkyard"
+            "https://www.ign.com/wikis/gta-6/Nova_Auto_Junkyard",
+            "https://game8.co/games/GTA-6/archives/640526",
+            "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
           ],
           "gang": "brd-m7",
           "valuables": 3,
-          "valuablesNote": "una sola fonte (IGN): da confermare nel gioco"
+          "valuablesList": [
+            "Fucile d'assalto unico Marabunta Grande KZ-59: sotto la tettoia di metallo a nord, sul banco da lavoro accanto al container blu",
+            "Cassaforte con contanti: nell'ufficio con la saracinesca bianca a sud-est, accanto allo scuolabus giallo (il codice è dipinto sul muro sopra la cassaforte)",
+            "Albany Teniente Manana (veicolo di spicco): nel garage dello stesso edificio, accanto alla stanza della cassaforte; aperta"
+          ]
         },
         {
           "id": "poi-prestiti-quick-buck-hamlet",
