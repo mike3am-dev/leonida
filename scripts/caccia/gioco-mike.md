@@ -101,3 +101,37 @@ Differenze già note con la guida: Meditazioni 18 (guida: 10); «Collezionabili�
 - Attrezzatura: «Spadino», «Borsone», «Cuffie», «Maschere» (il disegno è una bandana).
 - Contatti: un personaggio diventa contatto quando ti dà dei lavori (Pete e Dunk incontrati nella storia non lo sono ancora).
 - Contatori visti: biliardo «tavoli ai quali hai giocato 1/17», «avversari battuti 1/7»; pesca «specie catturate 5/35»; basket «canestri segnati 3/100»; poligoni 72 medaglie; acrobazie folli 130; 18 mazzi di carte.
+
+
+## Progresso › Animali (foto della TV di Mike, 28/11) — FONTE DI VERITÀ per l'archivio animali
+Linguette: CACCIA · PESCA · MAMMIFERI · CANI E GATTI · RETTILI E ANFIBI · UCCELLI · ACQUATICI (+ Altri animali oltre R1). Totali: Caccia 61, Pesca 35, Mammiferi 18, Cani e gatti 34.
+Schede per categoria (righe sotto il testo):
+- **Caccia**: CLASSE · ARMA CONSIGLIATA · HABITAT PRINCIPALI (uno o due).
+- **Pesca**: HABITAT · DIMENSIONI DEGLI ESEMPLARI · ESEMPLARE PIÙ GRANDE CATTURATO · TOTALE ESEMPLARI CATTURATI.
+- **Mammiferi**: ESEMPLARI A CUI HAI FATTO UN COMPLIMENTO · ESEMPLARI RIMPROVERATI · ESEMPLARI UCCISI · AGGRESSIONI SUBITE.
+- **Cani e gatti** (gatti): COMPLIMENTO · ACCAREZZATI · NUTRITI · RIMPROVERATI; (cani): in più ESEMPLARI UCCISI · AGGRESSIONI SUBITE.
+Voci viste (posizione nella linguetta · nome italiano · dati):
+| Linguetta | N. | Nome nel gioco | Classe | Arma consigliata | Habitat / dimensioni |
+|---|---|---|---|---|---|
+| Caccia | 5/61 | Coccodrillo americano | Rettile | Shrewsbury SM-69 | Costiero |
+| Caccia | 10/61 | Oca del Canada | Uccello | Wortham W… | Urbano, Palustre |
+| Caccia | 21/61 | Iguana comune | Rettile | Wortham W-22 | — |
+| Caccia | 29/61 | Tacchino selvatico della Leonida | Uccello | Wortham W-22 | Boschivo, Palustre |
+| Caccia | 30/61 | Tacchino bianco selvatico della Leonida | Uccello | Wortham W-22 | Boschivo, Palustre |
+| Caccia | 32/61 | Germano maculato variegato | Uccello | Wortham W-22 | Palustre |
+| Caccia | 33/61 | Germano maculato | Uccello | Wortham W-22 | Palustre |
+| Caccia | ?/61 | Procione comune | Mammifero | Wortham W-22 | — |
+| Caccia | 43/61 | Cervo dalla coda bianca pezzato | Mammifero | Shrewsbury SM-69 | Boschivo, Palustre |
+| Caccia | 52/61 | Cervo dalla coda bianca | Mammifero | Shrewsbury SM-69 | Palustre |
+| Caccia | 53/61 | Cinghiale selvatico | Mammifero | Shrewsbury SM-69 | Boschivo, Palustre |
+| Pesca | 2/35 | Pesce picchiere atlantico | — | — | Marino · Medie |
+| Pesca | 3/35 | Maccarello reale | — | — | Marino · Piccole |
+| Pesca | 13/35 | Luccio sottile di mare | — | — | Marino · Medie |
+| Pesca | 23/35 | Lutiano rosso americano | — | — | Marino · Medie |
+| Pesca | 31/35 | Pesce pappagallo verde | — | — | Marino · Piccole |
+| Mammiferi | 9/18 | Frisona | — | — | — |
+| Cani e gatti | 10/34 | Rosso a pelo lungo | — | — | — |
+| Cani e gatti | 17/34 | Soriano tigrato | — | — | — |
+| Cani e gatti | 24/34 | Catahoula | — | — | — |
+| Cani e gatti | 29/34 | Cane della Gloriana | — | — | — |
+Nella griglia si vedono anche (senza scheda aperta): un orso (Caccia, dopo il coccodrillo), una tartaruga azzannatrice (Caccia, vicino al cervo pezzato), un gatto calico (Cani e gatti), un rottweiler/cane col collare borchiato (Cani e gatti). Testi descrittivi del gioco: vedi foto (Mike, 28/11, IMG non numerate in chat).
