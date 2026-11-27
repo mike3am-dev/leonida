@@ -107,3 +107,19 @@ span.cpill { cursor: default; }
 .pstep--time { grid-template-columns: 36px minmax(84px, auto) 36px; gap: 6px; }
 .pstep--time > button:not(.crim__hours) { width: 36px; height: 36px; }
 .pstep .crim__hours { width: auto; height: auto; min-height: 36px; padding: 0 6px; border: 0; border-radius: 8px; background: transparent; font-size: var(--fs-sm); }
+
+/* ---------- 27/11: contatori accanto agli elenchi, operazioni delle bande con due segni ---------- */
+.ptile3__list { display: grid; place-items: center; text-decoration: none; }
+.ptile3__list svg { width: 16px; height: 16px; }
+.ptile3__two { display: grid; gap: 1px; font-size: var(--fs-xs); color: var(--ink-2); }
+.ptile3__two b { color: var(--ink); }
+.pbig--tally { margin-top: var(--s-3); }
+.ptally__note { text-align: center; margin: 6px 0 var(--s-3); }
+.opsum { display: flex; gap: var(--s-4); margin: var(--s-3) 0; font-size: var(--fs-sm); color: var(--ink-2); }
+.opsum b { color: var(--ink); }
+.op { display: grid; gap: 10px; padding: 12px 14px; }
+.op__name { font-weight: 600; font-size: var(--fs-md); }
+.op.is-done .op__name { text-decoration: line-through; color: var(--ink-2); }
+.op__btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.op__btns .cpill { min-height: 36px; }
+html:not([data-posture="closed"]) .op { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }

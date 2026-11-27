@@ -96,9 +96,8 @@ Differenze già note con la guida: Meditazioni 18 (guida: 10); «Collezionabili�
 **Bande (9)**: Kingfisher in 1ª casella, **Final Chapter** in 5ª (operazioni 4; testo: motociclisti «dalla reputazione impeccabile» che in realtà spacciano metanfetamina e fanno gli strozzini), **Criminali** in 9ª (operazioni **13**; l'ultima riga è «Criminali uccisi», non «Membri uccisi»). Le altre 6 bloccate. Testi del gioco in `progressi.json`.
 **Collezioni**: schede I tesori di Kenton · Carte collezionabili · Luoghi di WAiNK · Esplorazione. **I tesori di Kenton** nell'ordine del gioco: Nuestra Señora del Ocio (**Dobloni trovati x/10**, niente tesori) · de la Ética Laxa (5 tesori) · de la Noche (7) · **Urca de Cinco Torres (6)** · **Nuestra Señora Lujuriosa (6)** · Urca de Santa Eulalia (6); righe Tesori trovati / Tesori venduti; descrizioni brevi del gioco in `progressi.json`. **Luoghi di WAiNK**: Punti di interesse 31 · Curiosità 35 · Sculture 23 (+ 2 bloccate); dentro ogni categoria le schede «Generato da WAiNK» hanno un testo ironico (esempi: Curiosità 14/35 «Casa natalizia», Sculture 21/23 «The Wonder Whale» a Key Lento).
 
-
-## Nomi dal menu Progresso (Mike, 27/11, giro di impressioni con la chat Grafica)
-- Attrezzatura: **Spadino** (non Slim Jim), **Borsone** (non borsa della refurtiva), **Cuffie** (non auricolari), **Maschere** (plurale; nel gioco il disegno è una bandana).
-- Rapine: **Negozi di alcolici** (non «liquori»).
-- Bande: **Kolt e soci** (non Kolt & Associates), 5 operazioni, simbolo pillole. «Final Chapter» confermato. Un'altra banda ha la descrizione «facciata per il traffico di animali esotici». Per operazione il gioco mostra «oggetti di valore importanti trovati x/y» e «colpi riusciti n» (Sunrise RV Park oggetti 0/3, Manatee Motel 1/2).
-- Contatti: diventano contatti quando ti danno lavori, non quando li incontri.
+## 27/11 — termini dal menu Progressi di Mike (detti in chat Grafica)
+- Rapine: «Negozi di alcolici». Bande: «Kolt e soci»; operazione «Facciata per il traffico di animali esotici»; per banda «operazioni scoperte x/y» e «smantellate x/y»; per operazione «oggetti di valore importanti trovati x/y», «colpi riusciti n». «Final Chapter» resta in inglese.
+- Attrezzatura: «Spadino», «Borsone», «Cuffie», «Maschere» (il disegno è una bandana).
+- Contatti: un personaggio diventa contatto quando ti dà dei lavori (Pete e Dunk incontrati nella storia non lo sono ancora).
+- Contatori visti: biliardo «tavoli ai quali hai giocato 1/17», «avversari battuti 1/7»; pesca «specie catturate 5/35»; basket «canestri segnati 3/100»; poligoni 72 medaglie; acrobazie folli 130; 18 mazzi di carte.
