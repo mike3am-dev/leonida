@@ -817,8 +817,9 @@
           "name": "Gare",
           "items": [
             {
-              "name": "Hit 'N Run VC",
-              "check": "prog:gare:hit-n-run-vc"
+              "name": "Hit 'n' Run VC",
+              "check": "prog:gare:hit-n-run-vc",
+              "nameEn": "Hit 'N Run VC"
             },
             {
               "name": "Animal Crackers",
@@ -833,8 +834,9 @@
               "check": "prog:gare:boone-speedway"
             },
             {
-              "name": "Ambrosia Raceway Track",
-              "check": "prog:gare:ambrosia-raceway-track"
+              "name": "Ambrosia Raceway Park",
+              "check": "prog:gare:ambrosia-raceway-track",
+              "nameEn": "Ambrosia Raceway Track"
             },
             {
               "name": "Thrillbilly Mud Club",
@@ -851,56 +853,68 @@
           "name": "Sfide in gara",
           "items": [
             {
-              "name": "Ambrosia Raceway Trial",
-              "check": "prog:sfide-gara:ambrosia-raceway-trial"
+              "name": "Prova a tempo - Ambrosia Raceway",
+              "check": "prog:sfide-gara:ambrosia-raceway-trial",
+              "nameEn": "Ambrosia Raceway Trial"
             },
             {
-              "name": "Hamlet BMX Stunt Run",
-              "check": "prog:sfide-gara:hamlet-bmx-stunt-run"
+              "name": "Gara stunt BMX - Hamlet",
+              "check": "prog:sfide-gara:hamlet-bmx-stunt-run",
+              "nameEn": "Hamlet BMX Stunt Run"
             },
             {
               "name": "Prova a tempo - Boone Speedway",
               "check": "prog:sfide-gara:boone-speedway-trial"
             },
             {
-              "name": "Gellhorn Raceway Trial",
-              "check": "prog:sfide-gara:gellhorn-raceway-trial"
+              "name": "Prova a tempo - Gellhorn Raceway",
+              "check": "prog:sfide-gara:gellhorn-raceway-trial",
+              "nameEn": "Gellhorn Raceway Trial"
             },
             {
-              "name": "Gellhorn Dragway Trial",
-              "check": "prog:sfide-gara:gellhorn-dragway-trial"
+              "name": "Prova a tempo - Gellhorn Dragway",
+              "check": "prog:sfide-gara:gellhorn-dragway-trial",
+              "nameEn": "Gellhorn Dragway Trial"
             },
             {
-              "name": "Kalaga Cycling Trial",
-              "check": "prog:sfide-gara:kalaga-cycling-trial"
+              "name": "Prova a tempo in bici - Kalaga",
+              "check": "prog:sfide-gara:kalaga-cycling-trial",
+              "nameEn": "Kalaga Cycling Trial"
             },
             {
-              "name": "Mud Club Air Time Stunt Run",
-              "check": "prog:sfide-gara:mud-club-air-time-stunt-run"
+              "name": "Gara stunt tempo in aria - Mud Club",
+              "check": "prog:sfide-gara:mud-club-air-time-stunt-run",
+              "nameEn": "Mud Club Air Time Stunt Run"
             },
             {
-              "name": "Mud Club Drag Trial",
-              "check": "prog:sfide-gara:mud-club-drag-trial"
+              "name": "Prova a tempo drag - Mud Club",
+              "check": "prog:sfide-gara:mud-club-drag-trial",
+              "nameEn": "Mud Club Drag Trial"
             },
             {
-              "name": "Mud Club Hill Climb Trial",
-              "check": "prog:sfide-gara:mud-club-hill-climb-trial"
+              "name": "Prova a tempo in cronoscalata - Mud Club",
+              "check": "prog:sfide-gara:mud-club-hill-climb-trial",
+              "nameEn": "Mud Club Hill Climb Trial"
             },
             {
-              "name": "Mud Club Dirt Track Trial",
-              "check": "prog:sfide-gara:mud-club-dirt-track-trial"
+              "name": "Prova a tempo su sterrato - Mud Club",
+              "check": "prog:sfide-gara:mud-club-dirt-track-trial",
+              "nameEn": "Mud Club Dirt Track Trial"
             },
             {
-              "name": "Mud Club Oval Trial",
-              "check": "prog:sfide-gara:mud-club-oval-trial"
+              "name": "Prova a tempo su ovale - Mud Club",
+              "check": "prog:sfide-gara:mud-club-oval-trial",
+              "nameEn": "Mud Club Oval Trial"
             },
             {
-              "name": "Mud Club Swamp Run Trial",
-              "check": "prog:sfide-gara:mud-club-swamp-run-trial"
+              "name": "Prova di corsa nella palude - Mud Club",
+              "check": "prog:sfide-gara:mud-club-swamp-run-trial",
+              "nameEn": "Mud Club Swamp Run Trial"
             },
             {
-              "name": "Waning Sands Motocross Stunt Run",
-              "check": "prog:sfide-gara:waning-sands-motocross-stunt-run"
+              "name": "Gara stunt motocross - Waning Sands",
+              "check": "prog:sfide-gara:waning-sands-motocross-stunt-run",
+              "nameEn": "Waning Sands Motocross Stunt Run"
             }
           ],
           "emoji": "⏱️",
@@ -980,7 +994,7 @@
               "check": "prog:giochi:bang-for-your-buck"
             },
             {
-              "name": "Street Trash III",
+              "name": "Street Trash III: Dezombifier",
               "check": "prog:giochi:street-trash-iii"
             },
             {
@@ -1014,7 +1028,7 @@
               "check": "prog:droni:capri"
             },
             {
-              "name": "Buckskin Swamp",
+              "name": "Palude Buckskin",
               "check": "prog:droni:buckskin-swamp"
             },
             {
@@ -1898,20 +1912,21 @@
               "desc": "Come le gioiellerie, ma con merce più varia e meno domande."
             },
             {
-              "name": "Bancomat",
+              "name": "Sportelli automatici",
               "counter": "prog:rapine:bancomat",
               "emoji": "🏧",
               "desc": "Arrivano con le soffiate giuste: contanti pronti, basta saperli tirare fuori."
             },
             {
-              "name": "Payday Loans",
+              "name": "Centri prestiti",
               "counter": "prog:rapine:payday-loans",
               "total": 7,
               "emoji": "💵",
-              "desc": "Le finanziarie dei prestiti facili. I contanti sono segnati: serve il disturbatore."
+              "desc": "Le finanziarie dei prestiti facili. I contanti sono segnati: serve il disturbatore.",
+              "nameEn": "Payday Loans"
             },
             {
-              "name": "Banche Fleeca",
+              "name": "Filiali Fleeca Bank",
               "counter": "prog:rapine:banche-fleeca",
               "total": 8,
               "emoji": "🏦",
@@ -1921,7 +1936,7 @@
               ]
             },
             {
-              "name": "Banche Shorefront",
+              "name": "Filiali Shorefront",
               "counter": "prog:rapine:banche-shorefront",
               "total": 6,
               "emoji": "🌊",
@@ -1931,7 +1946,7 @@
               ]
             },
             {
-              "name": "Lombank",
+              "name": "Filiali LomBank",
               "counter": "prog:rapine:lombank",
               "total": 6,
               "emoji": "🏛️",
