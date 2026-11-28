@@ -219,7 +219,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "description": "Punti da scansionare con l'app WAiNK (croce su e poi R1), solo a piedi: vicino a uno di questi il controller vibra e compare un avviso in basso a destra. Sono 108 in cinque tipi: 31 punti di interesse (Landmarks), 35 curiosità, 23 sculture, 4 cartelloni PeeWee e 15 segni No Flusher: scritte colorate sul marciapiede, tutte nella contea di Vice-Dale (nelle guide inglesi «No Flusher Tags»). I volantini «No Flusher» nei bagni sono un'altra cosa: non si scansionano e non contano qui. Cartelloni PeeWee e segni No Flusher nel menu mostrano solo il contatore, non i singoli punti. Street art AHOL e murales 1010 non contano qui. Per il 100% e per il trofeo Scansionamelo tutto! bastano 100 scansioni qualsiasi.",
+      "description": "Punti da scansionare con l'app WAiNK (croce su e poi R1), solo a piedi: vicino a uno di questi il controller vibra e compare un avviso in basso a destra. Sono 108 in cinque tipi: 31 punti di interesse (Landmarks), 35 curiosità, 23 sculture, 4 cartelloni PeeWee e 15 tag No Flusher (nel menu «Tag No Flusher»): scritte colorate sul marciapiede, tutte nelle strade di Vice Beach. I volantini «No Flusher» nei bagni sono un'altra cosa: non si scansionano e non contano qui. Cartelloni PeeWee e tag No Flusher nel menu mostrano solo il contatore, non i singoli punti. Street art AHOL e murales 1010 non contano qui. Per il 100% e per il trofeo Scansionamelo tutto! bastano 100 scansioni qualsiasi.",
       "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/WAiNK_Locations",
       "total": 108,
@@ -236,8 +236,8 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "description": "Sono 18 meditazioni in 10 posti. Otto posti valgono 2: ci mediti una volta con Jason e una con Lucia (tutti e due giocabili da metà capitolo 2), per questo qui sotto ognuno ha anche la voce «(con Lucia)». La prima, a casa di Jason nel capitolo 1, vale 1: non conta per il trofeo né per il 100%, e se la salti nel capitolo 2 ne arriva un'altra da fare insieme; l'ultima, in vetta al Mount Kalaga, vale 1 e compare dopo tutte le altre. Sulla mappa hanno l'icona viola. Per il 100% ne servono 15; per il trofeo Mentalità positiva servono tutti i posti. Nel gioco: Progressi › Collezioni > Esplorazione > Meditazioni («Luoghi di meditazione trovati»).",
-      "updatedAt": "2026-11-27",
+      "description": "Sono 18 meditazioni in 10 posti. Otto posti valgono 2: ci mediti una volta con Jason e una con Lucia (tutti e due giocabili da metà capitolo 2), per questo qui sotto ognuno ha anche la voce «(con Lucia)». La prima, a casa di Jason nel capitolo 1, vale 1: non conta per il trofeo né per il 100%, e se la salti nel capitolo 2 Lucia ti scrive per farla in un altro posto, a Gellhorn nord vicino al Monument of Leonida, che vale come questa (per questo alcune mappe segnano 11 posti); l'ultima, in vetta al Mount Kalaga, vale 1 e compare dopo tutte le altre. Sulla mappa hanno l'icona viola. Per il 100% ne servono 15; per il trofeo Mentalità positiva servono tutti i posti. Nel gioco: Progressi › Collezioni > Esplorazione > Meditazioni («Luoghi di meditazione trovati»).",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
       "total": 18,
       "moreSources": [
@@ -6113,17 +6113,18 @@
       "categoryId": "cat-meditazione",
       "name": "Casa di Jason",
       "districtId": "dis-keys",
-      "directions": "Key Lento, casa di Jason: una mattina Lucia in cucina dice che va a meditare ed esce sul balcone dei pesi. Seguila, guardala e scegli «Accetta». Vale 1 meditazione.",
+      "directions": "Key Lento, casa di Jason: una mattina Lucia in cucina dice che va a meditare ed esce sul balcone dei pesi. Seguila, guardala e scegli «Accetta». Vale 1 meditazione. Se la salti, nel capitolo 2 Lucia ti manda un messaggio per meditare insieme a Gellhorn nord, vicino alla colonna del Monument of Leonida: vale lo stesso 1.",
       "missable": "Si fa solo nel capitolo 1, prima delle ultime tre missioni principali. Non serve per il trofeo «Mentalità positiva» (contano solo i punti viola sulla mappa) né per il 100% (bastano 15 meditazioni su 18): falla se ti va.",
       "chapter": 1,
       "status": "da verificare",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "https://www.gtabase.com/gta-6/map/?feature=meditation#meditation-011"
       ]
     },
     {
@@ -6954,14 +6955,14 @@
     {
       "id": "col-waink-22",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Banana Hole",
+      "name": "Tag No Flusher · Banana Hole",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach: sul marciapiede all'angolo tra Shore Dr e Huevo St, fuori dal bar Banana Hole (a est del bancone principale).",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/NoFlusher_Tags"
@@ -7516,15 +7517,18 @@
     {
       "id": "col-stili-1",
       "categoryId": "cat-stili",
-      "name": "Trucco · Sunset Blush",
+      "name": "Trucco (Lucia) · Sunset Blush",
       "districtId": "dis-keys",
       "directions": "Key Lento: in una casa da scassinare sulla costa nord; scansiona con WAiNK la rivista in camera.",
       "status": "da verificare",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
-      "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/"
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-049"
+      ]
     },
     {
       "id": "col-stili-2",
@@ -18757,7 +18761,7 @@
     {
       "id": "col-waink-96",
       "categoryId": "cat-waink",
-      "name": "No Flusher · High Tide Hotel",
+      "name": "Tag No Flusher · High Tide Hotel",
       "districtId": "dis-vice-beach",
       "directions": "Washington Beach, est: sul marciapiede di una traversa di Shorebeach Rd, fuori dall'High Tide Hotel.",
       "status": "da verificare",
@@ -18765,12 +18769,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-97",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Maritime Court",
+      "name": "Tag No Flusher · Maritime Court",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, nord-ovest: sul marciapiede accanto al cul-de-sac di Harborside Ave, fuori dai Maritime Court Luxury Apartments.",
       "status": "da verificare",
@@ -18778,12 +18782,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-98",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Portside Ln",
+      "name": "Tag No Flusher · Portside Ln",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, ovest: su Portside Ln, nella curva intorno al condominio bianco e blu.",
       "status": "da verificare",
@@ -18791,12 +18795,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-99",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Fuji Kitchen",
+      "name": "Tag No Flusher · Fuji Kitchen",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, nord: sul marciapiede all'angolo tra D St e Atlantic Ave, fuori dal ristorante Fuji Kitchen.",
       "status": "da verificare",
@@ -18804,12 +18808,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-100",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Mariposa Ave",
+      "name": "Tag No Flusher · Mariposa Ave",
       "districtId": "dis-vice-beach",
       "directions": "Washington Beach, nord: sul marciapiede di Mariposa Ave, fuori dal condominio beige e verde acqua.",
       "status": "da verificare",
@@ -18817,12 +18821,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-101",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Positano Towers",
+      "name": "Tag No Flusher · Positano Towers",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, sud: sul marciapiede di Shore Dr, fuori dalle Positano Towers.",
       "status": "da verificare",
@@ -18830,12 +18834,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-102",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Hotel Sapphire",
+      "name": "Tag No Flusher · Hotel Sapphire",
       "districtId": "dis-vice-beach",
       "directions": "Oldby Island: sul marciapiede all'angolo tra Oleander Blvd e SW 4th St, fuori dall'Hotel Sapphire.",
       "status": "da verificare",
@@ -18843,12 +18847,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-103",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Luxx Artemis Heights",
+      "name": "Tag No Flusher · Luxx Artemis Heights",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, sud-ovest: sul marciapiede all'angolo tra Koko Blvd e Admiral Cswy, fuori dal Luxx Artemis Heights.",
       "status": "da verificare",
@@ -18856,12 +18860,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-104",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Hathaway Apartments",
+      "name": "Tag No Flusher · Hathaway Apartments",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach: sul marciapiede all'angolo tra Seaview Blvd e Shore Dr, fuori dagli Hathaway Apartments.",
       "status": "da verificare",
@@ -18869,12 +18873,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-105",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Jollies",
+      "name": "Tag No Flusher · Jollies",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach: sul marciapiede di Grape St, fuori dal Jollies.",
       "status": "da verificare",
@@ -18882,12 +18886,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-106",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Tootsie Katz",
+      "name": "Tag No Flusher · Tootsie Katz",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, nord: sul marciapiede di Cabega St, fuori dal Tootsie Katz Shrimp House.",
       "status": "da verificare",
@@ -18895,12 +18899,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-107",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Sea Scoop Cafe",
+      "name": "Tag No Flusher · Sea Scoop Cafe",
       "districtId": "dis-vice-beach",
       "directions": "Washington Beach, sud-est: sul marciapiede di Barlow St vicino alla costa, fuori dal Sea Scoop Cafe.",
       "status": "da verificare",
@@ -18908,12 +18912,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-108",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Wash Haus",
+      "name": "Tag No Flusher · Wash Haus",
       "districtId": "dis-vice-beach",
       "directions": "Washington Beach: sul marciapiede vicino a Northside Ave, davanti al Wash Haus.",
       "status": "da verificare",
@@ -18921,12 +18925,12 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-waink-109",
       "categoryId": "cat-waink",
-      "name": "No Flusher · Bean Machine",
+      "name": "Tag No Flusher · Bean Machine",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach: sul marciapiede di Huevo St, fuori dal Bean Machine Coffee.",
       "status": "da verificare",
@@ -18934,7 +18938,7 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/NoFlusher_Tags",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28"
     },
     {
       "id": "col-wyman-6",
@@ -24666,15 +24670,18 @@
     {
       "id": "col-stili-16",
       "categoryId": "cat-stili",
-      "name": "Capelli · acconciatura speciale",
+      "name": "Capelli (Jason) · Red Braided Cornrows Topknot",
       "districtId": "dis-keys",
       "directions": "Key Lento: sulla rivista in cima all'edificio circolare; scansionala con WAiNK.",
       "status": "da verificare",
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
-      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Magazines,_Books_and_Comics"
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_Magazines,_Books_and_Comics",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-036"
+      ]
     },
     {
       "categoryId": "cat-fauna",
@@ -28274,13 +28281,16 @@
       "categoryId": "cat-meteoriti",
       "name": "Frammento di meteorite 63",
       "districtId": "dis-mount-kalaga",
-      "directions": "Lummox County, a ovest dei Domed Hills, vicino alla galleria del treno: in riva al lago.",
+      "directions": "Lummox County, a ovest dei Domed Hills, vicino alla galleria del treno: in riva al laghetto. Ce ne sono due, uno per sponda: questo è il primo.",
       "sourceUrl": "https://github.com/fbritoferreira/gta6",
       "status": "da verificare",
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-11-28",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-016"
+      ]
     },
     {
       "id": "col-meteoriti-64",
@@ -28474,7 +28484,9 @@
       "source": "community",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25"
+      "updatedAt": "2026-11-28",
+      "menu": false,
+      "menuNote": "Probabile doppione della Square Goatee (stessa rivista a Key Lento): il gioco ne conta una sola."
     },
     {
       "id": "col-meditazione-11",
@@ -31471,18 +31483,21 @@
     {
       "id": "col-stili-69",
       "categoryId": "cat-stili",
-      "name": "Capelli (Jason) · rivista vicino al Tisha-Wocka Flea Market",
+      "name": "Capelli (Jason) · Rose Buzz Cut",
       "districtId": "dis-vice-city",
-      "directions": "Balsero, vicino al ponte del Tisha-Wocka Flea Market: sulla rivista sul tavolino; scansionala con WAiNK. Il nome dell'acconciatura non è ancora scritto.",
+      "directions": "Balsero, vicino al ponte del Tisha-Wocka Flea Market: sulla rivista sul tavolino; scansionala con WAiNK.",
       "status": "da verificare",
       "source": "community",
       "sourceUrl": "https://github.com/fbritoferreira/gta6",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-28",
       "image": "assets/img/vice/collezionabili/col-stili-69.webp",
       "imageUrl": "https://raw.githubusercontent.com/fbritoferreira/gta6/main/public/screenshots/gta6-style-magazine-006.webp",
-      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)"
+      "imageCredit": "Open GTA 6 Map (fbritoferreira/gta6, CC BY 4.0)",
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-006"
+      ]
     },
     {
       "id": "col-stili-70",
@@ -32475,6 +32490,230 @@
       "moreSources": [
         "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
       ]
+    },
+    {
+      "id": "col-meteoriti-113",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 113",
+      "districtId": "dis-keys",
+      "directions": "Sott'acqua al largo di Key Lento, lato oceano: sul relitto del Wrecked Sailing Ship, la scoperta subacquea a est del negozio di Kenton. Serve l'attrezzatura da sub.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-133",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-meteoriti-114",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 114",
+      "districtId": "dis-keys",
+      "directions": "Sott'acqua al largo della costa sud-est di Key Lento: sotto il Sunken Fishing Vessel, il peschereccio affondato accanto all'Urca de Cinco Torres. Serve l'attrezzatura da sub.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-136",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-meteoriti-115",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 115",
+      "districtId": "dis-keys",
+      "directions": "Sott'acqua al largo di Key Lento, lato oceano: sulla coda di uno degli aerei affondati (Sunken Passenger Jet o Sunken Fighter Plane: la segnalazione non dice quale). Serve l'attrezzatura da sub.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-132",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-meteoriti-116",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 116",
+      "districtId": "dis-keys",
+      "directions": "Al largo di Key Lento: nel finestrino della cabina di un aereo precipitato in acqua bassa, si prende anche senza attrezzatura da sub. Di pomeriggio o di sera sopra la scoperta subacquea c'è una barca da immersione.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-120",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-meteoriti-117",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 117",
+      "districtId": "dis-capri",
+      "directions": "Capri: sotto la terrazza di legno, davanti al nano da giardino verde.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-135",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-meteoriti-118",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 118",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Al mulino con la ruota ad acqua (probabilmente la cartiera in rovina di Moreau sud, quella della meditazione Water Wheel): in acqua. Ce ne sono due, questo è il primo.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-127",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-meteoriti-119",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 119",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Allo stesso mulino con la ruota ad acqua: in acqua, il secondo dei due.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-127",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-meteoriti-120",
+      "categoryId": "cat-meteoriti",
+      "name": "Frammento di meteorite 120",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Lummox County, a ovest dei Domed Hills, vicino alla galleria del treno: sulla sponda opposta del laghetto rispetto all'altro frammento (ce ne sono due).",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=meteorite#meteorite-016",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-72",
+      "categoryId": "cat-stili",
+      "name": "Tatuaggio · Vice City Monster Sculpture",
+      "districtId": "dis-vice-beach",
+      "directions": "Vice Beach, dietro la scultura Neptune Rises: sotto il pilone del ponte, a terra accanto a una sediolina bianca e a una borsa. Scansiona la rivista di tatuaggi con WAiNK.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#magazine-111",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "moreSources": [
+        "https://github.com/fbritoferreira/gta6"
+      ]
+    },
+    {
+      "id": "col-stili-73",
+      "categoryId": "cat-stili",
+      "name": "Tatuaggi · Men From Mars e Women From Venus",
+      "districtId": "dis-ambrosia",
+      "directions": "Ambrosia: sulla rivista di tatuaggi, da scansionare con WAiNK. Il punto preciso non è ancora scritto.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-015",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-74",
+      "categoryId": "cat-stili",
+      "name": "Tatuaggio · Fairyland Forest Gnome",
+      "districtId": "dis-mount-kalaga",
+      "directions": "Lummox County: sulla rivista di tatuaggi, da scansionare con WAiNK. Il punto preciso non è ancora scritto.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-018",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-75",
+      "categoryId": "cat-stili",
+      "name": "Baffi (Jason) · Hipster Mustache",
+      "districtId": "dis-vice-city",
+      "directions": "Tequesta: al piano della terrazza dell'hotel, su una pedana di legno rialzata. Scansiona la rivista di stile con WAiNK.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-016",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-76",
+      "categoryId": "cat-stili",
+      "name": "Trucco (Lucia) · 80s Pop Shimmer",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Little Cuba: sulla rivista di stile, da scansionare con WAiNK. Il punto preciso non è ancora scritto.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-020",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-77",
+      "categoryId": "cat-stili",
+      "name": "Capelli (Lucia) · Rose High Twin Buns",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, La Perle: sulla rivista di stile, da scansionare con WAiNK. Il punto preciso non è ancora scritto.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-013",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-78",
+      "categoryId": "cat-stili",
+      "name": "Capelli (Jason) · Rainbow Leopard Buzz Cut",
+      "districtId": "dis-vice-city",
+      "directions": "Vice City, Bayside: sulla rivista di stile, da scansionare con WAiNK. Il punto preciso non è ancora scritto.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-009",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-79",
+      "categoryId": "cat-stili",
+      "name": "Capelli · Blonde-Brown Side Part Curtains",
+      "districtId": "dis-vice-beach",
+      "directions": "Vice Beach, Emerald Hotel: entra dall'ingresso principale e prendi l'ascensore fino al tetto; la rivista di stile è accanto alla piscina. Scansionala con WAiNK.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-019",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "col-stili-80",
+      "categoryId": "cat-stili",
+      "name": "Capelli · Platinum Undercut Mullet",
+      "districtId": "dis-port-gellhorn",
+      "directions": "Port Gellhorn: sulla rivista di stile, da scansionare con WAiNK. Il punto preciso non è ancora scritto.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=style-magazine#style-magazine-014",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28"
     }
   ],
   "cento": [

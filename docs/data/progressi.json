@@ -601,15 +601,15 @@
               "desc": "I cartelloni pubblicitari di PeeWee: pochi, e ben nascosti in piena vista."
             },
             {
-              "name": "No Flusher",
+              "name": "Tag No Flusher",
               "total": 15,
               "count": {
                 "type": "collectibles",
                 "cat": "cat-waink",
-                "prefix": "No Flusher"
+                "prefix": "Tag No Flusher"
               },
-              "emoji": "🚽",
-              "desc": "Le firme di No Flusher, lasciate nei bagni più improbabili di Leonida."
+              "emoji": "🖍️",
+              "desc": "Tag colorati dipinti sul marciapiede nelle strade di Vice Beach, da scansionare con WAiNK. I volantini «No Flusher» dei bagni sono un'altra cosa e non contano."
             }
           ],
           "trophies": [
@@ -724,7 +724,8 @@
                 "cat": "cat-murales"
               },
               "desc": "I murales e le opere di strada di Leonida, da scansionare con WAiNK.",
-              "tally": "prog:n:murales"
+              "tally": "prog:n:murales",
+              "total": 117
             },
             {
               "name": "Frammenti di meteorite",
@@ -744,7 +745,8 @@
                 "cat": "cat-canestri"
               },
               "desc": "I canestri sparsi per Leonida: contano per il basket.",
-              "tally": "prog:n:canestri"
+              "tally": "prog:n:canestri",
+              "total": 100
             },
             {
               "name": "Rifugi e garage",
@@ -754,7 +756,19 @@
                 "cat": "cat-rifugi"
               },
               "desc": "Le case sicure e i garage dove fermarsi e cambiare mezzo.",
-              "tally": "prog:n:rifugi"
+              "tally": "prog:n:rifugi",
+              "total": 26
+            },
+            {
+              "name": "Messaggi in bottiglia",
+              "emoji": "🍾",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-messaggi"
+              },
+              "desc": "Sei bottiglie con un biglietto sulle spiagge delle Shoeless Keys: un piccolo mistero da ricomporre. Non contano per il 100%.",
+              "tally": "prog:n:messaggi",
+              "total": 6
             }
           ]
         }
