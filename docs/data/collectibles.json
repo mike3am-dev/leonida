@@ -48,13 +48,14 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
       "total": 27,
       "moreSources": [
         "https://gta.wiki/w/100%25_Completion_in_GTA_VI",
         "https://www.gamesource.it/trucchi/gta-6-guida-100-percento-checklist/"
-      ]
+      ],
+      "totalNote": "Il menu conta 27 titoli. GTABase ne segna 38 (riviste e libri) + 7 (fumetti): sono le copie sulla mappa, non i titoli, perché quasi ogni titolo ha più copie. I 6 messaggi in bottiglia sono a parte e non contano qui."
     },
     {
       "id": "cat-salti",
@@ -332,6 +333,24 @@
         "https://www.pushsquare.com/guides/gta-6-basketball-hoop-locations",
         "https://gta.wiki/w/100%25_Completion_in_GTA_VI",
         "https://www.gamesource.it/trucchi/gta-6-guida-100-percento-checklist/"
+      ]
+    },
+    {
+      "id": "cat-messaggi",
+      "name": "Messaggi in bottiglia",
+      "icon": "bookmark",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "description": "Sono 6 bottiglie con un biglietto dentro, tutte sulle spiagge degli isolotti delle Shoeless Keys, a ovest e a nord-ovest di Key Lento. Stanno a riva, quindi non serve immergersi: la moto d'acqua è il mezzo più comodo per saltare da un'isola all'altra. Scendi, avvicinati alla bottiglia e guarda in basso finché compare il comando per esaminarla (triangolo) e leggi il biglietto. I biglietti sono numerati da 1/6 a 6/6 e si possono prendere in qualsiasi ordine; insieme formano una piccola storia, che si legge meglio in ordine. Al sesto compare l'avviso che la raccolta è completa. Nessuna ricompensa in soldi e non contano per il 100% né per un trofeo. Qui sotto sono in ordine di biglietto, non di percorso.",
+      "sourceUrl": "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+      "total": 6,
+      "totalNote": "Il nome italiano è quello di un tracker, da confermare nel gioco; nel gioco inglese: «Messages in Bottles», il biglietto è «Bottled Note». Da controllare se nel menu Progressi › Collezioni › Esplorazione hanno una voce loro.",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/",
+        "https://www.gtabase.com/gta-6/map/?feature=message-bottle"
       ]
     }
   ],
@@ -23318,14 +23337,17 @@
       "categoryId": "cat-riviste",
       "name": "Endowed",
       "districtId": "dis-waning-sands",
-      "directions": "Waning Sands, Mamey Cir: nella casa bianca con i bancali di compost e una Monagne XL rossa nel vialetto, sulla libreria del soggiorno. In camera da letto della stessa casa c'è anche un orologio di lusso da prendere.",
+      "directions": "Vespucci Island (Vice City): nella casa con le pareti di vetro. Un'altra copia sta a Waning Sands, Mamey Cir: nella casa bianca con i bancali di compost e una Monagne XL rossa nel vialetto, sulla libreria del soggiorno (in camera da letto c'è anche un orologio di lusso da prendere).",
       "sourceUrl": "https://www.screenhype.co.uk/all-magazines-books-comics-locations-in-gta-6/",
       "id": "col-riviste-25",
       "status": "da verificare",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-21"
+      "updatedAt": "2026-11-28",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+      ]
     },
     {
       "categoryId": "cat-riviste",
@@ -32357,6 +32379,102 @@
       "example": false,
       "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.gtabase.com/gta-6/map/?feature=cocaine-flamingos"
+    },
+    {
+      "id": "col-messaggi-1",
+      "categoryId": "cat-messaggi",
+      "name": "Biglietto 1/6",
+      "districtId": "dis-keys",
+      "directions": "Isolotti gemelli a ovest del centro di Key Lento: accanto alla barca blu sfasciata arenata sulla spiaggia, tra i rottami dello scafo.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+      ]
+    },
+    {
+      "id": "col-messaggi-2",
+      "categoryId": "cat-messaggi",
+      "name": "Biglietto 2/6",
+      "districtId": "dis-keys",
+      "directions": "Isola lunga e stretta (va da nord a sud) a ovest di Key Lento, con un'altra isola in diagonale subito sotto: alla punta sud, sulla sabbia vicino alla riva, accanto ai cespugli scuri e a dei rottami rossi.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+      ]
+    },
+    {
+      "id": "col-messaggi-3",
+      "categoryId": "cat-messaggi",
+      "name": "Biglietto 3/6",
+      "districtId": "dis-keys",
+      "directions": "Banco di sabbia roccioso a ovest di Key Lento, subito a nord di un'isola curva coperta di mangrovie: cammina sulle rocce, la bottiglia è tra i sassi.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+      ]
+    },
+    {
+      "id": "col-messaggi-4",
+      "categoryId": "cat-messaggi",
+      "name": "Biglietto 4/6",
+      "districtId": "dis-keys",
+      "directions": "Isolotto a cuneo, da solo, a ovest della parte nord di Key Lento, verso Gambit Bay: sulla sabbia aperta vicino ai cespugli della riva sud-est.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+      ]
+    },
+    {
+      "id": "col-messaggi-5",
+      "categoryId": "cat-messaggi",
+      "name": "Biglietto 5/6",
+      "districtId": "dis-keys",
+      "directions": "Shoeless Keys est, a ovest della statale costiera e a nord di Gambit Bay: sull'isolotto curvo, alla punta nord-est, sulla sabbia.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+      ]
+    },
+    {
+      "id": "col-messaggi-6",
+      "categoryId": "cat-messaggi",
+      "name": "Biglietto 6/6",
+      "districtId": "dis-keys",
+      "directions": "Isola a uncino coperta di mangrovie a ovest di Key Lento: nello slargo di sabbia sotto le mangrovie, vicino ai cespugli secchi, un po' lontano dall'acqua.",
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-11-28",
+      "sourceUrl": "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+      "moreSources": [
+        "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+      ]
     }
   ],
   "cento": [
