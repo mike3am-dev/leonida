@@ -22,7 +22,7 @@ function item(i, st) {
   if (i.collected) return st.collectibles?.[i.collected] ? 1 : 0;
   if (i.met) { const c = byId(i.met); return st.discovered?.[i.met] || (c?.firstMissionId && st.missions?.[c.firstMissionId]?.state) ? 1 : 0; }
   if (i.counter) return i.total ? clamp((Number(st.counters?.[i.counter]) || 0) / i.total) : null;
-  if (i.count?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === i.count.cat && (!i.count.prefix || x.name.startsWith(i.count.prefix + ' · '))); const c = collTally(l, st); const t = i.total || c.total; const n = Math.max(c.done, i.tally ? Number(st.counters?.[i.tally]) || 0 : 0); return t ? clamp(n / t) : null; }
+  if (i.count?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === i.count.cat && (!i.count.prefix || x.name.startsWith(i.count.prefix + ' · '))); const c = collTally(l, st); const t = i.total || c.total; const n = Math.max(c.done, i.tally ? Number(st.counters?.[i.tally]) || 0 : 0, (i.parts || []).reduce((a, x) => a + Math.min(x.total || Infinity, Number(st.counters?.[x.key]) || 0), 0)); return t ? clamp(n / t) : null; }
   return null;
 }
 const group = (g, st) => mean(g.items.map((i) => item(i, st)));
