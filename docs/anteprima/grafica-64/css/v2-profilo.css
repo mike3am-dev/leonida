@@ -1,0 +1,76 @@
+/* Profilo criminale e tempo di gioco (Home, banda). Strato della 2.0, diviso per funzione il 26/11 (prima era tutto in fondo a components.css).
+   Dentro il file le regole sono nell'ordine in cui sono nate: le ultime vincono. */
+/* ---------- Profilo criminale (Home, banda) ---------- */
+.crim { margin-top: var(--s-4); padding: var(--s-4); border-radius: var(--radius); background: var(--paper); border: var(--hair) solid var(--rule); box-shadow: var(--shadow); }
+.crim__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-2); }
+.crim__opt { display: grid; justify-items: center; align-content: start; gap: 6px; padding: var(--s-3) 4px; border-radius: var(--radius); border: var(--hair) solid var(--rule); background: var(--paper-2); color: var(--ink-3); text-align: center; line-height: 1.15; }
+.crim__opt b { font-size: var(--fs-sm); font-weight: 600; }
+.crim__opt .devil { filter: grayscale(1); opacity: .45; transition: filter .2s, opacity .2s, transform .2s; }
+.crim__opt.is-on { color: var(--ink); border-color: var(--c); background: color-mix(in srgb, var(--c) 14%, var(--paper)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--c) 35%, transparent), 0 0 18px color-mix(in srgb, var(--c) 30%, transparent); }
+.crim__opt.is-on .devil { filter: none; opacity: 1; transform: scale(1.12); }
+.crim__say { margin: var(--s-3) 0 0; color: var(--ink-2, var(--ink-3)); }
+.crimtag { flex: none; display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px 1px 5px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 600; white-space: nowrap; color: var(--ink); background: color-mix(in srgb, var(--c) 18%, transparent); border: var(--hair) solid color-mix(in srgb, var(--c) 60%, transparent); }
+html[data-posture="closed"] .crim__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+html[data-posture="closed"] .crim__opt { grid-template-columns: auto minmax(0, 1fr); justify-items: start; align-items: center; gap: 10px; padding: 10px 12px; text-align: left; }
+html[data-posture="closed"] .crim__opt b { font-size: var(--fs-base, 1rem); }
+/* Cinque profili (24/11: «Oltre ogni redenzione»): il quinto sta su una riga sua, e l'etichetta lunga si accorcia invece di uscire */
+.crim__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.crim__opt:nth-child(5) { grid-column: 1 / -1; grid-template-columns: auto auto; justify-content: center; align-items: center; gap: 10px; padding-block: 10px; }
+html[data-posture="closed"] .crim__opt:nth-child(5) { justify-content: start; }
+.crimtag { flex: 0 1 auto; min-width: 0; max-width: 100%; overflow: hidden; }
+.crimtag .devil { flex: none; }
+.crimtag__t { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+/* Tempo di gioco, nel riquadro del Profilo criminale (27/11) */
+.crim__time { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-3); align-items: center; margin-top: var(--s-3); padding-top: var(--s-3); border-top: var(--hair) solid var(--rule); }
+.crim__timel { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.crim__timel svg { width: 20px; height: 20px; color: var(--accent); }
+.crim__hours { border: 0; background: transparent; color: var(--ink-3); font: inherit; font-size: var(--fs-sm); cursor: pointer; white-space: nowrap; }
+.crim__hours b { font: italic 600 1.5rem var(--font-display); color: var(--ink); }
+.crim__form { display: grid; gap: var(--s-3); }
+.crim .crim__grid, html[data-posture="closed"] .crim .crim__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.crim .crim__opt, html[data-posture="closed"] .crim .crim__opt, .crim .crim__opt:nth-child(5), html[data-posture="closed"] .crim .crim__opt:nth-child(5) { grid-column: auto; grid-template-columns: 1fr; justify-items: center; justify-content: stretch; align-content: start; align-items: start; gap: 6px; padding: 10px 2px; text-align: center; }
+html[data-posture="closed"] .crim .crim__opt b { font-size: var(--fs-2xs); line-height: 1.15; font-weight: 600; overflow-wrap: anywhere; hyphens: auto; }
+html[data-posture="closed"] .crim .crim__opt .devil { width: 30px; height: 30px; }
+html[data-posture="closed"] .crim .crim__opt b { font-size: var(--fs-2xs); letter-spacing: -.02em; hyphens: manual; overflow-wrap: normal; }
+html[data-posture="closed"] .crim .crim__grid { gap: 4px; }
+@media (max-width: 410px) { html[data-posture="closed"] .crim .crim__opt b { font-size: var(--fs-3xs); } }
+.crim__opt .devil { filter: none; opacity: .7; }
+.crim__opt.is-on .devil { opacity: 1; }
+/* La «i» del profilo criminale: foglio corto */
+.criminfo p { margin: 0 0 var(--s-3); }
+.criminfo__list { list-style: none; margin: 0 0 var(--s-3); padding: 0; display: grid; gap: 8px; }
+.criminfo__list li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: center; font-size: var(--fs-md); line-height: 1.3; }
+.criminfo .fsec__t { margin-top: var(--s-4); }
+.criminfo .fsec__t:first-child { margin-top: 0; }
+.crim__who { display: inline-flex; gap: 2px; padding: 2px; margin-bottom: var(--s-3); border-radius: 999px; border: var(--hair) solid var(--rule-strong); }
+.crim__who button { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 3px 12px 3px 4px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
+.crim__who button:first-child { padding-left: 12px; }
+.crim__who button[aria-selected="true"] { background: var(--magenta); color: #fff; }
+.crim__opt { position: relative; }
+.crim__say { display: flex; flex-wrap: wrap; gap: 6px var(--s-4); align-items: center; }
+.crimduo { display: grid; gap: 4px; }
+.crimduo > span { display: inline-flex; align-items: center; gap: 5px; }
+/* Profilo criminale: due schede, Jason e Lucia, ognuna col suo profilo scritto sotto il nome */
+.crim__who { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0; border: 0; border-radius: 0; }
+.crim__who button, .crim__who button:first-child { justify-content: flex-start; gap: 10px; min-height: 48px; padding: 6px 12px; border-radius: var(--radius); border: 1.5px solid var(--rule-strong); text-align: left; }
+.crim__who button span { display: grid; line-height: 1.15; }
+.crim__who button small { font-weight: 400; font-size: var(--fs-xs); color: var(--ink-3); }
+.crim__who button[aria-selected="true"] { background: color-mix(in srgb, var(--magenta) 14%, var(--paper)); border-color: var(--magenta); color: var(--ink); }
+.crim__who button[aria-selected="true"] small { color: var(--ink-2); }
+.crimduo { gap: 6px; }
+/* Jason e Lucia: due diavoletti accostati, il primo è Jason (alternativa 8 del menabò, scelta da Mike il 26/11) */
+.crimduo2 { display: inline-flex; align-items: center; flex: none; }
+.crimduo2 svg + svg { margin-left: calc(var(--s) * -.3); filter: drop-shadow(-2px 0 0 var(--paper)); }
+.crimtag2 { display: inline-flex; align-items: center; flex: none; }
+.crimcmp { display: grid; gap: 4px; justify-items: start; }
+.crimcmp small { font-size: var(--fs-xs); color: var(--ink-2); line-height: 1.2; }
+.crimcmp--r { justify-items: end; text-align: right; }
+.crim__who button { gap: 10px; }
+/* Riquadro in Home: J verde acqua e L rosa nel cerchio (versione approvata da Mike il 26/11; nella banda invece i due diavoletti) */
+.crimjl { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; border-radius: 50%; font: 700 var(--fs-sm)/1 var(--font-text, inherit); }
+.crimjl--jason { background: var(--teal); color: #0b0a0f; }
+.crimjl--lucia { background: var(--magenta); color: #fff; }
+.crimjl--mark { position: absolute; top: -8px; left: -6px; z-index: 1; width: 24px; height: 24px; font-size: var(--fs-xs); box-shadow: 0 0 0 2px var(--paper); }
+.crimjl--mark.crimjl--r { left: auto; right: -6px; }
+/* Jason selezionato: verde acqua come la sua J (Mike, 26/11); Lucia resta rosa */
+.crim__who button[data-crim-who="jason"][aria-selected="true"] { background: color-mix(in srgb, var(--teal) 14%, var(--paper)); border-color: var(--teal); }
