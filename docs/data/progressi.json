@@ -700,6 +700,17 @@
               "tally": "prog:n:stili"
             },
             {
+              "name": "Messaggi in bottiglia",
+              "emoji": "🍾",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-messaggi"
+              },
+              "desc": "Sei bottiglie con un biglietto sulle spiagge degli isolotti delle Shoeless Keys, a ovest di Key Lento. Non contano per il 100% né per un trofeo.",
+              "tally": "prog:n:messaggi",
+              "total": 6
+            },
+            {
               "name": "Le auto di Wyman",
               "total": 5,
               "count": {
@@ -758,17 +769,6 @@
               "desc": "Le case sicure e i garage dove fermarsi e cambiare mezzo.",
               "tally": "prog:n:rifugi",
               "total": 26
-            },
-            {
-              "name": "Messaggi in bottiglia",
-              "emoji": "🍾",
-              "count": {
-                "type": "collectibles",
-                "cat": "cat-messaggi"
-              },
-              "desc": "Sei bottiglie con un biglietto sulle spiagge delle Shoeless Keys: un piccolo mistero da ricomporre. Non contano per il 100%.",
-              "tally": "prog:n:messaggi",
-              "total": 6
             }
           ]
         }
