@@ -109,6 +109,7 @@ Guida di gioco privata per GTA VI (uscita 19 novembre 2026, PS5, Ultimate Editio
 ## 3. Come lavora Mike (importante)
 - Italiano, diretto, feedback a raffica con screenshot; voti («5/10», «orrendo», «WOW») e dice «ho finito» a fine giro: fino ad allora si assorbe, non si agisce. Poi si fa TUTTA la lista e si pubblica una versione nuova.
 - Non è un tecnico: comandi del Terminale uno alla volta, in blocchi separati, mai più di tre.
+- **Cartella del progetto sul suo Mac: `/Users/mike/Desktop/leonida`** (28/11). I comandi vanno dati completi, a partire da `cd /Users/mike/Desktop/leonida`: se apre il Terminale è nella cartella di casa e gli script non si trovano.
 - Vuole: stile GTA/Vice City, interattività, «dettagli vivi», niente muri di parole, niente doppioni, niente testo in font fantasia, niente spoiler sulla storia. Detesta: tendine (select) native, scritte in maiuscoletto che escono dai riquadri, elementi che coprono scritte utili, pagine che saltano in cima.
 - Il numero di versione in alto a destra è l'unico modo che ha per capire cosa sta vedendo: a ogni push alzare `VERSION` in `docs/sw.js` e `__LEONIDA_VERSION__` in `docs/js/app.js` (stesso numero) e dirgli «vedi vX.Y.Z».
 - Le immagini le scarica lui sul Mac (`git pull` → `node scripts/scarica-immagini.mjs` → commit/push): noi mettiamo le URL in `scripts/immagini.json`; finché mancano l'app le mostra online con `data-fallback`.
