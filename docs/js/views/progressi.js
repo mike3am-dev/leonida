@@ -14,6 +14,7 @@ import * as spoiler from '../spoiler.js';
 import { showSheet } from '../ui/sheet.js';
 import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
+import { quickRows } from './ricerca.js';
 
 /** Le pagine che stanno dentro «Progressi» (barra dei telefoni, pulsante «‹ Progressi», fila del Duo) */
 /** Veicoli e Armi stanno dentro Progressi ovunque; `wide`: sui telefoni anche Missioni e Trofei (sul Duo hanno la loro voce nella fila) */
@@ -21,6 +22,7 @@ export const isProgressPath = (p, wide = false) => ['/progressi', '/collezionabi
 
 /** Stato di una voce-foglia che si spunta o si conta da qui: { on } oppure { n, total } */
 function leaf(i, st) {
+  if (i.check && i.counter) { const n = rowN(i, st); return { on: !!st.checks?.[i.check] || n > 0, n, total: i.total || 0 }; }   // sport e gare (Mike, 28/11): fatta se l'hai spuntata o se hai contato almeno 1
   if (i.check) return { on: !!st.checks?.[i.check] };
   if (i.owned) return { on: !!st.owned?.[i.owned] };
   if (i.collected) return { on: !!st.collectibles?.[i.collected] };
@@ -30,6 +32,9 @@ function leaf(i, st) {
 }
 /** Contatore accanto a un elenco (`tally`, Mike 27/11): vale il più alto tra il numero messo a mano e le spunte dell'elenco, così nessuno perde niente */
 const tallyN = (key, ticked, st) => Math.max(Number(st.counters?.[key]) || 0, ticked);
+/** Il contatore accanto a una riga di Sport o Gare; con `ticks` (Pesca, Caccia) è lo stesso numero della casella degli Animali */
+const rowTicked = (i, st) => (i.ticks ? collTally(listOf(i.ticks), st).done : 0);
+const rowN = (i, st) => { const n = tallyN(i.counter, rowTicked(i, st), st); return i.total ? Math.min(n, i.total) : n; };
 /** Contatti a mano (27/11): una volta sola, chi aveva toccato «Incontrato» lo ritrova; quelli segnati da soli dalla storia no */
 const CONTACTS_V2 = 'prog:contatti:v2';
 export function migrate() {
@@ -81,6 +86,8 @@ function index() {
         <span class="gtile__icon" aria-hidden="true"><svg><use href="#n-${esc(n.icon || 'progressi')}"/></svg></span>
         <span class="gtile__text"><span class="gtile__name">${esc(n.name)}</span><span class="gtile__num">${tracked ? `<b>${r.done}</b> / ${r.total}` : (n.total || r?.total || '')}</span>${tracked ? bar(r) : ''}</span></${to ? 'a' : 'div'}>`; };
   return `${sectionHead(sectionOf('progressi'), `${pctLabel(score(st).pct)}% di GTA VI`)}
+    <label class="pfind pfind--top"><svg aria-hidden="true"><use href="#i-search"/></svg><input class="input" type="search" data-prog-find placeholder="Cerca e segna: granchio blu, Stanier…" autocomplete="off" autocorrect="off" aria-label="Cerca una cosa da segnare"></label>
+    <div class="pfound" data-prog-found></div>
     <div class="ggrid ggrid--prog">${(db.progressi || []).map(tile).join('')}</div>`;
 }
 
@@ -161,6 +168,13 @@ function page(n) {
         <a class="ptile3__i ptile3__list" href="#/progressi/${esc(n.id)}/${esc(c.id)}" aria-label="Apri l'elenco"><svg aria-hidden="true"><use href="#i-list"/></svg></a>
         <span class="scat__name">${esc(c.name)}</span>
         ${stepper(c.tally, r.done, r.total, r.ticked)}</div>`;
+    const first = c.single?.met && !covered ? (c.single.counters || [])[0] : null;
+    if (first) { const v = Number(st.counters?.[first.key]) || 0;
+      return `<div class="scat ptile3 ptile3--act ptile3--go ptile3--who ${done ? 'is-full' : ''}" data-tile-href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
+        ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '👤')}</span>`}
+        ${cupMark(c.trophies, st)}
+        <span class="scat__name">${esc(c.name)}</span><span class="ptile3__what">${esc(first.name)}</span>
+        ${stepper(first.key, v, first.total, 0)}</div>`; }
     const ops = c.items?.some((i) => i.found) ? c.items : null;
     return `<a class="scat ptile3 ${done ? 'is-full' : ''}" href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
         ${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="" loading="lazy">` : `<span class="scat__emoji" aria-hidden="true">${covered ? '❔' : esc(c.emoji || '⭐')}</span>`}
@@ -198,9 +212,14 @@ function contactSheet(n, c, st) {
 }
 
 /** Terzo livello: la scheda che entra da destra, con le cose da spuntare. Solo nomi: niente muri di parole. */
-function sheet(n, c) {
+let listQ = '', listKey = '', hit = '';
+const norm = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const finder = () => `<label class="pfind"><svg aria-hidden="true"><use href="#i-search"/></svg><input class="input" type="search" data-prog-q value="${esc(listQ)}" placeholder="Cerca in questo elenco" autocomplete="off" autocorrect="off" aria-label="Cerca in questo elenco"></label>`;
+function sheet(n, c, query = {}) {
+  const key = `${n.id}/${c.id}`; if (key !== listKey) { listKey = key; listQ = ''; hit = ''; }
+  if (query.apri) { hit = query.apri; listQ = ''; }
   const st = progress.get(), r = catCount(c, st);
-  const tick = (on, attr, name, where = '', id = '') => `<li class="sitem ${on ? 'is-done' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''}"><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`;
+  const tick = (on, attr, name, where = '', id = '', extra = '') => `<li class="sitem ${on ? 'is-done' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''} ${id && id === hit ? 'is-hit' : ''} ${extra ? 'sitem--n' : ''}" data-en="${esc(byId(id)?.nameEn || '')}" ${listQ && !norm(name + ' ' + (byId(id)?.nameEn || '')).includes(norm(listQ)) ? 'hidden' : ''}><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`;
   let body;
   if (c.single?.met) return contactSheet(n, c, st);
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
@@ -212,9 +231,11 @@ function sheet(n, c) {
     body = `<p class="opsum"><span>Scoperte <b>${c.items.filter(f).length}</b> / ${c.items.length}</span><span>Smantellate <b>${r.done}</b> / ${r.total}</span></p>
       <ul class="slist oplist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const on = !!st.checks?.[i.check], fo = f(i);
         return `<li class="sitem op ${on ? 'is-done' : ''}"><span class="op__name">${esc(i.name)}</span><span class="op__btns"><button type="button" class="cpill ${fo ? 'is-on' : ''}" role="checkbox" aria-checked="${fo}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="found"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button><button type="button" class="cpill ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="done"><svg aria-hidden="true"><use href="#i-check"/></svg>Smantellata</button></span></li>`; }).join('')}</ul>`; }
-  else if (c.items) body = `<ul class="slist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met]; return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name)); }).join('')}</ul>`;
+  else if (c.items) body = `${c.items.length > 12 ? finder() : ''}<ul class="slist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met];
+      const n = i.check && i.counter ? `<span class="sitem__n"><i>${esc(i.counterName || '')}</i>${stepper(i.counter, l.n, i.total, rowTicked(i, st))}</span>` : '';
+      return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name), '', '', n); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
-    body = `${c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}<ul class="slist">${listOf(c.list).filter((x) => x.menu !== false).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>
+    body = `${c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}${listOf(c.list).length > 12 ? finder() : ''}<ul class="slist">${listOf(c.list).filter((x) => x.menu !== false).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>
       ${(() => { const off = listOf(c.list).filter((x) => x.menu === false); return off.length ? `<h2 class="pgroup__h">Il gioco non le conta</h2><ul class="slist">${off.map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>` : ''; })()}`; }
   const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
   const face = c.single?.met ? byId(c.single.met) : null;
@@ -226,14 +247,28 @@ function sheet(n, c) {
     ${body}`;
 }
 
-export function render(params) {
+/** Dove sta, dentro Progressi, una voce da spuntare: la sua scheda, con la riga evidenziata (dalla ricerca, Mike 28/11) */
+export function routeForItem(id) {
+  const it = byId(id); if (!it) return null;
+  for (const n of db.progressi || []) for (const c of sections(n).flatMap((s) => s.cats)) if (c.list && listOf(c.list).some((x) => x.id === id)) return `/progressi/${n.id}/${c.id}?apri=${id}`;
+  return null;
+}
+export function render(params, query) {
   const n = params.id ? (db.progressi || []).find((x) => x.id === params.id && (x.groups || x.catsFrom)) : null;
   const c = n && params.cat ? sections(n).flatMap((s) => s.cats).find((x) => x.id === params.cat) : null;
-  if (c) return { left: '', right: sheet(n, c), show: 'right', accent: 'teal', title: c.name };
+  if (c) { if (query?.apri) setTimeout(() => { history.replaceState(history.state, '', location.hash.replace(/[?&]apri=[^&]*/, '')); document.querySelector('.sitem.is-hit')?.scrollIntoView({ block: 'center' }); }, 60);
+    return { left: '', right: sheet(n, c, query), show: 'right', accent: 'teal', title: c.name }; }
+  listKey = '';
   return { left: n ? page(n) : index(), right: '', show: 'left', accent: 'teal', title: n ? n.name : 'Progressi' };
 }
 
 export function bind(root, rerender) {
+  root.addEventListener('input', (e) => {
+    const q = e.target.closest('[data-prog-q]');
+    if (q) { listQ = q.value; const k = norm(listQ); for (const li of q.closest('.page__inner, .page')?.querySelectorAll('.slist > li') || []) li.hidden = !!k && !norm(li.querySelector('.srow__name, .op__name')?.textContent + ' ' + (li.dataset.en || '')).includes(k); return; }
+    const f = e.target.closest('[data-prog-find]');
+    if (f) { const box = root.querySelector('[data-prog-found]'); if (box) box.innerHTML = f.value.trim().length < 2 ? '' : (quickRows(f.value, 8) || '<p class="small muted">Niente da segnare con questo nome.</p>'); }
+  });
   root.addEventListener('click', (e) => {
     // Caselle con il contatore: tutta la casella apre l'elenco (Mike, 28/11), tranne − e +
     const tl = e.target.closest('[data-tile-href]'); if (tl && !e.target.closest('button, a')) { location.hash = tl.dataset.tileHref; return; }

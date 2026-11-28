@@ -4,6 +4,35 @@ import { search, highlight } from '../search.js';
 import * as spoiler from '../spoiler.js';
 import { showEx, opener, isMet } from './shared.js';
 import { keys } from './comandi.js';
+import * as progress from '../store/progress.js';
+import { routeForItem } from './progressi.js';
+
+/** Segna al volo dalla ricerca (Mike, 28/11): le cose che stanno in un elenco da spuntare hanno il loro pulsante già nel risultato.
+ *  Animali, veicoli e armi si «scoprono» (occhio, arancione); il resto si «trova» (spunta, verde acqua). */
+const QUICK = { collectible: (it) => !it.id.startsWith('lmk-') && it.menu !== false && !!routeForItem(it.id), vehicle: () => true, weapon: (it) => it.menu !== false };
+const quickOn = (it, st = progress.get()) => (it._type === 'collectible' ? !!st.collectibles?.[it.id] : !!(st.owned?.[it.id] || st.checks?.[(it._type === 'vehicle' ? 'veh:' : 'arma:') + it.id]));
+const quickEye = (it) => it._type !== 'collectible' || it.categoryId === 'cat-fauna';
+function quickBtn(it) {
+  if (!QUICK[it._type]?.(it) || spoiler.isHidden(it)) return '';
+  const on = quickOn(it), eye = quickEye(it), fem = it._type === 'weapon';
+  return `<button type="button" class="qtick ${eye ? 'qtick--eye' : ''} ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-quick="${esc(it._type)}:${esc(it.id)}"><svg aria-hidden="true"><use href="#i-${eye ? 'eye' : 'check'}"/></svg>${eye ? (fem ? 'Scoperta' : 'Scoperto') : 'Trovato'}</button>`;
+}
+const hrefOf = (it) => (it._type === 'collectible' && routeForItem(it.id)) || TYPE_ROUTE[it._type]?.(it) || '/';
+/** Solo le cose che si possono segnare, per il «Cerca e segna» in cima a Progressi */
+export function quickRows(q, limit = 8) {
+  return search(q, { limit: 60, showExamples: showEx() }).filter((r) => QUICK[r.item._type]?.(r.item) && !spoiler.isHidden(r.item)).slice(0, limit)
+    .map((r) => `<div class="result-row"><a class="result" href="#${hrefOf(r.item)}"><div class="result__type">${esc(r.type)}</div><div class="result__title">${highlight(esc(r.title.includes(' · ') && r.item.categoryId === 'cat-waink' ? r.title.split(' · ')[1] : r.title), q)}</div></a>${quickBtn(r.item)}</div>`).join('');
+}
+/** Il tocco su un pulsante «Scoperto / Trovato»: cambia lo stato e ridisegna solo il pulsante */
+export function quickTap(e) {
+  const b = e.target.closest('[data-quick]'); if (!b) return false;
+  e.preventDefault(); const [type, id] = b.dataset.quick.split(':');
+  if (type === 'collectible') progress.toggleCollected(id);
+  else { const k = (type === 'vehicle' ? 'veh:' : 'arma:') + id, own = progress.isOwned(id);
+    if (!own) progress.update((s) => { s.checks = s.checks || {}; if (s.checks[k]) delete s.checks[k]; else s.checks[k] = type === 'vehicle' ? new Date().toISOString() : true; }); }
+  const st = progress.get(), on = type === 'collectible' ? !!st.collectibles?.[id] : !!(st.owned?.[id] || st.checks?.[(type === 'vehicle' ? 'veh:' : 'arma:') + id]);
+  b.classList.toggle('is-on', on); b.setAttribute('aria-checked', on); return true;
+}
 
 const section = { id: 'ricerca', num: 0, title: 'Ricerca', accent: 'magenta' };
 
@@ -31,14 +60,16 @@ function resultsHtml(results, q) {
     const hidden = spoiler.isHidden(r.item);
     // in modalità vergine si vedono solo i titoli: gli estratti possono raccontare la trama
     if (virgin && !hidden) r = { ...r, snippet: '' };
-    return `<a class="result" href="#${TYPE_ROUTE[r.item._type]?.(r.item) || '/'}">
+    const qb = hidden ? '' : quickBtn(r.item);
+    return `${qb ? '<div class="result-row">' : ''}<a class="result" href="#${hrefOf(r.item)}">
       <div class="result__type">${esc(r.type)}${r.item.example ? ' · Esempio' : ''}</div>
       <div class="result__title">${hidden ? '<span class="muted">• • • (spoiler)</span>' : highlight(esc(r.title), q)}</div>
       <div class="result__snip">${hidden ? 'Contenuto protetto dallo scudo spoiler.' : highlight(esc(r.snippet), q)}</div>
-    </a>`; }).join('');
+    </a>${qb ? qb + '</div>' : ''}`; }).join('');
 }
 
 export function bind(root) {
+  root.addEventListener('click', (e) => { quickTap(e); });
   root.addEventListener('input', (e) => {
     const inp = e.target.closest('[data-search-form] input');
     if (!inp) return;

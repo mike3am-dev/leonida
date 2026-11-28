@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "gioco-mike",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progressi (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta. Le armi con `menu: false` in weapons.json (Caccia, 27/11) il menu Progressi non le conta: stanno in fondo all'elenco, fuori dai contatori. Dal 28/11: Animali con contatore per categoria (`catsFrom.tally` → `prog:n:fauna:<categoria>`); `sort: \"az\"` su un gruppo = caselle in ordine alfabetico (Carte); il tassello Armi mostra il totale su 196 (66 + 130 varianti).",
   "score": [
     {
@@ -791,11 +791,27 @@
           "items": [
             {
               "name": "Pesca",
-              "check": "prog:sport:pesca"
+              "check": "prog:sport:pesca",
+              "counter": "prog:n:fauna:pesci",
+              "total": 35,
+              "counterName": "Specie catturate",
+              "ticks": {
+                "cat": "cat-fauna",
+                "by": "gameGroup",
+                "value": "pesci"
+              }
             },
             {
               "name": "Caccia",
-              "check": "prog:sport:caccia"
+              "check": "prog:sport:caccia",
+              "counter": "prog:n:fauna:caccia",
+              "total": 61,
+              "counterName": "Specie",
+              "ticks": {
+                "cat": "cat-fauna",
+                "by": "gameGroup",
+                "value": "caccia"
+              }
             },
             {
               "name": "King Gator Adventure Golf",
@@ -819,11 +835,17 @@
             },
             {
               "name": "Basket",
-              "check": "prog:sport:basket"
+              "check": "prog:sport:basket",
+              "counter": "prog:sport:n:canestri",
+              "total": 100,
+              "counterName": "Canestri"
             },
             {
               "name": "Biliardo",
-              "check": "prog:sport:biliardo"
+              "check": "prog:sport:biliardo",
+              "counter": "prog:sport:n:tavoli",
+              "total": 17,
+              "counterName": "Tavoli"
             }
           ],
           "emoji": "🏅",
@@ -838,28 +860,44 @@
             {
               "name": "Hit 'n' Run VC",
               "check": "prog:gare:hit-n-run-vc",
-              "nameEn": "Hit 'N Run VC"
+              "nameEn": "Hit 'N Run VC",
+              "counter": "prog:gare:n:hit-n-run-vc",
+              "counterName": "Gare vinte"
             },
             {
               "name": "Animal Crackers",
-              "check": "prog:gare:animal-crackers"
+              "check": "prog:gare:animal-crackers",
+              "counter": "prog:gare:n:animal-crackers",
+              "counterName": "Gare vinte"
             },
             {
               "name": "Gellhorn International Raceway",
-              "check": "prog:gare:gellhorn-international-raceway"
+              "check": "prog:gare:gellhorn-international-raceway",
+              "counter": "prog:gare:n:gellhorn-international-raceway",
+              "counterName": "Gare vinte",
+              "total": 11
             },
             {
               "name": "Boone Speedway",
-              "check": "prog:gare:boone-speedway"
+              "check": "prog:gare:boone-speedway",
+              "counter": "prog:gare:n:boone-speedway",
+              "counterName": "Gare vinte",
+              "total": 2
             },
             {
               "name": "Ambrosia Raceway Park",
               "check": "prog:gare:ambrosia-raceway-track",
-              "nameEn": "Ambrosia Raceway Track"
+              "nameEn": "Ambrosia Raceway Track",
+              "counter": "prog:gare:n:ambrosia-raceway-track",
+              "counterName": "Gare vinte",
+              "total": 2
             },
             {
               "name": "Thrillbilly Mud Club",
-              "check": "prog:gare:thrillbilly-mud-club"
+              "check": "prog:gare:thrillbilly-mud-club",
+              "counter": "prog:gare:n:thrillbilly-mud-club",
+              "counterName": "Gare vinte",
+              "total": 8
             }
           ],
           "emoji": "🏁",
@@ -1210,7 +1248,7 @@
                   "total": null
                 },
                 {
-                  "name": "Cash Earned",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash Earned",
                   "total": null
                 }
@@ -1238,7 +1276,7 @@
                   "total": null
                 },
                 {
-                  "name": "Contanti ricavati",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash from Drop-Offs",
                   "total": null
                 }
@@ -1266,7 +1304,7 @@
                   "total": null
                 },
                 {
-                  "name": "Contanti ricavati",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash from Drop-Offs",
                   "total": null
                 }
@@ -1278,53 +1316,38 @@
               "name": "Dunk Porter",
               "met": "chr-dunk",
               "chapter": 2,
-              "desc": "Ricettatore di Port Gellhorn. Vive in roulotte e conosce tutti.",
+              "desc": "Piccolo spacciatore che acquista stupefacenti a casa sua a Port Gellhorn.",
               "check": "prog:contatto:chr-dunk",
               "counters": [
                 {
-                  "name": "Tips Completed",
+                  "name": "Soffiate completate",
                   "nameEn": "Tips Completed",
                   "key": "prog:contatti:chr-dunk:0"
-                },
-                {
-                  "name": "Narcotics Fenced",
-                  "nameEn": "Narcotics Fenced",
-                  "key": "prog:contatti:chr-dunk:1"
-                },
-                {
-                  "name": "Jewelry Fenced",
-                  "nameEn": "Jewelry Fenced",
-                  "key": "prog:contatti:chr-dunk:2"
-                },
-                {
-                  "name": "Marked Bills Fenced",
-                  "nameEn": "Marked Bills Fenced",
-                  "key": "prog:contatti:chr-dunk:3"
                 }
               ],
               "menuRows": [
                 {
-                  "name": "Tips Completed",
+                  "name": "Soffiate completate",
                   "nameEn": "Tips Completed",
                   "total": null
                 },
                 {
-                  "name": "Narcotics Fenced",
+                  "name": "Stupefacenti venduti al ricettatore",
                   "nameEn": "Narcotics Fenced",
                   "total": null
                 },
                 {
-                  "name": "Jewelry Fenced",
+                  "name": "Gioielli venduti al ricettatore",
                   "nameEn": "Jewelry Fenced",
                   "total": null
                 },
                 {
-                  "name": "Marked Bills Fenced",
+                  "name": "Banconote segnate vendute al ricettatore",
                   "nameEn": "Marked Bills Fenced",
                   "total": null
                 },
                 {
-                  "name": "Cash Earned",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash Earned",
                   "total": null
                 }
@@ -1336,7 +1359,7 @@
               "name": "Kenton Rees",
               "met": "chr-kenton-rees",
               "chapter": 1,
-              "desc": "Cacciatore di tesori: conosce i relitti di Leonida come le sue tasche, e paga bene i dobloni.",
+              "desc": "Possiede Island Dreams Boat Charters a Key Lento. Acquista tesori trovati sul fondo dell'oceano.",
               "counters": [
                 {
                   "name": "Relitti ripuliti",
@@ -1345,7 +1368,7 @@
                   "total": 7
                 },
                 {
-                  "name": "Meteorites Sold",
+                  "name": "Meteoriti venduti",
                   "nameEn": "Meteorites Sold",
                   "key": "prog:contatti:chr-kenton-rees:2"
                 },
@@ -1367,7 +1390,7 @@
                   "total": 7
                 },
                 {
-                  "name": "Meteorites Sold",
+                  "name": "Meteoriti venduti",
                   "nameEn": "Meteorites Sold",
                   "total": null
                 },
@@ -1377,7 +1400,7 @@
                   "total": 99
                 },
                 {
-                  "name": "Cash Earned",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash Earned",
                   "total": null
                 }
@@ -1389,10 +1412,10 @@
               "name": "Moses Watkins",
               "met": "chr-moses",
               "chapter": 2,
-              "desc": "Meccanico e ricettatore di Port Gellhorn. Auto senza localizzatore, nessuna domanda.",
+              "desc": "Fa il meccanico e gestisce un'officina a Port Gellhorn. Acquista veicoli rubati di nascosto.",
               "counters": [
                 {
-                  "name": "Vehicles Fenced",
+                  "name": "Veicoli venduti al ricettatore",
                   "nameEn": "Vehicles Fenced",
                   "key": "prog:contatti:chr-moses:0"
                 }
@@ -1400,12 +1423,12 @@
               "check": "prog:contatto:chr-moses",
               "menuRows": [
                 {
-                  "name": "Vehicles Fenced",
+                  "name": "Veicoli venduti al ricettatore",
                   "nameEn": "Vehicles Fenced",
                   "total": null
                 },
                 {
-                  "name": "Cash Earned",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash Earned",
                   "total": null
                 }
@@ -1453,7 +1476,7 @@
                   "total": 1
                 },
                 {
-                  "name": "Vehicles Fenced",
+                  "name": "Veicoli venduti al ricettatore",
                   "nameEn": "Vehicles Fenced",
                   "key": "prog:contatti:chr-randy:1"
                 }
@@ -1465,12 +1488,12 @@
                   "total": null
                 },
                 {
-                  "name": "Vehicles Fenced",
+                  "name": "Veicoli venduti al ricettatore",
                   "nameEn": "Vehicles Fenced",
                   "total": null
                 },
                 {
-                  "name": "Cash Earned",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash Earned",
                   "total": null
                 }
@@ -1491,17 +1514,17 @@
                   "total": 1
                 },
                 {
-                  "name": "Narcotics Fenced",
+                  "name": "Stupefacenti venduti al ricettatore",
                   "nameEn": "Narcotics Fenced",
                   "key": "prog:contatti:chr-tyrone:1"
                 },
                 {
-                  "name": "Jewelry Fenced",
+                  "name": "Gioielli venduti al ricettatore",
                   "nameEn": "Jewelry Fenced",
                   "key": "prog:contatti:chr-tyrone:2"
                 },
                 {
-                  "name": "Marked Bills Fenced",
+                  "name": "Banconote segnate vendute al ricettatore",
                   "nameEn": "Marked Bills Fenced",
                   "key": "prog:contatti:chr-tyrone:3"
                 }
@@ -1517,22 +1540,22 @@
                   "total": null
                 },
                 {
-                  "name": "Narcotics Fenced",
+                  "name": "Stupefacenti venduti al ricettatore",
                   "nameEn": "Narcotics Fenced",
                   "total": null
                 },
                 {
-                  "name": "Jewelry Fenced",
+                  "name": "Gioielli venduti al ricettatore",
                   "nameEn": "Jewelry Fenced",
                   "total": null
                 },
                 {
-                  "name": "Marked Bills Fenced",
+                  "name": "Banconote segnate vendute al ricettatore",
                   "nameEn": "Marked Bills Fenced",
                   "total": null
                 },
                 {
-                  "name": "Cash Earned",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash Earned",
                   "total": null
                 }
@@ -1553,17 +1576,17 @@
                   "key": "prog:contatti:chr-yasmani:0"
                 },
                 {
-                  "name": "Narcotics Fenced",
+                  "name": "Stupefacenti venduti al ricettatore",
                   "nameEn": "Narcotics Fenced",
                   "key": "prog:contatti:chr-yasmani:1"
                 },
                 {
-                  "name": "Jewelry Fenced",
+                  "name": "Gioielli venduti al ricettatore",
                   "nameEn": "Jewelry Fenced",
                   "key": "prog:contatti:chr-yasmani:2"
                 },
                 {
-                  "name": "Marked Bills Fenced",
+                  "name": "Banconote segnate vendute al ricettatore",
                   "nameEn": "Marked Bills Fenced",
                   "key": "prog:contatti:chr-yasmani:3"
                 }
@@ -1575,22 +1598,22 @@
                   "total": null
                 },
                 {
-                  "name": "Narcotics Fenced",
+                  "name": "Stupefacenti venduti al ricettatore",
                   "nameEn": "Narcotics Fenced",
                   "total": null
                 },
                 {
-                  "name": "Jewelry Fenced",
+                  "name": "Gioielli venduti al ricettatore",
                   "nameEn": "Jewelry Fenced",
                   "total": null
                 },
                 {
-                  "name": "Marked Bills Fenced",
+                  "name": "Banconote segnate vendute al ricettatore",
                   "nameEn": "Marked Bills Fenced",
                   "total": null
                 },
                 {
-                  "name": "Cash Earned",
+                  "name": "Contanti guadagnati",
                   "nameEn": "Cash Earned",
                   "total": null
                 }

@@ -667,7 +667,7 @@
     {
       "id": "col-fauna-volpe",
       "categoryId": "cat-fauna",
-      "name": "Volpe rossa",
+      "name": "Volpe rossa americana",
       "districtId": "dis-mount-kalaga",
       "directions": "Ovest e nord della Leonida: sud-ovest della Lummox County e Gellhorn.",
       "reward": null,
@@ -1558,325 +1558,6 @@
       "nameEn": "Holstein Cattle",
       "menuPos": 9,
       "menuCerto": true
-    },
-    {
-      "id": "col-fauna-cani",
-      "categoryId": "cat-fauna",
-      "name": "Cani",
-      "districtId": null,
-      "directions": "Avvicinati a un cane e tieni R1 per Accarezzare, Sgridare o Studiare. Quando lo accarezzi suona una campanella e compare il diavoletto con l'aureola: conta per il Profilo criminale. Se il padrone è d'accordo puoi dargli un premio (i croccantini li vendono alcune stazioni di servizio). Ogni razza conta a parte tra i 255 animali, e alcuni esemplari unici valgono da soli: il Festive Poodle e il Cartoon Labrador, tutti e due a Key Lento. Razze viste: Chihuahua, Dobermann, Rottweiler, Pastore australiano, Labrador, Pastore tedesco, Pitbull, Border Collie, Barboncino, Yorkshire Terrier e meticci. Al largo c'è perfino un cane con gli occhialoni su una moto d'acqua: puoi salirci dietro. Non puoi tenere un cane tutto tuo: nella storia l'unico animale di Jason è il suo serpente.",
-      "reward": null,
-      "image": "assets/img/vice/fauna/col-fauna-cani.jpg",
-      "status": "da verificare",
-      "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-28",
-      "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chihuahua.jpg",
-      "group": "domestici",
-      "emoji": "🐕",
-      "short": "Ce ne sono di tante razze e ci puoi interagire: accarezzarli conta per il Profilo criminale.",
-      "behavior": "Passeggiano con i padroni in città e sulle spiagge. I cani poliziotto partecipano agli inseguimenti.",
-      "actions": [
-        "Accarezzare (tieni R1)",
-        "Sgridare (tieni R1)",
-        "Studiare (tieni R1)",
-        "Dare un premio (se il padrone è d'accordo)"
-      ],
-      "danger": 2,
-      "dangerNote": "I cani K-9 della polizia possono atterrare Jason.",
-      "varieties": [
-        {
-          "name": "Chihuahua",
-          "note": "Fa jogging sulla spiaggia di Vice City"
-        },
-        {
-          "name": "Dobermann (Doberman Pinscher)",
-          "note": "Seduto accanto al padrone"
-        },
-        {
-          "name": "Rottweiler",
-          "note": "A Vice City"
-        },
-        {
-          "name": "Pastore australiano (Australian Shepherd)",
-          "note": "Leonida Keys, al guinzaglio di un ciclista"
-        },
-        {
-          "name": "Labrador (Labrador Retriever)",
-          "note": "Sulla spiaggia con la padrona"
-        },
-        {
-          "name": "Pastore tedesco (German Shepherd)",
-          "note": "Anche cane poliziotto (K-9): veloce, forte e intelligentissimo"
-        },
-        {
-          "name": "Staffordshire Terrier",
-          "note": "Il cane che Jason accarezza"
-        },
-        {
-          "name": "Altre razze",
-          "note": "Border Collie e meticci"
-        },
-        {
-          "name": "Razza non identificata",
-          "note": "A Port Gellhorn, fotografato da un'abitante"
-        },
-        {
-          "name": "Festive Poodle (esemplare unico)",
-          "note": "Key Lento: nel giardino della casa addobbata per Natale, sulla fila di case sul mare a nord"
-        },
-        {
-          "name": "Cartoon Labrador (esemplare unico)",
-          "note": "Key Lento: nella casa delle feste all'angolo sud-est"
-        },
-        {
-          "name": "Yorkshire Terrier",
-          "note": "Belville: abbaia dentro la lavanderia abbandonata a nord-ovest, a sud del covo dei biker (si entra dal buco nel tetto)"
-        },
-        {
-          "name": "American Foxhound",
-          "note": "Segugio da caccia, atletico e socievole"
-        },
-        {
-          "name": "Gloriana Dog",
-          "note": "Cane da guardia simile al dingo: orecchie grandi, muso lungo"
-        },
-        {
-          "name": "Boxer",
-          "note": "Molosso a pelo corto, protettivo col padrone: cane da compagnia comune"
-        },
-        {
-          "name": "Catahoula Cur",
-          "note": "Grosso e muscoloso, nato per caccia e bestiame: spesso cane da guardia"
-        },
-        {
-          "name": "Malinois belga (Belgian Malinois)",
-          "note": "Pastore a pelo corto, usato anche dai militari"
-        },
-        {
-          "name": "Pitbull (American Pit Bull Terrier)",
-          "note": "Tozzo e potente: cane di casa o da guardia"
-        },
-        {
-          "name": "Barboncino (Standard Poodle)",
-          "note": "Il barboncino col pelo lanoso, da compagnia"
-        },
-        {
-          "name": "Bulldog francese (French Bulldog)",
-          "note": "Nella scheda Cani e gatti (gta.wiki)"
-        },
-        {
-          "name": "Maltese (Maltese Dog)",
-          "note": "Pelo setoso, amichevole: molto diffuso tra i padroni di Leonida"
-        }
-      ],
-      "seen": [
-        {
-          "where": "Spiaggia di Vice City",
-          "what": "Un chihuahua che corre"
-        },
-        {
-          "where": "Extended Look (27 agosto 2026)",
-          "what": "Jason accarezza uno Staffordshire / pitbull"
-        },
-        {
-          "where": "Trailer di lancio",
-          "what": "Un cane con gli occhialoni in elicottero e uno vestito"
-        },
-        {
-          "where": "Al largo della costa",
-          "what": "Un cane con gli occhialoni su una moto d'acqua; Jason sale dietro"
-        }
-      ],
-      "trivia": [
-        "Il chihuahua è il primissimo animale mostrato della serie.",
-        "In giro c'è un chihuahua con tutù viola e ali da fata.",
-        "Accarezzare fa suonare una campanella e compare il diavoletto con l'aureola."
-      ],
-      "mergedIds": [
-        "col-fauna-staffordshire",
-        "col-fauna-pastore-tedesco-k9"
-      ],
-      "imageFocus": [
-        30,
-        62,
-        2.2
-      ],
-      "photos": [
-        {
-          "src": "assets/img/vice/fauna/col-fauna-staffordshire.jpg",
-          "url": "https://vice-central.com/wp-content/uploads/2026/09/gta6-faune-jason-caresse-chien.jpg",
-          "caption": "Staffordshire Terrier",
-          "focus": [
-            45,
-            60,
-            1.6
-          ]
-        },
-        {
-          "src": "assets/img/vice/fauna/col-fauna-pastore-tedesco-k9.jpg",
-          "url": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-berger-australien.jpg",
-          "caption": "Pastore tedesco (cane poliziotto)",
-          "focus": [
-            37,
-            75,
-            2
-          ]
-        }
-      ],
-      "scientificName": "Canis lupus familiaris",
-      "temperament": "innocuo",
-      "habitat": "Ovunque, con i padroni; i K-9 della polizia durante gli inseguimenti",
-      "protectedReal": "no",
-      "moreSources": [
-        "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
-        "https://mashable.com/entertainment/gta-6-animals-wildlife-guide",
-        "https://kotaku.com/grand-theft-auto-6-gta6-cats-dogs-snake-pet-alligator-2000758120",
-        "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/american-foxhound/",
-        "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/gloriana-dog/",
-        "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/",
-        "https://gta.wiki/w/Animals_in_GTA_VI"
-      ],
-      "gameGroup": "cani-gatti",
-      "menu": false,
-      "menuNote": "Voce generica: nel menu del gioco non c'è, ci sono le singole specie."
-    },
-    {
-      "id": "col-fauna-gatto",
-      "categoryId": "cat-fauna",
-      "name": "Gatto",
-      "districtId": "dis-vice-city",
-      "directions": "Randagi e domestici in città; i gatti selvatici sono tra le specie invasive. Uno si lava sopra il bancomat di un minimarket di Vice City; un altro giace morto a Grassrivers.",
-      "reward": null,
-      "image": "assets/img/vice/fauna/col-fauna-gatto.jpg",
-      "status": "da verificare",
-      "source": "community",
-      "sourceUrl": "https://gtabase.com/gta-6/animals/",
-      "spoilerLevel": 0,
-      "example": false,
-      "updatedAt": "2026-11-28",
-      "imageUrl": "https://vice-central.com/wp-content/uploads/2026/10/gta-vi-faune-chat.jpg",
-      "group": "domestici",
-      "emoji": "🐈",
-      "short": "Randagi e domestici in città; i gatti selvatici sono tra le specie invasive.",
-      "seen": [
-        {
-          "where": "Minimarket di Vice City",
-          "what": "Si lava sopra un bancomat"
-        },
-        {
-          "where": "Grassrivers",
-          "what": "Un gatto morto"
-        },
-        {
-          "where": "Un'auto rubata",
-          "what": "Il gatto del proprietario, sul sedile dietro, salta addosso a Jason"
-        }
-      ],
-      "trivia": [
-        "I gatti selvatici sono una specie invasiva."
-      ],
-      "imageFocus": [
-        48,
-        40,
-        1.8
-      ],
-      "scientificName": "Felis catus",
-      "temperament": "innocuo",
-      "habitat": "Minimarket di Vice City; uno morto a Grassrivers",
-      "districtIds": [
-        "dis-vice-city",
-        "dis-grassrivers"
-      ],
-      "protectedReal": "no (i gatti selvatici sono una specie invasiva)",
-      "behavior": "Accarezzarlo dà a Jason un po' di concentrazione; puoi anche lodarlo o sgridarlo. Se rubi un'auto con un gatto a bordo, mentre guidi ti salta addosso: respingilo col tasto indicato, poi accosta e fallo scendere oppure tira dritto. Ogni razza conta a parte tra i 255 animali.",
-      "actions": [
-        "Accarezzare (tieni R1)",
-        "Sgridare (tieni R1)",
-        "Studiare (tieni R1)"
-      ],
-      "moreSources": [
-        "https://mashable.com/entertainment/gta-6-animals-wildlife-guide",
-        "https://kotaku.com/grand-theft-auto-6-gta6-cats-dogs-snake-pet-alligator-2000758120",
-        "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/",
-        "https://gta.wiki/w/Animals_in_GTA_VI",
-        "https://www.dexerto.com/wikis/gta-6/animals/cats-dogs/bombay/"
-      ],
-      "varieties": [
-        {
-          "name": "Balinese",
-          "note": "Pelo lungo e occhi azzurri"
-        },
-        {
-          "name": "Calico",
-          "note": "Tricolore nero, bianco e arancio: in casa e per strada"
-        },
-        {
-          "name": "Ginger Longhair",
-          "note": "Rosso a pelo lungo, in città e fuori"
-        },
-        {
-          "name": "Ginger Tabby",
-          "note": "Soriano rosso, comunissimo"
-        },
-        {
-          "name": "Striped Tabby",
-          "note": "Soriano tigrato con la «M» scura sulla fronte, per strade e vicoli"
-        },
-        {
-          "name": "Bengal",
-          "note": "Gatto di razza da incroci esotici, col manto maculato come un leopardo"
-        },
-        {
-          "name": "Blotched Tabby",
-          "note": "Soriano a chiazze, in casa e randagio ovunque"
-        },
-        {
-          "name": "Ragdoll",
-          "note": "Grande e setoso, si affloscia quando lo prendi in braccio: dove c'è gente"
-        },
-        {
-          "name": "Red Tabby",
-          "note": "Soriano rosso dal carattere socievole"
-        },
-        {
-          "name": "Blu di Russia (Russian Blue)",
-          "note": "Una delle voci della scheda Cani e gatti"
-        },
-        {
-          "name": "Bombay",
-          "note": "Nero lucido con gli occhi dorati: sembra una piccola pantera"
-        },
-        {
-          "name": "Chocolate Longhair",
-          "note": "Pelo lungo color cioccolato, dove c'è gente"
-        },
-        {
-          "name": "Bullworth Longhair",
-          "note": "A pelo lungo, nella scheda Cani e gatti (gta.wiki)"
-        },
-        {
-          "name": "Mackerel Tabby",
-          "note": "Soriano a righe sottili, nella scheda Cani e gatti (gta.wiki)"
-        },
-        {
-          "name": "American Shorthair",
-          "note": "Il gatto di casa preferito d'America: lo vedi ovunque in Leonida"
-        },
-        {
-          "name": "Cream Longhair",
-          "note": "Gatto a pelo lungo color crema che gira per strade e vicoli"
-        },
-        {
-          "name": "Persiano (Persian)",
-          "note": "Pelo lungo e folto, carattere tranquillo: il gatto dei padroni con gusti di lusso"
-        }
-      ],
-      "gameGroup": "cani-gatti",
-      "menu": false,
-      "menuNote": "Voce generica: nel menu del gioco non c'è, ci sono le singole specie."
     },
     {
       "id": "col-fauna-fenicottero",
@@ -6614,101 +6295,107 @@
     {
       "id": "col-waink-1",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Lawton Co. Paper Mill",
+      "name": "Punto di interesse · Cartiera Lawton Co.",
       "districtId": "dis-mount-kalaga",
       "directions": "Moreau: la cartiera in rovina subito a nord del 247 Gas West Kalaga.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
       "moreSources": [
         "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Lawton Co. Paper Mill"
     },
     {
       "id": "col-waink-2",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Farmer Scrumpy's Apple Orchard",
+      "name": "Punto di interesse · Frutteto di mele Farmer Scrumpy's",
       "districtId": "dis-port-gellhorn",
       "directions": "Manifest Canyon: il frutteto di mele.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Farmer Scrumpy's Apple Orchard"
     },
     {
       "id": "col-waink-3",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Gellhorn Fun Fair",
+      "name": "Punto di interesse · Luna park di Gellhorn",
       "districtId": "dis-port-gellhorn",
       "directions": "Port Gellhorn: la grande ruota panoramica del luna park.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
       "moreSources": [
         "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Gellhorn Fun Fair"
     },
     {
       "id": "col-waink-4",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Belpoint Lighthouse",
+      "name": "Punto di interesse · Faro di Belpoint",
       "districtId": "dis-capri",
       "directions": "Belpoint: il faro.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Belpoint Lighthouse"
     },
     {
       "id": "col-waink-5",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Kalaga Lookout",
+      "name": "Punto di interesse · Punto panoramico Kalaga",
       "districtId": "dis-mount-kalaga",
       "directions": "Mount Kalaga: su una vetta proprio sotto la scritta «Mount» della mappa; segui i graffiti.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
       "moreSources": [
         "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Kalaga Lookout"
     },
     {
       "id": "col-waink-6",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Dock Ring",
+      "name": "Punto di interesse · Ruota sul molo",
       "districtId": "dis-vice-city",
       "directions": "Downtown: l'anello sul molo.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Dock Ring"
     },
     {
       "id": "col-waink-7",
@@ -6724,233 +6411,248 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Grayson Assembly"
     },
     {
       "id": "col-waink-8",
       "categoryId": "cat-waink",
-      "name": "Scultura · Triangler Sculpture",
+      "name": "Scultura · Scultura di TriAngler",
       "districtId": "dis-keys",
       "directions": "Corsair Key: la statua del delfino in acqua vicino alla strada che esce verso ovest.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
       "moreSources": [
         "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Triangler Sculpture"
     },
     {
       "id": "col-waink-9",
       "categoryId": "cat-waink",
-      "name": "Scultura · Pixel Fountain",
+      "name": "Scultura · Fontana pixel",
       "districtId": "dis-vice-city",
       "directions": "Tequesta: la fontana a pixel.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Pixel Fountain"
     },
     {
       "id": "col-waink-10",
       "categoryId": "cat-waink",
-      "name": "Scultura · Neptune Rises",
+      "name": "Scultura · Nettuno s'innalza",
       "districtId": "dis-vice-beach",
       "directions": "Washington Beach: la statua di Nettuno.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Neptune Rises"
     },
     {
       "id": "col-waink-11",
       "categoryId": "cat-waink",
-      "name": "Scultura · Vice Museum of Art Sculpture",
+      "name": "Scultura · Scultura del Vice Museum of Art",
       "districtId": "dis-vice-beach",
       "directions": "Washington Beach: la scultura del Vice Museum of Art.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Vice Museum of Art Sculpture"
     },
     {
       "id": "col-waink-12",
       "categoryId": "cat-waink",
-      "name": "Scultura · Princess Robot Bubblegum Statue",
+      "name": "Scultura · Statua di Princess Robot Bubblegum",
       "districtId": "dis-vice-beach",
       "directions": "Washington Beach: la statua del robot.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Princess Robot Bubblegum Statue"
     },
     {
       "id": "col-waink-13",
       "categoryId": "cat-waink",
-      "name": "Scultura · Monument of Leonidan Supremacy",
+      "name": "Scultura · Monumento alla supremazia della Leonida",
       "districtId": "dis-port-gellhorn",
       "directions": "Manifest Canyon: il monumento.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Monument of Leonidan Supremacy"
     },
     {
       "id": "col-waink-14",
       "categoryId": "cat-waink",
-      "name": "Scultura · Fatal Incursion Plaque",
+      "name": "Scultura · Targa Fatal Incursion",
       "districtId": "dis-keys",
       "directions": "Key Lento: la targa sul mare alla punta sud-ovest.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Fatal Incursion Plaque"
     },
     {
       "id": "col-waink-15",
       "categoryId": "cat-waink",
-      "name": "Scultura · Grassrivers Visitor Center Statue",
+      "name": "Scultura · Statua del Centro visitatori dei Grassrivers",
       "districtId": "dis-keys",
       "directions": "Shoeless Keys: la statua fuori dal Grassrivers Cafe & Deli.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Grassrivers Visitor Center Statue"
     },
     {
       "id": "col-waink-16",
       "categoryId": "cat-waink",
-      "name": "Scultura · Blanco Memorial",
+      "name": "Scultura · Memoriale di Blanco",
       "districtId": "dis-vice-beach",
       "directions": "Salton Memorial Island, sopra Starfish Island: il memoriale.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Sculptures"
-      ]
+      ],
+      "nameEn": "Blanco Memorial"
     },
     {
       "id": "col-waink-17",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Imperial Spanish Ruins",
+      "name": "Curiosità · Rovine imperiali spagnole",
       "districtId": "dis-mount-kalaga",
       "directions": "Mount Kalaga: le rovine in cima alla vetta sud-ovest del parco.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
       "moreSources": [
         "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Imperial Spanish Ruins"
     },
     {
       "id": "col-waink-18",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Big Entrance",
+      "name": "Curiosità · Grande ingresso",
       "districtId": "dis-vice-beach",
       "directions": "Dalton Island: il grande ingresso.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Big Entrance"
     },
     {
       "id": "col-waink-19",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Derelict Spy Vessel",
+      "name": "Curiosità · Relitto di vascello spia",
       "districtId": "dis-keys",
       "directions": "Permit Keys: la nave spia abbandonata sulla punta sud dell'isola a sud-est. Dentro ci sono una pistola Assassin Nipper e un vecchio biglietto.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Derelict Spy Vessel"
     },
     {
       "id": "col-waink-20",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Hovercraft Crash",
+      "name": "Curiosità · Hovercraft distrutto",
       "districtId": "dis-capri",
       "directions": "Sandbars: l'hovercraft schiantato sulla parte nord dell'isola più a sud, a nord di Belpoint.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Hovercraft Crash"
     },
     {
       "id": "col-waink-21",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Wreck of the Meerwunder",
+      "name": "Curiosità · Relitto della Meerwunder",
       "districtId": null,
       "directions": "Featherstone Islands: il grande relitto sul lato nord dell'isola a sud-est.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Wreck of the Meerwunder"
     },
     {
       "id": "col-waink-22",
@@ -6971,82 +6673,87 @@
     {
       "id": "col-waink-24",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Halloween House",
+      "name": "Curiosità · Casa di Halloween",
       "districtId": "dis-capri",
       "directions": "Capri: la casa di Halloween al centro della griglia di sei strade a sud del Tortoise Lake. Scansiona anche l'auto: dà una livrea.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Halloween House"
     },
     {
       "id": "col-waink-25",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Hoffman Observatory",
+      "name": "Punto di interesse · Osservatorio di Hoffman",
       "districtId": "dis-port-gellhorn",
       "directions": "North Kelly County: l'osservatorio in cima alla vetta all'estremità ovest.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Hoffman Observatory"
     },
     {
       "id": "col-waink-26",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Fossilized Prints",
+      "name": "Curiosità · Impronte fossilizzate",
       "districtId": "dis-mount-kalaga",
       "directions": "Moreau, sud-est: le impronte fossili sul fiume a nord-ovest del Taco Bomb West Kalaga.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Fossilized Prints"
     },
     {
       "id": "col-waink-27",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Belville Topiary",
+      "name": "Curiosità · Siepe sagomata di Belville",
       "districtId": "dis-ambrosia",
       "directions": "Belville: la siepe scolpita nel giardino sul retro di una casa a sud-est del campus Cellerica.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Belville Topiary"
     },
     {
       "id": "col-waink-28",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Sky Ride",
+      "name": "Punto di interesse · Corsa tra le nuvole",
       "districtId": null,
       "directions": "Emerald Springs: la seggiovia, visibile guardando a sud dal Black Bear Cafe.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Sky Ride"
     },
     {
       "id": "col-waink-29",
@@ -7062,119 +6769,127 @@
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Selkie Hole"
     },
     {
       "id": "col-waink-30",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Riquezas Keys Radome",
+      "name": "Punto di interesse · Radome di Riquezas Keys",
       "districtId": null,
       "directions": "Riquezas Keys: la grande cupola radar sull'isola grande a sud-ovest.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Riquezas Keys Radome"
     },
     {
       "id": "col-waink-31",
       "categoryId": "cat-waink",
-      "name": "Curiosità · NoFlusher Homestead",
+      "name": "Curiosità · Casa No Sciacquone",
       "districtId": "dis-grassrivers",
       "directions": "Wetman Bay: sull'isola centrale, a est dell'avamposto Fishing Stacks.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "NoFlusher Homestead"
     },
     {
       "id": "col-waink-32",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · St. Lucia Lighthouse",
+      "name": "Punto di interesse · Faro di Santa Lucia",
       "districtId": null,
       "directions": "Little Hardin Island: il faro sulla punta nord.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "St. Lucia Lighthouse"
     },
     {
       "id": "col-waink-33",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Unidentified Building",
+      "name": "Punto di interesse · Edificio non identificato",
       "districtId": null,
       "directions": "Isoletta sabbiosa a sud di Little Hardin Island: l'ingresso recintato di un bunker.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Unidentified Building"
     },
     {
       "id": "col-waink-34",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Bobcat Key Experimental Home",
+      "name": "Punto di interesse · Casa sperimentale a Bobcat Key",
       "districtId": null,
       "directions": "Bobcat Key: la cupola in acqua sulla curva di terra a sud, quasi sotto la «B» del nome sulla mappa.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Landmarks"
-      ]
+      ],
+      "nameEn": "Bobcat Key Experimental Home"
     },
     {
       "id": "col-waink-35",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Fingerpost",
+      "name": "Curiosità · Cartello direzionale",
       "districtId": "dis-keys",
       "directions": "Permit Keys, isola centrale: il cartello che indica Liberty City, tra gli alberi nella parte sabbiosa a nord.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Fingerpost"
     },
     {
       "id": "col-waink-36",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Beach Party Site",
+      "name": "Curiosità · Area della festa in spiaggia",
       "districtId": "dis-keys",
       "directions": "Permit Keys, isola centrale: il resto della festa in spiaggia, a nord-est del cartello per Liberty City.",
       "status": "verificato",
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "sourceUrl": "https://www.thebiglead.com/gta-6-collectibles-guide-cards-styles-meteorite-chunks-landmark-scans/",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Curiosities"
-      ]
+      ],
+      "nameEn": "Beach Party Site"
     },
     {
       "id": "col-meteoriti-1",
@@ -17984,7 +17699,7 @@
     {
       "id": "col-waink-37",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Old Goliath",
+      "name": "Punto di interesse · Vecchio Golia",
       "districtId": "dis-ambrosia",
       "directions": "Ambrosia, nord-ovest: l'albero gigante all'angolo tra Magnolia Rd e Sycamore Ave.",
       "status": "da verificare",
@@ -17992,24 +17707,26 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Old Goliath"
     },
     {
       "id": "col-waink-38",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Vice City Sign",
+      "name": "Punto di interesse · Insegna di Vice City",
       "directions": "West Vice-Dale County: la grande scritta Vice City tra il Three Toe Lake e il VCIA.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Vice City Sign"
     },
     {
       "id": "col-waink-39",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Bonanza Giant",
+      "name": "Punto di interesse · Gigante di Bonanza",
       "districtId": "dis-mount-kalaga",
       "directions": "Bonanza, sud: la grande statua di legno in mezzo al bosco, su una collina.",
       "status": "da verificare",
@@ -18017,12 +17734,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Bonanza Giant"
     },
     {
       "id": "col-waink-40",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · IAA's Friends of Freedom",
+      "name": "Punto di interesse · Amici della libertà dell'IAA",
       "districtId": "dis-vice-city",
       "directions": "Downtown, centro: la dedica sul muro accanto ai nomi dei Paesi, nel parchetto dell'IAA's Friends of Freedom.",
       "status": "da verificare",
@@ -18030,7 +17748,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "IAA's Friends of Freedom"
     },
     {
       "id": "col-waink-41",
@@ -18043,12 +17762,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "nameEn": "Thicc Herbie"
     },
     {
       "id": "col-waink-42",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Downtown Periscope",
+      "name": "Punto di interesse · Periscopio di Downtown",
       "districtId": "dis-vice-city",
       "directions": "Downtown, sud-est: la cima dell'alta torre panoramica nel parco all'angolo tra Mariner's Hwy e Catalan Blvd (scansiona dal piano terra).",
       "status": "verificato",
@@ -18056,15 +17776,16 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "moreSources": [
         "https://www.pushsquare.com/guides/gta-6-waink-landmark-locations"
-      ]
+      ],
+      "nameEn": "Downtown Periscope"
     },
     {
       "id": "col-waink-43",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Pelican Valley Observation Tower",
+      "name": "Punto di interesse · Torre di osservazione di Pelican Valley",
       "districtId": "dis-grassrivers",
       "directions": "Grassrivers, est: la torre d'osservazione lungo Sweetbay Rd, da scansionare dalla passerella che sale.",
       "status": "da verificare",
@@ -18072,12 +17793,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Pelican Valley Observation Tower"
     },
     {
       "id": "col-waink-44",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Outlaw's Cabin",
+      "name": "Punto di interesse · Baracca dei fuorilegge",
       "districtId": "dis-mount-kalaga",
       "directions": "Moreau, centro: la casa che crolla in una traversa di Rockledge Rd, in montagna.",
       "status": "da verificare",
@@ -18085,12 +17807,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Outlaw's Cabin"
     },
     {
       "id": "col-waink-45",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Grayson Cairns",
+      "name": "Punto di interesse · Tumulo di Grayson",
       "districtId": "dis-mount-kalaga",
       "directions": "Mount Kalaga: la pila di sassi in cima alla collina tra quattro strade secondarie.",
       "status": "da verificare",
@@ -18098,12 +17821,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Grayson Cairns"
     },
     {
       "id": "col-waink-46",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Wild Hog Point Radar Base",
+      "name": "Punto di interesse · Base radar di Wild Hog Point",
       "districtId": "dis-port-gellhorn",
       "directions": "Wild Hog Point: la cupola in cima alla torre radar vicino all'aeroporto.",
       "status": "da verificare",
@@ -18111,27 +17835,29 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Wild Hog Point Radar Base"
     },
     {
       "id": "col-waink-47",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Howe Dairy Farm's Big Udder",
+      "name": "Punto di interesse · La grande mammella della fattoria Howe Dairy",
       "directions": "Emerald Springs, nord-ovest: il grande silo dipinto come una mucca nella Howe Dairy Farm, accanto alla CR 62.",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "moreSources": [
         "https://www.pushsquare.com/guides/gta-6-waink-landmark-locations"
-      ]
+      ],
+      "nameEn": "Howe Dairy Farm's Big Udder"
     },
     {
       "id": "col-waink-48",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Badger R&D Tower",
+      "name": "Punto di interesse · Torre dell'Ufficio ricerca e sviluppo Badger",
       "districtId": "dis-keys",
       "directions": "Key Lento, centro-ovest: la grande torre di cemento.",
       "status": "da verificare",
@@ -18139,7 +17865,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Badger R&D Tower"
     },
     {
       "id": "col-waink-49",
@@ -18152,22 +17879,24 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "nameEn": "Aqua Stadium"
     },
     {
       "id": "col-waink-50",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Tucker's Citrus Farms Water Tower",
+      "name": "Punto di interesse · Torre dell'acqua delle Tucker's Citrus Farms",
       "directions": "Emerald Springs, nord: il serbatoio dell'acqua, da scansionare dal basso dentro Tucker's Citrus Farms.",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "moreSources": [
         "https://www.pushsquare.com/guides/gta-6-waink-landmark-locations"
-      ]
+      ],
+      "nameEn": "Tucker's Citrus Farms Water Tower"
     },
     {
       "id": "col-waink-51",
@@ -18180,7 +17909,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "nameEn": "Sahara Arena"
     },
     {
       "id": "col-waink-52",
@@ -18193,12 +17923,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "nameEn": "Fleeca Field"
     },
     {
       "id": "col-waink-53",
       "categoryId": "cat-waink",
-      "name": "Punto di interesse · Tallaloko Amphitheater",
+      "name": "Punto di interesse · Anfiteatro di Tallaloko",
       "districtId": "dis-mount-kalaga",
       "directions": "Mount Kalaga, est: l'edificio centrale con la campana tra le rovine dell'anfiteatro.",
       "status": "da verificare",
@@ -18206,7 +17937,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Tallaloko Amphitheater"
     },
     {
       "id": "col-waink-54",
@@ -18219,12 +17951,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Landmarks",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "nameEn": "Courtland Park Stadium"
     },
     {
       "id": "col-waink-55",
       "categoryId": "cat-waink",
-      "name": "Scultura · Leonida Snow",
+      "name": "Scultura · Neve della Leonida",
       "districtId": "dis-vice-city",
       "directions": "Downtown, sud-est: la scultura nel parco all'angolo tra Mariner's Hwy e Catalan Blvd.",
       "status": "da verificare",
@@ -18232,12 +17965,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Leonida Snow"
     },
     {
       "id": "col-waink-56",
       "categoryId": "cat-waink",
-      "name": "Scultura · Gimme All Your Oil",
+      "name": "Scultura · Dammi tutta la benzina che hai",
       "districtId": "dis-vice-city",
       "directions": "Decor District, sud: la grande pistola puntata sul murale a terra, su Catalan Blvd a sud-est della gioielleria Blanc & Giroux.",
       "status": "verificato",
@@ -18245,15 +17979,16 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "moreSources": [
         "https://www.pushsquare.com/guides/gta-6-waink-sculpture-locations"
-      ]
+      ],
+      "nameEn": "Gimme All Your Oil"
     },
     {
       "id": "col-waink-57",
       "categoryId": "cat-waink",
-      "name": "Scultura · Flam Gummies",
+      "name": "Scultura · Orsetti gommosi FLAM",
       "districtId": "dis-vice-city",
       "directions": "Bayside: gli orsetti galleggianti nell'acqua appena fuori dalla Panos Plaza.",
       "status": "da verificare",
@@ -18261,12 +17996,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Flam Gummies"
     },
     {
       "id": "col-waink-58",
       "categoryId": "cat-waink",
-      "name": "Scultura · Junkyard T-Rex",
+      "name": "Scultura · T-Rex della discarica",
       "districtId": "dis-mount-kalaga",
       "directions": "Mount Kalaga, nord-est: il dinosauro fatto di coprimozzi in una traversa di Sassafrass Rd, a nord del Kalaga Reservoir. Attenzione agli hippie della zona.",
       "status": "verificato",
@@ -18274,15 +18010,16 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "moreSources": [
         "https://www.pushsquare.com/guides/gta-6-waink-sculpture-locations"
-      ]
+      ],
+      "nameEn": "Junkyard T-Rex"
     },
     {
       "id": "col-waink-59",
       "categoryId": "cat-waink",
-      "name": "Scultura · Chariot to Valhalla",
+      "name": "Scultura · Carro per il Valhalla",
       "districtId": "dis-mount-kalaga",
       "directions": "South West Lummox County: la scultura commemorativa a lato di Rockledge Rd.",
       "status": "da verificare",
@@ -18290,12 +18027,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Chariot to Valhalla"
     },
     {
       "id": "col-waink-60",
       "categoryId": "cat-waink",
-      "name": "Scultura · Monument of Leonida",
+      "name": "Scultura · Monumento della Leonida",
       "districtId": "dis-port-gellhorn",
       "directions": "Gellhorn, nord: la colonna sul ciglio della scogliera nel bosco.",
       "status": "da verificare",
@@ -18303,12 +18041,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Monument of Leonida"
     },
     {
       "id": "col-waink-61",
       "categoryId": "cat-waink",
-      "name": "Scultura · Mother Rushwood",
+      "name": "Scultura · Madre Rushwood",
       "districtId": "dis-mount-kalaga",
       "directions": "Millport, nord-est: la statua di legno all'angolo tra Tallaloko Lake Rd e il piazzale dei container.",
       "status": "da verificare",
@@ -18316,12 +18055,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Mother Rushwood"
     },
     {
       "id": "col-waink-62",
       "categoryId": "cat-waink",
-      "name": "Scultura · Large Lure",
+      "name": "Scultura · Esca grande",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, punta sud: la grande esca da pesca nel parco su Thompson Ave, subito a sud di Lucciano's.",
       "status": "verificato",
@@ -18329,15 +18069,16 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-11-28",
       "moreSources": [
         "https://www.pushsquare.com/guides/gta-6-waink-sculpture-locations"
-      ]
+      ],
+      "nameEn": "Large Lure"
     },
     {
       "id": "col-waink-63",
       "categoryId": "cat-waink",
-      "name": "Scultura · Catalan Blvd Garden",
+      "name": "Scultura · Giardino di Catalan Blvd",
       "districtId": "dis-vice-city",
       "directions": "Bayside: la mano con un uccellino sul dito, nel parco sul lungomare.",
       "status": "da verificare",
@@ -18345,12 +18086,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Catalan Blvd Garden"
     },
     {
       "id": "col-waink-64",
       "categoryId": "cat-waink",
-      "name": "Scultura · Colossus",
+      "name": "Scultura · Colosso",
       "districtId": "dis-vice-city",
       "directions": "Peacock Bay: la statua di bronzo che sembra una roccia che cresce, all'angolo tra Marina Vista Cir e South Vice Ave.",
       "status": "da verificare",
@@ -18358,12 +18100,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Colossus"
     },
     {
       "id": "col-waink-65",
       "categoryId": "cat-waink",
-      "name": "Scultura · Buckskin Swamp Totem",
+      "name": "Scultura · Totem della Palude Buckskin",
       "districtId": "dis-grassrivers",
       "directions": "Buckskin Swamp: il totem piantato a terra dietro la targa, su un isolotto della palude.",
       "status": "da verificare",
@@ -18371,12 +18114,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Buckskin Swamp Totem"
     },
     {
       "id": "col-waink-66",
       "categoryId": "cat-waink",
-      "name": "Scultura · Thrillbilly Mascot",
+      "name": "Scultura · Mascotte Thrillbilly",
       "districtId": "dis-port-gellhorn",
       "directions": "Frogswater, ovest: l'omino fatto di pneumatici accanto alla pista Thrillbilly.",
       "status": "da verificare",
@@ -18384,12 +18128,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Thrillbilly Mascot"
     },
     {
       "id": "col-waink-67",
       "categoryId": "cat-waink",
-      "name": "Scultura · The Grand Turkey of Capri",
+      "name": "Scultura · Il Grande tacchino di Capri",
       "districtId": "dis-capri",
       "directions": "Capri, est: la statua del tacchino al centro del parco sul lungomare.",
       "status": "da verificare",
@@ -18397,7 +18142,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Sculptures",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "The Grand Turkey of Capri"
     },
     {
       "id": "col-waink-68",
@@ -18413,12 +18159,13 @@
       "updatedAt": "2026-11-19",
       "moreSources": [
         "https://www.pushsquare.com/guides/gta-6-waink-sculpture-locations"
-      ]
+      ],
+      "nameEn": "The Wonder Whale"
     },
     {
       "id": "col-waink-69",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Anti Sugar Residence",
+      "name": "Curiosità · Residenza anti-zucchero",
       "districtId": "dis-ambrosia",
       "directions": "Ambrosia, ovest: la casa isolata in mezzo alla zona dei cantieri fuori città.",
       "status": "da verificare",
@@ -18426,36 +18173,39 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Anti Sugar Residence"
     },
     {
       "id": "col-waink-70",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Camp Moonflower",
+      "name": "Curiosità · Campeggio Moonflower",
       "directions": "Emerald Springs Dr: il cartello di Camp Moonflower tra Emerald Springs e Buckskin Swamp.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Camp Moonflower"
     },
     {
       "id": "col-waink-71",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Dead Sharks",
+      "name": "Curiosità · Squali morti",
       "directions": "Wetman Bay: il gruppo di squali morti sulla costa di un'isola lunga.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Dead Sharks"
     },
     {
       "id": "col-waink-72",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Fairy Lane",
+      "name": "Curiosità · Vicolo delle fate",
       "districtId": "dis-mount-kalaga",
       "directions": "South West Lummox County: la casetta delle fate rossa con le porte aperte, a metà strada tra i due archi nel bosco.",
       "status": "da verificare",
@@ -18463,12 +18213,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Fairy Lane"
     },
     {
       "id": "col-waink-73",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Mermaid Display",
+      "name": "Curiosità · Espositore della sirena",
       "districtId": "dis-vice-city",
       "directions": "Catalan Key, moli: la sirena e l'«umanatee» nella vasca in una stanza sul retro di un magazzino, nella zona di carico del Vice City Oceanarium.",
       "status": "da verificare",
@@ -18476,12 +18227,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Mermaid Display"
     },
     {
       "id": "col-waink-74",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Intriguing Substance",
+      "name": "Curiosità · Sostanza intrigante",
       "districtId": "dis-mount-kalaga",
       "directions": "East Lummox County, sud: la melma verde che cola dal muro sotto la scala dell'accesso alle fogne.",
       "status": "da verificare",
@@ -18489,12 +18241,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Intriguing Substance"
     },
     {
       "id": "col-waink-75",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Christmas House",
+      "name": "Curiosità · Casa natalizia",
       "districtId": "dis-keys",
       "directions": "Key Lento, centro: la casa addobbata da cima a fondo per Natale.",
       "status": "da verificare",
@@ -18502,7 +18255,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Christmas House"
     },
     {
       "id": "col-waink-76",
@@ -18515,24 +18269,26 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-19",
+      "nameEn": "Dino Golf"
     },
     {
       "id": "col-waink-77",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Deserted Home",
+      "name": "Curiosità · Casa abbandonata",
       "directions": "Emerald Springs, sud-ovest: la casa abbandonata coperta di foglie vicino alla palude.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Deserted Home"
     },
     {
       "id": "col-waink-78",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Lovers Lookout",
+      "name": "Curiosità · Belvedere degli innamorati",
       "districtId": "dis-mount-kalaga",
       "directions": "Mount Kalaga, sud-ovest: l'arco di legno sul ciglio della scogliera nel bosco.",
       "status": "da verificare",
@@ -18540,12 +18296,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Lovers Lookout"
     },
     {
       "id": "col-waink-79",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Pet Cemetery",
+      "name": "Curiosità · Cimitero per animali",
       "districtId": "dis-mount-kalaga",
       "directions": "Grayson, sud: le lapidi del piccolo cimitero vicino alla SR-73.",
       "status": "da verificare",
@@ -18553,12 +18310,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Pet Cemetery"
     },
     {
       "id": "col-waink-80",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Desert Island Piano",
+      "name": "Curiosità · Pianoforte sull'isola deserta",
       "districtId": "dis-keys",
       "directions": "Shoeless Keys, estremo ovest: il pianoforte al centro dell'isoletta.",
       "status": "da verificare",
@@ -18566,12 +18324,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Desert Island Piano"
     },
     {
       "id": "col-waink-81",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Promotional Sand Vehicles",
+      "name": "Curiosità · Veicoli di sabbia promozionali",
       "districtId": "dis-vice-beach",
       "directions": "Ocean Beach, spiaggia est: le auto fatte di sabbia.",
       "status": "da verificare",
@@ -18579,12 +18338,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Promotional Sand Vehicles"
     },
     {
       "id": "col-waink-82",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Abismo Key Carcass",
+      "name": "Curiosità · Carcassa di Abismo Key",
       "districtId": "dis-keys",
       "directions": "Abismo Key, costa sud: la carcassa di una strana creatura.",
       "status": "da verificare",
@@ -18592,24 +18352,26 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Abismo Key Carcass"
     },
     {
       "id": "col-waink-83",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Wetman Bay Carcass",
+      "name": "Curiosità · Carcassa di Wetman Bay",
       "directions": "Wetman Bay: la carcassa di una strana creatura sulla costa sud di un'isola centrale.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Wetman Bay Carcass"
     },
     {
       "id": "col-waink-84",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Goose Key Carcass",
+      "name": "Curiosità · Carcassa di Goose Key",
       "districtId": "dis-keys",
       "directions": "Mile Zero Air Station, costa nord: la carcassa di una strana creatura.",
       "status": "da verificare",
@@ -18617,12 +18379,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Goose Key Carcass"
     },
     {
       "id": "col-waink-85",
       "categoryId": "cat-waink",
-      "name": "Curiosità · C0-B8 Engine",
+      "name": "Curiosità · Motore di C0-B8",
       "districtId": "dis-mount-kalaga",
       "directions": "Moreau, montagne a ovest: il motore sepolto del razzo C0-B8, vicino alla MacAlister Gold Mine.",
       "status": "da verificare",
@@ -18630,36 +18393,39 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "C0-B8 Engine"
     },
     {
       "id": "col-waink-86",
       "categoryId": "cat-waink",
-      "name": "Curiosità · C0-B8 Debris",
+      "name": "Curiosità · Detriti di C0-B8",
       "directions": "Featherstone Islands: i rottami sepolti del razzo C0-B8 al centro di un'isoletta.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "C0-B8 Debris"
     },
     {
       "id": "col-waink-87",
       "categoryId": "cat-waink",
-      "name": "Curiosità · C0-B8 Fairing",
+      "name": "Curiosità · Carenatura di C0-B8",
       "directions": "Featherstone Islands: la carenatura sepolta del razzo C0-B8 sulla costa ovest della grande isola orientale.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "C0-B8 Fairing"
     },
     {
       "id": "col-waink-88",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Spaceship House",
+      "name": "Curiosità · Casa con navicella spaziale",
       "districtId": "dis-ambrosia",
       "directions": "Ambrosia, ovest: il modulo lunare sul tetto della casa all'angolo tra Maple Ln e Cedar St.",
       "status": "da verificare",
@@ -18667,12 +18433,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Spaceship House"
     },
     {
       "id": "col-waink-89",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Vibrant Pond",
+      "name": "Curiosità · Laghetto sgargiante",
       "districtId": "dis-grassrivers",
       "directions": "Gullet Marsh: il cartello di avviso sul bordo del lago con i pesci morti, sull'isola più a sud.",
       "status": "da verificare",
@@ -18680,12 +18447,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Vibrant Pond"
     },
     {
       "id": "col-waink-90",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Unidentified Animal Pen (UAP)",
+      "name": "Curiosità · Recinto Animali Non Identificati (RANI)",
       "districtId": "dis-grassrivers",
       "directions": "Watson Bay, nord: la stalla a forma di UFO nel giardino di una casa azzurra su Kingston Rd.",
       "status": "da verificare",
@@ -18693,12 +18461,13 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Unidentified Animal Pen (UAP)"
     },
     {
       "id": "col-waink-91",
       "categoryId": "cat-waink",
-      "name": "Curiosità · Plunge Masters Deep Sea Chalet",
+      "name": "Curiosità · Chalet dei signori del carpiato abissale inabissato",
       "districtId": "dis-keys",
       "directions": "Key Lento, sud: il murale sul fianco del centro immersioni Plunge-Masters.",
       "status": "da verificare",
@@ -18706,7 +18475,8 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Curiosities",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-11-28",
+      "nameEn": "Plunge Masters Deep Sea Chalet"
     },
     {
       "id": "col-waink-92",

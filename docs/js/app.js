@@ -105,7 +105,7 @@ const views = {
   '/mondo/:id?': (p, q) => editoriale.renderMondo(p, q),
   '/trofei': (p, q) => trofei.render(p, q),
   '/sfide/:id?': (p) => sfide.render(p),
-  '/progressi/:id?/:cat?': (p) => progressi.render(p),
+  '/progressi/:id?/:cat?': (p, q) => progressi.render(p, q),
   '/collezionabili': collezionabili.render,
   '/personaggi/:id?': (p, q) => editoriale.renderPersonaggi(p, q),
   '/cultura/:id?': (p, q) => editoriale.renderCultura(p, q),
@@ -175,7 +175,7 @@ function render(match, { dir, refresh } = {}) {
   // Il pallino porta alla Banda: lì si vedono gli avvisi (prima si cancellavano senza mostrarli, Mike 28/11) e diventano «visti»;
   // restano sulla pagina finché non vai altrove o li chiudi
   if (match.path === '/banda' || match.path === '/scatti') avvisi.seen(); else avvisi.forget();
-  if (match.path === '/collezionabili') { router.go(progressi.routeForCategory(match.query?.cat), { replace: true }); return; }
+  if (match.path === '/collezionabili') { router.go((match.query?.apri && progressi.routeForItem(match.query.apri)) || progressi.routeForCategory(match.query?.cat), { replace: true }); return; }
   if (!refresh) { trackPos(); closeSheet(); }
   currentRender = () => render(router.parse() || match, { refresh: true });
   const out = match.route.handler(match.params, match.query);
