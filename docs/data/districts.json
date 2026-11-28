@@ -725,7 +725,7 @@
           "id": "poi-vice-city-pawn",
           "name": "Vice City Pawn",
           "kind": "Banco dei pegni",
-          "description": "Banco dei pegni di Crosstown, rapinabile dal capitolo 2: bottino 4.500–12.000 $. Sfonda le vetrine e svuota la cassaforte nel retro.",
+          "description": "Banco dei pegni di Crosstown, rapinabile dal capitolo 2: bottino 4.500–12.000 $. Sfonda le vetrine e svuota la cassaforte nel retro. Sulla mappa è anche uno dei 4 banchi dei pegni segnati tra i ricettatori (icona verde): come tutti i banchi compra carte doppie, dobloni (200 $ l'uno) e meteoriti; quanto paga per ogni merce lo vedi passando sopra l'icona.",
           "characterIds": [],
           "status": "da verificare",
           "source": "community",
@@ -736,7 +736,11 @@
             93
           ],
           "spoilerLevel": 2,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-28",
+          "moreSources": [
+            "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
+            "https://www.gtabase.com/gta-6/map/?feature=fence"
+          ]
         },
         {
           "id": "poi-baller-dealership",
@@ -1279,7 +1283,10 @@
           "sourceUrl": "https://gtadb.org/map/?v=6&l=L1009",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-07"
+          "updatedAt": "2026-11-28",
+          "menu": false,
+          "duplicateOf": "poi-smash-pawn-city",
+          "menuNote": "Doppione del banco dei pegni di Salton (Pawn City): stesso punto sulla mappa."
         },
         {
           "id": "poi-marco-wholesale-footwear",
@@ -3490,14 +3497,23 @@
           "id": "poi-smash-pawn-city",
           "name": "Pawn City",
           "kind": "Banco dei pegni (rapina)",
-          "description": "Vice City, vicino all'aeroporto. Banco dei pegni rapinabile dalla metà del capitolo 2: sfonda le vetrine e svuota la cassaforte nel retro, bottino 1.000–10.000 $. Sicurezza bassa. Compra anche carte, dobloni e meteoriti (350 $).",
+          "description": "Salton, Vice City, vicino all'aeroporto (sulla mappa dei ricettatori è il «Salton Pawn Shop»). Banco dei pegni rapinabile dalla metà del capitolo 2: sfonda le vetrine e svuota la cassaforte nel retro, bottino 1.000–10.000 $. Sicurezza bassa. Sulla mappa è anche uno dei 4 banchi dei pegni segnati tra i ricettatori (icona verde): come tutti i banchi compra carte doppie, dobloni (200 $ l'uno) e meteoriti; quanto paga per ogni merce lo vedi passando sopra l'icona.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-28",
+          "xy": [
+            2887,
+            -872
+          ],
+          "moreSources": [
+            "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
+            "https://www.gtabase.com/gta-6/map/?feature=fence",
+            "https://gtadb.org/map/?v=6&l=L1009"
+          ]
         },
         {
           "id": "poi-smash-icegem-diamonds-watches",
@@ -3620,14 +3636,22 @@
           "id": "poi-smash-pawn-stash",
           "name": "Pawn Stash",
           "kind": "Banco dei pegni (rapina)",
-          "description": "Vice City, quartieri nord. Banco dei pegni rapinabile dalla metà del capitolo 2: sfonda le vetrine e svuota la cassaforte nel retro, bottino 4.500–12.000 $. Sicurezza bassa. Compra anche carte, dobloni e meteoriti (350 $).",
+          "description": "La Perle, Vice City (sulla mappa dei ricettatori è il «La Perle Pawn Shop»). Banco dei pegni rapinabile dalla metà del capitolo 2: sfonda le vetrine e svuota la cassaforte nel retro, bottino 4.500–12.000 $. Sicurezza bassa. Sulla mappa è anche uno dei 4 banchi dei pegni segnati tra i ricettatori (icona verde): come tutti i banchi compra carte doppie, dobloni (200 $ l'uno) e meteoriti; quanto paga per ogni merce lo vedi passando sopra l'icona.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-28",
+          "xy": [
+            3357,
+            355
+          ],
+          "moreSources": [
+            "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
+            "https://www.gtabase.com/gta-6/map/?feature=fence"
+          ]
         },
         {
           "id": "poi-smash-blanc-giroux",
@@ -5805,6 +5829,31 @@
           "spoilerLevel": 0,
           "example": false,
           "updatedAt": "2026-11-23"
+        },
+        {
+          "id": "poi-ricettatore-kenton",
+          "name": "Ricettatore: Kenton",
+          "kind": "Ricettatore",
+          "description": "A Key Lento, al negozio di immersioni di Kenton Rees sulla spiaggia. Non compra droga né gioielli: compra i tesori dei relitti che ti segna, i dobloni (400 $ l'uno, il doppio dei banchi dei pegni) e i frammenti di meteorite. Lo conosci nel capitolo 1; dopo il capitolo sparisce per un po' e torna tra il capitolo 2 e il 3. Sulla mappa ha l'icona verde con le iniziali.",
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
+          "image": null,
+          "xy": [
+            2585,
+            -3847
+          ],
+          "spoilerLevel": 1,
+          "example": false,
+          "updatedAt": "2026-11-28",
+          "moreSources": [
+            "https://www.gtabase.com/gta-6/map/?feature=fence",
+            "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
+            "https://gta.wiki/w/Kenton_Rees"
+          ],
+          "characterIds": [
+            "chr-kenton-rees"
+          ]
         }
       ],
       "activityIds": [
@@ -7574,6 +7623,29 @@
           "moreSources": [
             "https://gta.wiki/w/Wyman%27s_World"
           ]
+        },
+        {
+          "id": "poi-ricettatore-pete",
+          "name": "Ricettatore: Pete",
+          "kind": "Ricettatore",
+          "description": "Nella parte ovest di Port Gellhorn, verso la Draper Bay. Pete compare tra i 14 ricettatori della mappa, ma le guide non dicono ancora cosa compra né da quando: passa sopra l'icona verde con le iniziali per vedere quanto paga per ogni merce.",
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
+          "image": null,
+          "xy": [
+            -436,
+            1440
+          ],
+          "spoilerLevel": 4,
+          "example": false,
+          "updatedAt": "2026-11-28",
+          "moreSources": [
+            "https://www.gtabase.com/gta-6/map/?feature=fence"
+          ],
+          "characterIds": [
+            "chr-pilot-pete"
+          ]
         }
       ],
       "activityIds": [],
@@ -8664,6 +8736,31 @@
           "spoilerLevel": 0,
           "example": false,
           "updatedAt": "2026-11-23"
+        },
+        {
+          "id": "poi-ricettatore-killtelligence",
+          "name": "Ricettatore: Killtelligence Provisions",
+          "kind": "Ricettatore",
+          "description": "La baita di caccia di Bret Vogel vicino al Mount Kalaga, in Lummox County: qui Jason porta le carcasse degli animali e Bret le compra (c'è anche il punto di consegna aperto 24 ore su 24). Paga secondo lo stato dell'animale: un colpo solo alla testa o al cuore vale di più. Si apre dopo la prima caccia con Bret, nella seconda metà del capitolo 2. Sulla mappa ha l'icona verde.",
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
+          "image": null,
+          "xy": [
+            2088,
+            3632
+          ],
+          "spoilerLevel": 2,
+          "example": false,
+          "updatedAt": "2026-11-28",
+          "moreSources": [
+            "https://www.gtabase.com/gta-6/map/?feature=fence",
+            "https://gta.wiki/w/Killtelligence_Provisions",
+            "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/"
+          ],
+          "characterIds": [
+            "chr-bret-vogel"
+          ]
         }
       ],
       "activityIds": [
@@ -10484,14 +10581,22 @@
           "id": "poi-smash-hamlet-pawn",
           "name": "Hamlet Pawn",
           "kind": "Banco dei pegni (rapina)",
-          "description": "Banco dei pegni a Hamlet. Sfonda le vetrine e svuota la cassaforte nel retro: bottino 4.500–12.000 $.",
+          "description": "Banco dei pegni a Hamlet. Sfonda le vetrine e svuota la cassaforte nel retro: bottino 4.500–12.000 $. Sulla mappa è anche uno dei 4 banchi dei pegni segnati tra i ricettatori (icona verde): come tutti i banchi compra carte doppie, dobloni (200 $ l'uno) e meteoriti; quanto paga per ogni merce lo vedi passando sopra l'icona.",
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-28",
+          "xy": [
+            2263,
+            -2654
+          ],
+          "moreSources": [
+            "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
+            "https://www.gtabase.com/gta-6/map/?feature=fence"
+          ]
         },
         {
           "id": "poi-pns-hamlet",
