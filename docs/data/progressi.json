@@ -565,7 +565,8 @@
                 "prefix": "Punto di interesse"
               },
               "emoji": "📍",
-              "desc": "Punti di interesse trovati in Leonida e scansionati con l'app WAiNK."
+              "desc": "Punti di interesse trovati in Leonida e scansionati con l'app WAiNK.",
+              "tally": "prog:n:waink:punto-di-interesse"
             },
             {
               "name": "Curiosità",
@@ -576,7 +577,8 @@
                 "prefix": "Curiosità"
               },
               "emoji": "🧐",
-              "desc": "Curiosità trovate in Leonida e scansionate con l'app WAiNK."
+              "desc": "Curiosità trovate in Leonida e scansionate con l'app WAiNK.",
+              "tally": "prog:n:waink:curiosita"
             },
             {
               "name": "Sculture",
@@ -587,7 +589,8 @@
                 "prefix": "Scultura"
               },
               "emoji": "🗿",
-              "desc": "Sculture trovate in Leonida e scansionate con l'app WAiNK."
+              "desc": "Sculture trovate in Leonida e scansionate con l'app WAiNK.",
+              "tally": "prog:n:waink:scultura"
             },
             {
               "name": "Cartelloni PeeWee",
@@ -598,7 +601,8 @@
                 "prefix": "Cartellone PeeWee"
               },
               "emoji": "🪧",
-              "desc": "I cartelloni pubblicitari di PeeWee: pochi, e ben nascosti in piena vista."
+              "desc": "I cartelloni pubblicitari di PeeWee: pochi, e ben nascosti in piena vista.",
+              "tally": "prog:n:waink:cartellone-peewee"
             },
             {
               "name": "Tag No Flusher",
@@ -609,7 +613,8 @@
                 "prefix": "Tag No Flusher"
               },
               "emoji": "🖍️",
-              "desc": "Tag colorati dipinti sul marciapiede nelle strade di Vice Beach, da scansionare con WAiNK. I volantini «No Flusher» dei bagni sono un'altra cosa e non contano."
+              "desc": "Tag colorati dipinti sul marciapiede nelle strade di Vice Beach, da scansionare con WAiNK. I volantini «No Flusher» dei bagni sono un'altra cosa e non contano.",
+              "tally": "prog:n:waink:tag-no-flusher"
             }
           ],
           "trophies": [

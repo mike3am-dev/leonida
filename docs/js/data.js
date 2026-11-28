@@ -53,6 +53,8 @@ export async function loadAll() {
   db.luoghi = (raw.luoghi.items || []).map((l) => ({ ...l, id: 'luogo-' + l.slug, name: l.name, status: /Confermato/.test((l.badges || []).join(' ')) ? 'verificato' : 'da-verificare', source: 'community', spoilerLevel: 0, example: false }));
   db.teorie = (raw.teorie?.items || []).map((t) => ({ ...t, verdict: t.status, status: 'da verificare' }));
   db.guide = (raw.luoghi.guides || []).map((g) => ({ ...g, id: 'guida-' + g.slug, status: 'da-verificare', source: 'community', spoilerLevel: 0, example: false }));
+  // i punti segnati `menu: false` (doppioni, voci che il gioco non ha) non vanno sulla Mappa né negli elenchi dei luoghi (caccia 16)
+  db.districts.forEach((d) => { if (d.pois) d.pois = d.pois.filter((x) => x.menu !== false); });
   db.pois = db.districts.flatMap((d) => (d.pois || []).map((p) => ({ ...p, districtId: d.id, status: p.status || d.status, source: p.source || d.source, spoilerLevel: p.spoilerLevel ?? 0, example: p.example ?? d.example })));
 
   db.meccaniche = raw.meccaniche?.items || [];
