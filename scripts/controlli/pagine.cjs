@@ -21,7 +21,8 @@ while (queue.length && seen.size < MAX) {
     for (const re of [/\bundefined\b/, /\bNaN\b/, /\[object Object\]/, /\bnull\b/, /\$\{/, /Infinity/]) { const m = re.exec(t); if (m) bad.push(m[0] + ' → «' + t.slice(Math.max(0, m.index - 50), m.index + 40).replace(/\s+/g, ' ') + '»'); }
     const links = [...app.querySelectorAll('a[href^="#/"]')].map((a) => a.getAttribute('href'));
     const empty = t.trim().length < 40;
-    const notFound = /non trovat|non esiste|pagina non/i.test(t.slice(0, 300));
+    // solo le frasi di una pagina che manca davvero; «non esiste» da solo compariva nel titolo di una notizia (falso allarme fisso fino al 28/11)
+    const notFound = /(pagina|scheda|voce|missione|contenuto|elemento)\s+non\s+(trovat|esiste|disponibil)|^\s*non trovat/i.test(t.slice(0, 300));
     // parole doppie tipo «Capitolo 1 · Capitolo 1»
     const dup = /(Capitolo \d)[ ·:]+\1/i.exec(t);
     return { bad, links, empty, notFound, dup: dup ? dup[0] : '', len: t.length, title: document.title };

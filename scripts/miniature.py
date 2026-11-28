@@ -65,11 +65,29 @@ for x in L('luoghi.json'):
     if (x.get('hero') or {}).get('local'): news.add(x['hero']['local'])
 news.update(re.findall(r"assets/img/[^'\"`)]+", open(D + 'js/views/novita.js').read()))
 medium |= news; large |= news
+# Taglie che il codice chiede e che prima non si creavano mai (23 richieste a vuoto a ogni giro di controllo, 28/11):
+# foto delle guide ai luoghi (mini-m e mini-l), marchi del Mondo e loghi della Radio usati nelle Novità (mini-m),
+# foto fisse citate nelle altre viste (the-score, radio-cocoteo…), armi nelle schede grandi (mini-l)
+import glob
+guide = set(walk(json.load(open(D + 'data/luoghi.json')).get('guides') or []))   # solo le guide: le schede dei luoghi hanno già le loro taglie
+medium |= guide; large |= guide
+for f in ('brands.json', 'radio.json'):
+    medium.update(walk(json.load(open(D + 'data/' + f))))
+for v in glob.glob(D + 'js/views/*.js'):
+    medium.update(re.findall(r"assets/img/[^'\"`)| ]+\.(?:jpg|jpeg|png|webp)", open(v).read()))
+for x in L('weapons.json'):
+    if x.get('image'): large.add(x['image'])
 # Radio: loghi (PNG trasparenti) in mini-a, PNG 360 px con la trasparenza
 alpha = set()
 for x in L('radio.json'):
     if x.get('image'): alpha.add(x['image'])
 
+def rgb(f):
+    """Foto in RGB; i PNG trasparenti (loghi) si appoggiano su un fondo scuro invece di diventare neri a chiazze"""
+    im = Image.open(f)
+    if im.mode in ('RGBA', 'LA', 'P'):
+        im = im.convert('RGBA'); bg = Image.new('RGB', im.size, (23, 20, 28)); bg.paste(im, mask=im.split()[3]); return bg
+    return im.convert('RGB')
 def make(src, folder, side, q):
     if not src.startswith(IMG): return 0
     f = D + src
@@ -78,13 +96,13 @@ def make(src, folder, side, q):
     if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(f): return 0
     os.makedirs(os.path.dirname(out), exist_ok=True)
     if folder == 'mini-l':
-        im = Image.open(f).convert('RGB'); k = 640 / min(im.size)
+        im = rgb(f); k = 640 / min(im.size)
         if k < 1: im = im.resize((round(im.size[0] * k), round(im.size[1] * k)), Image.LANCZOS)
         im.save(out, 'JPEG', quality=q, optimize=True)
     elif folder == 'mini-a':
         im = Image.open(f).convert('RGBA'); im.thumbnail((side, side), Image.LANCZOS); im.save(out, 'PNG', optimize=True)
     else:
-        im = Image.open(f).convert('RGB'); im.thumbnail((side, side), Image.LANCZOS); im.save(out, 'JPEG', quality=q, optimize=True)
+        im = rgb(f); im.thumbnail((side, side), Image.LANCZOS); im.save(out, 'JPEG', quality=q, optimize=True)
     return 1
 # Ogni foto con una miniatura ha anche le taglie più grandi: l'app sale di un gradino alla volta finché è nitida
 # su quello schermo (iPhone ×3, Duo, Mac ×2), e passa all'originale solo se nemmeno 720 px bastano (29/11)
