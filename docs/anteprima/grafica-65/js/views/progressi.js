@@ -32,6 +32,8 @@ function leaf(i, st) {
 }
 /** Contatore accanto a un elenco (`tally`, Mike 27/11): vale il più alto tra il numero messo a mano e le spunte dell'elenco, così nessuno perde niente */
 const tallyN = (key, ticked, st) => Math.max(Number(st.counters?.[key]) || 0, ticked);
+/** Una casella con più contatori dentro (Stili scoperti: Jason, Lucia, tatuaggi, orologi): il suo numero è la somma */
+const partsN = (parts, st) => (parts || []).reduce((a, x) => a + Math.min(x.total || Infinity, Number(st.counters?.[x.key]) || 0), 0);
 /** Il contatore accanto a una riga di Sport o Gare; con `ticks` (Pesca, Caccia) è lo stesso numero della casella degli Animali */
 const rowTicked = (i, st) => (i.ticks ? collTally(listOf(i.ticks), st).done : 0);
 const rowN = (i, st) => { const n = tallyN(i.counter, rowTicked(i, st), st); return i.total ? Math.min(n, i.total) : n; };
@@ -66,7 +68,7 @@ function count(n, st = progress.get()) {
   else if (c?.type === 'missions' || c?.type === 'side') { const l = vis((c.type === 'side' ? db.sideMissions : db.missions) || []); r = { done: l.filter((m) => st.missions[m.id]?.state === 'completata').length, total: l.length }; }
   else if (c?.type === 'owned') { const l = vis(db[c.of] || []); r = { done: l.filter((x) => st.owned?.[x.id]).length, total: l.length }; }
   else if (n.catsFrom?.tally) { const all = sections(n)[0].cats.map((x) => catCount(x, st)); r = { done: all.reduce((a, x) => a + x.done, 0), total: all.reduce((a, x) => a + x.total, 0) }; }
-  else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = collTally(l, st); if (n.tally) r.done = tallyN(n.tally, r.done, st); }
+  else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = collTally(l, st); if (n.tally) r.done = tallyN(n.tally, r.done, st); if (n.parts) r.done = Math.max(r.done, partsN(n.parts, st)); }
   else if (n.groups) {
     const items = n.groups.filter((g) => !g.extra).flatMap((g) => g.items);
     if (n.sum) { const all = items.map((i) => (i.counter ? (i.total ? { done: Math.min(Number(st.counters?.[i.counter]) || 0, i.total), total: i.total } : { done: 0, total: 0 }) : count(i, st) || { done: 0, total: i.total || 0 })); r = { done: all.reduce((a, x) => a + x.done, 0), total: all.reduce((a, x) => a + x.total, 0) }; }
@@ -105,7 +107,7 @@ function sections(n) {
   if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
     ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, desc: g.desc, trophies: g.trophies, items: g.items }] }
-    : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count, tally: i.tally })) }))
+    : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count, tally: i.tally, parts: i.parts })) }))
     .map((x, k) => (gs[k]?.sort === 'az' ? { ...x, cats: x.cats.slice().sort((a, b) => az(a.name, b.name)) } : x))
     .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
 }
@@ -136,7 +138,7 @@ function catCount(c, st) {
   if (c.single) { const l = leaf(c.single, st); return i18n(l, c.single); }
   if (c.items) return { done: c.items.filter((i) => full(i, st)).length, total: c.items.length };
   const l = listOf(c.list), ct = collTally(l, st), ticked = ct.done, total = c.total || (c.tally ? 0 : ct.total);   // come il menu del gioco: niente voci menu:false, auto di Wyman per auto
-  const done = c.tally ? tallyN(c.tally, ticked, st) : ticked;
+  const done = Math.max(c.tally ? tallyN(c.tally, ticked, st) : ticked, partsN(c.parts, st));
   return { done: total ? Math.min(done, total) : done, total, ticked };
 }
 const i18n = (l, i) => (i.counter ? { done: l.n, total: i.total || 0, counter: true, on: l.on } : { done: l.on ? 1 : 0, total: 1, single: true, on: l.on });
@@ -163,7 +165,7 @@ function page(n) {
         ${i.counter ? `<span class="pstep pstep--tile"><button type="button" data-prog-step="${esc(i.counter)}" data-d="-1" data-max="${i.total || ''}" aria-label="Uno in meno">−</button><b>${l.n}${i.total ? `<span> / ${i.total}</span>` : ''}</b><button type="button" data-prog-step="${esc(i.counter)}" data-d="1" data-max="${i.total || ''}" aria-label="Uno in più">+</button></span>`
           : `<button type="button" class="ptile3__have ${l.on ? 'is-on' : ''}" role="checkbox" aria-checked="${l.on}" data-prog-${dk}="${esc(dv)}"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span>${label}</button>`}</div>`; }
     // Elenchi lunghi (carte, esplorazione, acrobazie): si conta con − e +, l'elenco resta dietro il pulsante in alto
-    if (c.tally) return `<div class="scat ptile3 ptile3--act ptile3--go ${done ? 'is-full' : ''}" data-tile-href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
+    if (c.tally && !c.parts) return `<div class="scat ptile3 ptile3--act ptile3--go ${done ? 'is-full' : ''}" data-tile-href="#/progressi/${esc(n.id)}/${esc(c.id)}" style="--h:${hueOf(n, k++)}">
         <span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '⭐')}</span>${cupMark(c.trophies, st)}
         <a class="ptile3__i ptile3__list" href="#/progressi/${esc(n.id)}/${esc(c.id)}" aria-label="Apri l'elenco"><svg aria-hidden="true"><use href="#i-list"/></svg></a>
         <span class="scat__name">${esc(c.name)}</span>
@@ -231,11 +233,12 @@ function sheet(n, c, query = {}) {
     body = `<p class="opsum"><span>Scoperte <b>${c.items.filter(f).length}</b> / ${c.items.length}</span><span>Smantellate <b>${r.done}</b> / ${r.total}</span></p>
       <ul class="slist oplist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const on = !!st.checks?.[i.check], fo = f(i);
         return `<li class="sitem op ${on ? 'is-done' : ''}"><span class="op__name">${esc(i.name)}</span><span class="op__btns"><button type="button" class="cpill ${fo ? 'is-on' : ''}" role="checkbox" aria-checked="${fo}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="found"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button><button type="button" class="cpill ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="done"><svg aria-hidden="true"><use href="#i-check"/></svg>Smantellata</button></span></li>`; }).join('')}</ul>`; }
-  else if (c.items) body = `${c.items.length > 12 ? finder() : ''}<ul class="slist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met];
-      const n = i.check && i.counter ? `<span class="sitem__n"><i>${esc(i.counterName || '')}</i>${stepper(i.counter, l.n, i.total, rowTicked(i, st))}</span>` : '';
-      return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name), '', '', n); }).join('')}</ul>`;
+  else if (c.items) body = `${c.items.length > 12 ? finder() : ''}<ul class="slist ${c.items.some((i) => i.check && i.counter) ? 'slist--even' : ''}">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met];
+      const n = i.check && i.counter ? `<span class="sitem__n">${stepper(i.counter, l.n, i.total, rowTicked(i, st))}</span>` : '';
+      return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name) + (n ? `<span class="srow__what">${esc(i.counterName || '')}</span>` : ''), '', '', n); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
-    body = `${c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}${listOf(c.list).length > 12 ? finder() : ''}<ul class="slist">${listOf(c.list).filter((x) => x.menu !== false).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>
+    const part = (x) => `<div class="cstat"><span class="cstat__name">${esc(x.name)}</span>${stepper(x.key, Math.min(x.total || Infinity, Number(st.counters?.[x.key]) || 0), x.total, 0)}</div>`;
+    body = `${c.parts ? `<div class="cstats cstats--parts" style="--h:${hueOf(n, sections(n).flatMap((x) => x.cats).indexOf(c))}">${c.parts.map(part).join('')}</div><p class="small muted ptally__note">Copia i quattro numeri dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}${listOf(c.list).length > 12 ? finder() : ''}<ul class="slist">${listOf(c.list).filter((x) => x.menu !== false).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>
       ${(() => { const off = listOf(c.list).filter((x) => x.menu === false); return off.length ? `<h2 class="pgroup__h">Il gioco non le conta</h2><ul class="slist">${off.map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>` : ''; })()}`; }
   const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
   const face = c.single?.met ? byId(c.single.met) : null;

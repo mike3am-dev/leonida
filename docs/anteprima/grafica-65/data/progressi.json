@@ -694,15 +694,37 @@
               "tally": "prog:n:playlist"
             },
             {
-              "name": "Stili",
+              "name": "Stili scoperti",
               "total": 79,
               "count": {
                 "type": "collectibles",
                 "cat": "cat-stili"
               },
               "emoji": "🕶️",
-              "desc": "Riviste di moda e di tatuaggi, e orologi di lusso: tutto quello che cambia l'aspetto di Jason e Lucia.",
-              "tally": "prog:n:stili"
+              "desc": "Trova acconciature, tatuaggi, make-up e orologi di lusso unici.",
+              "tally": "prog:n:stili",
+              "parts": [
+                {
+                  "name": "Stili da rivista di Jason",
+                  "key": "prog:n:stili:jason",
+                  "total": 13
+                },
+                {
+                  "name": "Stili da rivista di Lucia",
+                  "key": "prog:n:stili:lucia",
+                  "total": 15
+                },
+                {
+                  "name": "Tatuaggi delle riviste",
+                  "key": "prog:n:stili:tatuaggi",
+                  "total": 17
+                },
+                {
+                  "name": "Orologi di lusso",
+                  "key": "prog:n:stili:orologi",
+                  "total": 34
+                }
+              ]
             },
             {
               "name": "Messaggi in bottiglia",
