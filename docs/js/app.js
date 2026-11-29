@@ -40,7 +40,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'v3.0.3';
+window.__LEONIDA_VERSION__ = 'v3.0.4';
 
 const $ = (id) => document.getElementById(id);
 // iPhone/iPad: classe «ios» sulla pagina, per togliere gli effetti che su Safari costano centinaia di MB (29/11)
