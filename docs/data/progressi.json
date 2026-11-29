@@ -784,18 +784,28 @@
               },
               "desc": "I canestri sparsi per Leonida: contano per il basket.",
               "tally": "prog:n:canestri",
-              "total": 100
+              "total": 100,
+              "hidden": true
             },
             {
-              "name": "Rifugi e garage",
-              "emoji": "🏠",
+              "name": "Garage da comprare",
+              "emoji": "🔑",
               "count": {
                 "type": "collectibles",
+                "cat": "cat-rifugi",
+                "by": "buy",
+                "value": true
+              },
+              "desc": "Gli 8 garage in vendita sull'app Vice City Real Estate, dal capitolo 2: comprali tutti per il trofeo. Sotto, gli altri garage e i rifugi che arrivano con la storia, come premio o con i bonus.",
+              "tally": "prog:n:garage-comprati",
+              "total": 8,
+              "trophies": [
+                "tro-little-boxes"
+              ],
+              "rest": {
                 "cat": "cat-rifugi"
               },
-              "desc": "Le case sicure e i garage dove fermarsi e cambiare mezzo.",
-              "tally": "prog:n:rifugi",
-              "total": 26
+              "restName": "Gli altri garage e i rifugi"
             }
           ]
         }
@@ -858,9 +868,13 @@
             {
               "name": "Basket",
               "check": "prog:sport:basket",
-              "counter": "prog:sport:n:canestri",
+              "counter": "prog:n:canestri",
               "total": 100,
-              "counterName": "Canestri"
+              "counterName": "Canestri",
+              "ticks": {
+                "cat": "cat-canestri"
+              },
+              "where": "#/progressi/collezioni/altre-raccolte-canestri"
             },
             {
               "name": "Biliardo",

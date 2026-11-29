@@ -599,6 +599,13 @@ Dopo la Mappa (5p), Mike: che non succeda nelle altre sezioni (veicoli, armi, pe
 - **«Stili scoperti»** (prima «Stili», dal gioco): quattro contatori dentro la scheda (`parts` in `progressi.json`: Jason 13, Lucia 15, Tatuaggi delle riviste 17, Orologi di lusso 34 = 79); la casella mostra la somma. L'elenco sotto resta com'è: i nomi dei singoli stili sono ancora in inglese e non sono divisi nei quattro gruppi del gioco (**per la Caccia**).
 - Non provato su Safari vero.
 
+## 5s. Ritocchi del 29/11 (chat Grafica, approvati da Mike: «mi fido, vai») — su `sviluppo`
+- **Righe con contatore (Sport)**: due stati. Spunta verde su riga bianca = avviata, conta nel 3/9; riga tutta verde e barrata solo quando il contatore arriva al massimo (`leaf().full`, classe `is-half`).
+- **Canestri**: un contatore solo (`prog:n:canestri`) dentro Basket, con il pulsante elenco che apre la lista; la casella in «Altre raccolte» è nascosta (`hidden: true`, la lista resta raggiungibile). Migrazione in `progressi.migrate()` dal contatore provvisorio `prog:sport:n:canestri`.
+- **«Garage da comprare» 0/8** con la coppa di «Posto riservato» (al posto di «Rifugi e garage» /26): i collezionabili `buy: true` sono gli 8 di Vice City Real Estate; sotto, «Gli altri garage e i rifugi» (campo `rest`). Contatore nuovo `prog:n:garage-comprati`.
+- **Bacheca dei trofei**: numero grande «n / 55» a destra del titolo; «Nomi nascosti» è una pillola (l'interruttore era invisibile sul legno scuro).
+- **Doppio diavoletto**: resta com'è (uno solo con il nome se Jason e Lucia coincidono), deciso con Mike.
+
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.
 **Fine di ogni aggiornamento (richiesta di Mike, 18/11):** `node scripts/completezza.mjs --salva "vX.Y.Z"` e poi `node scripts/grafico-completezza.mjs <scratchpad>/completezza.png`, e mandare il PNG a Mike (SendUserFile): barre per sezione, in rosa chiaro la crescita rispetto all'aggiornamento prima. I totali delle categorie dei collezionabili stanno in `collectibles.categories[].total`.

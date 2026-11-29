@@ -157,3 +157,9 @@ html[data-posture="closed"] .slist--even .sitem { min-height: 96px; }
 .qtick svg { width: 16px; height: 16px; }
 .qtick.is-on { background: var(--c); border-color: var(--c); color: #fff; }
 .slist > li[hidden] { display: none; }
+/* 29/11: riga avviata (conta nel 3/9) ma non finita: spunta verde, riga bianca, nome normale */
+.srow.is-half .srow__tick { background: var(--teal); border-color: var(--teal); }
+.srow.is-half .srow__tick svg { opacity: 1; }
+.sitem__n { display: flex; align-items: center; gap: 6px; }
+.sitem__list { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: var(--hair) solid var(--rule); color: var(--ink-2); }
+.sitem__list svg { width: 16px; height: 16px; }

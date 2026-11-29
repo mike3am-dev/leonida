@@ -22,7 +22,7 @@ export const isProgressPath = (p, wide = false) => ['/progressi', '/collezionabi
 
 /** Stato di una voce-foglia che si spunta o si conta da qui: { on } oppure { n, total } */
 function leaf(i, st) {
-  if (i.check && i.counter) { const n = rowN(i, st); return { on: !!st.checks?.[i.check] || n > 0, n, total: i.total || 0 }; }   // sport e gare (Mike, 28/11): fatta se l'hai spuntata o se hai contato almeno 1
+  if (i.check && i.counter) { const n = rowN(i, st); return { on: !!st.checks?.[i.check] || n > 0, n, total: i.total || 0, full: !!i.total && n >= i.total }; }   // on = conta nel 3/9; full = finita davvero (Mike, 29/11)   // sport e gare (Mike, 28/11): fatta se l'hai spuntata o se hai contato almeno 1
   if (i.check) return { on: !!st.checks?.[i.check] };
   if (i.owned) return { on: !!st.owned?.[i.owned] };
   if (i.collected) return { on: !!st.collectibles?.[i.collected] };
@@ -40,6 +40,8 @@ const rowN = (i, st) => { const n = tallyN(i.counter, rowTicked(i, st), st); ret
 /** Contatti a mano (27/11): una volta sola, chi aveva toccato «Incontrato» lo ritrova; quelli segnati da soli dalla storia no */
 const CONTACTS_V2 = 'prog:contatti:v2';
 export function migrate() {
+  const old = progress.get().counters?.['prog:sport:n:canestri'];
+  if (old) progress.update((s) => { s.counters['prog:n:canestri'] = Math.max(Number(s.counters['prog:n:canestri']) || 0, Number(old) || 0); delete s.counters['prog:sport:n:canestri']; });
   const st = progress.get(); if (st.checks?.[CONTACTS_V2] || !(db.progressi || []).length) return;
   const items = ((db.progressi.find((n) => n.id === 'contatti') || {}).groups || []).flatMap((g) => g.items);
   progress.update((s) => { s.checks = s.checks || {}; for (const i of items) if (i.check && i.met && s.discovered?.[i.met]) s.checks[i.check] = true; s.checks[CONTACTS_V2] = true; });
@@ -107,7 +109,7 @@ function sections(n) {
   if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
     ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, desc: g.desc, trophies: g.trophies, items: g.items }] }
-    : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count, tally: i.tally, parts: i.parts })) }))
+    : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count, tally: i.tally, parts: i.parts, hidden: i.hidden, rest: i.rest, restName: i.restName })) }))
     .map((x, k) => (gs[k]?.sort === 'az' ? { ...x, cats: x.cats.slice().sort((a, b) => az(a.name, b.name)) } : x))
     .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
 }
@@ -187,7 +189,7 @@ function page(n) {
         ${r.single || !r.total ? '<span class="sbar sbar--off"></span>' : `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>`}</a>`; };
   return `<a class="vback pback" href="#/progressi">‹ Progressi</a>
     <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>${cupLine(n.trophies, st)}
-    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.length}</span></h2>${cupLine(s.trophies, st)}` : ''}<div class="scats ptls3">${s.cats.map(tile).join('')}</div></section>`).join('')}`;
+    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.filter((c) => !c.hidden).length}</span></h2>${cupLine(s.trophies, st)}` : ''}<div class="scats ptls3">${s.cats.filter((c) => !c.hidden).map(tile).join('')}</div></section>`).join('')}`;
 }
 
 /** La scheda di un contatto: chi è, se l'hai incontrato (da solo, dalla storia), gli incarichi che ti dà con quanti ne hai fatti, e i suoi contatori */
@@ -221,7 +223,7 @@ function sheet(n, c, query = {}) {
   const key = `${n.id}/${c.id}`; if (key !== listKey) { listKey = key; listQ = ''; hit = ''; }
   if (query.apri) { hit = query.apri; listQ = ''; }
   const st = progress.get(), r = catCount(c, st);
-  const tick = (on, attr, name, where = '', id = '', extra = '') => `<li class="sitem ${on ? 'is-done' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''} ${id && id === hit ? 'is-hit' : ''} ${extra ? 'sitem--n' : ''}" data-en="${esc(byId(id)?.nameEn || '')}" ${listQ && !norm(name + ' ' + (byId(id)?.nameEn || '')).includes(norm(listQ)) ? 'hidden' : ''}><button type="button" class="srow sitem__tick ${on ? 'is-done' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`;
+  const tick = (on, attr, name, where = '', id = '', extra = '', half = false) => `<li class="sitem ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''} ${id && id === hit ? 'is-hit' : ''} ${extra ? 'sitem--n' : ''}" data-en="${esc(byId(id)?.nameEn || '')}" ${listQ && !norm(name + ' ' + (byId(id)?.nameEn || '')).includes(norm(listQ)) ? 'hidden' : ''}><button type="button" class="srow sitem__tick ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`;
   let body;
   if (c.single?.met) return contactSheet(n, c, st);
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
@@ -234,11 +236,12 @@ function sheet(n, c, query = {}) {
       <ul class="slist oplist">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const on = !!st.checks?.[i.check], fo = f(i);
         return `<li class="sitem op ${on ? 'is-done' : ''}"><span class="op__name">${esc(i.name)}</span><span class="op__btns"><button type="button" class="cpill ${fo ? 'is-on' : ''}" role="checkbox" aria-checked="${fo}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="found"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button><button type="button" class="cpill ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="done"><svg aria-hidden="true"><use href="#i-check"/></svg>Smantellata</button></span></li>`; }).join('')}</ul>`; }
   else if (c.items) body = `${c.items.length > 12 ? finder() : ''}<ul class="slist ${c.items.some((i) => i.check && i.counter) ? 'slist--even' : ''}">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met];
-      const n = i.check && i.counter ? `<span class="sitem__n">${stepper(i.counter, l.n, i.total, rowTicked(i, st))}</span>` : '';
-      return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name) + (n ? `<span class="srow__what">${esc(i.counterName || '')}</span>` : ''), '', '', n); }).join('')}</ul>`;
+      const n = i.check && i.counter ? `<span class="sitem__n">${i.where ? `<a class="sitem__list" href="${esc(i.where)}" aria-label="Dove sono"><svg aria-hidden="true"><use href="#i-list"/></svg></a>` : ''}${stepper(i.counter, l.n, i.total, rowTicked(i, st))}</span>` : '';
+      return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name) + (n ? `<span class="srow__what">${esc(i.counterName || '')}</span>` : ''), '', '', n, !!n && l.on && !l.full); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
     const part = (x) => `<div class="cstat"><span class="cstat__name">${esc(x.name)}</span>${stepper(x.key, Math.min(x.total || Infinity, Number(st.counters?.[x.key]) || 0), x.total, 0)}</div>`;
     body = `${c.parts ? `<div class="cstats cstats--parts" style="--h:${hueOf(n, sections(n).flatMap((x) => x.cats).indexOf(c))}">${c.parts.map(part).join('')}</div><p class="small muted ptally__note">Copia i quattro numeri dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}${listOf(c.list).length > 12 ? finder() : ''}<ul class="slist">${listOf(c.list).filter((x) => x.menu !== false).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>
+      ${c.rest ? (() => { const mine = new Set(listOf(c.list).map((x) => x.id)), more = listOf(c.rest).filter((x) => !mine.has(x.id)); return more.length ? `<h2 class="pgroup__h">${esc(c.restName || 'Gli altri')}<span>${more.length}</span></h2><ul class="slist">${more.map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(x.name), gameInfo(x), x.id)).join('')}</ul>` : ''; })() : ''}
       ${(() => { const off = listOf(c.list).filter((x) => x.menu === false); return off.length ? `<h2 class="pgroup__h">Il gioco non le conta</h2><ul class="slist">${off.map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>` : ''; })()}`; }
   const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
   const face = c.single?.met ? byId(c.single.met) : null;
@@ -253,7 +256,7 @@ function sheet(n, c, query = {}) {
 /** Dove sta, dentro Progressi, una voce da spuntare: la sua scheda, con la riga evidenziata (dalla ricerca, Mike 28/11) */
 export function routeForItem(id) {
   const it = byId(id); if (!it) return null;
-  for (const n of db.progressi || []) for (const c of sections(n).flatMap((s) => s.cats)) if (c.list && listOf(c.list).some((x) => x.id === id)) return `/progressi/${n.id}/${c.id}?apri=${id}`;
+  for (const n of db.progressi || []) for (const c of sections(n).flatMap((s) => s.cats)) if (c.list && [...listOf(c.list), ...(c.rest ? listOf(c.rest) : [])].some((x) => x.id === id)) return `/progressi/${n.id}/${c.id}?apri=${id}`;
   return null;
 }
 export function render(params, query) {
