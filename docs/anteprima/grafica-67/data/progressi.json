@@ -1,0 +1,2075 @@
+{
+  "schemaVersion": 1,
+  "source": "gioco-mike",
+  "updatedAt": "2026-11-28",
+  "note": "L'albero del menu Progressi del gioco (Mike, 25/11) riempito con i dati del giro di caccia mirato (scripts/caccia/progressi.md). Tipi di voce: count (spunte già esistenti), owned (zaino), collected (un collezionabile), met (personaggio incontrato), check (spunta nuova in progress.checks), counter (numero in progress.counters). Dal 27/11 (Mike): `tally` = contatore − / + accanto all'elenco (vale il più alto tra il contatore e le spunte); operazioni delle bande con due segni, `found` (scoperta) e `check` (smantellata); contatti con `check` a mano (`met` resta per ritratto e scheda). Armi (Mike, 27/11): `found` = i quattro contatori del menu Progressi (Armi da fuoco 53, Corpo a corpo 9, Esplosivi 4, Varianti 130); lo zaino (`owned`) è solo di chi gioca e non conta più, ma fa da minimo: un'arma nello zaino è per forza scoperta. Le armi con `menu: false` in weapons.json (Caccia, 27/11) il menu Progressi non le conta: stanno in fondo all'elenco, fuori dai contatori. Dal 28/11: Animali con contatore per categoria (`catsFrom.tally` → `prog:n:fauna:<categoria>`); `sort: \"az\"` su un gruppo = caselle in ordine alfabetico (Carte); il tassello Armi mostra il totale su 196 (66 + 130 varianti).",
+  "score": [
+    {
+      "id": "missioni",
+      "name": "Missioni",
+      "weight": 50,
+      "parts": {
+        "missioni": 1
+      }
+    },
+    {
+      "id": "trofei",
+      "name": "Trofei",
+      "weight": 15
+    },
+    {
+      "id": "scoperte",
+      "name": "Scoperte",
+      "weight": 15,
+      "parts": {
+        "collezioni": 40,
+        "veicoli": 25,
+        "animali": 20,
+        "armi": 10,
+        "attrezzatura": 5
+      }
+    },
+    {
+      "id": "opzionali",
+      "name": "Opzionali",
+      "weight": 10,
+      "parts": {
+        "opzionali": 1
+      }
+    },
+    {
+      "id": "attivita-sfide",
+      "name": "Attività e sfide",
+      "weight": 10,
+      "parts": {
+        "attivita": 35,
+        "sfide": 35,
+        "bande": 15,
+        "rapine": 10,
+        "contatti": 5
+      }
+    }
+  ],
+  "tree": [
+    {
+      "id": "missioni",
+      "name": "Missioni",
+      "icon": "missioni",
+      "hue": 172,
+      "href": "#/missioni",
+      "count": {
+        "type": "missions"
+      }
+    },
+    {
+      "id": "opzionali",
+      "name": "Opzionali",
+      "icon": "opzionali",
+      "hue": 150,
+      "href": "#/missioni",
+      "count": {
+        "type": "side"
+      }
+    },
+    {
+      "id": "veicoli",
+      "name": "Veicoli",
+      "icon": "garage",
+      "href": "#/veicoli",
+      "count": {
+        "type": "vehicles"
+      },
+      "hue": 205,
+      "trophies": [
+        "tro-whip-it-good",
+        "tro-on-the-spot"
+      ]
+    },
+    {
+      "id": "armi",
+      "name": "Armi",
+      "icon": "armi",
+      "href": "#/armi",
+      "count": {
+        "type": "armi"
+      },
+      "hue": 0,
+      "found": [
+        {
+          "name": "Armi da fuoco",
+          "counter": "prog:armi:fuoco",
+          "total": 53,
+          "classes": [
+            "pistola",
+            "fucile-pompa",
+            "mitra",
+            "cecchino",
+            "fucile-assalto",
+            "pesante"
+          ]
+        },
+        {
+          "name": "Corpo a corpo",
+          "counter": "prog:armi:corpo",
+          "total": 9,
+          "classes": [
+            "corpo-a-corpo"
+          ]
+        },
+        {
+          "name": "Esplosivi",
+          "counter": "prog:armi:esplosivi",
+          "total": 4,
+          "classes": [
+            "lancio"
+          ]
+        },
+        {
+          "name": "Varianti",
+          "counter": "prog:armi:varianti",
+          "total": 130,
+          "classes": [
+            "pistola",
+            "fucile-pompa",
+            "mitra",
+            "cecchino",
+            "fucile-assalto",
+            "pesante",
+            "corpo-a-corpo",
+            "lancio"
+          ],
+          "extra": true
+        }
+      ]
+    },
+    {
+      "id": "animali",
+      "name": "Animali",
+      "icon": "animali",
+      "count": {
+        "type": "collectibles",
+        "cat": "cat-fauna"
+      },
+      "total": 255,
+      "hue": 130,
+      "catsFrom": {
+        "cat": "cat-fauna",
+        "by": "gameGroup",
+        "labels": {
+          "caccia": "Caccia",
+          "pesci": "Pesca",
+          "mammiferi": "Mammiferi",
+          "cani-gatti": "Cani e gatti",
+          "rettili-anfibi": "Rettili e anfibi",
+          "uccelli": "Uccelli",
+          "acquatici": "Acquatici",
+          "altri": "Altri animali"
+        },
+        "totals": {
+          "caccia": 61,
+          "pesci": 35,
+          "mammiferi": 18,
+          "cani-gatti": 34,
+          "rettili-anfibi": 6,
+          "uccelli": 60,
+          "acquatici": 18,
+          "altri": 23
+        },
+        "emojis": {
+          "caccia": "🦌",
+          "pesci": "🐟",
+          "mammiferi": "🐄",
+          "cani-gatti": "🐕",
+          "rettili-anfibi": "🐊",
+          "uccelli": "🦜",
+          "acquatici": "🐬",
+          "altri": "🦎"
+        },
+        "descs": {
+          "caccia": "Le prede: cervi, cinghiali, alligatori e tutto quello che Bret ti chiede di inseguire.",
+          "pesci": "Quelli che abboccano all'amo, in acqua dolce e salata. Ogni specie presa lascia sulla mappa il suo punto di pesca.",
+          "mammiferi": "Gli animali di fattoria e di città, e quelli che attraversano la strada quando meno te lo aspetti.",
+          "cani-gatti": "Ogni razza conta per conto suo. Si studiano col binocolo, e i cani si possono anche accarezzare.",
+          "rettili-anfibi": "Pochi, e quasi tutti nelle paludi delle Grassrivers.",
+          "uccelli": "Fenicotteri, pellicani, aironi e rapaci. Si trovano tutti da subito; i notturni escono solo col buio.",
+          "acquatici": "Delfini, squali, lamantini e tartarughe: la vita al largo delle Keys e lungo la costa.",
+          "altri": "Gli esemplari che non stanno in nessun'altra pagina: animali unici, vestiti, tinti o decisamente fuori posto."
+        },
+        "tally": "prog:n:fauna"
+      },
+      "trophies": [
+        "tro-fair-game"
+      ]
+    },
+    {
+      "id": "attrezzatura",
+      "name": "Attrezzatura",
+      "icon": "attrezzatura",
+      "hue": 30,
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            {
+              "name": "Binocolo",
+              "owned": "wpn-binoculars",
+              "emoji": "🔭",
+              "desc": "Per guardare lontano e studiare gli animali senza sparare un colpo."
+            },
+            {
+              "name": "Torcia",
+              "owned": "wpn-flashlight",
+              "emoji": "🔦",
+              "desc": "Fa luce dove serve. Non è un'arma, ma al buio vale quanto una."
+            },
+            {
+              "name": "Borsone",
+              "owned": "wpn-duffel",
+              "emoji": "👜",
+              "desc": "Dove finiscono banconote segnate, gioielli e roba che scotta, fino alla consegna."
+            },
+            {
+              "name": "Cuffie",
+              "owned": "wpn-headphones",
+              "emoji": "🎧",
+              "desc": "Radio, playlist e podcast anche a piedi: Leonida ha sempre una colonna sonora."
+            },
+            {
+              "name": "Piede di porco",
+              "owned": "wpn-crowbar",
+              "emoji": "🛠️",
+              "desc": "Apre le casse sigillate. Nei colpi vuol dire tornare a casa con di più."
+            },
+            {
+              "name": "Maschere",
+              "owned": "wpn-mask",
+              "emoji": "🥷",
+              "desc": "La metti prima del colpo e la togli appena sei fuori vista: le telecamere non perdonano."
+            },
+            {
+              "name": "Metal detector",
+              "owned": "wpn-metal-detector",
+              "emoji": "📡",
+              "desc": "Trova il metallo sotto la sabbia e sui fondali. Senza, i tesori di Kenton restano dove sono."
+            },
+            {
+              "name": "Spadino",
+              "owned": "wpn-slim-jim",
+              "emoji": "🗝️",
+              "desc": "Apre portiere e bagagliai senza rompere vetri e senza far suonare niente."
+            },
+            {
+              "name": "Snap Gun",
+              "owned": "wpn-snap-gun",
+              "emoji": "🔓",
+              "desc": "Apre in silenzio le porte chiuse, come il retro delle gioiellerie."
+            },
+            {
+              "name": "Attrezzo da taglio",
+              "owned": "wpn-cutoff-tool",
+              "emoji": "✂️",
+              "desc": "Taglia i lucchetti dei container. Rumoroso, ma funziona."
+            },
+            {
+              "name": "Key Cloner",
+              "owned": "wpn-key-cloner",
+              "emoji": "🔑",
+              "desc": "Un'app per le auto senza chiave: la cloni e l'auto è tua."
+            },
+            {
+              "name": "Disturbatore delle cartucce di inchiostro",
+              "owned": "wpn-dye-pack-jammer",
+              "emoji": "📟",
+              "desc": "Ferma l'inchiostro che macchia i contanti delle banche. Senza, quelle banconote non valgono niente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collezioni",
+      "name": "Collezioni",
+      "icon": "collezioni",
+      "groups": [
+        {
+          "name": "I tesori di Kenton",
+          "items": [
+            {
+              "name": "Nuestra Señora del Ocio",
+              "collected": "col-relitti-1",
+              "desc": "Il relitto di una nave da carico spagnola al largo della costa di Key Lento."
+            },
+            {
+              "name": "Nuestra Señora de la Ética Laxa",
+              "collected": "col-relitti-3",
+              "desc": "Un galeone spagnolo affondato al largo delle Leonida Keys."
+            },
+            {
+              "name": "Nuestra Señora de la Noche",
+              "collected": "col-relitti-2",
+              "desc": "Un famoso relitto leonidiano originario dell'Impero spagnolo."
+            },
+            {
+              "name": "Urca de Cinco Torres",
+              "collected": "col-relitti-4",
+              "desc": "Una nave spagnola carica di tesori naufragata nelle Keys."
+            },
+            {
+              "name": "Nuestra Señora Lujuriosa",
+              "collected": "col-relitti-5",
+              "desc": "Una nave da carico spagnola naufragata sulla costa della Leonida."
+            },
+            {
+              "name": "Urca de Santa Eulalia",
+              "collected": "col-relitti-6",
+              "desc": "Un'imbarcazione spagnola sommersa nella Leonida del sud."
+            }
+          ],
+          "emoji": "🤿",
+          "desc": "I galeoni affondati al largo di Leonida, che Kenton Rees insegue da una vita. Ogni relitto ha i suoi pezzi unici da riportare a galla."
+        },
+        {
+          "name": "Carte collezionabili",
+          "items": [
+            {
+              "name": "Vice City Flamingos",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Flamingos"
+              },
+              "emoji": "⚾",
+              "desc": "Baseball, Vice City. La squadra di casa, rosa come il suo simbolo.",
+              "tally": "prog:n:carte:vice-city-flamingos"
+            },
+            {
+              "name": "Vice City Narcos",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Narcos"
+              },
+              "emoji": "🏀",
+              "desc": "Basket, Vice City. Un nome che in città non ha bisogno di spiegazioni.",
+              "tally": "prog:n:carte:vice-city-narcos"
+            },
+            {
+              "name": "Vice City Manatees",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Manatees"
+              },
+              "emoji": "🏈",
+              "desc": "Football, Vice City. Lenti a partire, impossibili da spostare.",
+              "tally": "prog:n:carte:vice-city-manatees"
+            },
+            {
+              "name": "Vice City Club De Fútbol",
+              "total": 30,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Vice City Club De Fútbol"
+              },
+              "emoji": "⚽",
+              "desc": "Calcio, Vice City. Il tifo più rumoroso di Little Cuba.",
+              "tally": "prog:n:carte:vice-city-club-de-futbol"
+            },
+            {
+              "name": "Liberty City Swingers",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Swingers"
+              },
+              "emoji": "⚾",
+              "desc": "Baseball, Liberty City. Una vecchia conoscenza per chi segue la serie.",
+              "tally": "prog:n:carte:liberty-city-swingers"
+            },
+            {
+              "name": "Liberty City Penetrators",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Penetrators"
+              },
+              "emoji": "🏀",
+              "desc": "Basket, Liberty City. Il nome lo ha scelto qualcuno che rideva.",
+              "tally": "prog:n:carte:liberty-city-penetrators"
+            },
+            {
+              "name": "Liberty City Wrath",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Liberty City Wrath"
+              },
+              "emoji": "🏈",
+              "desc": "Football, Liberty City. Rabbia da costa est.",
+              "tally": "prog:n:carte:liberty-city-wrath"
+            },
+            {
+              "name": "Los Santos Corkers",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Corkers"
+              },
+              "emoji": "⚾",
+              "desc": "Baseball, Los Santos. Dalla costa ovest con tanto sole.",
+              "tally": "prog:n:carte:los-santos-corkers"
+            },
+            {
+              "name": "Los Santos Panic",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Panic"
+              },
+              "emoji": "🏀",
+              "desc": "Basket, Los Santos. Il panico, di solito, è quello dei tifosi.",
+              "tally": "prog:n:carte:los-santos-panic"
+            },
+            {
+              "name": "Los Santos Pounders",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Los Santos Pounders"
+              },
+              "emoji": "🏈",
+              "desc": "Football, Los Santos. Colpiscono duro, vincono poco.",
+              "tally": "prog:n:carte:los-santos-pounders"
+            },
+            {
+              "name": "Backyard Wrestling",
+              "total": 12,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Backyard Wrestling"
+              },
+              "emoji": "🤼",
+              "desc": "I lottatori da cortile di Leonida: ring improvvisati, sedie pieghevoli e nessuna assicurazione.",
+              "tally": "prog:n:carte:backyard-wrestling"
+            },
+            {
+              "name": "America's Next Top Hooker",
+              "total": 24,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "America's Next Top Hooker"
+              },
+              "emoji": "👠",
+              "desc": "Il reality più discusso della TV di Leonida, in versione figurine.",
+              "tally": "prog:n:carte:america-s-next-top-hooker"
+            },
+            {
+              "name": "Delights Dancers",
+              "total": 18,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Delights Dancers"
+              },
+              "emoji": "💃",
+              "desc": "Le ballerine del Delights, uno dei locali notturni di Vice City.",
+              "tally": "prog:n:carte:delights-dancers"
+            },
+            {
+              "name": "Jack of Hearts Dancers",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Jack of Hearts Dancers"
+              },
+              "emoji": "♥️",
+              "desc": "Le ballerine del Jack of Hearts, lo strip club della città.",
+              "tally": "prog:n:carte:jack-of-hearts-dancers"
+            },
+            {
+              "name": "Nine1Nine Dancers",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Nine1Nine Dancers"
+              },
+              "emoji": "🪩",
+              "desc": "Le ballerine del Nine1Nine, il club dove la notte di Vice City va a finire.",
+              "tally": "prog:n:carte:nine1nine-dancers"
+            },
+            {
+              "name": "The Legends of Ratface",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "The Legends of Ratface"
+              },
+              "emoji": "🐀",
+              "desc": "Fumetto: le avventure di Ratface, l'eroe che nessuno ha chiesto.",
+              "tally": "prog:n:carte:the-legends-of-ratface"
+            },
+            {
+              "name": "Right Wing: America's Hero",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Right Wing: America's Hero"
+              },
+              "emoji": "🦅",
+              "desc": "Fumetto: il supereroe più patriottico e meno sottile d'America.",
+              "tally": "prog:n:carte:right-wing-america-s-hero"
+            },
+            {
+              "name": "Ed Comics Universe",
+              "total": 36,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-carte",
+                "prefix": "Ed Comics Universe"
+              },
+              "emoji": "💥",
+              "desc": "Fumetto: l'universo di Ed Comics, tutto esplosioni e copertine urlate.",
+              "tally": "prog:n:carte:ed-comics-universe"
+            }
+          ],
+          "trophies": [
+            "tro-don-t-touch-my-deck"
+          ],
+          "sort": "az"
+        },
+        {
+          "name": "Luoghi di WAiNK",
+          "items": [
+            {
+              "name": "Punti di interesse",
+              "total": 31,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Punto di interesse"
+              },
+              "emoji": "📍",
+              "desc": "Punti di interesse trovati in Leonida e scansionati con l'app WAiNK.",
+              "tally": "prog:n:waink:punto-di-interesse"
+            },
+            {
+              "name": "Curiosità",
+              "total": 35,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Curiosità"
+              },
+              "emoji": "🧐",
+              "desc": "Curiosità trovate in Leonida e scansionate con l'app WAiNK.",
+              "tally": "prog:n:waink:curiosita"
+            },
+            {
+              "name": "Sculture",
+              "total": 23,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Scultura"
+              },
+              "emoji": "🗿",
+              "desc": "Sculture trovate in Leonida e scansionate con l'app WAiNK.",
+              "tally": "prog:n:waink:scultura"
+            },
+            {
+              "name": "Cartelloni PeeWee",
+              "total": 4,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Cartellone PeeWee"
+              },
+              "emoji": "🪧",
+              "desc": "I cartelloni pubblicitari di PeeWee: pochi, e ben nascosti in piena vista.",
+              "tally": "prog:n:waink:cartellone-peewee"
+            },
+            {
+              "name": "Tag No Flusher",
+              "total": 15,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-waink",
+                "prefix": "Tag No Flusher"
+              },
+              "emoji": "🖍️",
+              "desc": "Tag colorati dipinti sul marciapiede nelle strade di Vice Beach, da scansionare con WAiNK. I volantini «No Flusher» dei bagni sono un'altra cosa e non contano.",
+              "tally": "prog:n:waink:tag-no-flusher"
+            }
+          ],
+          "trophies": [
+            "tro-you-wainker"
+          ]
+        },
+        {
+          "name": "Esplorazione",
+          "items": [
+            {
+              "name": "Scoperte subacquee",
+              "total": 33,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-relitti"
+              },
+              "emoji": "🚢",
+              "desc": "Relitti, veicoli e luoghi finiti sott'acqua: il fondale di Leonida nasconde più cose della superficie.",
+              "tally": "prog:n:relitti"
+            },
+            {
+              "name": "Riviste, libri e fumetti",
+              "total": 27,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-riviste"
+              },
+              "emoji": "📚",
+              "desc": "Tutto quello che si può sfogliare a Leonida: ogni titolo conta una volta, e quasi tutti hanno più copie in giro.",
+              "tally": "prog:n:riviste"
+            },
+            {
+              "name": "Scambi di libri",
+              "total": 7,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-scambio-libri"
+              },
+              "emoji": "📖",
+              "desc": "Le casette dove la gente lascia un libro e ne prende un altro. Basta leggere quello che c'è dentro.",
+              "tally": "prog:n:scambio-libri"
+            },
+            {
+              "name": "Meditazioni",
+              "total": 18,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-meditazione"
+              },
+              "emoji": "🧘",
+              "desc": "I posti dove fermarsi e respirare, da soli o in due: dalla sabbia delle Keys alla cima del Mount Kalaga.",
+              "trophies": [
+                "tro-positive-mental-attitude"
+              ],
+              "tally": "prog:n:meditazione"
+            },
+            {
+              "name": "Fenicotteri della cocaina",
+              "total": 125,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-fenicotteri"
+              },
+              "emoji": "🦩",
+              "desc": "Fenicotteri rosa da giardino, con qualcosa dentro. Si riconoscono dal becco bianco e nero.",
+              "tally": "prog:n:fenicotteri"
+            },
+            {
+              "name": "Playlist uniche",
+              "total": 2,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-playlist"
+              },
+              "emoji": "📻",
+              "desc": "Locandine da scansionare che sbloccano cose da ascoltare: un podcast e una radio nascosta.",
+              "tally": "prog:n:playlist"
+            },
+            {
+              "name": "Stili scoperti",
+              "total": 79,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-stili"
+              },
+              "emoji": "🕶️",
+              "desc": "Trova acconciature, tatuaggi, make-up e orologi di lusso unici.",
+              "tally": "prog:n:stili",
+              "parts": [
+                {
+                  "name": "Stili da rivista di Jason",
+                  "key": "prog:n:stili:jason",
+                  "total": 13
+                },
+                {
+                  "name": "Stili da rivista di Lucia",
+                  "key": "prog:n:stili:lucia",
+                  "total": 15
+                },
+                {
+                  "name": "Tatuaggi delle riviste",
+                  "key": "prog:n:stili:tatuaggi",
+                  "total": 17
+                },
+                {
+                  "name": "Orologi di lusso",
+                  "key": "prog:n:stili:orologi",
+                  "total": 34
+                }
+              ]
+            },
+            {
+              "name": "Messaggi in bottiglia",
+              "emoji": "🍾",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-messaggi"
+              },
+              "desc": "Sei bottiglie con un biglietto sulle spiagge degli isolotti delle Shoeless Keys, a ovest di Key Lento. Non contano per il 100% né per un trofeo.",
+              "tally": "prog:n:messaggi",
+              "total": 6
+            },
+            {
+              "name": "Le auto di Wyman",
+              "total": 5,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-wyman"
+              },
+              "emoji": "🚗",
+              "desc": "Le auto d'epoca che Wyman vuole ritrovare. Solo con l'Ultimate Edition.",
+              "tally": "prog:n:wyman"
+            }
+          ]
+        },
+        {
+          "name": "Altre raccolte",
+          "extra": true,
+          "items": [
+            {
+              "name": "Street art e murales",
+              "emoji": "🎨",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-murales"
+              },
+              "desc": "I murales e le opere di strada di Leonida, da scansionare con WAiNK.",
+              "tally": "prog:n:murales",
+              "total": 117
+            },
+            {
+              "name": "Frammenti di meteorite",
+              "emoji": "☄️",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-meteoriti"
+              },
+              "desc": "Pezzi caduti dal cielo: a Kenton Rees interessano parecchio.",
+              "tally": "prog:n:meteoriti"
+            },
+            {
+              "name": "Canestri",
+              "emoji": "🏀",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-canestri"
+              },
+              "desc": "I canestri sparsi per Leonida: contano per il basket.",
+              "tally": "prog:n:canestri",
+              "total": 100,
+              "hidden": true
+            },
+            {
+              "name": "Garage da comprare",
+              "emoji": "🔑",
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-rifugi",
+                "by": "buy",
+                "value": true
+              },
+              "desc": "Gli 8 garage in vendita sull'app Vice City Real Estate, dal capitolo 2: comprali tutti per il trofeo. Sotto, gli altri garage e i rifugi che arrivano con la storia, come premio o con i bonus.",
+              "tally": "prog:n:garage-comprati",
+              "total": 8,
+              "trophies": [
+                "tro-little-boxes"
+              ],
+              "rest": {
+                "cat": "cat-rifugi"
+              },
+              "restName": "Gli altri garage e i rifugi"
+            }
+          ]
+        }
+      ],
+      "hue": 275,
+      "sum": true
+    },
+    {
+      "id": "attivita",
+      "name": "Attività",
+      "icon": "attivita",
+      "groups": [
+        {
+          "name": "Sport",
+          "items": [
+            {
+              "name": "Pesca",
+              "check": "prog:sport:pesca",
+              "counter": "prog:n:fauna:pesci",
+              "total": 35,
+              "counterName": "Specie catturate",
+              "ticks": {
+                "cat": "cat-fauna",
+                "by": "gameGroup",
+                "value": "pesci"
+              }
+            },
+            {
+              "name": "Caccia",
+              "check": "prog:sport:caccia",
+              "counter": "prog:n:fauna:caccia",
+              "total": 61,
+              "counterName": "Specie",
+              "ticks": {
+                "cat": "cat-fauna",
+                "by": "gameGroup",
+                "value": "caccia"
+              }
+            },
+            {
+              "name": "King Gator Adventure Golf",
+              "check": "prog:sport:king-gator-adventure-golf"
+            },
+            {
+              "name": "Frontier Adventure Golf",
+              "check": "prog:sport:frontier-adventure-golf"
+            },
+            {
+              "name": "Sfida Dino Golf",
+              "check": "prog:sport:sfida-dino-golf"
+            },
+            {
+              "name": "Sfida golfistica Leaf Links",
+              "check": "prog:sport:sfida-golfistica-leaf-links"
+            },
+            {
+              "name": "Sfida golfistica Mount Hailes",
+              "check": "prog:sport:sfida-golfistica-mount-hailes"
+            },
+            {
+              "name": "Basket",
+              "check": "prog:sport:basket",
+              "counter": "prog:n:canestri",
+              "total": 100,
+              "counterName": "Canestri",
+              "ticks": {
+                "cat": "cat-canestri"
+              },
+              "where": "#/progressi/collezioni/altre-raccolte-canestri"
+            },
+            {
+              "name": "Biliardo",
+              "check": "prog:sport:biliardo",
+              "counter": "prog:sport:n:tavoli",
+              "total": 17,
+              "counterName": "Tavoli"
+            }
+          ],
+          "emoji": "🏅",
+          "desc": "Pesca, caccia, golf, minigolf, basket e biliardo: il tempo libero a Leonida, tra una rapina e l'altra.",
+          "trophies": [
+            "tro-baited-my-tackle"
+          ]
+        },
+        {
+          "name": "Gare",
+          "items": [
+            {
+              "name": "Hit 'n' Run VC",
+              "check": "prog:gare:hit-n-run-vc",
+              "nameEn": "Hit 'N Run VC",
+              "counter": "prog:gare:n:hit-n-run-vc",
+              "counterName": "Gare vinte"
+            },
+            {
+              "name": "Animal Crackers",
+              "check": "prog:gare:animal-crackers",
+              "counter": "prog:gare:n:animal-crackers",
+              "counterName": "Gare vinte"
+            },
+            {
+              "name": "Gellhorn International Raceway",
+              "check": "prog:gare:gellhorn-international-raceway",
+              "counter": "prog:gare:n:gellhorn-international-raceway",
+              "counterName": "Gare vinte",
+              "total": 11
+            },
+            {
+              "name": "Boone Speedway",
+              "check": "prog:gare:boone-speedway",
+              "counter": "prog:gare:n:boone-speedway",
+              "counterName": "Gare vinte",
+              "total": 2
+            },
+            {
+              "name": "Ambrosia Raceway Park",
+              "check": "prog:gare:ambrosia-raceway-track",
+              "nameEn": "Ambrosia Raceway Track",
+              "counter": "prog:gare:n:ambrosia-raceway-track",
+              "counterName": "Gare vinte",
+              "total": 2
+            },
+            {
+              "name": "Thrillbilly Mud Club",
+              "check": "prog:gare:thrillbilly-mud-club",
+              "counter": "prog:gare:n:thrillbilly-mud-club",
+              "counterName": "Gare vinte",
+              "total": 8
+            }
+          ],
+          "emoji": "🏁",
+          "desc": "Le corse di Leonida: in strada a Vice City, sugli ovali di terra, in pista e nel fango del Mud Club.",
+          "trophies": [
+            "tro-earn-cash-not-kudos"
+          ]
+        },
+        {
+          "name": "Sfide in gara",
+          "items": [
+            {
+              "name": "Prova a tempo - Ambrosia Raceway",
+              "check": "prog:sfide-gara:ambrosia-raceway-trial",
+              "nameEn": "Ambrosia Raceway Trial"
+            },
+            {
+              "name": "Gara stunt BMX - Hamlet",
+              "check": "prog:sfide-gara:hamlet-bmx-stunt-run",
+              "nameEn": "Hamlet BMX Stunt Run"
+            },
+            {
+              "name": "Prova a tempo - Boone Speedway",
+              "check": "prog:sfide-gara:boone-speedway-trial"
+            },
+            {
+              "name": "Prova a tempo - Gellhorn Raceway",
+              "check": "prog:sfide-gara:gellhorn-raceway-trial",
+              "nameEn": "Gellhorn Raceway Trial"
+            },
+            {
+              "name": "Prova a tempo - Gellhorn Dragway",
+              "check": "prog:sfide-gara:gellhorn-dragway-trial",
+              "nameEn": "Gellhorn Dragway Trial"
+            },
+            {
+              "name": "Prova a tempo in bici - Kalaga",
+              "check": "prog:sfide-gara:kalaga-cycling-trial",
+              "nameEn": "Kalaga Cycling Trial"
+            },
+            {
+              "name": "Gara stunt tempo in aria - Mud Club",
+              "check": "prog:sfide-gara:mud-club-air-time-stunt-run",
+              "nameEn": "Mud Club Air Time Stunt Run"
+            },
+            {
+              "name": "Prova a tempo drag - Mud Club",
+              "check": "prog:sfide-gara:mud-club-drag-trial",
+              "nameEn": "Mud Club Drag Trial"
+            },
+            {
+              "name": "Prova a tempo in cronoscalata - Mud Club",
+              "check": "prog:sfide-gara:mud-club-hill-climb-trial",
+              "nameEn": "Mud Club Hill Climb Trial"
+            },
+            {
+              "name": "Prova a tempo su sterrato - Mud Club",
+              "check": "prog:sfide-gara:mud-club-dirt-track-trial",
+              "nameEn": "Mud Club Dirt Track Trial"
+            },
+            {
+              "name": "Prova a tempo su ovale - Mud Club",
+              "check": "prog:sfide-gara:mud-club-oval-trial",
+              "nameEn": "Mud Club Oval Trial"
+            },
+            {
+              "name": "Prova di corsa nella palude - Mud Club",
+              "check": "prog:sfide-gara:mud-club-swamp-run-trial",
+              "nameEn": "Mud Club Swamp Run Trial"
+            },
+            {
+              "name": "Gara stunt motocross - Waning Sands",
+              "check": "prog:sfide-gara:waning-sands-motocross-stunt-run",
+              "nameEn": "Waning Sands Motocross Stunt Run"
+            }
+          ],
+          "emoji": "⏱️",
+          "desc": "Prove a tempo o a punti, con bronzo, argento e oro: da soli contro il cronometro."
+        },
+        {
+          "name": "Poligoni di tiro",
+          "items": [
+            {
+              "name": "Ranch e poligono Rodgers",
+              "check": "prog:poligoni:poligono-ranch-rodgers"
+            },
+            {
+              "name": "Saloon",
+              "check": "prog:poligoni:saloon"
+            },
+            {
+              "name": "Caccia",
+              "check": "prog:poligoni:caccia"
+            },
+            {
+              "name": "Zombie",
+              "check": "prog:poligoni:zombie"
+            },
+            {
+              "name": "Guardie e ladri",
+              "check": "prog:poligoni:guardie-e-ladri"
+            },
+            {
+              "name": "Mercato",
+              "check": "prog:poligoni:mercato"
+            },
+            {
+              "name": "Alieni",
+              "check": "prog:poligoni:alieni"
+            },
+            {
+              "name": "Poligono di tiro Griffin",
+              "check": "prog:poligoni:poligono-di-tiro-griffin"
+            },
+            {
+              "name": "3 punti",
+              "check": "prog:poligoni:3-punti"
+            },
+            {
+              "name": "Ad angolo",
+              "check": "prog:poligoni:ad-angolo"
+            },
+            {
+              "name": "Anello",
+              "check": "prog:poligoni:anello"
+            },
+            {
+              "name": "Labirinto",
+              "check": "prog:poligoni:labirinto"
+            },
+            {
+              "name": "Covo",
+              "check": "prog:poligoni:covo"
+            },
+            {
+              "name": "Villaggio",
+              "check": "prog:poligoni:villaggio"
+            }
+          ],
+          "emoji": "🎯",
+          "desc": "Due poligoni, sei sfide ciascuno: percorsi a tempo al Griffin, prove a punteggio al Ranch Rodgers.",
+          "trophies": [
+            "tro-the-shootist"
+          ]
+        },
+        {
+          "name": "Giochi",
+          "items": [
+            {
+              "name": "Bang for Your Buck",
+              "check": "prog:giochi:bang-for-your-buck"
+            },
+            {
+              "name": "Street Trash III: Dezombifier",
+              "check": "prog:giochi:street-trash-iii"
+            },
+            {
+              "name": "Tenebrae Lux",
+              "check": "prog:giochi:tenebrae-lux"
+            },
+            {
+              "name": "Time Jackers: Rewind",
+              "check": "prog:giochi:time-jackers-rewind"
+            }
+          ],
+          "emoji": "🕹️",
+          "desc": "I videogiochi dentro il videogioco: tre sulla console di casa, uno nei cabinati in giro per Leonida.",
+          "trophies": [
+            "tro-stick-fiddler"
+          ]
+        },
+        {
+          "name": "Droni Top Fun",
+          "items": [
+            {
+              "name": "Hamlet",
+              "check": "prog:droni:hamlet"
+            },
+            {
+              "name": "Watson Bay",
+              "check": "prog:droni:watson-bay"
+            },
+            {
+              "name": "Capri",
+              "check": "prog:droni:capri"
+            },
+            {
+              "name": "Palude Buckskin",
+              "check": "prog:droni:buckskin-swamp"
+            },
+            {
+              "name": "Balsero",
+              "check": "prog:droni:balsero"
+            },
+            {
+              "name": "Downtown",
+              "check": "prog:droni:downtown"
+            },
+            {
+              "name": "Dalton Island",
+              "check": "prog:droni:dalton-island"
+            },
+            {
+              "name": "Vice Beach",
+              "check": "prog:droni:vice-beach"
+            },
+            {
+              "name": "Waning Sands",
+              "check": "prog:droni:waning-sands"
+            },
+            {
+              "name": "Ambrosia",
+              "check": "prog:droni:ambrosia"
+            },
+            {
+              "name": "Port Gellhorn",
+              "check": "prog:droni:port-gellhorn"
+            },
+            {
+              "name": "Draper Island",
+              "check": "prog:droni:draper-island"
+            },
+            {
+              "name": "Moreau",
+              "check": "prog:droni:moreau-sawmill"
+            },
+            {
+              "name": "Millport",
+              "check": "prog:droni:millport"
+            }
+          ],
+          "emoji": "🛸",
+          "desc": "Gare di droni in quattordici posti dello Stato, tre prove per posto.",
+          "trophies": [
+            "tro-top-fun"
+          ]
+        },
+        {
+          "name": "Acrobazie",
+          "items": [
+            {
+              "name": "Acrobazie folli",
+              "total": 130,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-salti"
+              },
+              "emoji": "🏍️",
+              "desc": "Salta da rampe, ponti, cantieri e molto altro. Mettiti alla prova utilizzando veicoli specifici e cimentati in acrobazie aeree.",
+              "tally": "prog:n:salti"
+            },
+            {
+              "name": "Voli sotto i ponti",
+              "total": 202,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-sotto-ponti"
+              },
+              "emoji": "🌉",
+              "desc": "Vola attraverso spazi ristretti sotto i ponti ed emergi dal lato opposto senza subire danni.",
+              "tally": "prog:n:sotto-ponti"
+            },
+            {
+              "name": "Voli a coltello",
+              "total": 40,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-voli-coltello"
+              },
+              "emoji": "🛩️",
+              "desc": "Inclina il tuo aereo di 90° e sguscia tra gli spazi ristretti degli alti edifici di Vice City.",
+              "tally": "prog:n:voli-coltello"
+            },
+            {
+              "name": "Salti col paracadute",
+              "total": 25,
+              "count": {
+                "type": "collectibles",
+                "cat": "cat-base-jump"
+              },
+              "emoji": "🪂",
+              "desc": "Lanciati dalle cime e dagli edifici più alti della Leonida e passa attraverso i checkpoint il più velocemente possibile prima di paracadutarti sul bersaglio.",
+              "tally": "prog:n:base-jump"
+            }
+          ],
+          "trophies": [
+            "tro-cunning-stunts"
+          ]
+        }
+      ],
+      "hue": 24
+    },
+    {
+      "id": "contatti",
+      "name": "Contatti",
+      "icon": "contatti",
+      "hue": 190,
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            {
+              "name": "Bret Vogel",
+              "met": "chr-bret-vogel",
+              "chapter": 2,
+              "desc": "Veterano e cacciatore. Ti manda sulle tracce degli animali più rari, e compra quello che riporti.",
+              "counters": [
+                {
+                  "name": "Target Decks Completed",
+                  "nameEn": "Target Decks Completed",
+                  "key": "prog:contatti:chr-bret-vogel:0",
+                  "total": 15
+                },
+                {
+                  "name": "Species Sold",
+                  "nameEn": "Species Sold",
+                  "key": "prog:contatti:chr-bret-vogel:1"
+                },
+                {
+                  "name": "Animals Sold",
+                  "nameEn": "Animals Sold",
+                  "key": "prog:contatti:chr-bret-vogel:2"
+                }
+              ],
+              "trophies": [
+                "tro-fair-game"
+              ],
+              "check": "prog:contatto:chr-bret-vogel",
+              "menuRows": [
+                {
+                  "name": "Target Decks Completed",
+                  "nameEn": "Target Decks Completed",
+                  "total": 15
+                },
+                {
+                  "name": "Species Sold",
+                  "nameEn": "Species Sold",
+                  "total": null
+                },
+                {
+                  "name": "Animals Sold",
+                  "nameEn": "Animals Sold",
+                  "total": null
+                },
+                {
+                  "name": "Most Sold Species",
+                  "nameEn": "Most Sold Species",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-1.jpg"
+            },
+            {
+              "name": "Brian Heder",
+              "met": "chr-brian",
+              "chapter": 1,
+              "desc": "Contrabbandiere della vecchia scuola: per lui i bei tempi delle Keys non sono mai finiti.",
+              "counters": [
+                {
+                  "name": "Lavori completati",
+                  "nameEn": "Jobs Completed",
+                  "key": "prog:contatti:chr-brian:0"
+                }
+              ],
+              "check": "prog:contatto:chr-brian",
+              "menuRows": [
+                {
+                  "name": "Lavori completati",
+                  "nameEn": "Jobs Completed",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash from Drop-Offs",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-2.jpg"
+            },
+            {
+              "name": "Donnie Carter",
+              "met": "chr-donnie",
+              "chapter": 1,
+              "desc": "Il pilota di Brian. Berretto rosso, idrovolante, e una certa tendenza a perdere il carico.",
+              "check": "prog:contatto:chr-donnie",
+              "counters": [
+                {
+                  "name": "Lost Drug Signals Tracked",
+                  "nameEn": "Lost Drug Signals Tracked",
+                  "key": "prog:contatti:chr-donnie:0"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Lost Drug Signals Tracked",
+                  "nameEn": "Lost Drug Signals Tracked",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash from Drop-Offs",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-3.jpg"
+            },
+            {
+              "name": "Dunk Porter",
+              "met": "chr-dunk",
+              "chapter": 2,
+              "desc": "Piccolo spacciatore che acquista stupefacenti a casa sua a Port Gellhorn.",
+              "check": "prog:contatto:chr-dunk",
+              "counters": [
+                {
+                  "name": "Soffiate completate",
+                  "nameEn": "Tips Completed",
+                  "key": "prog:contatti:chr-dunk:0"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Soffiate completate",
+                  "nameEn": "Tips Completed",
+                  "total": null
+                },
+                {
+                  "name": "Stupefacenti venduti al ricettatore",
+                  "nameEn": "Narcotics Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Gioielli venduti al ricettatore",
+                  "nameEn": "Jewelry Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Banconote segnate vendute al ricettatore",
+                  "nameEn": "Marked Bills Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-4.jpg"
+            },
+            {
+              "name": "Kenton Rees",
+              "met": "chr-kenton-rees",
+              "chapter": 1,
+              "desc": "Possiede Island Dreams Boat Charters a Key Lento. Acquista tesori trovati sul fondo dell'oceano.",
+              "counters": [
+                {
+                  "name": "Relitti ripuliti",
+                  "nameEn": "Shipwrecks Cleared",
+                  "key": "prog:contatti:chr-kenton-rees:0",
+                  "total": 7
+                },
+                {
+                  "name": "Meteoriti venduti",
+                  "nameEn": "Meteorites Sold",
+                  "key": "prog:contatti:chr-kenton-rees:2"
+                },
+                {
+                  "name": "Dobloni venduti",
+                  "nameEn": "Doubloons Sold",
+                  "key": "prog:contatti:chr-kenton-rees:1",
+                  "total": 99
+                }
+              ],
+              "trophies": [
+                "tro-this-was-no-boat-accident"
+              ],
+              "check": "prog:contatto:chr-kenton-rees",
+              "menuRows": [
+                {
+                  "name": "Relitti ripuliti",
+                  "nameEn": "Shipwrecks Cleared",
+                  "total": 7
+                },
+                {
+                  "name": "Meteoriti venduti",
+                  "nameEn": "Meteorites Sold",
+                  "total": null
+                },
+                {
+                  "name": "Dobloni venduti",
+                  "nameEn": "Doubloons Sold",
+                  "total": 99
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-5.jpg"
+            },
+            {
+              "name": "Moses Watkins",
+              "met": "chr-moses",
+              "chapter": 2,
+              "desc": "Fa il meccanico e gestisce un'officina a Port Gellhorn. Acquista veicoli rubati di nascosto.",
+              "counters": [
+                {
+                  "name": "Veicoli venduti al ricettatore",
+                  "nameEn": "Vehicles Fenced",
+                  "key": "prog:contatti:chr-moses:0"
+                }
+              ],
+              "check": "prog:contatto:chr-moses",
+              "menuRows": [
+                {
+                  "name": "Veicoli venduti al ricettatore",
+                  "nameEn": "Vehicles Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-6.jpg"
+            },
+            {
+              "name": "Pete Wozniak",
+              "met": "chr-pilot-pete",
+              "chapter": 3,
+              "desc": "Pilot Pete: un vecchio contatto di Brian che lavora dall'alto.",
+              "counters": [
+                {
+                  "name": "Drug Drops Completed",
+                  "nameEn": "Drug Drops Completed",
+                  "key": "prog:contatti:chr-pilot-pete:0"
+                }
+              ],
+              "check": "prog:contatto:chr-pilot-pete",
+              "menuRows": [
+                {
+                  "name": "Drug Drops Completed",
+                  "nameEn": "Drug Drops Completed",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-7.jpg"
+            },
+            {
+              "name": "Randy Kozlov",
+              "met": "chr-randy",
+              "chapter": 3,
+              "desc": "Ricettatore d'auto di lusso. Ha una lista dei desideri, e se trovi l'auto giusta la vuole.",
+              "trophies": [
+                "tro-supply-demand"
+              ],
+              "check": "prog:contatto:chr-randy",
+              "counters": [
+                {
+                  "name": "Export List Completed",
+                  "nameEn": "Export List Completed",
+                  "key": "prog:contatti:chr-randy:0",
+                  "total": 1
+                },
+                {
+                  "name": "Veicoli venduti al ricettatore",
+                  "nameEn": "Vehicles Fenced",
+                  "key": "prog:contatti:chr-randy:1"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Export List Completed",
+                  "nameEn": "Export List Completed",
+                  "total": null
+                },
+                {
+                  "name": "Veicoli venduti al ricettatore",
+                  "nameEn": "Vehicles Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-8.jpg"
+            },
+            {
+              "name": "Tyrone Russo",
+              "met": "chr-tyrone",
+              "chapter": 3,
+              "desc": "Spacciatore di La Perle. Prima di tutto chiede se sei un federale.",
+              "counters": [
+                {
+                  "name": "Kitty Litter Operation Shut Down",
+                  "nameEn": "Kitty Litter Operation Shut Down",
+                  "key": "prog:contatti:chr-tyrone:casella",
+                  "total": 1
+                },
+                {
+                  "name": "Stupefacenti venduti al ricettatore",
+                  "nameEn": "Narcotics Fenced",
+                  "key": "prog:contatti:chr-tyrone:1"
+                },
+                {
+                  "name": "Gioielli venduti al ricettatore",
+                  "nameEn": "Jewelry Fenced",
+                  "key": "prog:contatti:chr-tyrone:2"
+                },
+                {
+                  "name": "Banconote segnate vendute al ricettatore",
+                  "nameEn": "Marked Bills Fenced",
+                  "key": "prog:contatti:chr-tyrone:3"
+                }
+              ],
+              "trophies": [
+                "tro-spin-on-this"
+              ],
+              "check": "prog:contatto:chr-tyrone",
+              "menuRows": [
+                {
+                  "name": "Kitty Litter Operation Shut Down",
+                  "nameEn": "Kitty Litter Operation Shut Down",
+                  "total": null
+                },
+                {
+                  "name": "Stupefacenti venduti al ricettatore",
+                  "nameEn": "Narcotics Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Gioielli venduti al ricettatore",
+                  "nameEn": "Jewelry Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Banconote segnate vendute al ricettatore",
+                  "nameEn": "Marked Bills Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-9.jpg"
+            },
+            {
+              "name": "Yasmani Cabrera",
+              "met": "chr-yasmani",
+              "chapter": 3,
+              "desc": "Ricettatore di Little Cuba: per gioielli e banconote segnate è quello che paga meglio.",
+              "check": "prog:contatto:chr-yasmani",
+              "counters": [
+                {
+                  "name": "Robbery Tips Completed",
+                  "nameEn": "Robbery Tips Completed",
+                  "key": "prog:contatti:chr-yasmani:0"
+                },
+                {
+                  "name": "Stupefacenti venduti al ricettatore",
+                  "nameEn": "Narcotics Fenced",
+                  "key": "prog:contatti:chr-yasmani:1"
+                },
+                {
+                  "name": "Gioielli venduti al ricettatore",
+                  "nameEn": "Jewelry Fenced",
+                  "key": "prog:contatti:chr-yasmani:2"
+                },
+                {
+                  "name": "Banconote segnate vendute al ricettatore",
+                  "nameEn": "Marked Bills Fenced",
+                  "key": "prog:contatti:chr-yasmani:3"
+                }
+              ],
+              "menuRows": [
+                {
+                  "name": "Robbery Tips Completed",
+                  "nameEn": "Robbery Tips Completed",
+                  "total": null
+                },
+                {
+                  "name": "Stupefacenti venduti al ricettatore",
+                  "nameEn": "Narcotics Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Gioielli venduti al ricettatore",
+                  "nameEn": "Jewelry Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Banconote segnate vendute al ricettatore",
+                  "nameEn": "Marked Bills Fenced",
+                  "total": null
+                },
+                {
+                  "name": "Contanti guadagnati",
+                  "nameEn": "Cash Earned",
+                  "total": null
+                }
+              ],
+              "menuChecked": "2026-11-27",
+              "menuSource": "https://www.powerpyx.com/wp-content/uploads/gta-6-contacts-10.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bande",
+      "name": "Bande",
+      "icon": "bande",
+      "hue": 320,
+      "groups": [
+        {
+          "name": "Kingfisher",
+          "items": [
+            {
+              "name": "Fishing Shacks",
+              "check": "prog:op:poi-gang-fishing-shacks",
+              "found": "prog:opf:poi-gang-fishing-shacks"
+            },
+            {
+              "name": "Sunrise RV Park",
+              "check": "prog:op:poi-gang-sunrise-rv-park",
+              "found": "prog:opf:poi-gang-sunrise-rv-park"
+            },
+            {
+              "name": "Manatee Motel",
+              "check": "prog:op:poi-gang-manatee-motel",
+              "found": "prog:opf:poi-gang-manatee-motel"
+            }
+          ],
+          "emoji": "🐊",
+          "desc": "Nati e cresciuti nei Grassrivers, i Kingfisher se ne allontanano malvolentieri. Il riferimento al martin pescatore, in inglese «kingfisher», e la loro reputazione derivano dalla loro profonda conoscenza delle paludi, che sfruttano per contrabbandare droghe e altre merci dalla costa al cuore della Leonida del sud."
+        },
+        {
+          "name": "Kolt e soci",
+          "items": [
+            {
+              "name": "Kingpin Bowling",
+              "check": "prog:op:poi-gang-kingpin-bowling",
+              "found": "prog:opf:poi-gang-kingpin-bowling"
+            },
+            {
+              "name": "June Warehouse",
+              "check": "prog:op:poi-gang-june-warehouse",
+              "found": "prog:opf:poi-gang-june-warehouse"
+            },
+            {
+              "name": "La Cascara Motel",
+              "check": "prog:op:poi-gang-la-cascara-motel",
+              "found": "prog:opf:poi-gang-la-cascara-motel"
+            },
+            {
+              "name": "Brooks Boatworks",
+              "check": "prog:op:poi-gang-brooks-boatworks",
+              "found": "prog:opf:poi-gang-brooks-boatworks"
+            },
+            {
+              "name": "Stash House",
+              "check": "prog:op:poi-gang-covo-di-port-gellhorn",
+              "found": "prog:opf:poi-gang-covo-di-port-gellhorn"
+            }
+          ],
+          "emoji": "💊",
+          "desc": "L'organizzazione che a Port Gellhorn muove pillole e farmaci da prescrizione. La loro sala da bowling è più di una sala da bowling.",
+          "trophies": [
+            "tro-let-s-go-bowling"
+          ]
+        },
+        {
+          "name": "M7",
+          "items": [
+            {
+              "name": "M7 Compound",
+              "check": "prog:op:poi-gang-m7-compound",
+              "found": "prog:opf:poi-gang-m7-compound"
+            },
+            {
+              "name": "Weed Grow",
+              "check": "prog:op:poi-gang-covo-m7-nel-nord",
+              "found": "prog:opf:poi-gang-covo-m7-nel-nord"
+            }
+          ],
+          "emoji": "🔧",
+          "desc": "Gang salvadoregna con base a Hamlet: tatuaggi sul volto, estorsioni, metanfetamina e un posto fisso nei titoli di Weazel News."
+        },
+        {
+          "name": "La Polilla Negra",
+          "items": [
+            {
+              "name": "Palmer Fishing Warehouse",
+              "check": "prog:op:poi-gang-palmer-fishing-warehouse",
+              "found": "prog:opf:poi-gang-palmer-fishing-warehouse"
+            },
+            {
+              "name": "Watson Bay Safehouse",
+              "check": "prog:op:poi-gang-watson-bay-safehouse",
+              "found": "prog:opf:poi-gang-watson-bay-safehouse"
+            }
+          ],
+          "emoji": "🦋",
+          "desc": "«La falena nera»: il più grande cartello colombiano, fatto di ex paramilitari. Per loro Leonida è una porta d'ingresso, e la merce arriva dal mare."
+        },
+        {
+          "name": "Final Chapter",
+          "items": [
+            {
+              "name": "Farm Fix Meth Lab",
+              "check": "prog:op:poi-gang-farm-fix-meth-lab",
+              "found": "prog:opf:poi-gang-farm-fix-meth-lab"
+            },
+            {
+              "name": "Biker Hideout",
+              "check": "prog:op:poi-gang-bar-dei-final-chapter",
+              "found": "prog:opf:poi-gang-bar-dei-final-chapter"
+            },
+            {
+              "name": "Hog Stars Garage",
+              "check": "prog:op:poi-gang-hog-stars-garage",
+              "found": "prog:opf:poi-gang-hog-stars-garage"
+            },
+            {
+              "name": "Irons Building Supply",
+              "check": "prog:op:poi-gang-irons-building-supply",
+              "found": "prog:opf:poi-gang-irons-building-supply"
+            }
+          ],
+          "emoji": "💀",
+          "desc": "Nell'immaginario collettivo, i Final Chapter sono un gruppo di motociclisti dalla reputazione impeccabile: patriottici, rispettosi della legge, dediti a organizzare eventi di beneficenza per veterani e bisognosi. Ma in realtà, sono una banda di brutali malviventi, spacciatori di metanfetamina e strozzini."
+        },
+        {
+          "name": "San4San",
+          "items": [
+            {
+              "name": "Sound4Sound Studio",
+              "check": "prog:op:poi-gang-sound4sound-studio",
+              "found": "prog:opf:poi-gang-sound4sound-studio"
+            },
+            {
+              "name": "La Perle Trap House",
+              "check": "prog:op:poi-gang-attivit-criminale-san4san",
+              "found": "prog:opf:poi-gang-attivit-criminale-san4san"
+            },
+            {
+              "name": "Illegal Sneaker Trade",
+              "check": "prog:op:poi-gang-retro-del-negozio",
+              "found": "prog:opf:poi-gang-retro-del-negozio"
+            },
+            {
+              "name": "JanJak's Garage",
+              "check": "prog:op:poi-gang-janjaks-garage",
+              "found": "prog:opf:poi-gang-janjaks-garage"
+            },
+            {
+              "name": "Parlor Apartments",
+              "check": "prog:op:poi-gang-palazzo-dei-san4san",
+              "found": "prog:opf:poi-gang-palazzo-dei-san4san"
+            }
+          ],
+          "emoji": "🎤",
+          "desc": "Una delle gang più radicate di Vice City, a La Perle da decenni: dentro la vita del quartiere, la musica e lo spaccio."
+        },
+        {
+          "name": "PTT Youngin$",
+          "items": [
+            {
+              "name": "Southside Trap House",
+              "check": "prog:op:poi-gang-magazzino-dei-ptt",
+              "found": "prog:opf:poi-gang-magazzino-dei-ptt"
+            },
+            {
+              "name": "Kamar Devon Community Center",
+              "check": "prog:op:poi-gang-centro-sociale-dei-ptt",
+              "found": "prog:opf:poi-gang-centro-sociale-dei-ptt"
+            }
+          ],
+          "emoji": "💸",
+          "desc": "La nuova generazione di Southside: famosi per i video virali quanto per la strada. Giovani e imprevedibili."
+        },
+        {
+          "name": "The Guardia Brothers",
+          "items": [
+            {
+              "name": "Saber Shipping Yard",
+              "check": "prog:op:poi-gang-cantiere-dei-guardia",
+              "found": "prog:opf:poi-gang-cantiere-dei-guardia"
+            },
+            {
+              "name": "Casa Guardia",
+              "check": "prog:op:poi-gang-casa-guardia",
+              "found": "prog:opf:poi-gang-casa-guardia"
+            },
+            {
+              "name": "Saber Shipping Facility",
+              "check": "prog:op:poi-gang-deposito-spedizioni-dei-guardia",
+              "found": "prog:opf:poi-gang-deposito-spedizioni-dei-guardia"
+            }
+          ],
+          "emoji": "⚓",
+          "desc": "Fratellanza cubana di Little Cuba, da più generazioni: hanno le mani in tutto, e il fiume è cosa loro."
+        },
+        {
+          "name": "Criminali",
+          "items": [
+            {
+              "name": "Facciata per il traffico di animali esotici",
+              "check": "prog:op:poi-gang-exotic-animals-front",
+              "found": "prog:opf:poi-gang-exotic-animals-front"
+            },
+            {
+              "name": "Mill Station Radar Base",
+              "check": "prog:op:poi-gang-mill-station-radar-base",
+              "found": "prog:opf:poi-gang-mill-station-radar-base"
+            },
+            {
+              "name": "Industrial Weed Grow",
+              "check": "prog:op:poi-gang-industrial-weed-grow",
+              "found": "prog:opf:poi-gang-industrial-weed-grow"
+            },
+            {
+              "name": "Slator Towing Inc",
+              "check": "prog:op:poi-gang-slator-towing-inc",
+              "found": "prog:opf:poi-gang-slator-towing-inc"
+            },
+            {
+              "name": "Leonida Carrier Warehouse",
+              "check": "prog:op:poi-gang-leonida-carrier-warehouse",
+              "found": "prog:opf:poi-gang-leonida-carrier-warehouse"
+            },
+            {
+              "name": "Cigar Import Front",
+              "check": "prog:op:poi-gang-cigar-import-front",
+              "found": "prog:opf:poi-gang-cigar-import-front"
+            },
+            {
+              "name": "Chatfield Storage & Logistics",
+              "check": "prog:op:poi-gang-chatfield-storage-and-logistics",
+              "found": "prog:opf:poi-gang-chatfield-storage-and-logistics"
+            },
+            {
+              "name": "Ocean Beach Lab",
+              "check": "prog:op:poi-gang-ocean-beach-lab",
+              "found": "prog:opf:poi-gang-ocean-beach-lab"
+            },
+            {
+              "name": "Vespucci Mansion",
+              "check": "prog:op:poi-gang-vespucci-mansion",
+              "found": "prog:opf:poi-gang-vespucci-mansion"
+            },
+            {
+              "name": "Gas Station Meth Front",
+              "check": "prog:op:poi-gang-gas-station-meth-front",
+              "found": "prog:opf:poi-gang-gas-station-meth-front"
+            },
+            {
+              "name": "Walker Farm",
+              "check": "prog:op:poi-gang-walker-farm",
+              "found": "prog:opf:poi-gang-walker-farm"
+            },
+            {
+              "name": "Backroom Weed Front",
+              "check": "prog:op:poi-gang-backroom-weed-front",
+              "found": "prog:opf:poi-gang-backroom-weed-front"
+            },
+            {
+              "name": "Carter Mining Boathouse",
+              "check": "prog:op:poi-gang-carter-mining-boathouse",
+              "found": "prog:opf:poi-gang-carter-mining-boathouse"
+            }
+          ],
+          "emoji": "🥷",
+          "desc": "Le attività criminali non sono circoscritte alle sole gang affermate. La Leonida brulica di malviventi, malfattori e delinquenti che cercano di lasciare il segno. Tieni d'occhio le loro operazioni e preparati a spennarli."
+        }
+      ],
+      "trophies": [
+        "tro-pest-control"
+      ]
+    },
+    {
+      "id": "rapine",
+      "name": "Rapine",
+      "icon": "rapine",
+      "hue": 95,
+      "groups": [
+        {
+          "name": "",
+          "items": [
+            {
+              "name": "Minimarket",
+              "counter": "prog:rapine:minimarket",
+              "total": 72,
+              "emoji": "🏪",
+              "desc": "Pistola al cassiere e via con l'incasso. Il colpo più semplice che c'è, in ogni angolo di Leonida.",
+              "trophies": [
+                "tro-retail-therapy"
+              ]
+            },
+            {
+              "name": "Negozi di alcolici",
+              "counter": "prog:rapine:negozi-di-liquori",
+              "total": 14,
+              "emoji": "🍾",
+              "desc": "Stesso copione dei minimarket, con più bottiglie dietro il bancone.",
+              "trophies": [
+                "tro-retail-therapy"
+              ]
+            },
+            {
+              "name": "Fast food",
+              "counter": "prog:rapine:fast-food",
+              "total": 23,
+              "emoji": "🍔",
+              "desc": "Cluckin' Bell e compagnia: la cassa è piccola, la fuga è corta.",
+              "trophies": [
+                "tro-retail-therapy"
+              ]
+            },
+            {
+              "name": "Gioiellerie",
+              "counter": "prog:rapine:gioiellerie",
+              "total": 20,
+              "emoji": "💍",
+              "desc": "Si rompono le vetrine e si svuota il retro. Con la Snap Gun si entra in silenzio.",
+              "trophies": [
+                "tro-sneakthief"
+              ]
+            },
+            {
+              "name": "Banchi dei pegni",
+              "counter": "prog:rapine:banchi-dei-pegni",
+              "total": 15,
+              "emoji": "🎸",
+              "desc": "Come le gioiellerie, ma con merce più varia e meno domande."
+            },
+            {
+              "name": "Sportelli automatici",
+              "counter": "prog:rapine:bancomat",
+              "emoji": "🏧",
+              "desc": "Arrivano con le soffiate giuste: contanti pronti, basta saperli tirare fuori."
+            },
+            {
+              "name": "Centri prestiti",
+              "counter": "prog:rapine:payday-loans",
+              "total": 7,
+              "emoji": "💵",
+              "desc": "Le finanziarie dei prestiti facili. I contanti sono segnati: serve il disturbatore.",
+              "nameEn": "Payday Loans"
+            },
+            {
+              "name": "Filiali Fleeca Bank",
+              "counter": "prog:rapine:banche-fleeca",
+              "total": 8,
+              "emoji": "🏦",
+              "desc": "Le filiali verdi che conosci da Los Santos. Qui si fa sul serio.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
+            },
+            {
+              "name": "Filiali Shorefront",
+              "counter": "prog:rapine:banche-shorefront",
+              "total": 6,
+              "emoji": "🌊",
+              "desc": "La banca della costa: sportelli eleganti, casseforti ancora di più.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
+            },
+            {
+              "name": "Filiali LomBank",
+              "counter": "prog:rapine:lombank",
+              "total": 6,
+              "emoji": "🏛️",
+              "desc": "Un nome storico, e un caveau all'altezza.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
+            },
+            {
+              "name": "Banche indipendenti",
+              "counter": "prog:rapine:banche-indipendenti",
+              "total": 2,
+              "emoji": "💰",
+              "desc": "Poche, piccole, e proprio per questo meno prevedibili.",
+              "trophies": [
+                "tro-maximum-withdrawal"
+              ]
+            }
+          ]
+        }
+      ],
+      "sum": true
+    },
+    {
+      "id": "sfide",
+      "name": "Sfide",
+      "icon": "sfide",
+      "href": "#/sfide",
+      "count": {
+        "type": "sfide"
+      },
+      "hue": 14,
+      "trophies": [
+        "tro-one-last-thing"
+      ]
+    },
+    {
+      "id": "trofei",
+      "name": "Trofei",
+      "icon": "trofei",
+      "hue": 44,
+      "href": "#/trofei",
+      "count": {
+        "type": "trophies"
+      }
+    }
+  ]
+}
