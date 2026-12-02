@@ -6,6 +6,7 @@ import { showEx, opener, isMet } from './shared.js';
 import { keys } from './comandi.js';
 import * as progress from '../store/progress.js';
 import { routeForItem } from './progressi.js';
+import * as edizione from '../edizione.js';
 
 /** Segna al volo dalla ricerca (Mike, 28/11): le cose che stanno in un elenco da spuntare hanno il loro pulsante già nel risultato.
  *  Animali, veicoli e armi si «scoprono» (occhio, arancione); il resto si «trova» (spunta, verde acqua). */
@@ -13,7 +14,7 @@ const QUICK = { collectible: (it) => !it.id.startsWith('lmk-') && it.menu !== fa
 const quickOn = (it, st = progress.get()) => (it._type === 'collectible' ? !!st.collectibles?.[it.id] : !!(st.owned?.[it.id] || st.checks?.[(it._type === 'vehicle' ? 'veh:' : 'arma:') + it.id]));
 const quickEye = (it) => it._type !== 'collectible' || it.categoryId === 'cat-fauna';
 function quickBtn(it) {
-  if (!QUICK[it._type]?.(it) || spoiler.isHidden(it)) return '';
+  if (!QUICK[it._type]?.(it) || spoiler.isHidden(it) || !edizione.has(it)) return '';
   const on = quickOn(it), eye = quickEye(it), fem = it._type === 'weapon';
   return `<button type="button" class="qtick ${eye ? 'qtick--eye' : ''} ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-quick="${esc(it._type)}:${esc(it.id)}"><svg aria-hidden="true"><use href="#i-${eye ? 'eye' : 'check'}"/></svg>${eye ? (fem ? 'Scoperta' : 'Scoperto') : 'Trovato'}</button>`;
 }
@@ -61,10 +62,11 @@ function resultsHtml(results, q) {
     // in modalità vergine si vedono solo i titoli: gli estratti possono raccontare la trama
     if (virgin && !hidden) r = { ...r, snippet: '' };
     const qb = hidden ? '' : quickBtn(r.item);
-    return `${qb ? '<div class="result-row">' : ''}<a class="result" href="#${hrefOf(r.item)}">
-      <div class="result__type">${esc(r.type)}${r.item.example ? ' · Esempio' : ''}</div>
+    const edOff = !edizione.has(r.item);
+    return `${qb ? '<div class="result-row">' : ''}<a class="result ${edOff ? 'is-ed-off' : ''}" href="#${hrefOf(r.item)}">
+      <div class="result__type">${esc(r.type)}${r.item.example ? ' · Esempio' : ''}${hidden ? '' : edizione.chip(r.item)}</div>
       <div class="result__title">${hidden ? '<span class="muted">• • • (spoiler)</span>' : highlight(esc(r.title), q)}</div>
-      <div class="result__snip">${hidden ? 'Contenuto protetto dallo scudo spoiler.' : highlight(esc(r.snippet), q)}</div>
+      <div class="result__snip">${hidden ? 'Contenuto protetto dallo scudo spoiler.' : edOff ? 'Non è nella tua edizione.' : highlight(esc(r.snippet), q)}</div>
     </a>${qb ? qb + '</div>' : ''}`; }).join('');
 }
 

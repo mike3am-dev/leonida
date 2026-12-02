@@ -6,10 +6,12 @@ import { currentAct } from '../spoiler.js';
 import { opener } from './shared.js';
 import * as cloud from '../store/cloud.js';
 import { panelHtml } from './profilo.js';
+import * as edizione from '../edizione.js';
 
 const section = { id: 'impostazioni', num: 12, title: 'Impostazioni', accent: 'teal' };
 
-export function render() {
+export function render(params, query = {}) {
+  if (query.ed !== undefined) setTimeout(() => document.getElementById('edizione')?.scrollIntoView({ block: 'start' }), 80);
   const s = progress.settings();
   const sw = (key, label, desc) => `<div class="switch-row"><div><div>${esc(label)}</div>${desc ? `<p>${esc(desc)}</p>` : ''}</div>
     <button class="switch" role="switch" aria-checked="${!!s[key]}" data-switch="${key}" aria-label="${esc(label)}"></button></div>`;
@@ -18,6 +20,10 @@ export function render() {
   const left = `<header class="chapter-head"><h1>Impostazioni</h1></header>
     <div class="block" id="profilo"><span class="kicker">Profilo</span>
       ${panelHtml()}
+    </div>
+    <div class="block" id="edizione"><span class="kicker">Edizione del gioco</span>
+      <p class="small muted" style="margin:0 0 var(--s-2)">Quello che non hai sparisce dalla guida. La percentuale della banda conta solo le cose che hanno tutti.</p>
+      ${edizione.picker()}
     </div>
     <div class="block"><span class="kicker">Spoiler</span>
       ${sw('spoilerShield', 'Scudo spoiler', 'Copre quello che viene dopo il punto in cui sei.')}

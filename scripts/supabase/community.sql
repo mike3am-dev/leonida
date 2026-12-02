@@ -6,6 +6,7 @@
 -- Restituisce nick e progressi (solo missioni, collezionabili, trofei, attività: niente appunti, niente email)
 -- più 'crime' = il profilo criminale dichiarato in Home (dal 20/11) e, dal 27/11, quello che serve alla percentuale a cinque righe
 -- (checks, counters, owned, myVehicles, discovered: spunte e contatori di Progressi; mai appunti né email),
+-- e, dal 2/12, 'edition' = l'edizione del gioco (Standard/Ultimate, preordine, GTA+) per la riga della Banda,
 -- di chi non ha spento «Mostrami nella banda». sei_tu dice quale riga è la tua.
 create or replace function public.banda(p_email text)
 returns table(nick text, sei_tu boolean, aggiornato timestamptz, progressi jsonb)
@@ -25,7 +26,8 @@ language sql security definer set search_path = public as $$
       'myVehicles',   coalesce(p.dati->'state'->'myVehicles', '{}'::jsonb),
       'discovered',   coalesce(p.dati->'state'->'discovered', '{}'::jsonb),
       'playHours',    coalesce(p.dati->'state'->'playHours', '0'::jsonb),
-      'crime',        coalesce(p.dati->'state'->>'crime', ''))
+      'crime',        coalesce(p.dati->'state'->>'crime', ''),
+      'edition',      coalesce(p.dati->'state'->'edition', '{}'::jsonb))
   from profili p
   where coalesce(p.dati->'state'->'settings'->>'banda', 'true') <> 'false'
   order by p.aggiornato desc

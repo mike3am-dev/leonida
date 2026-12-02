@@ -6,6 +6,7 @@ import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import * as cloud from '../store/cloud.js';
 import { panelHtml } from './profilo.js';
+import * as edizione from '../edizione.js';
 
 const SHARE_ICON = `<svg class="welcome__share" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 11H5v10h14V11h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 
@@ -36,14 +37,20 @@ export function render() {
         ${installed ? '<p>La apri dalla sua icona e funziona anche senza rete.</p>'
           : `<p>Da Safari tocca ${SHARE_ICON} <b>Condividi</b> e scegli <b>«Aggiungi alla schermata Home»</b>. Poi aprila sempre dall'icona.</p>`}</div>
       </li>
-      <li class="card welcome__step">
+      <li class="card welcome__step" id="edizione">
         <span class="welcome__num">2</span>
+        <div><h2>Che edizione hai?</h2>
+        <p>La guida ti mostra solo quello che c'è nel tuo gioco. Puoi cambiarla quando vuoi da Impostazioni.</p>
+        ${edizione.picker()}</div>
+      </li>
+      <li class="card welcome__step">
+        <span class="welcome__num">3</span>
         <div><h2>Niente spoiler</h2>
         <p>Vedi solo fin dove sei arrivato: ogni missione si scopre quando tocchi <b>«Inizia»</b>. Mai visto nemmeno i trailer? Accendi la modalità vergine.</p>
         ${sw('virginMode', 'Modalità vergine', 'Nasconde anche i personaggi che non hai ancora incontrato.')}</div>
       </li>
       <li class="card welcome__step" id="profilo">
-        <span class="welcome__num">3</span>
+        <span class="welcome__num">4</span>
         <div><h2>${cloud.account() ? 'Il tuo profilo' : 'Entra con la tua email'}</h2>
         ${panelHtml({ compact: true })}</div>
       </li>

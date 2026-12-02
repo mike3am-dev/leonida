@@ -15,6 +15,7 @@ import { showSheet } from '../ui/sheet.js';
 import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
 import { quickRows } from './ricerca.js';
+import * as edizione from '../edizione.js';
 
 /** Le pagine che stanno dentro «Progressi» (barra dei telefoni, pulsante «‹ Progressi», fila del Duo) */
 /** Veicoli e Armi stanno dentro Progressi ovunque; `wide`: sui telefoni anche Missioni e Trofei (sul Duo hanno la loro voce nella fila) */
@@ -72,7 +73,7 @@ function count(n, st = progress.get()) {
   else if (n.catsFrom?.tally) { const all = sections(n)[0].cats.map((x) => catCount(x, st)); r = { done: all.reduce((a, x) => a + x.done, 0), total: all.reduce((a, x) => a + x.total, 0) }; }
   else if (c?.type === 'collectibles') { const l = vis(db.collectibles || []).filter((x) => x.categoryId === c.cat && (!c.prefix || x.name.startsWith(c.prefix + ' · '))); r = collTally(l, st); if (n.tally) r.done = tallyN(n.tally, r.done, st); if (n.parts) r.done = Math.max(r.done, partsN(n.parts, st)); }
   else if (n.groups) {
-    const items = n.groups.filter((g) => !g.extra).flatMap((g) => g.items);
+    const items = n.groups.filter((g) => !g.extra).flatMap((g) => g.items).filter((i) => edizione.has(i, st));   // le caselle della tua edizione
     if (n.sum) { const all = items.map((i) => (i.counter ? (i.total ? { done: Math.min(Number(st.counters?.[i.counter]) || 0, i.total), total: i.total } : { done: 0, total: 0 }) : count(i, st) || { done: 0, total: i.total || 0 })); r = { done: all.reduce((a, x) => a + x.done, 0), total: all.reduce((a, x) => a + x.total, 0) }; }
     else r = { done: items.filter((i) => full(i, st)).length, total: items.length };   // una voce = 1, come nel gioco (Sport 9, Attrezzatura 12…)
   }
@@ -109,7 +110,7 @@ function sections(n) {
   if (gs.length === 1 && !gs[0].name) return [{ name: '', cats: gs[0].items.map((i) => ({ id: slug(i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, single: i })) }];
   return gs.map((g) => (g.items.every((i) => !i.count)
     ? { name: '', cats: [{ id: slug(g.name), name: g.name, emoji: g.emoji, desc: g.desc, trophies: g.trophies, items: g.items }] }
-    : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count, tally: i.tally, parts: i.parts, hidden: i.hidden, rest: i.rest, restName: i.restName })) }))
+    : { name: g.name, trophies: g.trophies, cats: g.items.map((i) => ({ id: slug(g.name + ' ' + i.name), name: i.name, emoji: i.emoji, desc: i.desc, trophies: i.trophies, total: i.total, list: i.count, tally: i.tally, parts: i.parts, hidden: i.hidden, edition: i.edition, rest: i.rest, restName: i.restName })) }))
     .map((x, k) => (gs[k]?.sort === 'az' ? { ...x, cats: x.cats.slice().sort((a, b) => az(a.name, b.name)) } : x))
     .reduce((acc, x) => { const last = acc[acc.length - 1]; if (last && !last.name && !x.name) last.cats.push(...x.cats); else acc.push(x); return acc; }, []);
 }
@@ -189,7 +190,7 @@ function page(n) {
         ${r.single || !r.total ? '<span class="sbar sbar--off"></span>' : `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>`}</a>`; };
   return `<a class="vback pback" href="#/progressi">‹ Progressi</a>
     <header class="ghead phead2" style="--h:${n.hue ?? 172}"><h1>${esc(n.name)}</h1>${tot ? `<span class="phead2__n"><b>${tot.done}</b> / ${tot.total}</span>` : ''}</header>${cupLine(n.trophies, st)}
-    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.filter((c) => !c.hidden).length}</span></h2>${cupLine(s.trophies, st)}` : ''}<div class="scats ptls3">${s.cats.filter((c) => !c.hidden).map(tile).join('')}</div></section>`).join('')}`;
+    ${sections(n).map((s) => `<section class="pgroup">${s.name ? `<h2 class="pgroup__h">${esc(s.name)}<span>${s.cats.filter((c) => !c.hidden && edizione.has(c, st)).length}</span></h2>${cupLine(s.trophies, st)}` : ''}<div class="scats ptls3">${s.cats.filter((c) => !c.hidden && edizione.has(c, st)).map(tile).join('')}</div></section>`).join('')}`;
 }
 
 /** La scheda di un contatto: chi è, se l'hai incontrato (da solo, dalla storia), gli incarichi che ti dà con quanti ne hai fatti, e i suoi contatori */
@@ -223,7 +224,9 @@ function sheet(n, c, query = {}) {
   const key = `${n.id}/${c.id}`; if (key !== listKey) { listKey = key; listQ = ''; hit = ''; }
   if (query.apri) { hit = query.apri; listQ = ''; }
   const st = progress.get(), r = catCount(c, st);
-  const tick = (on, attr, name, where = '', id = '', extra = '', half = false) => `<li class="sitem ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''} ${where && whereOpen.has(id) ? 'is-open' : ''} ${id && id === hit ? 'is-hit' : ''} ${extra ? 'sitem--n' : ''}" data-en="${esc(byId(id)?.nameEn || '')}" ${listQ && !norm(name + ' ' + (byId(id)?.nameEn || '')).includes(norm(listQ)) ? 'hidden' : ''}><button type="button" class="srow sitem__tick ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`;
+  const tick = (on, attr, name, where = '', id = '', extra = '', half = false) => { const it = id ? byId(id) : null, mineEd = edizione.has(it, st);
+    if (it?.edition) name += edizione.chip(it) + (mineEd ? '' : edizione.OFF);
+    return `<li class="sitem ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''} ${mineEd ? '' : 'is-ed-off'} ${where && whereOpen.has(id) ? 'is-open' : ''} ${id && id === hit ? 'is-hit' : ''} ${extra ? 'sitem--n' : ''}" data-en="${esc(byId(id)?.nameEn || '')}" ${listQ && !norm(name + ' ' + (byId(id)?.nameEn || '')).includes(norm(listQ)) ? 'hidden' : ''}><button type="button" class="srow sitem__tick ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`; };
   let body;
   if (c.single?.met) return contactSheet(n, c, st);
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';

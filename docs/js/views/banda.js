@@ -13,6 +13,7 @@ import { score } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
 import { galleryBlock } from './scatti.js';
 import * as criminale from './criminale.js';
+import * as edizione from '../edizione.js';
 
 const section = sectionOf('banda');
 let cache = null, loading = false, error = '';
@@ -65,7 +66,7 @@ export function render() {
   const rows = (cache?.rows || []).slice().sort((x, y) => y.s.pct - x.s.pct || y.s.tro - x.s.tro);
   const list = rows.map((r, i) => `<button type="button" class="brow ${r.sei_tu ? 'is-me' : ''}" data-banda="${i}">
       <span class="brow__pos">${i + 1}</span>
-      <span class="brow__who"><span class="brow__name"><b>${esc(r.nick)}</b>${r.sei_tu ? '<span class="chip chip--tu">tu</span>' : ''}${criminale.tag(crimeOf(r))}${fin(r.s) ? '<span class="chip chip--fine">🏁 Storia finita</span>' : ''}</span><span class="small muted">${fin(r.s) ? '' : r.s.cap ? `Capitolo ${r.s.cap} · ` : 'Non ha ancora iniziato · '}🏆 ${r.s.tro}/${r.s.troTot}${hoursOf(r) ? ` · ${hoursOf(r)} h di gioco` : ''} · aggiornato ${esc(when(r.aggiornato))}</span>${bar(r.s.pct, 100)}</span>
+      <span class="brow__who"><span class="brow__name"><b>${esc(r.nick)}</b>${r.sei_tu ? '<span class="chip chip--tu">tu</span>' : ''}${criminale.tag(crimeOf(r))}${fin(r.s) ? '<span class="chip chip--fine">🏁 Storia finita</span>' : ''}</span><span class="small muted">${fin(r.s) ? '' : r.s.cap ? `Capitolo ${r.s.cap} · ` : 'Non ha ancora iniziato · '}🏆 ${r.s.tro}/${r.s.troTot}${hoursOf(r) ? ` · ${hoursOf(r)} h di gioco` : ''} · aggiornato ${esc(when(r.aggiornato))}${edizione.bandaLine(r.sei_tu ? progress.get().edition : r.progressi?.edition)}</span>${bar(r.s.pct, 100)}</span>
       <span class="brow__pct">${pctLabel(r.s.pct)}%</span></button>`).join('');
   const left = `${head}
     <div class="binfo"><p class="lede">Tocca un socio e guarda chi ha combinato di più.</p><button type="button" class="info-btn" data-banda-info aria-label="Come si calcola la percentuale">i</button></div>

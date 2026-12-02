@@ -160,3 +160,24 @@ html[data-posture="closed"] .sitem.op { grid-template-columns: minmax(0, 1fr); }
 .tpill svg { width: 16px; height: 16px; opacity: .8; }
 .tpill.is-on { background: #f2c14e; border-color: #f2c14e; color: #1a1410; }
 .tpill.is-on svg { opacity: 1; }
+
+/* Edizioni del gioco (2/12, schizzi approvati da Mike): scelta, targhette, voci che non hai, riga della Banda (variante C) */
+.edpick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: var(--s-3) 0; }
+.edpick__b { display: grid; gap: 4px; justify-items: start; align-content: start; text-align: left; padding: 14px; border-radius: var(--radius); border: 2px solid var(--rule); background: var(--paper); color: var(--ink); font: inherit; cursor: pointer; }
+.edpick__b i { font-style: normal; font-size: 1.6rem; line-height: 1; }
+.edpick__b b { font: 500 var(--fs-lg) var(--font-display); }
+.edpick__b span { font-size: var(--fs-xs); color: var(--ink-3); line-height: 1.35; }
+.edpick__b--ultimate.is-on { border-color: #d9a520; background: color-mix(in srgb, #f2c14e 14%, var(--paper)); }
+.edpick__b--standard.is-on { border-color: var(--ink-2); background: color-mix(in srgb, var(--ink) 6%, var(--paper)); }
+.edchip { display: inline-flex; align-items: center; margin-left: 8px; padding: 1px 7px; border-radius: 999px; font: 700 var(--fs-3xs) var(--font-text); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; vertical-align: 2px; }
+.edchip--ultimate { background: linear-gradient(180deg, #ffe08a, #e2a92b); color: #2a1d08; }
+.edchip--preordine { color: #d42a74; border: 1px solid color-mix(in srgb, #ff3d8b 45%, transparent); background: color-mix(in srgb, #ff3d8b 12%, var(--paper)); }
+.edchip--gtaplus { color: #1d9c90; border: 1px solid color-mix(in srgb, #2ec4b6 45%, transparent); background: color-mix(in srgb, #2ec4b6 12%, var(--paper)); }
+.result__type .edchip { margin-left: 6px; vertical-align: 0; }
+.edoff { display: block; margin-top: 2px; font-size: var(--fs-2xs); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); text-decoration: none; }
+.sitem.is-ed-off, .wrow.is-ed-off, .result.is-ed-off { opacity: .55; }
+.edt { color: #c48a12; font-weight: 600; }
+.edt--plus { color: #1d9c90; }
+html[data-theme="dark"] .edt { color: #f2c14e; }
+html[data-theme="dark"] .edt--plus { color: #4fd8cb; }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .edt { color: #f2c14e; } html:not([data-theme="light"]) .edt--plus { color: #4fd8cb; } }

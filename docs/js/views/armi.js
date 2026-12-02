@@ -7,6 +7,7 @@ import { sectionHead, backLink, hero, galleryHtml, vis, sectionOf, extrasHtml, h
 import * as spoiler from '../spoiler.js';
 import { specSheet, WEAPON_AXES } from './specs.js';
 import { armiFound, variantKey } from './punteggio.js';
+import * as edizione from '../edizione.js';
 
 const section = sectionOf('armi');
 // Ordine della ruota (in senso orario dall'alto): come la ruota delle armi di GTA
@@ -186,9 +187,9 @@ export function render(params, query) {
   const GEAR = { id: 'equip', name: 'Attrezzatura', classes: ['equipaggiamento'] };
   const grp = query.gruppo ? [...fnd.map((f) => ({ ...f, id: f.counter.split(':').pop() })), GEAR].find((g) => g.id === query.gruppo) : null;
   // Riga di un'arma: la scheda a sinistra, a destra il segno «nell'armadietto» (si tocca) 
-  const item = (w, eye = true) => `<div class="row wrow"><a class="wrow__main" href="#/armi/${esc(w.id)}">
+  const item = (w, eye = true) => `<div class="row wrow ${edizione.has(w) ? '' : 'is-ed-off'}"><a class="wrow__main" href="#/armi/${esc(w.id)}">
       <span class="row__thumb">${w.image ? thumbImg(w.image, w.imageUrl, 'mini') : '<svg aria-hidden="true"><use href="#i-crosshair"/></svg>'}</span>
-      <span><span class="row__title">${esc(w.name)}</span><span class="row__meta">${esc(w.manufacturer || classLabel(w))}${w.realModel ? ' · ' + esc(w.realModel) : ''}${srcBadge(w)}</span></span></a>
+      <span><span class="row__title">${esc(w.name)}${edizione.chip(w)}</span><span class="row__meta">${edizione.has(w) ? '' : 'Non è nella tua edizione · '}${esc(w.manufacturer || classLabel(w))}${w.realModel ? ' · ' + esc(w.realModel) : ''}${srcBadge(w)}</span></span></a>
       <span class="wrow__marks">${!eye ? '' : `<button type="button" class="wrow__have wrow__have--eye ${favs[w.id] || chk[FOUND + w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!(favs[w.id] || chk[FOUND + w.id])}" data-found="${esc(w.id)}" aria-label="Scoperta"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-eye"/></svg></span></button>`}
       <button type="button" class="wrow__have ${favs[w.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!favs[w.id]}" data-own="${esc(w.id)}" aria-label="In possesso"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button></span></div>`;
   const list = (arr, eye = true) => arr.map((w) => item(w, eye)).join('');

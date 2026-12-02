@@ -61,6 +61,7 @@ export function todoHtml(st = progress.get()) {
   if (!started) return '';
   const rows = [];
   if (!st.playHours && !st.playHoursAt) rows.push(`<button type="button" class="todo__row" data-hours-edit><span class="todo__e" aria-hidden="true">⏱️</span><span><b>Quante ore hai giocato?</b><small>Scrivile una volta: la banda le vede nel confronto.</small></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>`);
+  if (!st.edition?.ed) rows.push(`<a class="todo__row" href="#/impostazioni?ed"><span class="todo__e" aria-hidden="true">✨</span><span><b>Che edizione hai?</b><small>Standard o Ultimate: così la guida ti mostra solo quello che c'è nel tuo gioco.</small></span></a>`);
   if (!st.crime) rows.push(`<a class="todo__row" href="#/" data-memo-scroll="profilo-criminale"><span class="todo__e" aria-hidden="true">😈</span><span><b>Che criminale sei?</b><small>Scegli il tuo profilo, come nel gioco.</small></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`);
   else if (spoiler.reachedAct() >= 2 && !String(st.crime).includes('|') && !st.checks?.['crim:due']) rows.push(`<a class="todo__row" href="#/" data-memo-scroll="profilo-criminale"><span class="todo__e" aria-hidden="true">😈</span><span><b>Capitolo 2: ora i profili sono due</b><small>Uno per Jason, uno per Lucia. Dai un'occhiata.</small></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`);
   return rows.length ? `<aside class="todo" aria-label="Da fare"><span class="kicker kicker--accent">Ti manca solo questo</span>${rows.join('')}</aside>` : '';

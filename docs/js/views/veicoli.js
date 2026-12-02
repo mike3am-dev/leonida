@@ -12,6 +12,7 @@ import { sectionHead, backLink, hero, vis, sectionOf, extrasHtml, galleryHtml, m
 import { veicoliFound } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
 import { specSheet } from './specs.js';
+import * as edizione from '../edizione.js';
 
 const section = sectionOf('garage');
 const SRC = { stampa: 'stampa', rumor: 'rumor', leak: 'leak', community: 'community' };
@@ -58,9 +59,9 @@ export function render(params, query) {
   const { groups: fnd, total, found } = vehicleCounts(st);
   const q = fold(query.q).trim();
   // Riga di un veicolo: la scheda a sinistra; a destra «scoperto» (occhio) e «nel garage» (spunta)
-  const item = (x, eye = true) => `<div class="row wrow"><a class="wrow__main" href="#/veicoli/${esc(x.id)}">
+  const item = (x, eye = true) => `<div class="row wrow ${edizione.has(x) ? '' : 'is-ed-off'}"><a class="wrow__main" href="#/veicoli/${esc(x.id)}">
       <span class="row__thumb">${x.image ? thumb(x, 'mini') : '<svg aria-hidden="true"><use href="#i-car"/></svg>'}</span>
-      <span><span class="row__title">${esc(x.name)}</span><span class="row__meta">${esc(q || !eye ? classLabel(x.class) : (x.manufacturer || ''))}${x.status !== 'verificato' ? ` · ${esc(SRC[x.source] || 'da verificare')}` : ''}</span></span></a>
+      <span><span class="row__title">${esc(x.name)}${edizione.chip(x)}</span><span class="row__meta">${edizione.has(x) ? '' : 'Non è nella tua edizione · '}${esc(q || !eye ? classLabel(x.class) : (x.manufacturer || ''))}${x.status !== 'verificato' ? ` · ${esc(SRC[x.source] || 'da verificare')}` : ''}</span></span></a>
       <span class="wrow__marks">${!eye ? '' : `<button type="button" class="wrow__have wrow__have--eye ${own[x.id] || chk[FOUND + x.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!(own[x.id] || chk[FOUND + x.id])}" data-found="${esc(x.id)}" aria-label="Scoperto"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-eye"/></svg></span></button>`}
       <button type="button" class="wrow__have ${own[x.id] ? 'is-on' : ''}" role="checkbox" aria-checked="${!!own[x.id]}" data-own="${esc(x.id)}" aria-label="Nel garage"><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span></button></span></div>`;
   const mineRow = ([id, m]) => `<div class="row wrow"><button class="wrow__main" type="button" data-mine="${esc(id)}"><span class="row__thumb"><svg aria-hidden="true"><use href="#i-key"/></svg></span><span><span class="row__title">${esc(m.name)}</span><span class="row__meta">${esc(classLabel(m.cls))} · aggiunto da te</span></span></button></div>`;

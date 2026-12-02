@@ -15,6 +15,7 @@ import * as sessione from './views/sessione.js';
 import * as missioni from './views/missioni.js';
 import * as atlante from './views/atlante.js';
 import * as collezionabili from './views/collezionabili.js';
+import * as edizione from './edizione.js';
 import * as editoriale from './views/editoriale.js';
 import * as diario from './views/diario.js';
 import * as impostazioni from './views/impostazioni.js';
@@ -302,6 +303,7 @@ function bindGlobal() {
   diario.bind(root, rerender);
   impostazioni.bind(root, rerender, { applyTheme, checkUpdate });
   ricerca.bind(root);
+  edizione.bind(root, rerender);
   veicoli.bind(root, rerender);
   trofei.bind(root, rerender);
   sfide.bind(root, rerender);

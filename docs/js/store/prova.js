@@ -24,8 +24,8 @@ if (PROVA) { try {   // prima di tutto: si entra come utente finto, e avvisi e p
 
 const main = () => (db.missions || []), side = () => (db.sideMissions || []);
 /** Uno stato finto: n missioni principali, s opzionali, trofei, e un po' di tutto il resto */
-function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
-  const st = { missions: {}, trophies: {}, collectibles: {}, checks: {}, counters: {}, owned: {}, discovered: {}, myVehicles: {}, crime, playHours: hours };
+function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1, edition = null }) {
+  const st = { missions: {}, trophies: {}, collectibles: {}, checks: {}, counters: {}, owned: {}, discovered: {}, myVehicles: {}, crime, playHours: hours, ...(edition ? { edition } : {}) };
   main().slice(0, m).forEach((x, i) => { st.missions[x.id] = { state: 'completata', at: ago(6 + (m - i) * 9), extras: {} }; });
   side().filter((x) => x.actId === 'act-1').slice(0, s).forEach((x, i) => { st.missions[x.id] = { state: 'completata', at: ago(20 + i * 7), extras: {} }; });
   tro.forEach((id, i) => { st.trophies[id] = ago(30 + i * 20); });
@@ -52,7 +52,7 @@ function make({ m, s = 0, tro = [], crime = '', hours = 0, extra = 1 }) {
 /** Lo stato del giocatore di prova: prologo fatto, capitolo 1 a metà, una missione in corso, le ore di gioco non aggiornate da un po' */
 export function state(empty) {
   const pro = main().filter((x) => x.actId === 'act-0').length;
-  const st = { ...empty, ...make({ m: pro + 10, s: 3, tro: ['tro-just-like-paradise'], crime: 'professionale|senza-scrupoli', hours: 14 }) };
+  const st = { ...empty, ...make({ m: pro + 10, s: 3, tro: ['tro-just-like-paradise'], crime: 'professionale|senza-scrupoli', hours: 14, edition: { ed: 'ultimate', pre: true, plus: false } }) };
   const next = main()[pro + 10]; if (next) { st.missions[next.id] = { state: 'in-corso', at: ago(1), extras: {} }; st.current = { ...(empty.current || {}), missionId: next.id }; }
   st.playHoursAt = ago(60); st.crimeAt = ago(60);
   st.settings = { ...(empty.settings || {}), welcomeSeen: true, nick: 'Mike', spoilerShield: true };
@@ -60,8 +60,8 @@ export function state(empty) {
   return st;
 }
 
-const NOMI = [['Dada', { m: 24, s: 5, tro: ['tro-just-like-paradise', 'tro-paradise-lost'], crime: 'folle|violento', hours: 31, extra: 2 }], ['Lollo', { m: 9, s: 8, tro: ['tro-just-like-paradise'], crime: 'senza-scrupoli', hours: 12 }],
-  ['Salvo', { m: 7, s: 0, tro: [], crime: 'violento', hours: 9 }], ['Gigio', { m: 3, s: 1, tro: [], crime: '', hours: 2 }]];
+const NOMI = [['Dada', { m: 24, s: 5, tro: ['tro-just-like-paradise', 'tro-paradise-lost'], crime: 'folle|violento', hours: 31, extra: 2, edition: { ed: 'ultimate', plus: true } }], ['Lollo', { m: 9, s: 8, tro: ['tro-just-like-paradise'], crime: 'senza-scrupoli', hours: 12 }],
+  ['Salvo', { m: 7, s: 0, tro: [], crime: 'violento', hours: 9, edition: { ed: 'ultimate' } }], ['Gigio', { m: 3, s: 1, tro: [], crime: '', hours: 2 }]];
 const shots = () => [
   { id: 'p1', nick: 'Dada', percorso: 'prova/1.jpg', didascalia: 'Alba sul molo di Key Lento', zona: 'Leonida Keys', spoiler: 0, creato: ago(5), mio: false, likes: 3, piace: false, commenti: 2 },
   { id: 'p2', nick: 'Lollo', percorso: 'prova/2.jpg', didascalia: 'Ocean Drive di sera', zona: 'Vice City', spoiler: 0, creato: ago(20), mio: false, likes: 1, piace: true, commenti: 0 },
