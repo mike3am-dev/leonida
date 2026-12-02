@@ -702,6 +702,10 @@
         {
           "source": "stampa",
           "text": "Outfit nel bagagliaio: davanti a un guardaroba (rifugio o negozio, icona della gruccia) apri la scheda Outfit, evidenzia un completo e premi Quadrato, «Aggiungi al bagagliaio»: ne tieni fino a cinque nel veicolo personale, segnati con l'icona dell'auto. Per cambiarti, seduto in auto o al bagagliaio apri la ruota (L1), passa agli oggetti con R1, vai sulla gruccia in basso a destra, scegli con L2 e R2 e conferma con X. Se la polizia ha visto i tuoi vestiti, cambiarti così fa saltare quel riconoscimento (IGN)."
+        },
+        {
+          "source": "stampa",
+          "text": "Gli occhiali da vista trasparenti non si vendono nei negozi, ma alcuni passanti li portano: se glieli fai cadere (basta uno schiaffo) e li raccogli da terra, finiscono nel guardaroba e restano tuoi. Occhio al livello di sospetto se ti vede qualcuno (IGN, 2/12). La patch del 30 novembre corregge i vestiti comprati che sparivano dal guardaroba."
         }
       ],
       "relatedIds": [
@@ -719,7 +723,7 @@
       "sourceUrl": "https://www.gtavice.net/news/igns-full-gta-6-interview-reveals-even-more-gameplay-details",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-clothing-stores-locations/",
         "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
@@ -1218,7 +1222,7 @@
       "group": "Crimine",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-12-02",
       "id": "mec-rapine",
       "title": "Rapine",
       "emoji": "💰",
@@ -1372,6 +1376,10 @@
         {
           "source": "stampa",
           "text": "Banche col caveau: sono 8, tutte a Vice City e dintorni, compresa una all'aeroporto; sulla mappa le vedi nella categoria Rapine. Il caveau lo apre solo l'autista del furgone portavalori: entra in banca dopo di lui, aspetta che arrivi in fondo e solo allora comincia. Nel capitolo 4, se hai finito tutti i lavori di Yasmani, lui ti vende per 10.000 $ la posizione di due furgoni (icone rosa); altrimenti li cerchi girando vicino alle banche. Il furgone parcheggiato fuori ha altro bottino: mettigli una bomba adesiva sul portellone prima di entrare, così non sparisce, e falla saltare all'uscita, attento alla guardia che lo sorveglia (PC Gamer, IGN)."
+        },
+        {
+          "source": "stampa",
+          "text": "Dalla patch del 30 novembre, quando minacci il commesso puoi ripetere subito la minaccia: prima bisognava aspettare qualche secondo. La patch corregge anche i commessi che non reagivano, quelli che non comparivano e i negozi che dopo una rapina restavano chiusi troppo a lungo o non chiudevano affatto (RockstarINTEL, note della patch)."
         }
       ],
       "relatedIds": [
@@ -2779,7 +2787,7 @@
       "group": "Mondo e vita",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
       "id": "mec-meteo-mondo-vivo",
       "title": "Meteo e mondo vivo",
       "emoji": "🌀",
@@ -2854,6 +2862,10 @@
         {
           "source": "stampa",
           "text": "Nei primi giorni il meteo restava fermo per ore di gioco, quasi sempre col sole: era un difetto, corretto dalla patch 01.002.002 del 23 novembre. Se vedi ancora solo sole, controlla di avere il gioco aggiornato (PC Gamer, note della patch)."
+        },
+        {
+          "source": "stampa",
+          "text": "La patch del 30 novembre (01.003.000) corregge altri difetti del meteo, che restava fermo o cambiava troppo in fretta, e l'ora del giorno che nel capitolo 2 a volte non andava avanti. Con il cielo più vario qualcuno ha pensato a un peggioramento della grafica: Digital Foundry ha confrontato le versioni e non ha trovato differenze, cambia solo il tempo (Push Square, 2/12)."
         }
       ],
       "relatedIds": [
@@ -3422,7 +3434,7 @@
         },
         {
           "title": "Prima persona",
-          "text": "Non c'è una visuale in prima persona completa: tieni premuto L2 + R3 da fermo o mirando con un'arma col mirino; alla guida la vedi solo col telefono in mano. I giocatori però hanno trovato un trucco per restarci: in Impostazioni › Controller assegna al touchpad la telecamera al posto della mappa, sali in auto, apri il telefono e, mentre lo chiudi con Cerchio, premi subito il touchpad. Resti in prima persona e puoi guidare, sparare e raccogliere oggetti; torni normale ricaricando un salvataggio o entrando in un menu che sposta l'inquadratura, come quelli dei negozi. La mappa resta nel menu di pausa (PC Gamer, VGC)."
+          "text": "Non c'è una visuale in prima persona completa: tieni premuto L2 + R3 da fermo o mirando con un'arma col mirino; alla guida la vedi solo col telefono in mano. Il trucco del telefono per restarci l'ha tolto la patch del 30 novembre, ma il giorno dopo i giocatori ne hanno trovato un altro: con due veicoli personali, uno parcheggiato in un tuo garage, arrivi al garage con l'altro, scendi, entri, sali su quello parcheggiato, tiri fuori il telefono ed esci guidando. Il salvataggio automatico scambia le auto e la visuale resta in prima persona (Eurogamer, GameSpot). È un difetto, non un'opzione: una patch può toglierlo."
         },
         {
           "title": "Photo Studio",
@@ -3502,7 +3514,7 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-12-02",
       "extras": [
         {
           "source": "stampa",
@@ -3538,11 +3550,11 @@
         },
         {
           "source": "stampa",
-          "text": "Se su PS5 il gioco si chiude con l'errore CE-108255-1: controlla gli aggiornamenti del gioco e del sistema, verifica che l'installazione sia finita, ripristina le licenze (Impostazioni › Utenti e account › Altro › Ripristina licenze) e riavvia la console. Intanto salva a mano spesso (Eurogamer). La patch del 23 novembre non l'ha risolto: capita su PS5 base, Slim e Pro, e c'è chi lo incontra sempre nello stesso punto (prologo, o la riparazione dei tubi nel capitolo 1). Reinstallare e ricostruire il database a molti non è bastato: serve un aggiornamento di Rockstar (Notebookcheck, 24/11)."
+          "text": "Se su PS5 il gioco si chiude con l'errore CE-108255-1: controlla gli aggiornamenti del gioco e del sistema, verifica che l'installazione sia finita, ripristina le licenze (Impostazioni › Utenti e account › Altro › Ripristina licenze) e riavvia la console. Intanto salva a mano spesso (Eurogamer). La patch del 23 novembre non l'ha risolto: capita su PS5 base, Slim e Pro, e c'è chi lo incontra sempre nello stesso punto (prologo, o la riparazione dei tubi nel capitolo 1). Reinstallare e ricostruire il database a molti non è bastato: serve un aggiornamento di Rockstar (Notebookcheck, 24/11). La patch del 30 novembre corregge «molti» arresti anomali ma non nomina questo codice. Sony dice che ci sta lavorando e, a chi lo incontra di continuo, in alcuni casi l'assistenza PlayStation ha rimborsato il gioco come contenuto difettoso: non è garantito, ma si può chiedere citando il codice (TweakTown, GAMINGbible, 30/11)."
         },
         {
           "source": "stampa",
-          "text": "Vignettatura: il bordo scuro attorno all'immagine è più forte quando il personaggio è stanco, affamato o sotto qualche effetto. Molti giocatori se ne lamentano, ma la patch del 23 novembre non l'ha toccata (Eurogamer)."
+          "text": "Vignettatura: il bordo scuro attorno all'immagine è più forte quando il personaggio è stanco, affamato o sotto qualche effetto. Molti giocatori se ne lamentano, ma né la patch del 23 né quella del 30 novembre l'hanno toccata (Eurogamer)."
         },
         {
           "source": "stampa",
@@ -3566,7 +3578,7 @@
         },
         {
           "source": "stampa",
-          "text": "Su Xbox Series X un difetto del Quick Resume sblocca i 30 fps, ma per Digital Foundry la media è circa 36 fps, molto irregolare: niente di simile su PS5. Rockstar dice che 60 fps non ci stanno nemmeno su PS5 Pro; Digital Foundry pensa che una modalità a 40 fps sarebbe possibile, ma non è annunciata (PC Gamer, Eurogamer)."
+          "text": "Su Xbox Series X un difetto del Quick Resume sbloccava i 30 fps (per Digital Foundry in media circa 36, molto irregolari): la patch del 30 novembre l'ha chiuso. Rockstar dice che 60 fps non ci stanno nemmeno su PS5 Pro; Digital Foundry pensa che una modalità a 40 fps sarebbe possibile, ma non è annunciata (PC Gamer, Eurogamer)."
         },
         {
           "source": "stampa",
@@ -3578,11 +3590,15 @@
         },
         {
           "source": "stampa",
-          "text": "Il «trucco dei 60 fps» su Xbox, provato da Digital Foundry nella prima ora di gioco, dà in media 36-37 fps irregolari, e il gioco va più veloce del normale: 60 si vedono solo in volo puntando il cielo. Per gli analisti i 30 fps fissi sono la scelta giusta (GamesRadar)."
+          "text": "Il «trucco dei 60 fps» su Xbox, provato da Digital Foundry nella prima ora di gioco, dà in media 36-37 fps irregolari, e il gioco va più veloce del normale: 60 si vedono solo in volo puntando il cielo. Per gli analisti i 30 fps fissi sono la scelta giusta (GamesRadar). Dalla patch del 30 novembre il trucco non funziona più (IGN, GameSpot)."
         },
         {
           "source": "stampa",
           "text": "Il gioco fa lavorare la PS5 più del solito: un tecnico ha misurato 220 watt da fermo e fino a 274 sotto carico, contro i 180-220 di un gioco tipico. Due streamer hanno perso la console; sulle PS5 più vecchie il raffreddamento può cedere. Tieni la console in un posto arieggiato e pulita (Notebookcheck)."
+        },
+        {
+          "source": "stampa",
+          "text": "La batteria del DualSense con questo gioco dura poco: Game Informer ha misurato circa 4 ore e mezza con una carica, 3 e mezza col DualSense Edge, circa la metà di un gioco che usa meno vibrazione e grilletti. Abbassare vibrazione ed effetti aptici aiuta (Push Square, 30/11)."
         }
       ]
     },
