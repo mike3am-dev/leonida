@@ -1,0 +1,26 @@
+/* Home, barra dei telefoni, fila del Duo. Strato della 2.0, diviso per funzione il 26/11 (prima era tutto in fondo a components.css).
+   Dentro il file le regole sono nell'ordine in cui sono nate: le ultime vincono. */
+/* Con «Sfide» la fila del Duo ha 14 voci: su schermi bassi si stringe quel tanto che basta per farci stare News */
+@media (max-height: 1060px) { html[data-posture="open"] .rail .tab { min-height: 62px; padding-block: 6px; } html[data-posture="open"] .rail .tab--home { min-height: 84px; } }
+/* Cinque voci nella barra dei telefoni, «Progressi» in mezzo (25/11) */
+html[data-posture="closed"] .tabbar { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+html[data-posture="closed"] .tabbar .tab--four { margin: 0 2px; }
+html[data-posture="closed"] .tabbar .tab--four span:last-child { font-size: var(--fs-2xs); }
+.section-head + .pcup { margin-top: var(--s-3); }
+/* Home › I tuoi progressi (27/11): anello a sinistra, tre informazioni a destra, i quattro riquadri sotto */
+.profile .profile__grid, .profile .profile__grid { grid-template-columns: auto minmax(0, 1fr); justify-items: stretch; align-items: center; gap: var(--s-4); }
+.profile__tiles { margin-top: var(--s-4); }
+.profile__tiles .tiles { width: 100%; }
+.pside { display: grid; gap: 10px; min-width: 0; }
+.pside__row { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; color: var(--ink); text-decoration: none; }
+.pside__row svg { width: 20px; height: 20px; margin-top: 2px; color: var(--accent); }
+.pside__t { display: grid; min-width: 0; line-height: 1.25; }
+.pside__t small { font: 700 var(--fs-2xs) var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.pside__t b { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pside__t i { font-style: normal; font-size: var(--fs-sm); color: var(--ink-3); }
+html[data-posture="closed"] .profile .ring { width: 132px; height: 132px; }
+html[data-posture="closed"] .profile .ring svg { width: 100%; height: 100%; }
+.pside__t small { font-size: var(--fs-2xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+html[data-avvisi="1"] .tab[href="#/banda"] { position: relative; }
+html[data-avvisi="1"] .tab[href="#/banda"]::after { content: ""; position: absolute; top: 6px; left: calc(50% + 10px); width: 10px; height: 10px; border-radius: 50%; background: var(--magenta); box-shadow: 0 0 0 2px var(--bg), 0 0 8px var(--magenta); }
+html[data-prova="1"] .who__name::after { content: " · prova"; font-weight: 400; opacity: .7; }
