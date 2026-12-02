@@ -246,7 +246,12 @@
           "source": "community",
           "image": "assets/img/poi/poi-sinfrontera.png",
           "imageUrl": "https://gta.wiki/images/SinfronteraNationalBank-GTAVI-Trailer2-Logo.png?74540",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3162,
+            -1280
+          ],
+          "updatedAt": null
         },
         {
           "id": "poi-nine1nine",
@@ -313,7 +318,11 @@
             "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
             "https://kotaku.com/gta-6s-map-contains-areas-that-could-be-used-in-the-future-says-rockstar-2000756338"
           ],
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3852,
+            -310
+          ]
         },
         {
           "id": "poi-palaestra-tower",
@@ -477,7 +486,12 @@
           "source": "community",
           "sourceUrl": "https://gtabase.com/gta-6/map/?feature=landmark",
           "image": "assets/img/poi/poi-stockyard-walls.jpg",
-          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L480,ig.jpg"
+          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L480,ig.jpg",
+          "xy": [
+            3522,
+            455
+          ],
+          "updatedAt": null
         },
         {
           "id": "poi-rivo-bridge",
@@ -1803,6 +1817,10 @@
           "characterIds": [
             "chr-lucia",
             "chr-jason"
+          ],
+          "xy": [
+            3443,
+            125
           ]
         },
         {
@@ -1879,7 +1897,11 @@
           "spoilerLevel": 0,
           "example": false,
           "updatedAt": "2026-11-09",
-          "image": null
+          "image": null,
+          "xy": [
+            3266,
+            422
+          ]
         },
         {
           "id": "poi-city-of-vice-fire-rescue",
@@ -1959,7 +1981,11 @@
           "price": 12000,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2912,
+            -969
+          ]
         },
         {
           "id": "poi-garage-ne-15th-street-garage",
@@ -1972,7 +1998,11 @@
           "image": null,
           "spoilerLevel": 5,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3521,
+            405
+          ]
         },
         {
           "id": "poi-garage-pegassi-residences-garage",
@@ -1985,7 +2015,11 @@
           "image": null,
           "spoilerLevel": 5,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3715,
+            -1143
+          ]
         },
         {
           "id": "poi-ricettatore-tyrone",
@@ -1998,7 +2032,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3251,
+            240
+          ]
         },
         {
           "id": "poi-ricettatore-yasmani",
@@ -2011,7 +2049,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3022,
+            -522
+          ]
         },
         {
           "id": "poi-ricettatore-randy",
@@ -2028,6 +2070,10 @@
           "moreSources": [
             "https://gta.wiki/w/Tisha-Wocka",
             "https://gta.wiki/w/Car_Service"
+          ],
+          "xy": [
+            2208,
+            -81
           ]
         },
         {
@@ -2041,7 +2087,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2079,
+            -123
+          ]
         },
         {
           "id": "poi-top-fun-downtown",
@@ -2054,7 +2104,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3738,
+            -493
+          ]
         },
         {
           "id": "poi-top-fun-dalton-island",
@@ -2067,7 +2121,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4729,
+            -1080
+          ]
         },
         {
           "id": "poi-griffin-shooting-range",
@@ -2081,7 +2139,11 @@
           "price": 5,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2388,
+            142
+          ]
         },
         {
           "id": "poi-ammu-tequesta-guns-and-ammo",
@@ -2094,7 +2156,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3042,
+            -1252
+          ]
         },
         {
           "id": "poi-ammu-vice-city-firearms",
@@ -2107,7 +2173,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2939,
+            -909
+          ]
         },
         {
           "id": "poi-ammu-martez-empenos",
@@ -2120,7 +2190,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3023,
+            -494
+          ]
         },
         {
           "id": "poi-ammu-jackson-firearms",
@@ -2133,7 +2207,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2737,
+            -330
+          ]
         },
         {
           "id": "poi-ammu-vice-city-gun-and-pawn",
@@ -2146,7 +2224,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2997,
+            -204
+          ]
         },
         {
           "id": "poi-ammu-pawn-and-gun-crosstown",
@@ -2159,7 +2241,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3285,
+            -196
+          ]
         },
         {
           "id": "poi-ammu-quickscope",
@@ -2172,7 +2258,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3339,
+            -447
+          ]
         },
         {
           "id": "poi-ammu-black-eagle",
@@ -2185,7 +2275,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2248,
+            216
+          ]
         },
         {
           "id": "poi-ammu-zenons-pawn-shop",
@@ -2198,7 +2292,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3074,
+            183
+          ]
         },
         {
           "id": "poi-ammu-iron-and-oak",
@@ -2211,7 +2309,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3566,
+            483
+          ]
         },
         {
           "id": "poi-mod-two-wheel-fury-motorsport",
@@ -2254,7 +2356,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2796,
+            -347
+          ]
         },
         {
           "id": "poi-mod-lowballers-customs",
@@ -2267,7 +2373,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2430,
+            -401
+          ]
         },
         {
           "id": "poi-mod-stockyard-speedshop",
@@ -2280,7 +2390,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3573,
+            541
+          ]
         },
         {
           "id": "poi-gang-sound4sound-studio",
@@ -2306,6 +2420,10 @@
             "https://www.gta6heists.com/robberies/sound4sound-studio",
             "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ],
+          "xy": [
+            3490,
+            525
           ]
         },
         {
@@ -2332,7 +2450,11 @@
           "valuablesList": [
             "Cassaforte piccola: nel retro del negozio Drip Drops, nello sgabuzzino dei contatori, sopra uno schedario giallo (si apre forzandola, senza codice); dentro c'è il biglietto per la seconda cassaforte"
           ],
-          "valuables": 1
+          "valuables": 1,
+          "xy": [
+            3144,
+            280
+          ]
         },
         {
           "id": "poi-gang-janjaks-garage",
@@ -2358,6 +2480,10 @@
             "https://outputlag.com/guides/gta-6-gang-hideouts-key-valuables/",
             "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ],
+          "xy": [
+            2990,
+            116
           ]
         },
         {
@@ -2383,7 +2509,11 @@
             "Fucile a pompa San4San Gorse 425: nell'appartamento 102, in una valigetta aperta sul bancone a sinistra entrando",
             "Cassaforte: nello stesso appartamento, in fondo alla stanza a destra della TV (si forza, nessun codice)"
           ],
-          "valuables": 2
+          "valuables": 2,
+          "xy": [
+            2951,
+            -170
+          ]
         },
         {
           "id": "poi-gang-attivit-criminale-san4san",
@@ -2410,7 +2540,11 @@
             "Mitraglietta unica Chromium W-10: in camera da letto, nella custodia aperta sul letto",
             "Pegassi Charred Toros (veicolo di spicco, SUV gialla col tetto nero): nel cortile davanti alla casa, aperta; conta appena ci sali"
           ],
-          "valuables": 2
+          "valuables": 2,
+          "xy": [
+            3265,
+            404
+          ]
         },
         {
           "id": "poi-gang-centro-sociale-dei-ptt",
@@ -2439,7 +2573,11 @@
             "Orologio di lusso Novak Laurent Argonaut: nella stanza sul lato sud (quella con i televisori), sulla scrivania accanto al monitor e ai controller",
             "Pistola unica PTT Youngin$ K17: nella custodia sul bancone della cucina, nell'angolo cucina accanto alla stessa stanza"
           ],
-          "valuables": 2
+          "valuables": 2,
+          "xy": [
+            2752,
+            -1694
+          ]
         },
         {
           "id": "poi-gang-magazzino-dei-ptt",
@@ -2464,7 +2602,11 @@
           "valuablesList": [
             "Orologio di lusso B&G Ark Royal Ashore: in cucina, sul lato destro della casa, sul tavolo accanto a una borsa bianca"
           ],
-          "valuables": 1
+          "valuables": 1,
+          "xy": [
+            2733,
+            -1802
+          ]
         },
         {
           "id": "poi-gang-cantiere-dei-guardia",
@@ -2490,7 +2632,11 @@
             "Cassaforte: nell'ufficio rivestito di legno (il codice è su una mappa nello stesso ufficio)",
             "Auto Dundreary Cherry Bomb Chino: nel cortile, appena dentro il cancello principale"
           ],
-          "valuables": 3
+          "valuables": 3,
+          "xy": [
+            2902,
+            -467
+          ]
         },
         {
           "id": "poi-gang-casa-guardia",
@@ -2517,6 +2663,10 @@
             "https://www.gta6heists.com/robberies/casa-guardia",
             "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ],
+          "xy": [
+            3068,
+            -348
           ]
         },
         {
@@ -2545,7 +2695,11 @@
             "Cassaforte: nell'ufficio rivestito di legno al piano di sopra; spesso è già aperta con un uomo che conta i soldi (prendilo alle spalle e svuotala)",
             "Orologio di lusso B&G Ark Royal Ashore: nello stesso ufficio"
           ],
-          "valuables": 3
+          "valuables": 3,
+          "xy": [
+            2834,
+            -239
+          ]
         },
         {
           "id": "poi-gang-slator-towing-inc",
@@ -2571,6 +2725,10 @@
             "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
             "https://gta6.house/library/items/key-valuables",
             "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-2-2.jpg"
+          ],
+          "xy": [
+            2897,
+            -1337
           ]
         },
         {
@@ -2598,6 +2756,10 @@
             "https://gta6.nomanjawad.com/robberies/chatfield-storage-logistics/",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
             "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
+          ],
+          "xy": [
+            3785,
+            -366
           ]
         },
         {
@@ -2626,6 +2788,10 @@
             "https://gta6.house/library/items/key-valuables",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
             "https://www.ign.com/wikis/gta-6/Standout_Vehicles"
+          ],
+          "xy": [
+            2374,
+            -175
           ]
         },
         {
@@ -2649,6 +2815,10 @@
             "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-5-2.jpg",
             "https://gta6.nomanjawad.com/robberies/cigar-import-front/",
             "https://github.com/fbritoferreira/gta6"
+          ],
+          "xy": [
+            3105,
+            149
           ]
         },
         {
@@ -2662,7 +2832,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2963,
+            -1598
+          ]
         },
         {
           "id": "poi-banca-fleeca-peacock-bay",
@@ -2675,7 +2849,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2992,
+            -1539
+          ]
         },
         {
           "id": "poi-banca-lombank-bayside",
@@ -2688,7 +2866,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3516,
+            351
+          ]
         },
         {
           "id": "poi-banca-fleeca-vcia",
@@ -2701,7 +2883,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            2728,
+            -848
+          ]
         },
         {
           "id": "poi-banca-fleeca-tequesta",
@@ -2714,7 +2900,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            3178,
+            -1199
+          ]
         },
         {
           "id": "poi-banca-lombank-downtown",
@@ -2727,7 +2917,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            3382,
+            -748
+          ]
         },
         {
           "id": "poi-banca-fleeca-downtown",
@@ -2740,7 +2934,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            3304,
+            -670
+          ]
         },
         {
           "id": "poi-prestiti-payday-loans-southside",
@@ -2753,7 +2951,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2767,
+            -1738
+          ]
         },
         {
           "id": "poi-prestiti-payday-loans-little-cuba",
@@ -2766,7 +2968,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2974,
+            -318
+          ]
         },
         {
           "id": "poi-prestiti-payday-loans-rockridge",
@@ -2779,7 +2985,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3055,
+            7
+          ]
         },
         {
           "id": "poi-prestiti-quick-buck-la-perle",
@@ -2792,7 +3002,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3363,
+            370
+          ]
         },
         {
           "id": "poi-smash-joyer-a-empenos",
@@ -2822,7 +3036,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3275,
+            -56
+          ]
         },
         {
           "id": "poi-pns-salton",
@@ -2838,6 +3056,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            2816,
+            -1501
           ]
         },
         {
@@ -2854,6 +3076,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            1311,
+            -718
           ]
         },
         {
@@ -2870,6 +3096,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            3355,
+            -715
           ]
         },
         {
@@ -2886,6 +3116,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            2671,
+            -365
           ]
         },
         {
@@ -2902,6 +3136,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            3068,
+            120
           ]
         },
         {
@@ -2918,6 +3156,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            3464,
+            426
           ]
         },
         {
@@ -2934,6 +3176,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            3792,
+            -405
           ]
         },
         {
@@ -2947,7 +3193,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2580,
+            -457
+          ]
         },
         {
           "id": "poi-wash-park-n-glow",
@@ -2960,7 +3210,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-24"
+          "updatedAt": "2026-11-24",
+          "xy": [
+            2699,
+            -618
+          ]
         },
         {
           "id": "poi-wash-ron-car-wash-balsero",
@@ -2973,7 +3227,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2553,
+            85
+          ]
         },
         {
           "id": "poi-wash-xero-car-wash-southside",
@@ -2986,7 +3244,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2745,
+            -1805
+          ]
         },
         {
           "id": "poi-wash-xero-car-wash-la-perle",
@@ -2999,7 +3261,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3376,
+            507
+          ]
         },
         {
           "id": "poi-wash-ron-car-wash-bayside",
@@ -3012,7 +3278,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3682,
+            534
+          ]
         },
         {
           "id": "poi-ferry-waxman-island",
@@ -3025,7 +3295,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4095,
+            -564
+          ]
         },
         {
           "id": "poi-ferry-dalton-island",
@@ -3038,7 +3312,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4756,
+            -1097
+          ]
         },
         {
           "id": "poi-tattoo-dominion-ink",
@@ -3051,7 +3329,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3259,
+            -740
+          ]
         },
         {
           "id": "poi-tattoo-hyper-ink",
@@ -3064,7 +3346,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2934,
+            -339
+          ]
         },
         {
           "id": "poi-tattoo-cross-my-heart-tattoos",
@@ -3077,7 +3363,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3290,
+            -34
+          ]
         },
         {
           "id": "poi-tattoo-inkomplete-tattoo-co",
@@ -3090,7 +3380,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3040,
+            74
+          ]
         },
         {
           "id": "poi-tattoo-twa-ponya-tattoo",
@@ -3103,7 +3397,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3114,
+            226
+          ]
         },
         {
           "id": "poi-salon-salon-perez",
@@ -3116,7 +3414,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3112,
+            -484
+          ]
         },
         {
           "id": "poi-salon-bellissima-hair-salon",
@@ -3129,7 +3431,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2109,
+            -138
+          ]
         },
         {
           "id": "poi-salon-salon-belle",
@@ -3142,7 +3448,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2971,
+            -105
+          ]
         },
         {
           "id": "poi-salon-fabiola-s-unisex-salon",
@@ -3155,7 +3465,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3023,
+            75
+          ]
         },
         {
           "id": "poi-salon-crosstown-cutz",
@@ -3168,7 +3482,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3357,
+            110
+          ]
         },
         {
           "id": "poi-salon-clip-fade",
@@ -3181,7 +3499,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3547,
+            460
+          ]
         },
         {
           "id": "poi-salon-onyx-salon",
@@ -3194,7 +3516,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3622,
+            678
+          ]
         },
         {
           "id": "poi-elec-tech-point-tequesta",
@@ -3207,7 +3533,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3324,
+            -1049
+          ]
         },
         {
           "id": "poi-elec-electronick",
@@ -3220,7 +3550,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3276,
+            -729
+          ]
         },
         {
           "id": "poi-elec-simply-sound",
@@ -3233,7 +3567,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3227,
+            -513
+          ]
         },
         {
           "id": "poi-elec-super-friki-inc",
@@ -3246,7 +3584,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3007,
+            -406
+          ]
         },
         {
           "id": "poi-elec-cell-phone-zone",
@@ -3259,7 +3601,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3295,
+            -62
+          ]
         },
         {
           "id": "poi-elec-electric-boulevard",
@@ -3272,7 +3618,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3503,
+            323
+          ]
         },
         {
           "id": "poi-elec-best-priced-electrical-supplies",
@@ -3285,7 +3635,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3180,
+            368
+          ]
         },
         {
           "id": "poi-ff-chacey-s-southside",
@@ -3335,6 +3689,10 @@
           "updatedAt": "2026-11-24",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
+          ],
+          "xy": [
+            3023,
+            -1271
           ]
         },
         {
@@ -3348,7 +3706,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2978,
+            -1031
+          ]
         },
         {
           "id": "poi-ff-pollo-diablo-vcia",
@@ -3361,7 +3723,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2790,
+            -845
+          ]
         },
         {
           "id": "poi-ff-chacey-s-salton",
@@ -3374,7 +3740,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2390,
+            -472
+          ]
         },
         {
           "id": "poi-ff-marbles-west-vice-dale-county",
@@ -3387,7 +3757,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1189,
+            -427
+          ]
         },
         {
           "id": "poi-liquor-uncle-jack-s-liquor-tequesta",
@@ -3400,7 +3774,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3248,
+            -1123
+          ]
         },
         {
           "id": "poi-liquor-palmis-liquor",
@@ -3413,7 +3791,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3103,
+            155
+          ]
         },
         {
           "id": "poi-liquor-dutch-courage",
@@ -3426,7 +3808,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3344,
+            123
+          ]
         },
         {
           "id": "poi-liquor-uncle-jack-s-liquor-bayside",
@@ -3439,7 +3825,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3490,
+            147
+          ]
         },
         {
           "id": "poi-liquor-zak-s-liquor",
@@ -3452,7 +3842,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3285,
+            451
+          ]
         },
         {
           "id": "poi-smash-ernesto-s-pawn",
@@ -3465,7 +3859,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2765,
+            -1759
+          ]
         },
         {
           "id": "poi-smash-donovan-banks-co",
@@ -3478,7 +3876,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3022,
+            -1550
+          ]
         },
         {
           "id": "poi-smash-plush",
@@ -3491,7 +3893,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3192,
+            -1163
+          ]
         },
         {
           "id": "poi-smash-pawn-city",
@@ -3526,7 +3932,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3361,
+            -673
+          ]
         },
         {
           "id": "poi-smash-richardson-jewelry-diamonds",
@@ -3539,7 +3949,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3327,
+            -627
+          ]
         },
         {
           "id": "poi-smash-all-that-glitters",
@@ -3552,7 +3966,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3543,
+            -517
+          ]
         },
         {
           "id": "poi-smash-peacock",
@@ -3565,7 +3983,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3543,
+            -472
+          ]
         },
         {
           "id": "poi-smash-fast-cash",
@@ -3578,7 +4000,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3036,
+            -441
+          ]
         },
         {
           "id": "poi-smash-the-jewelry-place",
@@ -3591,7 +4017,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2123,
+            -135
+          ]
         },
         {
           "id": "poi-smash-crown-jewels",
@@ -3604,7 +4034,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2104,
+            -159
+          ]
         },
         {
           "id": "poi-smash-dorado-pawn-shop",
@@ -3617,7 +4051,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3034,
+            -167
+          ]
         },
         {
           "id": "poi-smash-white-sands-jewelry-pawn",
@@ -3630,7 +4068,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3051,
+            62
+          ]
         },
         {
           "id": "poi-smash-pawn-stash",
@@ -3664,7 +4106,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3552,
+            703
+          ]
         },
         {
           "id": "poi-smash-roval-jewelry",
@@ -3677,7 +4123,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3526,
+            717
+          ]
         },
         {
           "id": "poi-smash-covgari",
@@ -3690,7 +4140,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3541,
+            747
+          ]
         },
         {
           "id": "poi-cloth-slinger-vice-city",
@@ -3723,6 +4177,10 @@
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
             "https://github.com/fbritoferreira/gta6"
+          ],
+          "xy": [
+            3403,
+            -595
           ]
         },
         {
@@ -3740,6 +4198,10 @@
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
             "https://github.com/fbritoferreira/gta6"
+          ],
+          "xy": [
+            3349,
+            101
           ]
         },
         {
@@ -3757,6 +4219,10 @@
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
             "https://gta.wiki/w/Unique_Playlists"
+          ],
+          "xy": [
+            3138,
+            282
           ]
         },
         {
@@ -3773,6 +4239,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3582,
+            755
           ]
         },
         {
@@ -3789,6 +4259,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3336,
+            -731
           ]
         },
         {
@@ -3805,6 +4279,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3620,
+            -627
           ]
         },
         {
@@ -3821,6 +4299,10 @@
           "updatedAt": "2026-11-24",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3611,
+            -337
           ]
         },
         {
@@ -3853,6 +4335,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3573,
+            692
           ]
         },
         {
@@ -3870,6 +4356,10 @@
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
             "https://gta.wiki/w/Here,_Kitty_Kitty"
+          ],
+          "xy": [
+            3136,
+            246
           ]
         },
         {
@@ -3887,6 +4377,10 @@
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
             "https://github.com/fbritoferreira/gta6"
+          ],
+          "xy": [
+            3498,
+            463
           ]
         },
         {
@@ -3939,7 +4433,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3596,
+            709
+          ]
         },
         {
           "id": "poi-gas-vice-city",
@@ -4026,6 +4524,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-bar-locations/"
+          ],
+          "xy": [
+            2091,
+            -90
           ]
         },
         {
@@ -4041,8 +4543,8 @@
           "example": false,
           "updatedAt": "2026-11-18",
           "xy": [
-            3489,
-            -854
+            3281,
+            -700
           ]
         },
         {
@@ -4141,6 +4643,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.gamesradar.com/games/grand-theft-auto/gtaplus-subscription-gta-6-exclusive-unlocks-benefits/"
+          ],
+          "xy": [
+            3327,
+            219
           ]
         },
         {
@@ -4157,6 +4663,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
+          ],
+          "xy": [
+            3508,
+            292
           ]
         },
         {
@@ -4189,7 +4699,11 @@
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-electronics-stores-locations/",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-19"
+          "updatedAt": "2026-11-19",
+          "xy": [
+            3054,
+            6
+          ]
         },
         {
           "id": "poi-phils-ammunation",
@@ -4225,7 +4739,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-19"
+          "updatedAt": "2026-11-19",
+          "xy": [
+            2437,
+            -2430
+          ]
         },
         {
           "id": "poi-the-vault-club",
@@ -4241,6 +4759,10 @@
           "updatedAt": "2026-11-21",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-strip-club-locations/"
+          ],
+          "xy": [
+            3270,
+            -307
           ]
         },
         {
@@ -4258,6 +4780,10 @@
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/All_Nine1Nine_Dancers_Card_Locations",
             "https://kotaku.com/gta-6s-map-contains-areas-that-could-be-used-in-the-future-says-rockstar-2000756338"
+          ],
+          "xy": [
+            2315,
+            -349
           ]
         },
         {
@@ -4274,6 +4800,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
+          ],
+          "xy": [
+            3135,
+            -1139
           ]
         },
         {
@@ -4291,6 +4821,10 @@
           "moreSources": [
             "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/",
             "https://www.gtasixmap.com/guides/gyms"
+          ],
+          "xy": [
+            3123,
+            -1288
           ]
         },
         {
@@ -4307,6 +4841,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.gtasixmap.com/guides/gyms"
+          ],
+          "xy": [
+            3249,
+            -892
           ]
         },
         {
@@ -4336,7 +4874,11 @@
             "Kingpin Heathen (fucile d'assalto unico): appeso al muro della stessa armeria, accanto al giubbotto antiproiettile",
             "Progen Royal Ruby Emerus: nel piccolo garage all'ingresso, lato sud della villa"
           ],
-          "valuables": 4
+          "valuables": 4,
+          "xy": [
+            3997,
+            121
+          ]
         },
         {
           "id": "poi-vice-city-hall",
@@ -4351,7 +4893,11 @@
           "updatedAt": "2026-11-22",
           "image": "assets/img/poi/poi-vice-city-hall.png",
           "imageUrl": "https://gta.wiki/images/thumb/ViceCityHall-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png/600px-ViceCityHall-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png?a16d5",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3165,
+            -1818
+          ]
         },
         {
           "id": "poi-vice-dale-courthouse",
@@ -4384,7 +4930,11 @@
           ],
           "image": "assets/img/poi/poi-banquet-bay-marina.jpg",
           "imageUrl": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.jpg/600px-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.jpg?360d6",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3185,
+            -1915
+          ]
         },
         {
           "id": "poi-kensinger-tower",
@@ -4399,7 +4949,11 @@
           "updatedAt": "2026-11-22",
           "image": "assets/img/poi/poi-kensinger-tower.jpg",
           "imageUrl": "https://gta.wiki/images/thumb/KensingerTower-GTAVI.jpg/600px-KensingerTower-GTAVI.jpg?d5969",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3288,
+            -423
+          ]
         },
         {
           "id": "poi-tequesta-on-the-water",
@@ -4417,7 +4971,11 @@
           ],
           "image": "assets/img/poi/poi-tequesta-on-the-water.png",
           "imageUrl": "https://gta.wiki/images/thumb/GTAVITrailer-GTAVI-SS8.png/600px-GTAVITrailer-GTAVI-SS8.png?3a3dc",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3313,
+            -1021
+          ]
         },
         {
           "id": "poi-courtland-park-stadium",
@@ -4436,7 +4994,11 @@
             "https://gta.wiki/w/Courtland_Park_Tennis_Complex"
           ],
           "imageUrl": "https://gta.wiki/images/thumb/UnnamedCrandonParkInspiredTennisStadium-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.png/600px-UnnamedCrandonParkInspiredTennisStadium-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity15.png?c929a",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3566,
+            -1664
+          ]
         },
         {
           "id": "poi-aqua-stadium",
@@ -4450,7 +5012,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-23"
+          "updatedAt": "2026-11-23",
+          "xy": [
+            4057,
+            -1624
+          ]
         },
         {
           "id": "poi-jc-anglin-courthouse",
@@ -4465,7 +5031,11 @@
           "updatedAt": "2026-11-24",
           "image": "assets/img/poi/poi-jc-anglin-courthouse.png",
           "imageUrl": "https://gta.wiki/images/thumb/LeonidaDepartmentofCorrection-GTAVI-Trailer1.png/600px-LeonidaDepartmentofCorrection-GTAVI-Trailer1.png?32dbd",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3319,
+            -126
+          ]
         }
       ],
       "activityIds": [],
@@ -4703,7 +5273,11 @@
           "price": 7600,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2739,
+            935
+          ]
         },
         {
           "id": "poi-meditazione-seaside",
@@ -4716,7 +5290,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3941,
+            2219
+          ]
         },
         {
           "id": "poi-top-fun-waning-sands",
@@ -4729,7 +5307,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3548,
+            1514
+          ]
         },
         {
           "id": "poi-frontier-adventure-golf",
@@ -4745,6 +5327,10 @@
           "updatedAt": "2026-11-23",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Frontier_Adventure_Golf"
+          ],
+          "xy": [
+            3558,
+            1562
           ]
         },
         {
@@ -4761,6 +5347,10 @@
           "updatedAt": "2026-11-23",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Mount_Hailes_Country_Club"
+          ],
+          "xy": [
+            3075,
+            2446
           ]
         },
         {
@@ -4774,7 +5364,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2563,
+            1036
+          ]
         },
         {
           "id": "poi-gang-farm-fix-meth-lab",
@@ -4800,6 +5394,10 @@
             "https://game8.co/games/GTA-6/archives/639627",
             "https://www.ign.com/wikis/gta-6/Standout_Vehicles",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ],
+          "xy": [
+            3029,
+            1553
           ]
         },
         {
@@ -4813,7 +5411,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2920,
+            1031
+          ]
         },
         {
           "id": "poi-pns-waning-sands",
@@ -4829,6 +5431,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            3896,
+            1573
           ]
         },
         {
@@ -4842,7 +5448,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3009,
+            1085
+          ]
         },
         {
           "id": "poi-elec-empowered-electronics",
@@ -4855,7 +5465,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2967,
+            1085
+          ]
         },
         {
           "id": "poi-ff-taco-bomb-belville",
@@ -4868,7 +5482,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2970,
+            879
+          ]
         },
         {
           "id": "poi-ff-peewees-belville",
@@ -4881,7 +5499,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2923,
+            1069
+          ]
         },
         {
           "id": "poi-ff-taco-bomb-waning-sands",
@@ -4894,7 +5516,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3700,
+            1835
+          ]
         },
         {
           "id": "poi-ff-pollo-diablo-waning-sands",
@@ -4907,7 +5533,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3363,
+            2197
+          ]
         },
         {
           "id": "poi-smash-brilliant-cuts",
@@ -4920,7 +5550,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3017,
+            1085
+          ]
         },
         {
           "id": "poi-smash-skala",
@@ -4933,7 +5567,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3641,
+            1693
+          ]
         },
         {
           "id": "poi-smash-kowalski",
@@ -4946,7 +5584,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3601,
+            1748
+          ]
         },
         {
           "id": "poi-cloth-this-that-waning-sands",
@@ -4962,6 +5604,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3579,
+            1688
           ]
         },
         {
@@ -4978,6 +5624,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3628,
+            1730
           ]
         },
         {
@@ -4994,6 +5644,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3628,
+            1688
           ]
         },
         {
@@ -5010,6 +5664,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            3613,
+            1741
           ]
         },
         {
@@ -5023,7 +5681,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3556,
+            1692
+          ]
         },
         {
           "id": "poi-shoes-callus-waning-sands",
@@ -5036,7 +5698,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3582,
+            1734
+          ]
         },
         {
           "id": "poi-gas-waning-sands",
@@ -5112,6 +5778,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            3656,
+            2819
           ]
         },
         {
@@ -5149,6 +5819,10 @@
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/",
             "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/"
+          ],
+          "xy": [
+            2986,
+            1014
           ]
         },
         {
@@ -5168,7 +5842,11 @@
           ],
           "image": "assets/img/poi/poi-st-lucia-lighthouse.jpg",
           "imageUrl": "https://gta.wiki/images/thumb/StLuciaLighthouse-GTAVI.jpg/600px-StLuciaLighthouse-GTAVI.jpg?e5e83",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            4097,
+            3042
+          ]
         }
       ],
       "activityIds": [],
@@ -5430,6 +6108,10 @@
           "updatedAt": "2026-11-18",
           "characterIds": [
             "chr-brian"
+          ],
+          "xy": [
+            1856,
+            -4308
           ]
         },
         {
@@ -5443,7 +6125,11 @@
           "image": null,
           "spoilerLevel": 1,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2181,
+            -4023
+          ]
         },
         {
           "id": "poi-meditazione-casa-di-jason",
@@ -5456,7 +6142,11 @@
           "image": null,
           "spoilerLevel": 1,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2368,
+            -3726
+          ]
         },
         {
           "id": "poi-ammu-barrage-gun-supply",
@@ -5469,7 +6159,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            43,
+            -4189
+          ]
         },
         {
           "id": "poi-ammu-chucks-tackle-and-shot",
@@ -5485,6 +6179,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/"
+          ],
+          "xy": [
+            2495,
+            -3729
           ]
         },
         {
@@ -5501,6 +6199,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-mod-shops-locations/"
+          ],
+          "xy": [
+            1950,
+            -4342
           ]
         },
         {
@@ -5526,6 +6228,10 @@
           "valuables": 1,
           "valuablesList": [
             "Cassaforte (senza codice, si scassina): dietro la porta «Staff Only» alle spalle del bancone del Three Sheets Liquor"
+          ],
+          "xy": [
+            2310,
+            -3984
           ]
         },
         {
@@ -5539,7 +6245,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2179,
+            -4080
+          ]
         },
         {
           "id": "poi-pns-southwind",
@@ -5555,6 +6265,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            39,
+            -4151
           ]
         },
         {
@@ -5571,6 +6285,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            2296,
+            -4019
           ]
         },
         {
@@ -5584,7 +6302,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2506,
+            -3699
+          ]
         },
         {
           "id": "poi-salon-barnacle-beauties",
@@ -5600,6 +6322,10 @@
           "updatedAt": "2026-11-19",
           "moreSources": [
             "https://gta.wiki/w/Barnacle_Beauties"
+          ],
+          "xy": [
+            1883,
+            -4385
           ]
         },
         {
@@ -5613,7 +6339,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            882,
+            -2483
+          ]
         },
         {
           "id": "poi-ff-marbles-key-lento",
@@ -5643,7 +6373,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1948,
+            -4290
+          ]
         },
         {
           "id": "poi-liquor-three-sheets-liquor",
@@ -5656,7 +6390,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2298,
+            -3978
+          ]
         },
         {
           "id": "poi-smash-the-siren-s-chest",
@@ -5672,6 +6410,10 @@
           "updatedAt": "2026-11-24",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/All_Chapter_1_Missables"
+          ],
+          "xy": [
+            1899,
+            -4373
           ]
         },
         {
@@ -5685,7 +6427,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            924,
+            -2523
+          ]
         },
         {
           "id": "poi-cloth-nifty-threads-island-wear",
@@ -5701,6 +6447,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            2187,
+            -4059
           ]
         },
         {
@@ -5727,7 +6477,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-24"
+          "updatedAt": "2026-11-24",
+          "xy": [
+            2330,
+            -3930
+          ]
         },
         {
           "id": "poi-gas-keys",
@@ -6038,7 +6792,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1538,
+            366
+          ]
         },
         {
           "id": "poi-meditazione-worn-stone",
@@ -6051,7 +6809,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1231,
+            560
+          ]
         },
         {
           "id": "poi-top-fun-watson-bay",
@@ -6064,7 +6826,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1404,
+            -2237
+          ]
         },
         {
           "id": "poi-top-fun-buckskin-swamp",
@@ -6077,7 +6843,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1299,
+            -43
+          ]
         },
         {
           "id": "poi-king-gator-adventure-golf",
@@ -6093,6 +6863,10 @@
           "updatedAt": "2026-11-23",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/King_Gator_Adventure_Golf"
+          ],
+          "xy": [
+            1497,
+            -165
           ]
         },
         {
@@ -6106,7 +6880,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            950,
+            -2492
+          ]
         },
         {
           "id": "poi-ammu-richardson-hunting-supplies",
@@ -6119,7 +6897,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            533,
+            -1391
+          ]
         },
         {
           "id": "poi-gang-fishing-shacks",
@@ -6142,6 +6924,10 @@
           "valuables": 1,
           "valuablesList": [
             "Fucile unico Kingfisher W-22 (col silenziatore): nella baracca grande collegata al pontile, nella custodia sul bancone della cucina"
+          ],
+          "xy": [
+            1140,
+            -3099
           ]
         },
         {
@@ -6196,6 +6982,10 @@
             "https://game8.co/games/GTA-6/archives/640026",
             "https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/la-polilla-negra-kz-59/",
             "https://gta.wiki/wiki/100%25_Completion_in_GTA_VI"
+          ],
+          "xy": [
+            653,
+            -2358
           ]
         },
         {
@@ -6220,6 +7010,10 @@
             "https://gta6.nomanjawad.com/robberies/gas-station-meth-front/",
             "https://github.com/fbritoferreira/gta6",
             "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-other-criminals-6-2.jpg"
+          ],
+          "xy": [
+            1783,
+            1041
           ]
         },
         {
@@ -6233,7 +7027,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            823,
+            -2436
+          ]
         },
         {
           "id": "poi-pns-watson-bay",
@@ -6249,6 +7047,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            868,
+            -2533
           ]
         },
         {
@@ -6265,6 +7067,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            111,
+            -946
           ]
         },
         {
@@ -6313,6 +7119,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-cafes-takeout-locations/"
+          ],
+          "xy": [
+            1351,
+            4
           ]
         },
         {
@@ -6326,7 +7136,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1695,
+            -2191
+          ]
         },
         {
           "id": "poi-swampy-sals-safari-park",
@@ -6339,7 +7153,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1303,
+            -42
+          ]
         },
         {
           "id": "poi-goliath-plant",
@@ -6383,6 +7201,10 @@
             "Vapid Cultivator Sandking: in mezzo al capannone grande (apertura diretta sul lato nord)",
             "Cassaforte (senza codice): nell'ufficio sul lato ovest, su per le scale in fondo alle piante",
             "Chronic Vatra (mitra unico): sul tavolo dell'armeria a gabbia, lato est"
+          ],
+          "xy": [
+            662,
+            -1234
           ]
         },
         {
@@ -6407,6 +7229,10 @@
           "valuablesList": [
             "Cassaforte con contanti: edificio principale, stanza a destra della scritta «SPEED LIVE» (occhio alla tigre)",
             "Fucile di precisione unico Kingfisher Laird 350: edificio principale, stanza a sinistra della scritta (con due panetti di cocaina)"
+          ],
+          "xy": [
+            1992,
+            -2918
           ]
         },
         {
@@ -6444,6 +7270,10 @@
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/",
             "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/"
+          ],
+          "xy": [
+            666,
+            -1537
           ]
         },
         {
@@ -6462,6 +7292,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            1376,
+            -2332
           ]
         },
         {
@@ -6478,6 +7312,10 @@
           "updatedAt": "2026-11-19",
           "moreSources": [
             "https://www.rockstargames.com/VI/media"
+          ],
+          "xy": [
+            1214,
+            -1676
           ]
         },
         {
@@ -6506,6 +7344,10 @@
             "Cassaforte con contanti: nella cucina sul lato est, appena a nord del fucile (codice nell'email sul PC a sinistra, oppure bomba adesiva)",
             "Orologio di lusso B&G Ark Royal Quantum: sulla scrivania del computer in fondo alla casa, a nord della cassaforte",
             "Canis Black Moth Kamacho (veicolo di spicco): al piano di sotto, nel garage sul lato ovest; aperto e senza allarme"
+          ],
+          "xy": [
+            1099,
+            -2244
           ]
         },
         {
@@ -6532,7 +7374,11 @@
             "Hostile Super400 (fucile a pompa unico): in una cassa d'armi su uno scaffale, nel magazzino in fondo al laboratorio",
             "Cassaforte (senza codice): nell'ufficio accanto, oltre le doppie porte"
           ],
-          "valuables": 2
+          "valuables": 2,
+          "xy": [
+            887,
+            -2021
+          ]
         },
         {
           "id": "poi-hog-house-bar",
@@ -6548,6 +7394,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.gtasixmap.com/guides/food-and-drink"
+          ],
+          "xy": [
+            630,
+            95
           ]
         }
       ],
@@ -7012,7 +7862,11 @@
           "price": 4000,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            601,
+            1484
+          ]
         },
         {
           "id": "poi-garage-port-gellhorn-station-garage",
@@ -7025,7 +7879,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -74,
+            1519
+          ]
         },
         {
           "id": "poi-ricettatore-moses",
@@ -7038,7 +7896,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            31,
+            1307
+          ]
         },
         {
           "id": "poi-ricettatore-dunk",
@@ -7051,7 +7913,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            38,
+            1542
+          ]
         },
         {
           "id": "poi-meditazione-red-rocks",
@@ -7064,7 +7930,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            765,
+            2346
+          ]
         },
         {
           "id": "poi-top-fun-port-gellhorn",
@@ -7077,7 +7947,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            506,
+            2311
+          ]
         },
         {
           "id": "poi-top-fun-draper-island",
@@ -7090,7 +7964,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -526,
+            2326
+          ]
         },
         {
           "id": "poi-rodgers-ranch",
@@ -7104,7 +7982,11 @@
           "price": 5,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            305,
+            2030
+          ]
         },
         {
           "id": "poi-bargain-world",
@@ -7117,7 +7999,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            79,
+            1019
+          ]
         },
         {
           "id": "poi-dino-golf-challenge",
@@ -7133,6 +8019,10 @@
           "updatedAt": "2026-11-23",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Dino_Golf_Challenge"
+          ],
+          "xy": [
+            1144,
+            1621
           ]
         },
         {
@@ -7146,7 +8036,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -142,
+            1739
+          ]
         },
         {
           "id": "poi-mod-whisler-motorsport",
@@ -7159,7 +8053,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            43,
+            920
+          ]
         },
         {
           "id": "poi-mod-dirt-merchants",
@@ -7172,7 +8070,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            54,
+            1025
+          ]
         },
         {
           "id": "poi-mod-wasteland-off-road",
@@ -7185,7 +8087,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            118,
+            1845
+          ]
         },
         {
           "id": "poi-gang-kingpin-bowling",
@@ -7210,6 +8116,10 @@
             "Cassaforte con contanti: nel piccolo ufficio sul retro (codice sulla mappa di Brooks Boatworks, oppure bomba adesiva)",
             "Fucile a pompa unico Gutterball Moreland 850: nella custodia sul tavolo da biliardo, angolo nord-est",
             "Orologio di lusso Crowex Octane «Orca»: nella stanza sul lato sud"
+          ],
+          "xy": [
+            63,
+            1268
           ]
         },
         {
@@ -7234,7 +8144,11 @@
             "Cassaforte con contanti: subito a destra della custodia del mitra (senza codice, col cacciavite)",
             "Pick-up Vapid Truth & Justice Caracara (veicolo di spicco): parcheggiato fuori, appena a est del capannone; aperto"
           ],
-          "valuables": 3
+          "valuables": 3,
+          "xy": [
+            -1,
+            1463
+          ]
         },
         {
           "id": "poi-gang-la-cascara-motel",
@@ -7259,6 +8173,10 @@
             "Cassaforte grande con contanti: all'ultimo piano, nella stanza del capo (codice sulla mappa di Brooks Boatworks)",
             "Mitra unico Scrapper VF5C: all'ultimo piano, subito dopo la cassaforte",
             "Vapid Firebug Dominator rossa (veicolo di spicco): parcheggiata davanti, sul lato est (chiusa: rompi il finestrino)"
+          ],
+          "xy": [
+            -207,
+            1699
           ]
         },
         {
@@ -7284,6 +8202,10 @@
             "Cassaforte piccola con contanti: nell'edificio verde di legno a ovest (senza codice)",
             "Pick-up Vapid Smuggler Caracara arancione (veicolo di spicco): davanti all'edificio verde; conta solo se ci sali",
             "Fucile d'assalto unico Clunker 556: nell'edificio a est, quello con la vetrina delle armi"
+          ],
+          "xy": [
+            -32,
+            1909
           ]
         },
         {
@@ -7308,6 +8230,10 @@
           "valuablesList": [
             "Fucile d'assalto unico Kolt e soci 556: in cucina, sul bancone (non compare se fuori dalla casa c'è la polizia: torna più tardi)",
             "Cassaforte con contanti: nella stanza accanto alla cucina, a sinistra della porta (senza codice, col cacciavite); dentro c'è il quaderno col codice di Brooks Boatworks"
+          ],
+          "xy": [
+            78,
+            1901
           ]
         },
         {
@@ -7331,6 +8257,10 @@
           "valuables": 1,
           "valuablesList": [
             "Cassaforte (senza codice): sul lato sinistro del retrobottega del Pearl House Hair Salon (entra dalla porta bianca sul retro)"
+          ],
+          "xy": [
+            93,
+            1307
           ]
         },
         {
@@ -7344,7 +8274,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            73,
+            1628
+          ]
         },
         {
           "id": "poi-pns-port-gellhorn",
@@ -7360,6 +8294,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            -47,
+            1663
           ]
         },
         {
@@ -7373,7 +8311,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            57,
+            1504
+          ]
         },
         {
           "id": "poi-salon-pearl-house-hair-salon",
@@ -7389,6 +8331,10 @@
           "updatedAt": "2026-11-19",
           "moreSources": [
             "https://gta.wiki/w/Pearl_House_Hair_Salon"
+          ],
+          "xy": [
+            99,
+            1310
           ]
         },
         {
@@ -7419,7 +8365,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            43,
+            1181
+          ]
         },
         {
           "id": "poi-shoes-whs-port-gellhorn",
@@ -7432,7 +8382,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            77,
+            1653
+          ]
         },
         {
           "id": "poi-gas-port-gellhorn",
@@ -7491,7 +8445,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-19"
+          "updatedAt": "2026-11-19",
+          "xy": [
+            49,
+            1667
+          ]
         },
         {
           "id": "poi-st-draper-island-train-station",
@@ -7525,6 +8483,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            824,
+            477
           ]
         },
         {
@@ -7543,6 +8505,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            381,
+            2440
           ]
         },
         {
@@ -7561,6 +8527,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            -478,
+            1290
           ]
         },
         {
@@ -7586,7 +8556,11 @@
           "valuablesList": [
             "Cassaforte: nell'edificio principale, entra dalla porta nord e gira subito a sinistra; è su un tavolo accanto ai monitor delle telecamere"
           ],
-          "valuables": 1
+          "valuables": 1,
+          "xy": [
+            1019,
+            1801
+          ]
         },
         {
           "id": "poi-gellhorn-fun-fair",
@@ -7603,6 +8577,10 @@
           "updatedAt": "2026-11-23",
           "moreSources": [
             "https://www.ign.com/wikis/gta-6/Landmarks"
+          ],
+          "xy": [
+            -18,
+            1278
           ]
         },
         {
@@ -7742,7 +8720,11 @@
           "sourceUrl": "https://www.powerpyx.com/gta-6-how-to-get-ultimate-edition-rewards/",
           "image": "assets/img/poi/poi-one-eyed-willie.jpg",
           "imageUrl": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-UltimateEdition-OneEyedWillie03.jpg",
-          "updatedAt": "2026-11-19"
+          "updatedAt": "2026-11-19",
+          "xy": [
+            2658,
+            2658
+          ]
         },
         {
           "id": "poi-ambrosia-raceway",
@@ -7784,7 +8766,11 @@
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations/",
           "image": "assets/img/luoghi/ambrosia/landmark-l2938.webp",
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2560,
+            1657
+          ]
         },
         {
           "id": "poi-xero-gas",
@@ -7877,7 +8863,11 @@
           "price": 21600,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2183,
+            1733
+          ]
         },
         {
           "id": "poi-garage-store-n-bolt",
@@ -7891,7 +8881,11 @@
           "price": 16800,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2046,
+            1838
+          ]
         },
         {
           "id": "poi-top-fun-ambrosia",
@@ -7904,7 +8898,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2186,
+            1285
+          ]
         },
         {
           "id": "poi-ammu-biffs-gun-supply",
@@ -7917,7 +8915,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1830,
+            1855
+          ]
         },
         {
           "id": "poi-gang-bar-dei-final-chapter",
@@ -7944,7 +8946,11 @@
             "Revolver Ride Free H&L .38: sotto la bandiera nera, sulla parete a destra della porta d'uscita",
             "Moto LCC Monarch Avarus: sotto una tettoia aperta sul retro, lato nord-ovest del bar The Thirsty Wolf"
           ],
-          "valuables": 3
+          "valuables": 3,
+          "xy": [
+            2562,
+            1665
+          ]
         },
         {
           "id": "poi-gang-irons-building-supply",
@@ -7966,6 +8972,10 @@
           "moreSources": [
             "https://www.powerpyx.com/wp-content/uploads/gta-6-gang-operation-final-chapter-3-2.jpg",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants"
+          ],
+          "xy": [
+            1987,
+            1693
           ]
         },
         {
@@ -7979,7 +8989,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2136,
+            1930
+          ]
         },
         {
           "id": "poi-pns-ambrosia",
@@ -7995,6 +9009,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            2170,
+            1722
           ]
         },
         {
@@ -8008,7 +9026,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2147,
+            1922
+          ]
         },
         {
           "id": "poi-salon-captain-starlings-barber-shop",
@@ -8021,7 +9043,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2128,
+            1907
+          ]
         },
         {
           "id": "poi-ff-marbles-ambrosia",
@@ -8034,7 +9060,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1951,
+            1894
+          ]
         },
         {
           "id": "poi-liquor-ambrosia-liquors",
@@ -8047,7 +9077,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1873,
+            1862
+          ]
         },
         {
           "id": "poi-smash-florence-co",
@@ -8060,7 +9094,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2118,
+            2040
+          ]
         },
         {
           "id": "poi-shop-ambrosia",
@@ -8116,7 +9154,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2186,
+            1285
+          ]
         },
         {
           "id": "poi-howe-dairy",
@@ -8134,6 +9176,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            830,
+            1365
           ]
         },
         {
@@ -8152,6 +9198,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            1569,
+            1113
           ]
         },
         {
@@ -8170,6 +9220,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            1910,
+            1923
           ]
         },
         {
@@ -8197,7 +9251,11 @@
             "Fucile a canne mozze Final Chapter Shortstraw: nella sala principale, sul supporto sotto il gilet appeso",
             "Cassaforte: nell'ufficio accanto al tavolo da gioco, in un mobile vicino al frigo (si apre senza codice, girando la levetta)"
           ],
-          "valuables": 3
+          "valuables": 3,
+          "xy": [
+            2132,
+            1749
+          ]
         },
         {
           "id": "poi-emerald-springs",
@@ -8386,7 +9444,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1391,
+            3660
+          ]
         },
         {
           "id": "poi-meditazione-jutting-cliff",
@@ -8399,7 +9461,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1964,
+            3509
+          ]
         },
         {
           "id": "poi-meditazione-waterfall",
@@ -8412,7 +9478,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2425,
+            3794
+          ]
         },
         {
           "id": "poi-meditazione-ascent-mountain",
@@ -8442,7 +9512,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1701,
+            3746
+          ]
         },
         {
           "id": "poi-top-fun-millport",
@@ -8455,7 +9529,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            3296,
+            2946
+          ]
         },
         {
           "id": "poi-ammu-rusty-willis-jr-hunting-supplies",
@@ -8468,7 +9546,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1906,
+            3399
+          ]
         },
         {
           "id": "poi-mod-ledford-motorcycle-workshop",
@@ -8481,7 +9563,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            561,
+            3399
+          ]
         },
         {
           "id": "poi-gang-covo-m7-nel-nord",
@@ -8514,7 +9600,11 @@
             "Albany Verdant Buccaneer verde (veicolo di spicco, lowrider): parcheggiata davanti alle serre; conta quando ci sali"
           ],
           "valuables": 4,
-          "valuablesNote": "4 secondo Game Rant e altre due guide; se nel gioco sono 3, quella che non conta è probabilmente la cassaforte della roulotte"
+          "valuablesNote": "4 secondo Game Rant e altre due guide; se nel gioco sono 3, quella che non conta è probabilmente la cassaforte della roulotte",
+          "xy": [
+            2937,
+            3489
+          ]
         },
         {
           "id": "poi-gang-carter-mining-boathouse",
@@ -8537,6 +9627,10 @@
             "https://gta6.house/library/locations/carter-mining-boathouse",
             "https://gta6.nomanjawad.com/robberies/carter-mining-boathouse/",
             "https://game8.co/games/GTA-6/archives/640479"
+          ],
+          "xy": [
+            1490,
+            4337
           ]
         },
         {
@@ -8553,6 +9647,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            430,
+            3222
           ]
         },
         {
@@ -8569,6 +9667,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            3095,
+            3152
           ]
         },
         {
@@ -8582,7 +9684,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            1280,
+            3523
+          ]
         },
         {
           "id": "poi-ff-pollo-diablo-millport",
@@ -8595,7 +9701,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2923,
+            3104
+          ]
         },
         {
           "id": "poi-gas-mount-kalaga",
@@ -8656,6 +9766,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-bar-locations/"
+          ],
+          "xy": [
+            3082,
+            3128
           ]
         },
         {
@@ -8669,7 +9783,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2640,
+            3994
+          ]
         },
         {
           "id": "poi-st-millport-train-station",
@@ -8703,6 +9821,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            1705,
+            3744
           ]
         },
         {
@@ -8721,6 +9843,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            3293,
+            2950
           ]
         },
         {
@@ -8735,7 +9861,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-23"
+          "updatedAt": "2026-11-23",
+          "xy": [
+            2295,
+            3455
+          ]
         },
         {
           "id": "poi-ricettatore-killtelligence",
@@ -8932,7 +10062,11 @@
           "source": "trailer",
           "sourceUrl": "https://www.gtabase.com/gta-6/map/",
           "image": null,
-          "updatedAt": "2026-11-09"
+          "updatedAt": "2026-11-09",
+          "xy": [
+            4688,
+            505
+          ]
         },
         {
           "id": "poi-vice-beach-pd",
@@ -9169,7 +10303,11 @@
           "source": "community",
           "sourceUrl": "https://gta6locations.com/vice-city-neighborhoods/",
           "image": null,
-          "updatedAt": "2026-11-09"
+          "updatedAt": "2026-11-09",
+          "xy": [
+            4835,
+            -80
+          ]
         },
         {
           "id": "poi-diamond-dawgs",
@@ -9216,8 +10354,8 @@
           "updatedAt": "2026-11-09",
           "image": null,
           "xy": [
-            4683,
-            -546
+            4746,
+            -282
           ]
         },
         {
@@ -9249,7 +10387,11 @@
           "price": 34000,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4582,
+            600
+          ]
         },
         {
           "id": "poi-garage-atlantic-court-garage",
@@ -9263,7 +10405,11 @@
           "price": 40000,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4762,
+            10
+          ]
         },
         {
           "id": "poi-garage-thompson-court-garage",
@@ -9276,7 +10422,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4665,
+            -319
+          ]
         },
         {
           "id": "poi-top-fun-vice-beach",
@@ -9289,7 +10439,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4490,
+            710
+          ]
         },
         {
           "id": "poi-ajax-gym",
@@ -9324,7 +10478,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4675,
+            215
+          ]
         },
         {
           "id": "poi-banca-fleeca-washington-beach",
@@ -9337,7 +10495,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4576,
+            464
+          ]
         },
         {
           "id": "poi-banca-lombank-ocean-beach",
@@ -9350,7 +10512,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4718,
+            180
+          ]
         },
         {
           "id": "poi-banca-shorefront-ocean-beach",
@@ -9363,7 +10529,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4642,
+            -438
+          ]
         },
         {
           "id": "poi-banca-lombank-ocean-beach-caveau-1",
@@ -9376,7 +10546,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            4662,
+            -553
+          ]
         },
         {
           "id": "poi-banca-fleeca-ocean-beach-caveau",
@@ -9389,7 +10563,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            4682,
+            -543
+          ]
         },
         {
           "id": "poi-banca-lombank-ocean-beach-caveau-2",
@@ -9402,7 +10580,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            4523,
+            -369
+          ]
         },
         {
           "id": "poi-banca-shorefront-ocean-beach-caveau",
@@ -9415,7 +10597,11 @@
           "image": null,
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-11-20",
+          "xy": [
+            4727,
+            82
+          ]
         },
         {
           "id": "poi-pns-ocean-beach",
@@ -9431,6 +10617,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            4763,
+            -49
           ]
         },
         {
@@ -9447,6 +10637,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            4566,
+            654
           ]
         },
         {
@@ -9460,7 +10654,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4743,
+            -18
+          ]
         },
         {
           "id": "poi-salon-oomph",
@@ -9473,7 +10671,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4804,
+            352
+          ]
         },
         {
           "id": "poi-salon-gabriel-wexler",
@@ -9486,7 +10688,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4772,
+            -230
+          ]
         },
         {
           "id": "poi-elec-tech-point-ocean-beach",
@@ -9499,7 +10705,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4548,
+            180
+          ]
         },
         {
           "id": "poi-elec-beta-audio-and-electronics",
@@ -9512,7 +10722,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4740,
+            179
+          ]
         },
         {
           "id": "poi-elec-easy-electronics",
@@ -9525,7 +10739,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4770,
+            116
+          ]
         },
         {
           "id": "poi-elec-acpc",
@@ -9538,7 +10756,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4729,
+            -55
+          ]
         },
         {
           "id": "poi-elec-aural-expert",
@@ -9551,7 +10773,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4619,
+            -278
+          ]
         },
         {
           "id": "poi-ff-burger-shot-ocean-beach",
@@ -9564,7 +10790,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4696,
+            -470
+          ]
         },
         {
           "id": "poi-ff-pollo-diablo-ocean-beach",
@@ -9577,7 +10807,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4654,
+            -405
+          ]
         },
         {
           "id": "poi-liquor-one-stop-liquor-ocean-beach",
@@ -9590,7 +10824,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4734,
+            224
+          ]
         },
         {
           "id": "poi-liquor-corked-wine-bank",
@@ -9603,7 +10841,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4709,
+            6
+          ]
         },
         {
           "id": "poi-liquor-ocean-beach-liquor",
@@ -9616,7 +10858,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4681,
+            -349
+          ]
         },
         {
           "id": "poi-smash-akoya-jewelers",
@@ -9629,7 +10875,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4666,
+            195
+          ]
         },
         {
           "id": "poi-smash-marshal-s",
@@ -9642,7 +10892,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4837,
+            193
+          ]
         },
         {
           "id": "poi-smash-casa-de-empeno",
@@ -9655,7 +10909,11 @@
           "image": null,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4732,
+            11
+          ]
         },
         {
           "id": "poi-smash-rococo-rich",
@@ -9668,7 +10926,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4729,
+            -195
+          ]
         },
         {
           "id": "poi-smash-legendary-custom-jewelry",
@@ -9681,7 +10943,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4614,
+            -441
+          ]
         },
         {
           "id": "poi-cloth-slinger-ocean-beach",
@@ -9697,6 +10963,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            4674,
+            195
           ]
         },
         {
@@ -9832,7 +11102,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            4617,
+            128
+          ]
         },
         {
           "id": "poi-gas-vice-beach",
@@ -9916,7 +11190,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-19"
+          "updatedAt": "2026-11-19",
+          "xy": [
+            4638,
+            -363
+          ]
         },
         {
           "id": "poi-y-vice-city",
@@ -10072,6 +11350,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
+          ],
+          "xy": [
+            4631,
+            -362
           ]
         },
         {
@@ -10088,6 +11370,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.gtasixmap.com/guides/gyms"
+          ],
+          "xy": [
+            4868,
+            -351
           ]
         },
         {
@@ -10104,6 +11390,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.gtasixmap.com/guides/gyms"
+          ],
+          "xy": [
+            4799,
+            343
           ]
         },
         {
@@ -10120,6 +11410,10 @@
           "updatedAt": "2026-11-20",
           "moreSources": [
             "https://www.gtasixmap.com/guides/gyms"
+          ],
+          "xy": [
+            4563,
+            936
           ]
         },
         {
@@ -10146,7 +11440,11 @@
             "Zodiac Nipper .38 (pistola unica): in una cassa aperta, dritto davanti a te appena passi le doppie porte del garage",
             "Cassaforte (senza codice): oltre il laboratorio, dalla porta a sinistra (GTA Boom la mette nell'ufficio al piano di sopra)"
           ],
-          "valuables": 2
+          "valuables": 2,
+          "xy": [
+            4751,
+            -228
+          ]
         },
         {
           "id": "poi-hummingbird-park",
@@ -10184,7 +11482,11 @@
           ],
           "image": "assets/img/poi/poi-luxx-heights.png",
           "imageUrl": "https://gta.wiki/images/thumb/UnnamedMuranoGrandeBuilding-GTAVI-WebsiteBackground.png/600px-UnnamedMuranoGrandeBuilding-GTAVI-WebsiteBackground.png?2ae15",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            4575,
+            -487
+          ]
         }
       ],
       "activityIds": [],
@@ -10508,7 +11810,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2436,
+            -2472
+          ]
         },
         {
           "id": "poi-ammu-big-shots",
@@ -10521,7 +11827,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2392,
+            -2511
+          ]
         },
         {
           "id": "poi-ammu-hamlet-traders",
@@ -10534,7 +11844,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2244,
+            -2310
+          ]
         },
         {
           "id": "poi-gang-m7-compound",
@@ -10562,6 +11876,10 @@
             "Fucile d'assalto unico Marabunta Grande KZ-59: sotto la tettoia di metallo a nord, sul banco da lavoro accanto al container blu",
             "Cassaforte con contanti: nell'ufficio a sud-est, accanto allo scuolabus giallo e alla saracinesca bianca (il codice è nel covo)",
             "Albany Teniente Manana (veicolo di spicco): nel garage attaccato alla stanza della cassaforte; per uscire premi il pulsante accanto alla saracinesca"
+          ],
+          "xy": [
+            2298,
+            -2514
           ]
         },
         {
@@ -10575,7 +11893,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2261,
+            -2649
+          ]
         },
         {
           "id": "poi-smash-hamlet-pawn",
@@ -10612,6 +11934,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/"
+          ],
+          "xy": [
+            2023,
+            -2534
           ]
         },
         {
@@ -10651,7 +11977,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2369,
+            -2429
+          ]
         },
         {
           "id": "poi-liquor-discount-liquors",
@@ -10664,7 +11994,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2582,
+            -1802
+          ]
         },
         {
           "id": "poi-cloth-hamlet-thrift",
@@ -10680,6 +12014,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            2226,
+            -2620
           ]
         },
         {
@@ -10725,7 +12063,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            2229,
+            -2788
+          ]
         },
         {
           "id": "poi-peregrine-bay",
@@ -10774,6 +12116,10 @@
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
             "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+          ],
+          "xy": [
+            2811,
+            -2650
           ]
         },
         {
@@ -10806,7 +12152,11 @@
           "example": false,
           "updatedAt": "2026-11-23",
           "imageUrl": "https://gta.wiki/images/thumb/DeepRootsMemorialSanctuary-GTAVI-Main.png/600px-DeepRootsMemorialSanctuary-GTAVI-Main.png?c16ce",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            2436,
+            -2472
+          ]
         }
       ],
       "activityIds": [],
@@ -10893,7 +12243,11 @@
           "price": 24000,
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -193,
+            -556
+          ]
         },
         {
           "id": "poi-meditazione-smooth-sand",
@@ -10906,7 +12260,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -1262,
+            55
+          ]
         },
         {
           "id": "poi-top-fun-capri",
@@ -10919,7 +12277,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            12,
+            -288
+          ]
         },
         {
           "id": "poi-ammu-woodhatch",
@@ -10932,7 +12294,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -152,
+            -625
+          ]
         },
         {
           "id": "poi-mod-capri-classic",
@@ -10945,7 +12311,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -71,
+            -639
+          ]
         },
         {
           "id": "poi-salon-hair-by-clair",
@@ -10958,7 +12328,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -250,
+            -464
+          ]
         },
         {
           "id": "poi-smash-victoria-lee-jeweler",
@@ -10971,7 +12345,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -206,
+            -435
+          ]
         },
         {
           "id": "poi-cloth-nola-capri",
@@ -10987,6 +12365,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            -225,
+            -409
           ]
         },
         {
@@ -11003,6 +12385,10 @@
           "updatedAt": "2026-11-18",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
+          ],
+          "xy": [
+            -250,
+            -355
           ]
         },
         {
@@ -11016,7 +12402,11 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-11-18",
+          "xy": [
+            -251,
+            -379
+          ]
         },
         {
           "id": "poi-gas-capri",
@@ -11074,7 +12464,11 @@
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-19"
+          "updatedAt": "2026-11-19",
+          "xy": [
+            -249,
+            -411
+          ]
         },
         {
           "id": "poi-still-waters",
@@ -11090,7 +12484,11 @@
           "example": false,
           "updatedAt": "2026-11-23",
           "imageUrl": "https://gta.wiki/images/thumb/StillWaters-GTAVI-Logo.png/600px-StillWaters-GTAVI-Logo.png?df181",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            -73,
+            -423
+          ]
         },
         {
           "id": "poi-flying-whale-seaplane",
@@ -11106,7 +12504,11 @@
           "example": false,
           "updatedAt": "2026-11-23",
           "imageUrl": "https://gta.wiki/images/thumb/FlyingWhaleSeaplaneAdventures-GTAVI.jpg/600px-FlyingWhaleSeaplaneAdventures-GTAVI.jpg?2bf6f",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            -42,
+            -829
+          ]
         },
         {
           "id": "poi-grand-turkey-capri",
@@ -11122,7 +12524,11 @@
           "example": false,
           "updatedAt": "2026-11-23",
           "imageUrl": "https://gta.wiki/images/thumb/GrandTurkeyofCapri-GTAVI.jpg/600px-GrandTurkeyofCapri-GTAVI.jpg?492ba",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            -77,
+            -341
+          ]
         },
         {
           "status": "da verificare",
@@ -11138,7 +12544,11 @@
           "description": "Capri: su Sweetbay Road. Caserma dei vigili del fuoco in stile coloniale spagnolo, con tre portoni davanti e tre dietro (non si entra). Davanti trovi spesso le autopompe Pumper parcheggiate, se ti serve un camion dei pompieri. Ricalca la Station 20 di Naples.",
           "sourceUrl": "https://gta.wiki/w/City_of_Capri_Fire_Rescue_Station_20",
           "imageUrl": "https://gta.wiki/images/thumb/CapriFDStation20-GTAVI.jpg/600px-CapriFDStation20-GTAVI.jpg?80877",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            13,
+            -503
+          ]
         },
         {
           "status": "da verificare",
@@ -11157,7 +12567,11 @@
             "https://www.dexerto.com/wikis/gta-6/vehicles/standout/fine-art/splattered-vitello/"
           ],
           "imageUrl": "https://gta.wiki/images/thumb/SplatteredHouse-GTAVI.jpg/600px-SplatteredHouse-GTAVI.jpg?4f215",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            -397,
+            -217
+          ]
         },
         {
           "status": "da verificare",
@@ -11173,7 +12587,11 @@
           "description": "Capri: su Sweetbay Road, sulla riva del Tortoise Lake e collegato alla passeggiata del lago. Edificio verde chiaro a due piani in stile missione spagnola, con piccoli spazi all'aperto dove sedersi.",
           "sourceUrl": "https://gta.wiki/w/Wilma_White_Center",
           "imageUrl": "https://gta.wiki/images/thumb/WilmaWhiteCenter-GTAVI.jpg/600px-WilmaWhiteCenter-GTAVI.jpg?bc4f5",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            25,
+            -444
+          ]
         }
       ],
       "activityIds": [],
