@@ -1243,17 +1243,21 @@
     {
       "id": "tip-segreto-monumento-stelle",
       "category": "esplorazione",
-      "title": "Strani segni sul monumento di Manifest Canyon",
-      "body": "A Manifest Canyon, a nord di Port Gellhorn, c'è il Monument of Leonidan Supremacy, una delle sculture da scansionare con WAiNK. Guarda le teste dei cavalli: portano sculture di metallo che sembrano mappe di stelle. Le ha notate un giocatore su Reddit e IGN si chiede se siano il primo indizio di un mistero lungo, come quello del Monte Chiliad in GTA V. Per ora è solo un'ipotesi: nessuno ha capito a cosa portino. Su uno dei cavalli c'è anche un cono stradale, come sulla statua di Wellington davanti alla Gallery of Modern Art di Glasgow: un saluto alla Scozia, casa di Rockstar North.",
+      "title": "Il mistero del monumento di Manifest Canyon e la stanza del Tallaloko",
+      "body": "A Manifest Canyon, a nord di Port Gellhorn, c'è il Monument of Leonidan Supremacy, una delle sculture da scansionare con WAiNK: quattro cavalli con simboli di metallo sulla testa (su uno c'è anche un cono stradale, come sulla statua di Wellington a Glasgow, città di Rockstar North). La targa dice che è del 1982 e che i cavalli rappresentano natura selvaggia, corruzione, umanità e «yeyo».\n\nI giocatori hanno scoperto che gli stessi simboli si trovano in altri tre posti: il Blanco Memorial sulla Salton Memorial Island, il Big Entrance sulla Dalton Island e la campana dell'anfiteatro del Tallaloko. Ogni posto vale una cifra. Per tradurre i simboli serve la tabella nell'email di Marcus Fielding, sul computer nel retro del Poppers Convenience di Watson Bay.\n\nCome si apre la stanza: finisci il capitolo 2, poi fotografa col telefono (leggerle non basta) l'email di Marcus Fielding al Poppers e quella di Zanda Burg nel laboratorio subacqueo BURG. Vai alla Evergreen Cabin, sul lato ovest del lago Tallaloko: la porta chiusa al piano di sopra si apre con la combinazione ⟦7304: Blanco Memorial 7, Big Entrance 3, campana del Tallaloko 0, monumento 4⟧. Dentro: un cerchio con le candele, un proiettore con immagini strane, il coltello Tallaloko Knife (un'arma da mischia unica) e una cassetta di gioielli: in tutto circa 67.000 $ secondo GTA Series Videos. Cosa significhino simboli e immagini nessuno l'ha ancora capito.",
       "priority": 50,
-      "status": "da verificare",
-      "source": "stampa",
-      "sourceUrl": "https://www.ign.com/articles/gta-6-mount-chiliad-mystery",
-      "moreSources": [],
+      "status": "verificato",
+      "source": "community",
+      "sourceUrl": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/",
+      "moreSources": [
+        "https://www.youtube.com/watch?v=g84NAydN9Qs",
+        "https://www.gtabase.com/gta-6/weapons/tallaloko-knife",
+        "https://www.ign.com/articles/gta-6-mount-chiliad-mystery"
+      ],
       "image": null,
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "tip-primi-covi",
@@ -1485,19 +1489,21 @@
     {
       "id": "tip-prima-persona-trucco",
       "category": "tecnica",
-      "title": "Prima persona: il trucco del telefono",
-      "body": "Una vera visuale in prima persona nel menu non c'è, ma si può ottenere. In Impostazioni › Controller assegna al touchpad la telecamera al posto della mappa. Sali in auto, apri il telefono con la croce e, mentre lo chiudi con Cerchio, premi subito il touchpad: se sei rapido resti in prima persona e puoi guidare, sparare e raccogliere oggetti. Torni normale ricaricando un salvataggio (anche appena fatto) o entrando in un menu che sposta l'inquadratura, come quelli dell'Ammu-Nation o dell'officina. È un difetto del gioco, non un'opzione: un aggiornamento potrebbe toglierlo.",
+      "title": "Prima persona: il trucco del telefono non c'è più",
+      "body": "Una vera visuale in prima persona nel menu non c'è. Il gioco la dà solo in tre casi: da fermo tenendo L2 e premendo R3 (appena ti muovi torna in terza persona), mirando con un'arma che ha un mirino (L2 + R3), e in auto mentre tieni il telefono in mano (deve essere attiva l'opzione della telecamera che passa in prima persona col telefono).\n\nIl vecchio trucco del touchpad (assegnargli la telecamera e premerlo mentre chiudi il telefono per restare in soggettiva) è stato tolto con l'aggiornamento 01.003.000 del 30 novembre. Il giorno dopo i giocatori ne hanno segnalato un altro: porta il tuo veicolo davanti a un garage di tua proprietà, entra nel veicolo dentro il garage, tira fuori il telefono ed esci dal garage. Non l'abbiamo ancora provato, e un'altra patch potrebbe chiuderlo.",
       "priority": 45,
-      "status": "verificato",
+      "status": "da verificare",
       "source": "stampa",
-      "sourceUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/",
+      "sourceUrl": "https://multiplayer.it/notizie/nuova-patch-gta-6-elimina-glitch-visuale-prima-persona-divide-fan.html",
       "moreSources": [
-        "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-glitch-grand-theft-auto/"
+        "https://www.everyeye.it/notizie/torna-visuale-persona-gta-6-scoperto-metodo-aggiornamento-914658.html",
+        "https://vice-central.com/gta-vi-vue-premiere-personne/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-playable-in-first-person-heres-how-to-activate-it/"
       ],
       "spoilerLevel": 0,
       "image": null,
       "example": false,
-      "updatedAt": "2026-11-20"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "tip-scelte-aspetta",
@@ -2153,16 +2159,15 @@
       "id": "tip-soldi-magazzino-hamlet",
       "category": "soldi",
       "priority": 22,
-      "title": "Il magazzino rosso di Hamlet si svuota più volte",
-      "body": "A est di Hamlet, accanto alle tre grandi vasche rettangolari lungo la statale, c'è il magazzino rosso di Apollo Aggregates, un'operazione illegale piena di cocaina e banconote segnate: in un giro GTA BOOM ha avuto offerte da 14.400 $ (Donnie) e 12.720 $ (Brian). Porta un veicolo con spazio per le borse e carica tutto nel bagagliaio. Poi salva a mano e ricarica: ricompari a casa col veicolo ancora pieno, vendi ai ricettatori e torna, perché gran parte della roba (furgoni, uffici, cassaforte) è di nuovo lì. Ogni giro rende circa 10.000 $ (Insider Gaming), un po' meno del primo perché alcuni pacchi e la carta collezionabile non tornano. Dal capitolo 2, con un furgone registrato e il cambio di personaggio libero, la droga ricompare quasi subito: carichi, passi all'altro protagonista lontano e torni. Rockstar non l'ha toccato con la patch del 23 novembre, ma potrebbe farlo. Insider Gaming consiglia di farlo dal capitolo 2 (vedi il consiglio sulla fine del capitolo 1).\n\nIl 24/11 IGN racconta una versione «ottimizzata» con due furgoni registrati: mentre il partner porta la refurtiva al ricettatore, il cambio di personaggio fa ricomparire i furgoni dell'orsacchiotto pieni anche dentro il capannone, e secondo un giocatore su Reddit si arriva a 88.000-100.000 $ in meno di dieci minuti. È uno sfruttamento di un errore: Rockstar può toglierlo con una patch, e più avanti i colpi da 100.000 $ arrivano comunque.",
-      "status": "verificato",
+      "title": "Il magazzino rosso di Hamlet: il trucco della ricarica non va più",
+      "body": "A est di Hamlet, accanto alle tre grandi vasche rettangolari lungo la statale, c'è il magazzino rosso di Apollo Aggregates, un'operazione illegale piena di cocaina e banconote segnate: in un giro GTA BOOM ha avuto offerte da 14.400 $ (Donnie) e 12.720 $ (Brian). Porta un veicolo con spazio per le borse e carica tutto nel bagagliaio, poi vendi ai ricettatori.\n\nFino alla patch del 30 novembre il magazzino si poteva svuotare più volte: salvando e ricaricando, o col cambio di personaggio e i furgoni registrati, la refurtiva ricompariva (circa 10.000 $ a giro). Dopo l'aggiornamento 01.003.000 GTA BOOM ha riprovato: furgoni e ricarica rapida non fanno più tornare il bottino. Il colpo vale ancora, ma una volta sola.",
+      "status": "da verificare",
       "source": "stampa",
-      "sourceUrl": "https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820",
+      "sourceUrl": "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
       "moreSources": [
+        "https://www.gtaboom.com/gta-6-apollo-aggregates-warehouse-stash-5820",
         "https://insider-gaming.com/gta-6-infinite-money-glitch/",
-        "https://insider-gaming.com/gta-6-update-01-002-002-all-changes-download-size/",
-        "https://www.ign.com/articles/gta-6-teddy-bear-van-money-glitch",
-        "https://www.gtaboom.com/gta-6-nude-glitch-and-money-exploit-survives-first-patch-cd3d"
+        "https://www.ign.com/articles/gta-6-teddy-bear-van-money-glitch"
       ],
       "relatedIds": [
         "mec-soldi",
@@ -2171,7 +2176,7 @@
       ],
       "spoilerLevel": 0,
       "image": null,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
       "example": false
     },
     {
@@ -2530,6 +2535,25 @@
       "spoilerLevel": 0,
       "example": false,
       "updatedAt": "2026-11-27"
+    },
+    {
+      "id": "tip-soldi-borsa-refurtiva",
+      "category": "soldi",
+      "priority": 23,
+      "title": "La borsa della refurtiva che cresce di valore",
+      "body": "Un difetto scoperto dai giocatori e ancora attivo dopo la patch del 30 novembre: quando hai una borsa della refurtiva piena, accovacciati, lasciala cadere e riprendila senza muoverti. Ogni volta il suo valore sale un po', fino a un tetto dopo circa 8-12 giri. I soldi vanno comunque portati a un ricettatore e passano dal conto BuckMe. È uno sfruttamento di un errore: fai prima un salvataggio a parte, perché Rockstar può chiuderlo con una patch.",
+      "status": "da verificare",
+      "source": "community",
+      "sourceUrl": "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
+      "moreSources": [],
+      "relatedIds": [
+        "tip-soldi-magazzino-hamlet",
+        "mec-soldi"
+      ],
+      "image": null,
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-02"
     }
   ]
 }
