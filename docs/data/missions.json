@@ -763,7 +763,7 @@
     },
     {
       "id": "mis-get-shirleys-rum",
-      "title": "Get Shirley's Rum",
+      "title": "Prendi il rum di Shirley",
       "actId": "act-1",
       "chapter": 1,
       "order": 7,
@@ -792,7 +792,7 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-12-02",
       "sourceUrl": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
       "optional": true,
       "missable": true,
@@ -807,8 +807,11 @@
       ],
       "moreSources": [
         "https://www.gtaboom.com/gta-6-get-shirleys-rum-walkthrough-7830",
-        "https://www.ign.com/wikis/gta-6/Get_Shirley%27s_Rum_Walkthrough"
-      ]
+        "https://www.ign.com/wikis/gta-6/Get_Shirley%27s_Rum_Walkthrough",
+        "https://www.youtube.com/watch?v=xTgQOCn68DU"
+      ],
+      "titleEn": "Get Shirley's Rum",
+      "titleNote": "Titolo italiano da una sola fonte (ATLAS (iltronoatlantico), titolo del video della missione): da confermare a schermo. Un altro canale (Safutobu) usa lo stesso titolo, ma copia i nomi tradotti a macchina di GTABase: non conta come seconda fonte."
     },
     {
       "id": "mis-steal-the-scooter",
@@ -1392,7 +1395,7 @@
     },
     {
       "id": "mis-buck-me",
-      "title": "Tasche bucate",
+      "title": "Tasche buckate",
       "actId": "act-1",
       "chapter": 1,
       "order": 22,
@@ -1447,10 +1450,11 @@
         "https://www.videogameschronicle.com/guide/gta-6-buck-me-mission-walkthrough/",
         "https://www.ign.com/wikis/gta-6/Buck_Me_Walkthrough",
         "https://www.eurogamer.net/gta-6-get-a-bank-account-walkthrough",
-        "https://www.youtube.com/watch?v=y1mhQiQBZFQ"
+        "https://www.youtube.com/watch?v=y1mhQiQBZFQ",
+        "https://wikily.gg/it/gta-6/story"
       ],
       "titleEn": "Buck Me",
-      "titleNote": "Titolo italiano da due giocatori italiani: quello del giro del 19/11 e PANZA MARANZA GAMING (video «Tasche bucate #11»)."
+      "titleNote": "Nel gioco il titolo gioca con il nome dell'app BuckMe: «Tasche buckate» (Wikily e tre giocatori italiani; uno solo scrive «bucate»)."
     },
     {
       "id": "mis-deposit-cash-into-buckme",
@@ -1675,7 +1679,7 @@
     },
     {
       "id": "mis-find-the-lost-drugs",
-      "title": "Find the Lost Drugs",
+      "title": "La droga smarrita",
       "actId": "act-1",
       "chapter": 1,
       "order": 26,
@@ -1703,7 +1707,7 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-12-02",
       "sourceUrl": "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
       "optional": true,
       "contact": "chr-cal",
@@ -1718,7 +1722,8 @@
       ],
       "moreSources": [
         "https://www.eurogamer.net/gta-6-donnies-packages-walkthrough",
-        "https://www.ign.com/wikis/gta-6/Find_the_Lost_Drugs_Walkthrough"
+        "https://www.ign.com/wikis/gta-6/Find_the_Lost_Drugs_Walkthrough",
+        "https://www.youtube.com/watch?v=ko0mHJBpUBo"
       ],
       "missable": true,
       "missables": [
@@ -1726,7 +1731,9 @@
           "when": "durante",
           "text": "Si fa solo nel capitolo 1: Cal te la manda con un messaggio. Falla presto, quando puoi ancora vendere a Donnie che paga di più."
         }
-      ]
+      ],
+      "titleEn": "Find the Lost Drugs",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, titolo del video della missione): da confermare a schermo. Video «Opzionale: La Droga Smarrita», messo tra le missioni del capitolo 1 nel punto in cui cade questa (non quella della barca affondata di Brian)."
     },
     {
       "id": "mis-clear-skies",
@@ -4640,6 +4647,36 @@
       "titleNote": "Titolo italiano da 2 giocatori italiani (IosonoOtakuman, Jugin Gamer), nei titoli dei loro video della missione."
     },
     {
+      "id": "mis-take-out-kitty-litter",
+      "title": "Butta la sabbietta",
+      "titleEn": "Take Out Kitty Litter",
+      "actId": "act-3",
+      "chapter": 3,
+      "order": 8,
+      "protagonist": "jason",
+      "districtId": null,
+      "summary": "Seconda commissione di Tyrone: si va a chiudere un laboratorio di Kitty Litter.",
+      "prerequisites": [],
+      "unlocks": [],
+      "rewards": [],
+      "extraObjectives": [],
+      "tips": [],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-12-02",
+      "sourceUrl": "https://wikily.gg/it/gta-6/story",
+      "moreSources": [
+        "https://gta.wiki/api.php?action=parse&page=Missions_in_GTA_VI&prop=wikitext&format=json"
+      ],
+      "contact": "chr-tyrone",
+      "objectives": [],
+      "optional": true
+    },
+    {
       "id": "mis-el-raul",
       "title": "Servizio auto",
       "actId": "act-3",
@@ -5419,6 +5456,36 @@
       "moreSources": [
         "https://www.youtube.com/watch?v=H0FabsQrQ5k"
       ]
+    },
+    {
+      "id": "mis-randys-wish-list",
+      "title": "Lista dei desideri di Randy",
+      "titleEn": "Randy's Wish List",
+      "actId": "act-3",
+      "chapter": 3,
+      "order": 28,
+      "protagonist": "jason",
+      "districtId": null,
+      "summary": "Prima commissione di Randy: c'è una lista di auto da procurargli.",
+      "prerequisites": [],
+      "unlocks": [],
+      "rewards": [],
+      "extraObjectives": [],
+      "tips": [],
+      "secrets": [],
+      "image": null,
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 3,
+      "example": false,
+      "updatedAt": "2026-12-02",
+      "sourceUrl": "https://wikily.gg/it/gta-6/story",
+      "moreSources": [
+        "https://gta.wiki/api.php?action=parse&page=Missions_in_GTA_VI&prop=wikitext&format=json"
+      ],
+      "contact": "chr-randy",
+      "objectives": [],
+      "optional": true
     },
     {
       "id": "mis-sinfrontera-national-bank",
@@ -8980,8 +9047,8 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
-      "title": "Mall Rats",
+      "updatedAt": "2026-12-02",
+      "title": "Shopping sfrenato",
       "subtitle": "Join Billy on a Job",
       "actId": "act-3",
       "order": 39,
@@ -9003,7 +9070,10 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.youtube.com/watch?v=haNaRin0dis",
+        "https://www.youtube.com/watch?v=59TyyZMxrKk",
+        "https://www.youtube.com/watch?v=lxgzLGuHq3g"
       ],
       "chapter": 3,
       "spoilerLevel": 3,
@@ -9013,7 +9083,9 @@
           "tipo": "occasione",
           "testo": "Terza delle 5 missioni di Billy: la serie va finita tutta per il trofeo."
         }
-      ]
+      ],
+      "titleEn": "Mall Rats",
+      "titleNote": "Titolo italiano da 3 giocatori italiani (IosonoOtakuman, PANZA MARANZA GAMING, Jugin Gamer), nei titoli dei loro video della missione."
     },
     {
       "id": "mis-the-impaler",
@@ -9095,8 +9167,8 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
-      "title": "Hometown Heroes",
+      "updatedAt": "2026-12-02",
+      "title": "Eroi della città",
       "subtitle": "Join Billy on a Job",
       "actId": "act-3",
       "order": 41,
@@ -9118,7 +9190,9 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.youtube.com/watch?v=FJSKM0tzzFs",
+        "https://www.youtube.com/watch?v=k5iHMjGI9XU"
       ],
       "chapter": 3,
       "spoilerLevel": 3,
@@ -9128,7 +9202,9 @@
           "tipo": "arriva",
           "testo": "Arriva da solo a fine missione: chiude la serie di Billy."
         }
-      ]
+      ],
+      "titleEn": "Hometown Heroes",
+      "titleNote": "Titolo italiano da 2 giocatori italiani (IosonoOtakuman, Jugin Gamer), nei titoli dei loro video della missione."
     },
     {
       "id": "mis-climbing-the-cellerichain",
@@ -9500,8 +9576,8 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-26",
-      "title": "The Last Mile: Passing the Torch",
+      "updatedAt": "2026-12-02",
+      "title": "L'ultimo miglio: passare il testimone",
       "subtitle": "Recover Pete's Plane",
       "order": 4,
       "districtId": "dis-waning-sands",
@@ -9522,7 +9598,8 @@
       ],
       "sourceUrl": "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.youtube.com/watch?v=Y7e0RYJxC4I"
       ],
       "chapter": 4,
       "spoilerLevel": 4,
@@ -9532,7 +9609,9 @@
           "tipo": "occasione",
           "testo": "Prima missione della serie di Pete (solo Jason): finiscila tutta, conta tra le 8 serie del trofeo. Resta anche dopo la storia."
         }
-      ]
+      ],
+      "titleEn": "The Last Mile: Passing the Torch",
+      "titleNote": "Titolo italiano da una sola fonte (Jugin Gamer, titolo del video della missione): da confermare a schermo. Il canale scrive «L'ultimo miglio passare il testimone» senza punteggiatura: i due punti sono da controllare a schermo. «L'ultimo miglio» come nome della serie compare anche nei video di PANZA MARANZA GAMING e Gabe Lamar."
     },
     {
       "id": "mis-the-last-mile-backseat-pilot",
@@ -9996,7 +10075,7 @@
     },
     {
       "id": "mis-ring-the-bell",
-      "title": "Ring the Bell!",
+      "title": "Suona il campanello!",
       "actId": "act-1",
       "chapter": 1,
       "order": 31,
@@ -10035,10 +10114,11 @@
       "source": "stampa",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-21",
+      "updatedAt": "2026-12-02",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Ring_the_Bell!_Walkthrough",
       "moreSources": [
-        "https://www.eurogamer.net/gta-6-ring-the-bell-walkthrough"
+        "https://www.eurogamer.net/gta-6-ring-the-bell-walkthrough",
+        "https://www.youtube.com/watch?v=TfRmONGnlLw"
       ],
       "missable": true,
       "missables": [
@@ -10046,7 +10126,9 @@
           "when": "prima di iniziare",
           "text": "Cal ti scrive mentre vai alla marina di Brian: è l'unica occasione. Passa al Rusty Anchor prima di vedere Brian, poi sparisce. Il premio è solo la maglietta e il cappellino del locale."
         }
-      ]
+      ],
+      "titleEn": "Ring the Bell!",
+      "titleNote": "Titolo italiano da una sola fonte (ATLAS (iltronoatlantico), titolo del video della missione): da confermare a schermo. Nello stesso punto IosonoOtakuman ha un video con un titolo suo («Cal ubriaco»)."
     },
     {
       "prerequisites": [],
@@ -10228,9 +10310,9 @@
       "secrets": [],
       "image": null,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-02",
       "id": "mis-sisters-of-the-sea",
-      "title": "Sisters of the Sea",
+      "title": "Sorelle del mare",
       "actId": "act-3",
       "chapter": 3,
       "order": 49,
@@ -10259,8 +10341,12 @@
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Dodos_Rising",
         "https://gta.wiki/wiki/Missions_in_GTA_VI",
-        "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/"
-      ]
+        "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+        "https://www.youtube.com/watch?v=o52CP11d1mQ",
+        "https://www.youtube.com/watch?v=Uz1WXXLdNL4"
+      ],
+      "titleEn": "Sisters of the Sea",
+      "titleNote": "Titolo italiano da 2 giocatori italiani (IosonoOtakuman, Gabe Lamar), nei titoli dei loro video della missione."
     },
     {
       "prerequisites": [],
@@ -10281,9 +10367,9 @@
       "secrets": [],
       "image": null,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-02",
       "id": "mis-bring-out-the-chimp",
-      "title": "Bring Out the Chimp",
+      "title": "Fuori lo scimpanzé",
       "actId": "act-3",
       "chapter": 3,
       "order": 50,
@@ -10312,8 +10398,12 @@
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Dodos_Rising",
         "https://gta.wiki/wiki/Missions_in_GTA_VI",
-        "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/"
-      ]
+        "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+        "https://www.youtube.com/watch?v=QyyUswDifV8",
+        "https://www.youtube.com/watch?v=ZOprTn4PnHY"
+      ],
+      "titleEn": "Bring Out the Chimp",
+      "titleNote": "Titolo italiano da 2 giocatori italiani (IosonoOtakuman, Gabe Lamar), nei titoli dei loro video della missione."
     },
     {
       "prerequisites": [],
@@ -10332,9 +10422,9 @@
       "secrets": [],
       "image": null,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-02",
       "id": "mis-twin-flames",
-      "title": "Twin Flames",
+      "title": "Il fuoco della rivoluzione",
       "actId": "act-3",
       "chapter": 3,
       "order": 51,
@@ -10366,8 +10456,11 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Twin_Flames",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Dodos_Rising",
-        "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/"
-      ]
+        "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
+        "https://www.youtube.com/watch?v=btsHbm1m2K8"
+      ],
+      "titleEn": "Twin Flames",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, titolo del video della missione): da confermare a schermo. Abbinato per posizione: è la terza della serie dei Dodos Rising nei video del canale."
     },
     {
       "prerequisites": [],
@@ -10387,9 +10480,9 @@
       "secrets": [],
       "image": null,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-02",
       "id": "mis-dodo-rise",
-      "title": "Dodo, Rise!",
+      "title": "Dodo alla riscossa!",
       "actId": "act-3",
       "chapter": 3,
       "order": 52,
@@ -10417,8 +10510,11 @@
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Dodo,_Rise!",
       "moreSources": [
         "https://www.ign.com/wikis/gta-6/Dodos_Rising",
-        "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
-      ]
+        "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+        "https://www.youtube.com/watch?v=iU2I_q25aME"
+      ],
+      "titleEn": "Dodo, Rise!",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, titolo del video della missione): da confermare a schermo. Quarta e ultima della serie dei Dodos Rising nei video del canale."
     },
     {
       "prerequisites": [],
@@ -10488,7 +10584,7 @@
     },
     {
       "id": "mis-final-flush",
-      "title": "The Final Flush",
+      "title": "L'ultimo sciacquone",
       "subtitle": "No Flushers (missione segreta)",
       "actId": "act-1",
       "chapter": 1,
@@ -10526,14 +10622,17 @@
       "source": "gioco-mike",
       "spoilerLevel": 1,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-02",
       "sourceUrl": "https://www.sportskeeda.com/gta/gta-6-walkthrough-how-complete-no-flushers-side-mission",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
         "https://gta.wiki/w/Strangers_%26_Freaks",
-        "https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/"
-      ]
+        "https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/",
+        "https://www.youtube.com/watch?v=rn5ociLYvtk"
+      ],
+      "titleEn": "The Final Flush",
+      "titleNote": "Titolo italiano da una sola fonte (Gabe Lamar, titolo del video della missione): da confermare a schermo."
     },
     {
       "prerequisites": [],
@@ -10716,9 +10815,9 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-02",
       "id": "mis-trial-by-tire",
-      "title": "Trial by Tire",
+      "title": "Il battesimo dell'asfalto",
       "subtitle": "Meet the AudaCity Engineer",
       "actId": "act-3",
       "chapter": 3,
@@ -10743,8 +10842,11 @@
       "spoilerLevel": 3,
       "sourceUrl": "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/",
       "moreSources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
-      ]
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.youtube.com/watch?v=nCe95d_KgN8"
+      ],
+      "titleEn": "Trial by Tire",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, titolo del video della missione): da confermare a schermo. Abbinato per posizione: prima missione numerata di Papa Audacity nei video del canale (la presentazione con il volantino non è numerata)."
     },
     {
       "prerequisites": [],
@@ -10768,9 +10870,9 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
       "id": "mis-quit-your-job-sell-your-house",
-      "title": "Quit Your Job, Sell Your House",
+      "title": "Molla il lavoro, vendi la casa",
       "subtitle": "Help Papa Audacity",
       "actId": "act-3",
       "chapter": 3,
@@ -10797,8 +10899,11 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/"
-      ]
+        "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
+        "https://www.youtube.com/watch?v=daNab8lddtM"
+      ],
+      "titleEn": "Quit Your Job, Sell Your House",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, titolo del video della missione): da confermare a schermo."
     },
     {
       "prerequisites": [],
@@ -10808,7 +10913,7 @@
       "status": "da verificare",
       "source": "stampa",
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-02",
       "actId": "act-3",
       "chapter": 3,
       "optional": true,
@@ -10821,7 +10926,7 @@
       "spoilerLevel": 3,
       "rewards": [],
       "id": "mis-audacity-stunts",
-      "title": "AudaCity Stunts",
+      "title": "Acrobazie per Audacity",
       "order": 56,
       "districtId": "dis-vice-city",
       "summary": "Il gruppo di AudaCity vuole pubblicità: sette salti spettacolari in giro per Vice City, con i mezzi che ti preparano loro.",
@@ -10850,8 +10955,11 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-      ]
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.youtube.com/watch?v=bQAvRvYHv3g"
+      ],
+      "titleEn": "AudaCity Stunts",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, titolo del video della missione): da confermare a schermo. Nel gioco forse scritto «AudaCity»."
     },
     {
       "prerequisites": [],
@@ -10907,7 +11015,7 @@
     },
     {
       "id": "mis-the-audacity",
-      "title": "The Audacity",
+      "title": "La fortuna aiuta Audacity",
       "subtitle": "Attend the Launch Party",
       "actId": "act-3",
       "chapter": 3,
@@ -10954,12 +11062,15 @@
       "source": "stampa",
       "spoilerLevel": 3,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
       "sourceUrl": "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta.wiki/wiki/Strangers_%26_Freaks"
-      ]
+        "https://gta.wiki/wiki/Strangers_%26_Freaks",
+        "https://www.youtube.com/watch?v=xohG5x9i1CQ"
+      ],
+      "titleEn": "The Audacity",
+      "titleNote": "Titolo italiano da una sola fonte (IosonoOtakuman, titolo del video della missione): da confermare a schermo. Abbinato per posizione: quinta e ultima missione numerata di Papa Audacity nei video del canale."
     },
     {
       "id": "mis-drequans-gift",
