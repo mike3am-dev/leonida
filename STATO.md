@@ -617,6 +617,14 @@ Dopo la Mappa (5p), Mike: che non succeda nelle altre sezioni (veicoli, armi, pe
 - **Bacheca dei trofei**: numero grande «n / 55» a destra del titolo; «Nomi nascosti» è una pillola (l'interruttore era invisibile sul legno scuro).
 - **Doppio diavoletto**: resta com'è (uno solo con il nome se Jason e Lucia coincidono), deciso con Mike.
 
+## 5t. Edizioni del gioco (chat Grafica, 2/12) — schizzi APPROVATI da Mike, da costruire dopo la Caccia 18
+Idea di un collega di Mike: non tutti hanno la Ultimate. Deciso con Mike:
+- **Scelta**: «Che edizione hai?» → Standard / Ultimate (due caselle grandi), più due interruttori a parte: Pacchetto del preordine (Vintage Vice City Pack) e GTA+. Nel benvenuto (passo 2), in Impostazioni → Profilo, e una riga nel riquadro «Ti manca solo questo» per chi è già dentro finché non sceglie. Salvata nei progressi (va online come il profilo criminale); dati finti in `store/prova.js`.
+- **Guida**: le voci con campo `edition` (`ultimate` | `preordine` | `gtaplus`, lo mette la Caccia 18) che hai portano una targhetta discreta; quelle che non hai sono sbiadite con «Non è nella tua edizione» negli elenchi, e spariscono dove cambiano i totali (es. la casella delle auto di Wyman per chi ha la Standard). Nella ricerca si trovano sempre, sbiadite.
+- **Percentuale e classifica della banda: uguali per tutti** (Mike, 2/12): contano solo le cose che hanno tutte le edizioni.
+- **Banda: variante C** (scelta da Mike): niente accanto al nome; in fondo alla riga grigia «· ✦ Ultimate» in oro e «· GTA+» in verde acqua. Il preordine non compare in Banda. Scartate: moneta dorata con la U, rombo.
+- Schizzi: scratchpad della sessione (non nel repo). Ordine: prima la Caccia etichetta, poi questa chat costruisce.
+
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.
 **Fine di ogni aggiornamento (richiesta di Mike, 18/11):** `node scripts/completezza.mjs --salva "vX.Y.Z"` e poi `node scripts/grafico-completezza.mjs <scratchpad>/completezza.png`, e mandare il PNG a Mike (SendUserFile): barre per sezione, in rosa chiaro la crescita rispetto all'aggiornamento prima. I totali delle categorie dei collezionabili stanno in `collectibles.categories[].total`.
