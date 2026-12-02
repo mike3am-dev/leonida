@@ -241,7 +241,7 @@
           "id": "poi-sinfrontera",
           "name": "Sinfrontera National Bank",
           "kind": "Banca",
-          "description": "Banca di Downtown, teatro di una rapina in piena regola.",
+          "description": "Banca di Tequesta, a Vice City: la sua facciata si vede nel secondo trailer e sulla copertina del gioco.",
           "status": "da verificare",
           "source": "community",
           "image": "assets/img/poi/poi-sinfrontera.png",
@@ -251,7 +251,8 @@
             3162,
             -1280
           ],
-          "updatedAt": null
+          "updatedAt": "2026-12-02",
+          "sourceUrl": "https://gta.wiki/w/Sinfrontera_National_Bank"
         },
         {
           "id": "poi-nine1nine",
@@ -4729,23 +4730,6 @@
           "updatedAt": "2026-11-19"
         },
         {
-          "id": "poi-prestiti-payline-loans-247",
-          "name": "Payline Loans 247",
-          "kind": "Agenzia di prestiti (rapina)",
-          "description": "Vice City, zona sud: tra l'aeroporto e Southside. Punta la pistola al cassiere, prendi i contanti e svuota la cassaforte nel retro. Bottino 5.000–15.000 $; sicurezza media.",
-          "status": "da verificare",
-          "source": "stampa",
-          "sourceUrl": "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
-          "image": null,
-          "spoilerLevel": 3,
-          "example": false,
-          "updatedAt": "2026-11-19",
-          "xy": [
-            2437,
-            -2430
-          ]
-        },
-        {
           "id": "poi-the-vault-club",
           "name": "The Vault",
           "kind": "Nightclub",
@@ -5097,7 +5081,7 @@
       "name": "Waning Sands",
       "region": "Contea di Leonard, a nord di Vice City",
       "tagline": "La città dei centri commerciali, appena fuori dalla metropoli.",
-      "description": "Città separata a nord di Vice City, sulla costa atlantica della contea di Leonard, a est del Lake Leonida: centri commerciali e catene di vestiti, scarpe e fast food (l'Evergreen Mall of Waning Sands), il golf del Mount Hailes Country Club e un minigolf. A sud-ovest c'è Belville, sull'isola davanti la spiaggia di Vinewood Beach. Non è tra le sei regioni delle cartoline ufficiali.",
+      "description": "Città separata a nord di Vice City, sulla costa atlantica della contea di Leonard, a est del Lake Leonida: centri commerciali e catene di vestiti, scarpe e fast food (l'Evergreen Mall of Waning Sands), il golf del Mount Hailes Country Club e un minigolf. A sud-ovest, verso l'interno, c'è Belville, la cittadina della Cellerica, con l'ufficio dello sceriffo della contea; sulla costa ci sono Sundown e Vinewood Beach. Non è tra le sei regioni delle cartoline ufficiali.",
       "map": {
         "x": 790,
         "y": 400,
@@ -5856,7 +5840,7 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-full-world-map-revealed/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "dis-keys",
@@ -6329,23 +6313,6 @@
           ]
         },
         {
-          "id": "poi-salon-lori-scott-hair-beauty",
-          "name": "Lori Scott Hair & Beauty",
-          "kind": "Parrucchiere",
-          "description": "Key Lento. Cambi taglio di capelli e barba: unisex, tagli semplici di tutti i giorni. Le acconciature base sono ovunque, quelle «firma» solo qui. Sulla mappa: forbici arancioni.",
-          "status": "da verificare",
-          "source": "stampa",
-          "sourceUrl": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
-          "image": null,
-          "spoilerLevel": 0,
-          "example": false,
-          "updatedAt": "2026-11-18",
-          "xy": [
-            882,
-            -2483
-          ]
-        },
-        {
           "id": "poi-ff-marbles-key-lento",
           "name": "Marbles – Key Lento",
           "kind": "Fast food",
@@ -6414,23 +6381,6 @@
           "xy": [
             1899,
             -4373
-          ]
-        },
-        {
-          "id": "poi-smash-timeless-peculiars",
-          "name": "Timeless Peculiars",
-          "kind": "Banco dei pegni (rapina)",
-          "description": "Key Lento. Banco dei pegni rapinabile dalla metà del capitolo 2: sfonda le vetrine e svuota la cassaforte nel retro, bottino 4.500–12.000 $. Sicurezza media. Compra anche carte, dobloni e meteoriti (350 $).",
-          "status": "da verificare",
-          "source": "stampa",
-          "sourceUrl": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
-          "image": null,
-          "spoilerLevel": 2,
-          "example": false,
-          "updatedAt": "2026-11-18",
-          "xy": [
-            924,
-            -2523
           ]
         },
         {
@@ -6594,12 +6544,12 @@
           "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
           "image": null,
           "xy": [
-            2585,
-            -3847
+            2571,
+            -3829
           ],
           "spoilerLevel": 1,
           "example": false,
-          "updatedAt": "2026-11-28",
+          "updatedAt": "2026-12-02",
           "moreSources": [
             "https://www.gtabase.com/gta-6/map/?feature=fence",
             "https://www.ign.com/wikis/gta-6/Kenton%27s_Treasures",
@@ -7398,6 +7348,46 @@
           "xy": [
             630,
             95
+          ]
+        },
+        {
+          "id": "poi-smash-timeless-peculiars",
+          "name": "Timeless Peculiars",
+          "kind": "Banco dei pegni (rapina)",
+          "description": "Watson Bay. Banco dei pegni rapinabile dalla metà del capitolo 2: sfonda le vetrine e svuota la cassaforte nel retro, bottino 4.500–12.000 $. Sicurezza media. Compra anche carte, dobloni e meteoriti (350 $).",
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
+          "image": null,
+          "spoilerLevel": 2,
+          "example": false,
+          "updatedAt": "2026-12-02",
+          "xy": [
+            925,
+            -2523
+          ],
+          "moreSources": [
+            "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion"
+          ]
+        },
+        {
+          "id": "poi-salon-lori-scott-hair-beauty",
+          "name": "Lori Scott Hair & Beauty",
+          "kind": "Parrucchiere",
+          "description": "Watson Bay. Cambi taglio di capelli e barba: unisex, tagli semplici di tutti i giorni. Le acconciature base sono ovunque, quelle «firma» solo qui. Sulla mappa: forbici arancioni.",
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+          "image": null,
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-12-02",
+          "xy": [
+            883,
+            -2483
+          ],
+          "moreSources": [
+            "https://github.com/fbritoferreira/gta6"
           ]
         }
       ],
@@ -8612,12 +8602,12 @@
           "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
           "image": null,
           "xy": [
-            -436,
-            1440
+            -397,
+            1433
           ],
           "spoilerLevel": 4,
           "example": false,
-          "updatedAt": "2026-11-28",
+          "updatedAt": "2026-12-02",
           "moreSources": [
             "https://www.gtabase.com/gta-6/map/?feature=fence"
           ],
@@ -9877,12 +9867,12 @@
           "sourceUrl": "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion",
           "image": null,
           "xy": [
-            2088,
-            3632
+            2118,
+            3639
           ],
           "spoilerLevel": 2,
           "example": false,
-          "updatedAt": "2026-11-28",
+          "updatedAt": "2026-12-02",
           "moreSources": [
             "https://www.gtabase.com/gta-6/map/?feature=fence",
             "https://gta.wiki/w/Killtelligence_Provisions",
@@ -10022,7 +10012,11 @@
           "xy": [
             4574,
             458
-          ]
+          ],
+          "menu": false,
+          "duplicateOf": "poi-banca-fleeca-washington-beach",
+          "menuNote": "Doppione della Fleeca di Washington Beach (SW 4th Street): stesso punto sulla mappa.",
+          "updatedAt": "2026-12-02"
         },
         {
           "id": "poi-the-amalfi",
@@ -10488,17 +10482,20 @@
           "id": "poi-banca-fleeca-washington-beach",
           "name": "Fleeca – Washington Beach",
           "kind": "Banca (rapina)",
-          "description": "Banca piccola: minaccia il cassiere e svuota anche la cassaforte. Bottino 10.000–30.000 $ in banconote segnate.",
-          "status": "da verificare",
+          "description": "Sulla SW 4th Street, accanto a Hobbs Milford e alla gioielleria Diamond Dawgs. Banca piccola: minaccia il cassiere e svuota anche la cassaforte. Bottino 10.000–30.000 $ in banconote segnate.",
+          "status": "verificato",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/",
           "image": null,
           "spoilerLevel": 3,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-02",
           "xy": [
             4576,
-            464
+            463
+          ],
+          "moreSources": [
+            "https://gta.wiki/w/Map:GTA_VI:_100%25_Completion"
           ]
         },
         {
@@ -12156,6 +12153,26 @@
           "xy": [
             2436,
             -2472
+          ]
+        },
+        {
+          "id": "poi-prestiti-payline-loans-247",
+          "name": "Payline Loans 247",
+          "kind": "Agenzia di prestiti (rapina)",
+          "description": "Hamlet. Punta la pistola al cassiere, prendi i contanti e svuota la cassaforte nel retro. Bottino 5.000–15.000 $; sicurezza media.",
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+          "image": null,
+          "spoilerLevel": 3,
+          "example": false,
+          "updatedAt": "2026-12-02",
+          "xy": [
+            2437,
+            -2430
+          ],
+          "moreSources": [
+            "https://github.com/fbritoferreira/gta6"
           ]
         }
       ],
