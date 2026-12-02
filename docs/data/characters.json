@@ -3206,16 +3206,27 @@
       "relations": [],
       "image": "assets/img/vice/personaggi/chr-lil-ricky-sawdust.jpg",
       "gallery": [],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "leak",
       "sourceUrl": "https://gta.wiki/w/Lil_Ricky_Sawdust",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-02",
       "isProtagonist": false,
       "insight": "",
       "imageUrl": "https://gta.wiki/images/thumb/Marketing-GTAVI-CaribbeanClubTRALilRickySawdust.jpg/600px-Marketing-GTAVI-CaribbeanClubTRALilRickySawdust.jpg?c5f80",
-      "imageCredit": "gta.wiki (locandina)"
+      "imageCredit": "gta.wiki (locandina)",
+      "moreSources": [
+        "https://gta.wiki/w/Grand_Theft_Auto_VI/Marketing",
+        "https://gta.wiki/w/The_Rusty_Anchor"
+      ],
+      "extras": [
+        {
+          "source": "trailer",
+          "text": "Lo stesso volantino era appeso nel Caribbean Club di Key Largo, il bar vero che Rockstar ha allestito come il Rusty Anchor per il lancio.",
+          "status": "verificato"
+        }
+      ]
     },
     {
       "id": "chr-kenny-brewster",
@@ -3251,17 +3262,28 @@
       "firstMissionId": null,
       "relations": [],
       "gallery": [],
-      "status": "da verificare",
+      "status": "verificato",
       "source": "community",
       "sourceUrl": "https://gta.wiki/w/Gutless_Wonders",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
       "isProtagonist": false,
       "insight": "",
       "image": "assets/img/vice/personaggi/chr-gutless-wonders.png",
       "imageUrl": "https://gta.wiki/images/Marketing-GTAVI-CaribbeanClubTRAGutlessWonders.png",
-      "imageCredit": "gta.wiki — da confermare che sia lui/lei"
+      "imageCredit": "gta.wiki — da confermare che sia lui/lei",
+      "moreSources": [
+        "https://gta.wiki/w/Grand_Theft_Auto_VI/Marketing",
+        "https://gta.wiki/w/The_Rusty_Anchor"
+      ],
+      "extras": [
+        {
+          "source": "trailer",
+          "text": "Lo stesso volantino (21 novembre, 10 $) era appeso nel Caribbean Club di Key Largo, il bar vero che Rockstar ha allestito come il Rusty Anchor per il lancio.",
+          "status": "verificato"
+        }
+      ]
     },
     {
       "id": "chr-the-hummers-the-strummers",
@@ -6338,7 +6360,7 @@
         "chr-dardan"
       ],
       "image": "assets/img/vice/personaggi/chr-bledar.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-bledar-character/",
       "moreSources": [
@@ -6347,7 +6369,7 @@
       ],
       "spoilerLevel": 5,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-02",
       "insight": "",
       "extras": [
         {
@@ -7137,7 +7159,7 @@
         "chr-jeff",
         "chr-lucia"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-yvonne.jpg",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Dodos_Rising",
@@ -7156,7 +7178,9 @@
           "text": "La interpreta Kit Flanagan. Nel gioco è «Mother Dodo Yvonne».",
           "status": "verificato"
         }
-      ]
+      ],
+      "imageUrl": "https://www.gtabase.com/images/gta-6/characters/yvonne.jpg",
+      "imageCredit": "GTABase (schermata del gioco)"
     },
     {
       "id": "chr-rosebud",
@@ -7348,7 +7372,7 @@
       "districtId": "dis-port-gellhorn",
       "firstMissionId": "mis-gellhorns-missing-tourists",
       "relations": [],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-alvan-west.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Strangers_%26_Freaks",
@@ -7367,7 +7391,9 @@
           "text": "Lo interpreta David Beach.",
           "status": "verificato"
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/AlvanWest-GTAVI-Portrait.png/600px-AlvanWest-GTAVI-Portrait.png?4da38",
+      "imageCredit": "gta.wiki (CC BY-SA), ritratto di Alvan West"
     },
     {
       "id": "chr-freddie",
@@ -8590,13 +8616,15 @@
         "chr-lucia"
       ],
       "image": "assets/img/vice/personaggi/chr-raph.webp",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-raph-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough/"
+      ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-02",
       "insight": "",
       "extras": [],
       "imageUrl": "https://gta.wiki/images/thumb/Raph-GTAVI-Portrait.png/600px-Raph-GTAVI-Portrait.png?ce86b",
@@ -9024,14 +9052,14 @@
       "source": "stampa",
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-02",
       "insight": "",
       "imageUrl": null,
       "id": "chr-alexi",
       "name": "Alexi",
-      "role": "Della mafia albanese, solo nominato",
+      "role": "Della mafia albanese",
       "tagline": "Un nome che salta fuori nel capitolo 4.",
-      "bio": "Non lo vedi mai in scena: se ne parla nel capitolo 4, nelle missioni con Giorgio Gallo.",
+      "bio": "Uno della mafia albanese, del giro di Dardan. Il suo nome salta fuori nel capitolo 4, quando parli con Giorgio Gallo.",
       "firstMissionId": "mis-starting-from-zero",
       "sourceUrl": "https://www.powerpyx.com/gta-6-alexi-character/"
     },
@@ -9077,8 +9105,8 @@
       "relations": [
         "chr-lucia"
       ],
-      "image": null,
-      "imageUrl": null,
+      "image": "assets/img/vice/personaggi/chr-danica-howard.png",
+      "imageUrl": "https://gta.wiki/images/thumb/DanicaHoward-GTAVI-Portrait.png/600px-DanicaHoward-GTAVI-Portrait.png?2699b",
       "example": false,
       "updatedAt": "2026-11-25",
       "insight": "",
@@ -9101,7 +9129,8 @@
         "https://www.gtabase.com/gta-6/missions/protective-custody",
         "https://www.rockstargames.com/VI/credits"
       ],
-      "spoilerLevel": 5
+      "spoilerLevel": 5,
+      "imageCredit": "gta.wiki (CC BY-SA), ritratto di Danica Howard"
     },
     {
       "id": "chr-maryam-ansari",
@@ -9586,7 +9615,7 @@
       ],
       "image": null,
       "imageUrl": null,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-celine-character/",
       "moreSources": [
@@ -9594,7 +9623,7 @@
       ],
       "spoilerLevel": 4,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-12-02",
       "insight": "",
       "extras": [
         {
