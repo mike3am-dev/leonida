@@ -17,7 +17,6 @@
       "updatedAt": "2026-11-27",
       "realModel": "Smith & Wesson Model 629 Classic",
       "seenIn": "Screenshot ufficiali",
-      "ultimate": true,
       "facts": [
         "Le varianti Ultimate sono due, una per Jason e una per Lucia, in stile Vice City «dalla Vercetti Estate»: impugnature incise con palme, incisioni decorative; quella di Jason ha il mirino",
         "Il nome richiama Arthur Morgan, protagonista di Red Dead Redemption 2",
@@ -53,7 +52,9 @@
       ],
       "price": "Gratis (Ultimate Edition)",
       "imageUrl": "https://media.dexerto.com/media/Hawk%20%26%20Little%20Morgan%20GTA%206.png",
-      "imageCredit": "Dexerto Wiki (render)"
+      "imageCredit": "Dexerto Wiki (render)",
+      "edition": "ultimate",
+      "ultimate": true
     },
     {
       "id": "wpn-girardi-es9",
@@ -71,7 +72,6 @@
       "updatedAt": "2026-11-21",
       "realModel": "Beretta 92FS",
       "seenIn": "Screenshot ufficiali",
-      "ultimate": true,
       "imageUrl": "https://media.dexerto.com/media/gta-6-weapon-shop-girardi-es9-image-cutout.png",
       "imageCredit": "Dexerto Wiki (render negozio)",
       "seen": [
@@ -120,7 +120,8 @@
             "range": 4.7
           },
           "nameEn": "Duval Signature ES9",
-          "nameSource": "wikily"
+          "nameSource": "wikily",
+          "edition": "ultimate"
         },
         {
           "name": "ES9 Quarter Mile",
@@ -165,7 +166,6 @@
       "updatedAt": "2026-11-21",
       "realModel": "Glock 17, SIG Sauer P320",
       "seenIn": "Screenshot ufficiali",
-      "ultimate": true,
       "imageUrl": "https://gta.wiki/images/K17-GTAVI.png",
       "imageCredit": "gta.wiki (K17-GTAVI.png)",
       "seen": [
@@ -224,7 +224,8 @@
           },
           "howToGet": "È quella di Lucia: nell'armadietto delle armi, sezione Varianti, dal capitolo 2.",
           "nameEn": "Caminos Signature K17",
-          "nameSource": "wikily"
+          "nameSource": "wikily",
+          "edition": "ultimate"
         },
         {
           "name": "K17 di DWNPLY",
@@ -3027,7 +3028,8 @@
             "accuracy": 5.2,
             "handling": 8.0,
             "range": 4.9
-          }
+          },
+          "edition": "ultimate"
         }
       ],
       "variantsSource": "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
@@ -3295,7 +3297,8 @@
             "range": 4.0
           },
           "nameEn": "Eris Fresh DSG",
-          "nameSource": "wikily"
+          "nameSource": "wikily",
+          "edition": "ultimate"
         },
         {
           "name": "Pocketblast DSG",
