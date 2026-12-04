@@ -27,7 +27,7 @@
         },
         {
           "title": "Cosa condividete",
-          "text": "Non vi passate armi né equipaggiamento: ognuno ha il suo inventario, e potete scambiarvi solo i borsoni. Le armi acquistate sono sempre disponibili nel retro del veicolo personale."
+          "text": "Ognuno ha il suo inventario: le armi comprate le avete tutti e due, ma ognuno le equipaggia e le modifica per conto suo. Quando siete insieme, dal menu del partner (destra tenuta premuta sulla croce) puoi passargli un'arma se gli serve e scambiarvi i borsoni. Le armi acquistate sono sempre disponibili nel retro del veicolo personale."
         },
         {
           "title": "Quando si sblocca",
@@ -44,7 +44,7 @@
       "extras": [
         {
           "source": "stampa",
-          "text": "Le armi non si condividono: ognuno ha le sue. Per GamesRadar anche il conto corrente BuckMe è di ciascuno; in comune c'è il risparmio Family Savings."
+          "text": "Ognuno ha le sue armi, ma quando siete insieme il menu del partner ti fa passare un'arma all'altro: lo dicono la guida ufficiale di IGN (aggiornata il 2/12) e GamesRadar, e la patch del 30 novembre corregge proprio alcuni difetti del passaggio di armi tra i due. PowerPyx parlava solo dei borsoni. Per GamesRadar anche il conto corrente BuckMe è di ciascuno; in comune c'è il risparmio Family Savings."
         },
         {
           "source": "stampa",
@@ -73,6 +73,10 @@
         {
           "source": "stampa",
           "text": "Una missione per tutti e due si può cominciare anche da soli: l'altro arriva quando serve (IGN)."
+        },
+        {
+          "source": "stampa",
+          "text": "La patch 01.003.000 del 30 novembre corregge il cambio di personaggio che a volte restava bloccato o partiva da solo, la morte durante il cambio, il partner che spariva o si teletrasportava, e un partner che non combatteva, non si riparava quando gli sparavano o guidava a sbattere (note della patch)."
         }
       ],
       "relatedIds": [
@@ -87,12 +91,14 @@
       "sourceUrl": "https://www.gtavice.net/news/igns-full-gta-6-interview-reveals-even-more-gameplay-details",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-12-04",
       "moreSources": [
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
         "https://www.thegamer.com/gta-6-how-to-unlock-play-as-lucia-chapter-story-mode-progression-guide/",
         "https://www.eurogamer.net/how-to-switch-between-jason-lucia-gta-6",
-        "https://www.ign.com/wikis/gta-6/Chapter_3_Guide_and_Tips"
+        "https://www.ign.com/wikis/gta-6/Chapter_3_Guide_and_Tips",
+        "https://www.ign.com/wikis/gta-6/Beginner%27s_Guide_-_67_Tips_and_Tricks",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
@@ -553,6 +559,10 @@
         {
           "source": "stampa",
           "text": "Cinque segreti alzano le statistiche per sempre, una volta sola (Game8, ScreenRant): l'incontro con l'UFO nella Kelly County, portato fino in fondo, dà salute, resistenza e concentrazione; la gita all'inferno a nord di Port Gellhorn la salute massima; il poster «Stop! Don't Flush» in un bagno pubblico e il fungo del container di Millport la resistenza; la fragola mutante che un contadino ti offre in un incarico opzionale del capitolo 2 un po' di resistenza (le fragole dopo la prima danno solo un aiuto temporaneo, e per PowerPyx anche la prima). I passi sono nelle schede dei segreti in Consigli."
+        },
+        {
+          "source": "stampa",
+          "text": "Dopo la palestra o una corsa Jason e Lucia sudano. Fino alla patch del 30 novembre poteva capitare di restare sudati per sempre; ora il sudore passa come previsto (note della patch). La stessa patch toglie lo Zombix infinito che compariva in una missione."
         }
       ],
       "relatedIds": [
@@ -572,7 +582,7 @@
       "sourceUrl": "https://www.gtavice.net/news/gta-vi-edge-preview-reveals-huge-new-details-on-gameplay-police-relationships-and-more",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-04",
       "moreSources": [
         "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
         "https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/",
@@ -586,7 +596,8 @@
         "https://www.ign.com/wikis/gta-6/Where_to_Get_More_Zombix_and_Adrenaline",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
         "https://www.eurogamer.net/gta-6-workout-fitness",
-        "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/"
+        "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
@@ -1014,7 +1025,7 @@
       "group": "Crimine",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-04",
       "id": "mec-polizia-ricercato",
       "title": "Polizia e livello di sospetto",
       "emoji": "🚨",
@@ -1169,6 +1180,14 @@
         {
           "source": "stampa",
           "text": "A sei stelle di solito si muore o si viene arrestati: anche in jet arrivano i missili. Uno streamer giapponese ha azzerato il livello entrando, di notte, nel portale per la Vice City del 2002 (vedi i segreti): tornato a Leonida le stelle non c'erano più (Dexerto, 24/11). Un altro giocatore ha mostrato le sei stelle sparire piano piano restando nascosto nel bunker IAA Black Site della North Mariana County (video su X ripreso da TheGamer, 25/11). Nessuno dei due è un metodo previsto dal gioco, e il secondo potrebbe sparire con una patch."
+        },
+        {
+          "source": "stampa",
+          "text": "La zona di ricerca è un cerchio blu se non ti hanno ancora collegato al crimine, rosso se hai già dei riconoscimenti, e parte dal punto del crimine. Al centro ti notano quasi di sicuro; nella fascia esterna, più chiara, hai un po' di margine. Se ti inseguono, il centro del cerchio ti segue finché non ti perdono di vista. Se aspetti senza farti vedere, i riconoscimenti spariscono anche da soli (IGN, guida ufficiale)."
+        },
+        {
+          "source": "stampa",
+          "text": "La patch 01.003.000 del 30 novembre corregge il livello di sospetto che arrivava anche senza testimoni o che saliva e scendeva a caso, la distruzione di telecamere e filmati che a volte non contava, l'allarme che non suonava aprendo un deposito dei veicoli sequestrati e i dialoghi sbagliati degli agenti (note della patch)."
         }
       ],
       "relatedIds": [
@@ -1215,14 +1234,16 @@
         "https://www.rockpapershotgun.com/gta-6-the-fastest-way-to-get-a-six-star-wanted-level",
         "https://www.dexerto.com/gta/japanese-vtuber-actually-escapes-gta-6s-impossible-6-star-wanted-level-3431071/",
         "https://www.powerpyx.com/gta-6-military-fighter-jet-location/",
-        "https://www.thegamer.com/gta-6-six-star-wanted-level-escaped-player-method/"
+        "https://www.thegamer.com/gta-6-six-star-wanted-level-escaped-player-method/",
+        "https://www.ign.com/wikis/gta-6/Beginner%27s_Guide_-_67_Tips_and_Tricks",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
       "group": "Crimine",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-04",
       "id": "mec-rapine",
       "title": "Rapine",
       "emoji": "💰",
@@ -1380,6 +1401,10 @@
         {
           "source": "stampa",
           "text": "Dalla patch del 30 novembre, quando minacci il commesso puoi ripetere subito la minaccia: prima bisognava aspettare qualche secondo. La patch corregge anche i commessi che non reagivano, quelli che non comparivano e i negozi che dopo una rapina restavano chiusi troppo a lungo o non chiudevano affatto (RockstarINTEL, note della patch)."
+        },
+        {
+          "source": "stampa",
+          "text": "Dopo l'esplosione di una cartuccia d'inchiostro a volte non si riuscivano più a raccogliere le borse della refurtiva: la patch del 30 novembre l'ha corretto (note della patch)."
         }
       ],
       "relatedIds": [
@@ -1425,14 +1450,15 @@
         "https://gamerant.com/gta-6-all-bank-heists-locations-pay/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/",
-        "https://www.ign.com/articles/gta-6-breaking-down-the-cleanest-bank-robbery-weve-seen-so-far"
+        "https://www.ign.com/articles/gta-6-breaking-down-the-cleanest-bank-robbery-weve-seen-so-far",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
       "group": "Crimine",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
       "id": "mec-armi",
       "title": "Armi",
       "emoji": "🔫",
@@ -1444,7 +1470,7 @@
         "Le armi comprate finiscono nel veicolo personale: da lì le recuperi.",
         "Raccogli le armi dei nemici da terra quando ti servono.",
         "Prima di entrare in un negozio nascondi la pistola dietro la schiena.",
-        "Jason e Lucia non possono passarsi le armi: ognuno ha il suo inventario. Si scambiano solo i borsoni.",
+        "Ognuno ha il suo inventario, ma quando siete insieme, dal menu del partner (destra tenuta premuta sulla croce), puoi passargli un'arma o un borsone.",
         "Il giubbotto antiproiettile si compra all'Ammu-Nation (Equipaggiamento) e si indossa dalla ruota degli oggetti: compare una barra blu sopra la salute. Quando si esaurisce ne serve uno nuovo. Il paracadute usa lo stesso posto."
       ],
       "details": [
@@ -1537,6 +1563,14 @@
         {
           "source": "stampa",
           "text": "Seduto in un tuo veicolo registrato puoi cambiare le armi senza scendere ad aprire il bagagliaio (Insider Gaming). Mirando, Triangolo passa al volo all'altra arma equipaggiata."
+        },
+        {
+          "source": "stampa",
+          "text": "Le armi raccolte dai nemici non sono tue: le usi finché hai munizioni, ma se le lasci, esci dal gioco senza averle messe via o vieni arrestato, le perdi per sempre. Per tenerle mettile nel bagagliaio dell'auto personale (IGN)."
+        },
+        {
+          "source": "stampa",
+          "text": "La patch del 30 novembre corregge le armi personalizzate che non si potevano portare in missione, alcune armi che non si riuscivano a comprare o a equipaggiare, i coltelli da lancio che si comportavano male, la traiettoria dei lanci dalla copertura e le armi che diventavano invisibili o restavano sospese (note della patch)."
         }
       ],
       "relatedIds": [
@@ -1574,14 +1608,15 @@
         "https://www.eurogamer.net/gta-6-get-a-bank-account-walkthrough",
         "https://www.eurogamer.net/how-to-use-storage-gta-6",
         "https://www.ign.com/wikis/gta-6/Beginner%27s_Guide_-_67_Tips_and_Tricks",
-        "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/"
+        "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
       "group": "Crimine",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-12-04",
       "id": "mec-combattimento",
       "title": "Combattimento",
       "emoji": "🎯",
@@ -1700,6 +1735,10 @@
         {
           "source": "stampa",
           "text": "Un cane aggressivo, per esempio in un covo, non devi per forza ucciderlo: spara vicino a lui e scappa. Se ti azzanna, premi ripetutamente Quadrato per staccartelo (IGN)."
+        },
+        {
+          "source": "stampa",
+          "text": "La patch del 30 novembre corregge i colpi sparati da lontano che a volte non facevano danno, il fischio che non attirava i nemici e le eliminazioni in coppia a mani nude che non partivano (note della patch)."
         }
       ],
       "relatedIds": [
@@ -1731,14 +1770,15 @@
         "https://www.ign.com/wikis/gta-6/How_Focus_Works",
         "https://www.gtaboom.com/gta-6-focus-stealth-guide-02ba",
         "https://www.ign.com/wikis/gta-6/Chapter_3_Guide_and_Tips",
-        "https://www.ign.com/wikis/gta-6/Manatee_Motel"
+        "https://www.ign.com/wikis/gta-6/Manatee_Motel",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
       "group": "Crimine",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-04",
       "id": "mec-soldi",
       "title": "Soldi",
       "emoji": "💵",
@@ -1845,6 +1885,10 @@
         {
           "source": "stampa",
           "text": "Dal capitolo 3: la droga rende di più da Tyrone, gioielli e banconote segnate da Yasmani. Vai da loro col tuo veicolo, con la refurtiva nel bagagliaio: se usi il servizio che ti viene a prendere, l'autista si tiene una parte (Sportskeeda)."
+        },
+        {
+          "source": "stampa",
+          "text": "BuckMe paga degli interessi: quando arriva un nuovo obiettivo del Family Savings, il messaggio dice che raggiungerlo aumenta il prossimo pagamento degli interessi (Insider Gaming). Fino al 30 novembre a volte gli interessi non arrivavano: la patch 01.003.000 l'ha corretto. Quanto rendono non lo dice ancora nessuna guida affidabile."
         }
       ],
       "relatedIds": [
@@ -1896,7 +1940,8 @@
         "https://kotaku.com/gta-6-players-hate-using-atms-just-let-me-type-in-a-number-2000759155",
         "https://www.sportskeeda.com/esports/tyrone-yasmani-who-sell-gta-6",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
-        "https://gta.wiki/w/Cheats_in_GTA_VI"
+        "https://gta.wiki/w/Cheats_in_GTA_VI",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
@@ -2035,7 +2080,7 @@
       "group": "Mondo e vita",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-04",
       "id": "mec-guida-veicoli",
       "title": "Guida e veicoli",
       "emoji": "🚙",
@@ -2224,6 +2269,10 @@
         {
           "source": "stampa",
           "text": "In barca, dal menu del veicolo (tieni premuto sinistra sulla croce e passa a «Veicolo» con R3), puoi gettare l'àncora: la barca resta ferma mentre ti immergi (Push Square)."
+        },
+        {
+          "source": "stampa",
+          "text": "La patch del 30 novembre corregge l'opzione «Danni ridotti ai veicoli», che a volte faceva rovinare le auto in modo esagerato, il peso sbagliato di alcuni veicoli, i Pay 'n' Spray non disponibili o che ti facevano scendere dall'auto, e le auto del traffico che perdevano i paraurti troppo facilmente (note della patch)."
         }
       ],
       "relatedIds": [
@@ -2282,7 +2331,8 @@
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nos-nitrous-boost/",
         "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
         "https://insider-gaming.com/gta-6-patch-notes/",
-        "https://www.shacknews.com/article/151396/gta6-ps5-controls"
+        "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
@@ -2554,7 +2604,7 @@
       "group": "Mondo e vita",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-04",
       "id": "mec-attivita-svaghi",
       "title": "Attività e svaghi",
       "emoji": "🎳",
@@ -2654,6 +2704,10 @@
         {
           "source": "stampa",
           "text": "Niente freccette né bowling: Rob Nelson di Rockstar North ha spiegato a VGC che non c'era il tempo per farli bene e hanno preferito lasciarli fuori. Il Kingpin Bowling sulla mappa è un covo da ripulire, non una pista dove giocare."
+        },
+        {
+          "source": "stampa",
+          "text": "La patch del 30 novembre corregge le acrobazie folli (i salti) che a volte non si registravano, per cui il premio finale per averle fatte tutte non arrivava, e le voci del menu Progressi che non si aggiornavano. Corregge anche i bersagli dei poligoni che ricomparivano, la mira a biliardo e minigolf, le cadute dalla barca mentre peschi e alcuni giochi della JoySystem. Se ti mancava un premio, rifai la prova col gioco aggiornato (note della patch)."
         }
       ],
       "relatedIds": [
@@ -2694,7 +2748,8 @@
         "https://www.videogameschronicle.com/news/rockstar-explains-why-you-cant-play-darts-in-gta-6-we-dont-have-unlimited-time/",
         "https://www.gtaboom.com/every-feature-and-activity-rockstar-cut-from-gta-6-c313",
         "https://vice-central.com/gta-vi-tennis-cinema-fonctionnalites-abandonnees-rob-nelson/",
-        "https://insider-gaming.com/gta-6-darts-bowling/"
+        "https://insider-gaming.com/gta-6-darts-bowling/",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ]
     },
     {
@@ -3382,6 +3437,10 @@
         {
           "source": "stampa",
           "text": "La mappa intera, senza nebbia, Rockstar l'ha messa sul suo sito: si scarica gratis e si stampa. Per farti un'idea della grandezza: da sud a nord in idrovolante (un Mammoth Dodo) PC Gamer ci ha messo 4 minuti e 18 secondi, poco meno di un'ora di gioco. Non sorvolare la base militare: sono subito quattro stelle."
+        },
+        {
+          "source": "stampa",
+          "text": "Navigatore: la patch del 30 novembre corregge la voce che annunciava le svolte troppo presto, le destinazioni sbagliate e la linea del percorso che a volte non compariva sulla minimappa (note della patch)."
         }
       ],
       "relatedIds": [
@@ -3406,11 +3465,12 @@
         "https://www.ign.com/wikis/gta-6/Chapter_3_Guide_and_Tips",
         "https://www.polygon.com/gta-6-reveal-map-best-method-defog-tips/",
         "https://insider-gaming.com/30-things-you-might-have-missed-in-gta-6/",
-        "https://gameriv.com/gta-6-how-to-find-buildings-you-can-enter-using-the-map/"
+        "https://gameriv.com/gta-6-how-to-find-buildings-you-can-enter-using-the-map/",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26"
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "mec-impostazioni",
@@ -3652,15 +3712,25 @@
         "https://www.gtaboom.com/how-to-unlock-every-gta-benefit-in-gta-6-9a2d",
         "https://vice-central.com/gta-vi-gta-plus-avantages-mode-histoire-elegy/",
         "https://insider-gaming.com/gta-6s-free-pre-order-bonus-now-being-offered-as-paid-store-purchase/",
-        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)"
+        "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+        "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
       "extras": [
         {
           "source": "stampa",
           "text": "Chi non ha prenotato può comprare il Vintage Vice City Pack su PlayStation Store e Microsoft Store: 4,99 $ (Insider Gaming, 23 novembre). Dentro ci sono la Vapid Stanier '55, un garage per tenerla, gli abiti, le acconciature e il motivo per le armi."
+        },
+        {
+          "source": "stampa",
+          "text": "Le auto di Wyman: secondo PowerPyx (3/12), se cerchi le auto tardi, forse dal capitolo 4, non riesci più a mandare a Wyman i soldi per la prima ricostruzione e la serie si blocca; nel capitolo 3 funziona ancora. Non lo conferma ancora nessun'altra guida: se puoi, finiscila prima del capitolo 4."
+        },
+        {
+          "source": "stampa",
+          "text": "Fino alla patch del 30 novembre alcuni contenuti dell'Ultimate Edition non comparivano nei negozi: la 01.003.000 l'ha corretto (note della patch)."
         }
       ]
     },
@@ -3832,14 +3902,21 @@
       "sourceUrl": "https://www.powerpyx.com/gta-6-all-equipment/",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-22",
+      "updatedAt": "2026-12-04",
       "moreSources": [
         "https://www.gamesradar.com/games/grand-theft-auto/all-gta-6-equipment-explained/",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cut-off-tool-how-to-unlock/",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dye-pack-jammer-how-to-unlock/",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-key-cloner-how-to-get/",
         "https://www.gamesradar.com/games/grand-theft-auto/gta-6-snap-gun-how-to-get-use/",
-        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-slim-jim-how-to-get/"
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-slim-jim-how-to-get/",
+        "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-0-patch-notes/"
+      ],
+      "extras": [
+        {
+          "source": "stampa",
+          "text": "Prima della patch del 30 novembre a volte restavi senza ossigeno anche con l'attrezzatura da sub addosso: ora è corretto. Se ti succede ancora, controlla di avere il gioco aggiornato (note della patch)."
+        }
       ]
     }
   ]
