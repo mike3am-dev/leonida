@@ -1271,12 +1271,12 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-04",
       "id": "act-ricettazione",
       "name": "Furto d'auto su commissione",
       "type": "attività",
       "districtId": null,
-      "description": "Si vendono auto rubate in tre modi: a Moses a Port Gellhorn (dal capitolo 2, solo senza localizzatore, circa 1.000 $), a qualunque Pay 'n' Spray (dal capitolo 3, anche con localizzatore standard, 2.500-4.000 $) e a Randy, che vuole 16 auto di lusso precise (dal capitolo 3, 30.000 $ e più se intatte).",
+      "description": "Si vendono auto rubate in tre modi: a Moses a Port Gellhorn (dal capitolo 2, solo senza localizzatore, circa 1.000 $), a qualunque Pay 'n' Spray (dal capitolo 3, anche con localizzatore standard, 2.500-4.000 $) e a Randy, che vuole 16 auto di lusso precise (dal capitolo 3, da 3.150 a 20.200 $ secondo il modello, più un premio se intatte).",
       "requirements": [
         "Per il 100%: 200.000 $ di veicoli venduti (bastano le consegne a Randy per arrivarci).",
         "Scansiona l'auto con WAiNK: vedi se ha il localizzatore e se è nella lista di Randy."
@@ -1331,7 +1331,7 @@
       "source": "stampa",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-12-04",
       "id": "act-fence-tips",
       "name": "Soffiate dagli NPC",
       "type": "attività",
@@ -1342,7 +1342,7 @@
       ],
       "rewards": [
         "Un furgone portavalori ti porta al caveau di una banca grande: fino a 205.000 $ a colpo.",
-        "Le auto della lista di Randy rendono 30.000 $ e più, se intatte."
+        "Le auto della lista di Randy rendono da 3.150 a 20.200 $ secondo il modello, meno se danneggiate, più un premio se le porti intatte."
       ],
       "steps": [
         "Le soffiate di Randy le chiedi scrivendogli dalla sezione Promemoria del telefono.",
