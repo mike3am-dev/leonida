@@ -384,7 +384,16 @@
           "source": "community",
           "sourceUrl": "https://gtabase.com/gta-6/map/?feature=landmark",
           "image": "assets/img/poi/poi-ferris-wheel.webp",
-          "imageUrl": "https://gta.wiki/images/ViceCityFerrisWheel-GTAVI-OfficialScreenshot-ViceCity08.png?40915"
+          "imageUrl": "https://gta.wiki/images/ViceCityFerrisWheel-GTAVI-OfficialScreenshot-ViceCity08.png?40915",
+          "xy": [
+            3726,
+            -498
+          ],
+          "moreSources": [
+            "https://gta.wiki/w/Dock_Ring",
+            "https://github.com/rolux/gtadb.org"
+          ],
+          "updatedAt": "2026-12-04"
         },
         {
           "id": "poi-piker-financial",
@@ -2333,7 +2342,14 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-04",
+          "xy": [
+            2537,
+            -1771
+          ],
+          "moreSources": [
+            "https://github.com/fbritoferreira/gta6"
+          ]
         },
         {
           "id": "poi-mod-euroform-automotive",
@@ -4900,10 +4916,17 @@
           "sourceUrl": "https://gta.wiki/w/Vice-Dale_County_Courthouse",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-22",
+          "updatedAt": "2026-12-04",
           "image": "assets/img/poi/poi-vice-dale-courthouse.png",
           "imageUrl": "https://gta.wiki/images/thumb/ViceDaleCountyCourthouse-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png/600px-ViceDaleCountyCourthouse-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity27.png?290b3",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3294,
+            -574
+          ],
+          "moreSources": [
+            "https://github.com/rolux/gtadb.org"
+          ]
         },
         {
           "id": "poi-banquet-bay-marina",
@@ -5026,6 +5049,27 @@
           "xy": [
             3319,
             -126
+          ]
+        },
+        {
+          "id": "poi-salon-au-courant",
+          "name": "AU Courant",
+          "kind": "Parrucchiere",
+          "description": "Peacock Bay, a Vice City (non a Hamlet). Cambi taglio di capelli e barba: unisex, segue le ultime mode. Le acconciature base sono ovunque, quelle «firma» solo qui. Sulla mappa: forbici arancioni.",
+          "status": "da verificare",
+          "source": "stampa",
+          "sourceUrl": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+          "image": null,
+          "spoilerLevel": 0,
+          "example": false,
+          "updatedAt": "2026-12-04",
+          "xy": [
+            3031,
+            -1564
+          ],
+          "moreSources": [
+            "https://github.com/rolux/gtadb.org",
+            "https://gta6-maps.net/data/en/markers.json"
           ]
         }
       ],
@@ -8759,16 +8803,20 @@
           "id": "poi-thirsty-wolf",
           "name": "The Thirsty Wolf",
           "kind": "Bar",
-          "description": "Nella contea di Leonard, al margine nord-ovest di Belville (non dentro Ambrosia). Il bar dei Final Chapter MC, con un avversario da sfidare a biliardo: il tavolo è sul lato nord. È anche uno dei loro covi da rapinare: da qui passa la droga della gang.",
+          "description": "Ad Ambrosia, nella contea di Kelly. Il bar dei Final Chapter MC, con un avversario da sfidare a biliardo: il tavolo è sul lato nord. È anche uno dei loro covi da rapinare: da qui passa la droga della gang.",
           "characterIds": [],
           "status": "da verificare",
           "source": "stampa",
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations/",
           "image": "assets/img/luoghi/ambrosia/landmark-l2938.webp",
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-04",
           "xy": [
             2560,
             1657
+          ],
+          "moreSources": [
+            "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+            "https://github.com/rolux/gtadb.org"
           ]
         },
         {
@@ -9266,7 +9314,14 @@
           "sourceUrl": "https://gta.wiki/w/Emerald_Springs",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-22"
+          "updatedAt": "2026-12-04",
+          "xy": [
+            1384,
+            909
+          ],
+          "moreSources": [
+            "https://github.com/fbritoferreira/gta6"
+          ]
         },
         {
           "id": "poi-crystal-field",
@@ -9278,7 +9333,14 @@
           "sourceUrl": "https://gta.wiki/w/Crystal_Field",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-22"
+          "updatedAt": "2026-12-04",
+          "xy": [
+            2150,
+            2109
+          ],
+          "moreSources": [
+            "https://github.com/rolux/gtadb.org"
+          ]
         }
       ],
       "activityIds": [],
@@ -11341,7 +11403,15 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-19"
+          "updatedAt": "2026-12-04",
+          "xy": [
+            4530,
+            682
+          ],
+          "moreSources": [
+            "https://gta6-maps.net/data/en/markers.json",
+            "https://gta.wiki/w/Secrets_and_Easter_Eggs_in_GTA_VI"
+          ]
         },
         {
           "id": "poi-venus-fitness",
@@ -11463,14 +11533,18 @@
           "sourceUrl": "https://www.ign.com/wikis/gta-6/Basketball_Hoop_Locations",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-22",
+          "updatedAt": "2026-12-04",
           "moreSources": [
             "https://gta.wiki/w/Hummingbird_Park",
             "https://www.ign.com/wikis/gta-6/Ahol_Street_Art"
           ],
           "image": "assets/img/poi/poi-hummingbird-park.png",
           "imageUrl": "https://gta.wiki/images/thumb/UnnamedFlamingoParkInspiredPublicPark-GTAVI-AnExtendedLook.png/600px-UnnamedFlamingoParkInspiredPublicPark-GTAVI-AnExtendedLook.png?6072a",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            4589,
+            -70
+          ]
         },
         {
           "id": "poi-luxx-heights",
@@ -11610,13 +11684,22 @@
           "id": "poi-hammer-lady-apt",
           "name": "Il condominio della Hammer Lady",
           "kind": "Residenziale",
-          "description": "Dove vive la signora con i due martelli.",
+          "description": "Hamlet: il motel dove vive la signora con i due martelli. Di solito è sul balcone e urla contro chi passa (è un incontro casuale).",
           "characterIds": [],
           "status": "da verificare",
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-hammer-lady-apt.webp",
-          "imageUrl": "https://gta.wiki/images/Hamlet-GTAVI-AnExtendedLook.png"
+          "imageUrl": "https://gta.wiki/images/Hamlet-GTAVI-AnExtendedLook.png",
+          "xy": [
+            2166,
+            -2382
+          ],
+          "moreSources": [
+            "https://gta6-maps.net/data/en/markers.json",
+            "https://github.com/fbritoferreira/gta6"
+          ],
+          "updatedAt": "2026-12-04"
         },
         {
           "id": "poi-rattlers",
@@ -11959,20 +12042,15 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
-        },
-        {
-          "id": "poi-salon-au-courant",
-          "name": "AU Courant",
-          "kind": "Parrucchiere",
-          "description": "Hamlet. Cambi taglio di capelli e barba: unisex, segue le ultime mode. Le acconciature base sono ovunque, quelle «firma» solo qui. Sulla mappa: forbici arancioni.",
-          "status": "da verificare",
-          "source": "stampa",
-          "sourceUrl": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
-          "image": null,
-          "spoilerLevel": 0,
-          "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-04",
+          "xy": [
+            2253,
+            -2538
+          ],
+          "moreSources": [
+            "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+            "https://github.com/fbritoferreira/gta6"
+          ]
         },
         {
           "id": "poi-ff-pollo-diablo-hamlet",
