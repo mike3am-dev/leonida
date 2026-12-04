@@ -24,7 +24,7 @@ function lev(a, b) {
 }
 
 function fieldsOf(item) {
-  const f = [item.title, item.titleEn, item.name, item.summary, item.short, item.description, item.tagline, item.bio, item.body, item.directions, item.region, item.genre, item.host, item.role, item.category, item.manufacturer, item.kind, item.howToGet, item.outlet, item.topic];
+  const f = [item.title, item.titleEn, item.name, item.text, item.summary, item.short, item.description, item.tagline, item.bio, item.body, item.directions, item.region, item.genre, item.host, item.role, item.category, item.manufacturer, item.kind, item.howToGet, item.outlet, item.topic];
   if (item.short) f.push(item.short);
   (item.steps || []).forEach((t) => f.push(t));
   (item.tips || []).forEach((t) => { if (typeof t === 'string' && !t.startsWith('[spoiler]')) f.push(t); });   // i consigli con spoiler non entrano nella ricerca
@@ -39,7 +39,7 @@ function fieldsOf(item) {
 }
 
 export function buildIndex() {
-  const lists = [db.missions, db.districts, db.collectibles, db.activities, db.characters, db.radio, db.brands, db.tips, db.vehicles, db.weapons, db.news, db.trophies, db.pois, db.luoghi, db.guide, db.meccaniche || [], db.teorie || [], (db.comandi?.items || []).filter((c) => c._type === 'comando')];
+  const lists = [db.missions, db.districts, db.collectibles, db.activities, db.characters, db.radio, db.brands, db.tips, db.vehicles, db.weapons, db.news, db.trophies, db.pois, db.luoghi, db.guide, db.meccaniche || [], db.teorie || [], (db.comandi?.items || []).filter((c) => c._type === 'comando'), db.dritte?.items || []];
   index = lists.flat().map((item) => {
     const cmd = item._type === 'comando';   // i comandi si cercano per azione («radio» → il tasto)
     const title = cmd ? item.azione : item.title || item.name || '';

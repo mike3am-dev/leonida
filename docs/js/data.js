@@ -2,7 +2,7 @@
  * Carica i JSON dei contenuti e li mette in relazione.
  * L'interfaccia legge da qui e basta: nessun contenuto vive nel codice.
  */
-const FILES = ['meta', 'missions', 'districts', 'collectibles', 'activities', 'characters', 'radio', 'brands', 'tips', 'vehicles', 'weapons', 'news', 'trophies', 'luoghi', 'teorie', 'meccaniche', 'progressi', 'promemoria', 'comandi', 'recap'];
+const FILES = ['meta', 'missions', 'districts', 'collectibles', 'activities', 'characters', 'radio', 'brands', 'tips', 'vehicles', 'weapons', 'news', 'trophies', 'luoghi', 'teorie', 'meccaniche', 'progressi', 'promemoria', 'comandi', 'recap', 'dritte'];
 
 export const db = {
   meta: null,
@@ -39,6 +39,8 @@ export async function loadAll() {
   db.promemoria = raw.promemoria?.items || {};
   db.comandi = raw.comandi || { contesti: [], items: [] };
   db.recap = raw.recap?.items || {};
+  db.dritte = raw.dritte || { gruppi: [], items: [] };
+  (db.dritte.items || []).forEach((d) => { d._type = 'dritta'; d.spoilerLevel = d.spoilerLevel ?? 0; });
   db.characters = raw.characters.items || [];
   db.radio = raw.radio.items || [];
   db.brands = raw.brands.items || [];
@@ -81,7 +83,7 @@ export function visible(list, showExamples) {
 
 export const TYPE_LABEL = {
   mission: 'Missione', district: 'Regione', collectible: 'Collezionabile', activity: 'Attività',
-  character: 'Personaggio', radio: 'Radio', brand: 'Marchio', tip: 'Consiglio', act: 'Capitolo', category: 'Categoria', vehicle: 'Veicolo', weapon: 'Arma', poi: 'Luogo', news: 'Novità', trophy: 'Trofeo', luogo: 'Scheda luogo', guida: 'Guida', teoria: 'Teoria', mechanic: 'Come si gioca', comando: 'Comando',
+  character: 'Personaggio', radio: 'Radio', brand: 'Marchio', tip: 'Consiglio', act: 'Capitolo', category: 'Categoria', vehicle: 'Veicolo', weapon: 'Arma', poi: 'Luogo', news: 'Novità', trophy: 'Trofeo', luogo: 'Scheda luogo', guida: 'Guida', teoria: 'Teoria', mechanic: 'Come si gioca', dritta: 'Dritta', comando: 'Comando',
 };
 export const TYPE_ROUTE = {
   mission: (it) => `/missioni/${it.id}`, district: (it) => `/atlante/${it.id}`,
@@ -90,6 +92,7 @@ export const TYPE_ROUTE = {
   radio: (it) => `/cultura/${it.id}`, brand: (it) => (['Colonna sonora', 'Musica'].includes(it.category) ? `/cultura/${it.id}` : `/mondo/${it.id}`), tip: (it) => `/news/${it.id}`,
   act: (it) => `/missioni?atto=${it.id}`, category: (it) => `/collezionabili?cat=${it.id}`,
   comando: (it) => `/comandi?id=${it.id}`,
+  dritta: (it) => `/dritte?id=${it.id}`,
   trophy: (it) => `/trofei?q=${encodeURIComponent(it.name)}`,
   mechanic: (it) => `/meccaniche/${it.id}`, vehicle: (it) => `/veicoli/${it.id}`, weapon: (it) => `/armi/${it.id}`, news: (it) => `/novita/${it.id}`, poi: (it) => `/mappa?punto=${encodeURIComponent('poi:' + it.id)}`,
   luogo: (it) => `/mappa/luogo/${it.slug}`, guida: (it) => `/news/${it.id}`, teoria: (it) => `/news?tipo=teorie`,

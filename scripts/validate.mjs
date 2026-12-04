@@ -127,6 +127,23 @@ try {
   }
 } catch (e) { errors.push(`comandi.json: ${e.message}`); }
 
+// Dritte (docs/data/dritte.json): ogni dritta ha titolo e testo, e i comandi o la scheda a cui rimanda esistono
+try {
+  const d = JSON.parse(await readFile(new URL('../docs/data/dritte.json', import.meta.url), 'utf8'));
+  const cmds = new Set(JSON.parse(await readFile(new URL('../docs/data/comandi.json', import.meta.url), 'utf8')).items.map((x) => x.id));
+  const mecs = new Set(JSON.parse(await readFile(new URL('../docs/data/meccaniche.json', import.meta.url), 'utf8')).items.map((x) => x.id));
+  const seen = new Set();
+  for (const it of d.items || []) {
+    const w = `dritte.json ${it.id || '(senza id)'}`;
+    if (!it.id || seen.has(it.id)) errors.push(`${w}: id mancante o doppio`); seen.add(it.id);
+    if (!it.title || !it.text) errors.push(`${w}: manca titolo o testo`);
+    if (!(d.gruppi || []).includes(it.gruppo)) errors.push(`${w}: gruppo "${it.gruppo}" non in elenco`);
+    for (const c of it.cmd || []) if (!cmds.has(c)) errors.push(`${w}: comando ${c} inesistente`);
+    if (it.mec && !mecs.has(it.mec)) errors.push(`${w}: scheda ${it.mec} inesistente`);
+    if (!it.cmd?.length && !it.mec && !['verificato', 'da verificare'].includes(it.status)) errors.push(`${w}: senza comando né scheda serve lo status`);
+  }
+} catch (e) { errors.push(`dritte.json: ${e.message}`); }
+
 report();
 console.log(`\n${total} voci in tutto · ${examples} ESEMPIO · ` + Object.entries(byStatus).map(([k, v]) => `${v} ${k}`).join(' · '));
 console.log(`Versione dati: ${data.meta.dataVersion} (${data.meta.updatedAt})`);
