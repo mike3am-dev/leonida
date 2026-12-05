@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-05",
+  "note": "Scuola di foto (3.1). Le lezioni sono della banda: la prima è di Dada (PDF «Lezione di foto 1», 5/12), riscritta breve; le immagini sono sue, ridotte (eccezione alla regola delle immagini approvata da Mike: non hanno un indirizzo web). Il menu completo, le ricette e i profili da seguire arrivano dalla Caccia in docs/data/foto.json (facoltativo: se manca, la pagina mostra solo quello che c'è qui).",
+  "lezioni": [
+    {
+      "id": "lezione-1",
+      "num": 1,
+      "title": "Lucia e la sigaretta",
+      "autore": "Dada",
+      "sub": "Una foto di giorno: zoom, fuoco, luci, colore e ritocco finale.",
+      "durata": "10 minuti",
+      "prima": "../../assets/img/foto/lezione-1/prima.jpg",
+      "dopo": "../../assets/img/foto/lezione-1/dopo.jpg",
+      "cover": "../../assets/img/foto/lezione-1/dopo-m.jpg",
+      "w": 1100,
+      "h": 617,
+      "intro": "Stessa scena, stesso momento. A sinistra lo scatto così com'è, a destra dopo cinque ritocchi. Ecco quali.",
+      "status": "verificato",
+      "source": "gioco-mike",
+      "spoilerLevel": 0,
+      "passi": [
+        {
+          "title": "Lo zoom",
+          "img": "../../assets/img/foto/lezione-1/p1.jpg",
+          "text": [
+            "Nella scheda Visuale abbassa del tutto il Campo visivo: lo sfondo si avvicina e il soggetto si stacca.",
+            "Poi allontanati: è come passare dal grandangolo al teleobiettivo, da 1× a 8× sull'iPhone."
+          ],
+          "keys": [
+            "L2 · R2 zoom",
+            "Levetta sinistra sposti",
+            "Levetta destra angolo"
+          ],
+          "trucco": "Abbassare il campo visivo sballa la messa a fuoco automatica: va sistemata subito dopo, a mano."
+        },
+        {
+          "title": "Il fuoco dove vuoi tu",
+          "img": "../../assets/img/foto/lezione-1/p3.jpg",
+          "text": [
+            "Accendi Guida messa a fuoco: le zone velate di bianco verranno sfocate, quelle tra le due linee bianche saranno nitide.",
+            "Poi gioca con due valori: Apertura decide quanto è larga la zona a fuoco, Distanza messa a fuoco la sposta avanti e indietro. Metti il soggetto tra le linee e lascia fuori il resto."
+          ],
+          "valori": [
+            "Guida messa a fuoco · Sì",
+            "Apertura · f/7",
+            "Distanza · 4,12 m"
+          ]
+        },
+        {
+          "title": "Accendi le luci",
+          "img": "../../assets/img/foto/lezione-1/p4.jpg",
+          "text": [
+            "Con R1 arriva alla lampadina: hai 6 slot di luce. Non servono tutti, ma ognuno aggiunge dettagli che prima non c'erano.",
+            "Una luce nuova parte come un faretto al centro che punta in avanti."
+          ],
+          "keys": [
+            "Levetta sinistra sposti la luce",
+            "Levetta destra la inclini",
+            "L2 · R2 vicino e lontano",
+            "○ esci dalla luce"
+          ],
+          "trucco": "Finché non premi ○ muovi solo la luce, non l'inquadratura. Le prime volte gioca un po' col faretto per prendere confidenza con lo spazio."
+        },
+        {
+          "title": "Il colore della luce",
+          "img": "../../assets/img/foto/lezione-1/p6.jpg",
+          "text": [
+            "Modalità sceglie su cosa agisce la luce: il mappamondo illumina tutto, l'omino solo i personaggi, le montagne solo lo scenario.",
+            "Distanza è fin dove arriva. Tonalità è il colore, Saturazione quanto è carico: a 0 è bianca, a 100 è colore pieno.",
+            "Un colore caldo o freddo cambia tutta la scena: una luce rossa a sinistra e una blu a destra, e anche una camminata diventa una fuga."
+          ],
+          "valori": [
+            "Modalità · Personaggi",
+            "Distanza · 16%",
+            "Tonalità · 28°"
+          ],
+          "trucco": "Finita la prima luce, mettine una seconda dal lato opposto, quasi bianca e solo sui personaggi: niente riflessi sugli specchietti e niente «effetto calciatore», le quattro ombre incrociate dei giocatori di FIFA."
+        },
+        {
+          "title": "Luci che fanno la differenza",
+          "img": "../../assets/img/foto/lezione-1/p9.jpg",
+          "text": [
+            "Le luci non sono tutte faretti. La preimpostazione 6, il rombo, illumina a 360°: perfetta per il bagliore rosso della sigaretta tra le dita, sul collo e sul naso.",
+            "Sui veicoli serve a esaltare le linee: un faretto per il tettuccio, un rombo dentro la carrozzeria per un riflesso forte che dà profondità."
+          ],
+          "valori": [
+            "Preimpostazione · 6 Lampadina",
+            "Intensità · 50%"
+          ],
+          "trucco": "Il rombo infilato dentro il modello dell'auto: un bagliore che rende la fiancata tridimensionale e accende anche i pantaloni di Lucia."
+        },
+        {
+          "title": "Il ritocco finale",
+          "img": "../../assets/img/foto/lezione-1/p10.jpg",
+          "text": [
+            "Con L1 o R1 arriva alle due stelline: è il bilanciamento, come «Modifica» sull'iPhone.",
+            "Qui: contrasto e ombre su, luminosità giù per colori più intensi, un po' di grana e qualche punto di aberrazione cromatica per dare risalto al centro."
+          ],
+          "trucco": "Solo alla fine mi sono accorto che nello specchietto la sigaretta non si riflette. Succede anche ai migliori."
+        }
+      ]
+    }
+  ],
+  "comandi": [
+    [
+      "L2 · R2",
+      "Zoom"
+    ],
+    [
+      "Levetta sinistra",
+      "Sposti"
+    ],
+    [
+      "Levetta destra",
+      "Angolo"
+    ],
+    [
+      "△",
+      "Nascondi l'interfaccia"
+    ],
+    [
+      "✕",
+      "Salva la foto"
+    ],
+    [
+      "○",
+      "Indietro"
+    ],
+    [
+      "L1 · R1",
+      "Cambi scheda"
+    ]
+  ],
+  "glossario": [
+    {
+      "scheda": "📷 Visuale",
+      "voci": [
+        [
+          "Campo visivo",
+          "Lo zoom. Basso è un teleobiettivo: lo sfondo si avvicina."
+        ],
+        [
+          "Apertura",
+          "Quanto è larga la zona nitida (f/). Numero basso, sfondo più sfocato."
+        ],
+        [
+          "Distanza messa a fuoco",
+          "Dove cade il punto nitido."
+        ],
+        [
+          "Guida messa a fuoco",
+          "Ti mostra cosa sarà a fuoco e cosa no."
+        ],
+        [
+          "Proporzioni immagine",
+          "Il formato della foto."
+        ],
+        [
+          "Rotazione",
+          "Inclini l'inquadratura."
+        ]
+      ]
+    },
+    {
+      "scheda": "💡 Illuminazione",
+      "voci": [
+        [
+          "Slot 1-6",
+          "Fino a sei luci tue, ognuna con le sue regole."
+        ],
+        [
+          "Preimpostazione",
+          "Il tipo di luce: dal faretto al rombo che illumina a 360°."
+        ],
+        [
+          "Intensità",
+          "Quanto è forte."
+        ],
+        [
+          "Angolatura raggio",
+          "Quanto è largo il cono di luce, dentro e fuori."
+        ],
+        [
+          "Modalità",
+          "Su cosa agisce: tutto, solo i personaggi o solo lo scenario."
+        ],
+        [
+          "Distanza",
+          "Fin dove arriva."
+        ],
+        [
+          "Tonalità · Saturazione",
+          "Il colore della luce e quanto è carico."
+        ]
+      ]
+    },
+    {
+      "scheda": "✨ Bilanciamento",
+      "voci": [
+        [
+          "Contrasto · Ombre · Luminosità",
+          "Come sull'iPhone: più contrasto e meno luce per colori intensi."
+        ],
+        [
+          "Grana",
+          "Un po' di rumore per un'immagine più viva."
+        ],
+        [
+          "Aberrazione cromatica",
+          "Frange di colore ai bordi: spinge l'occhio verso il centro."
+        ]
+      ]
+    }
+  ],
+  "ricette": [
+    {
+      "title": "Fuga rossa e blu",
+      "text": "Una luce rossa a sinistra, una blu a destra, modalità mondo: anche senza polizia la scena sembra un inseguimento.",
+      "da": "Dada",
+      "bg": "linear-gradient(160deg,#ff3d8b,#3d2bd6)"
+    }
+  ]
+}
