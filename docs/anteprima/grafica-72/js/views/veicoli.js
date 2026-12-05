@@ -13,6 +13,7 @@ import { veicoliFound } from './punteggio.js';
 import * as spoiler from '../spoiler.js';
 import { specSheet } from './specs.js';
 import * as edizione from '../edizione.js';
+import * as soffiate from './soffiate.js';
 
 const section = sectionOf('garage');
 const SRC = { stampa: 'stampa', rumor: 'rumor', leak: 'leak', community: 'community' };
@@ -134,6 +135,7 @@ function detail(it, own, chk) {
   const right = `
     ${backLink(c ? `/veicoli?gruppo=${c.group.id}${c.group.classes.length > 1 ? '&classe=' + c.id : ''}` : '/veicoli', c ? c.name : 'Veicoli')}
     ${hero(it, { kicker: `${c ? `${c.group.name}${c.group.classes.length > 1 ? ' · ' + c.name : ''}` : classLabel(it.class)}${it.manufacturer ? ' · ' + it.manufacturer : ''}`, title: it.name, chips: statusChip(it) })}
+    ${soffiate.hint(it)}
     <div class="actions actions--w actions--w2">
       <button class="btn btn--ghost wstate wstate--found ${isFound ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${isFound}" data-found="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperto</button>
       <button class="btn btn--ghost wstate wstate--own ${isOwn ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${isOwn}" data-own="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-check"/></svg>Nel garage</button>

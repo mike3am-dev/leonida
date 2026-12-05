@@ -6,6 +6,7 @@ import * as progress from '../store/progress.js';
 import * as spoiler from '../spoiler.js';
 import * as playlist from './playlist.js';
 import * as radioView from './radio.js';
+import * as soffiate from './soffiate.js';
 
 const SRC = { stampa: 'stampa', rumor: 'rumor', leak: 'leak', community: 'community' };
 const srcNote = (x) => srcBadge(x);
@@ -48,7 +49,7 @@ export function renderPersonaggi(params, query = {}) {
         : `<div class="hero hero--mono">${monogram(c)}<div class="hero__text"><span class="kicker">${esc(c.role || 'Personaggio')}${c.districtId ? ' · ' + esc(byId(c.districtId)?.name || '') : ''}</span><h1>${esc(c.name)}</h1>${c.tagline ? `<p class="lede">${esc(c.tagline)}</p>` : ''}<div class="chips">${statusChip(c)}</div></div></div>`}
       <div class="prose">${spoiler.wrap(c, `<p class="dropcap">${esc(c.bio || 'Scheda in arrivo.')}</p>`)}</div>
       ${extrasHtml(c)}
-      <div class="actions">${discoverBtn(c, { label: 'Incontrato', doneLabel: 'Incontrato ✓', auto: isMet(c) && !progress.get().discovered?.[c.id] })}<button class="btn btn--ghost" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto</button></div>
+      <div class="actions">${discoverBtn(c, { label: 'Incontrato', doneLabel: 'Incontrato ✓', auto: isMet(c) && !progress.get().discovered?.[c.id] })}</div>${soffiate.hint(c)}
       ${c.idCard?.length ? `<dl class="facts">${c.idCard.map((f) => `<dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd>`).join('')}${c.firstSeen ? `<dt>Prima apparizione</dt><dd>${esc(c.firstSeen)}</dd>` : ''}</dl>` : ''}
       ${galleryHtml(c)}
       ${c.insight ? `<div class="block">${acc('Approfondimento', `<div class="prose prose--guide">${spoiler.wrap(c, insightHtml(c.insight))}${tableHtml(c.summaryTable)}<p class="source-line">Tradotto da <a href="${esc(c.insightUrl || 'https://vice-central.com/personnages/')}" target="_blank" rel="noopener">vice-central.com</a>.</p></div>`)}</div>` : ''}

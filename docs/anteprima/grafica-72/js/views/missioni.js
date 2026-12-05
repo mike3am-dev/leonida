@@ -287,9 +287,9 @@ function detail(m) {
         <p class="passed__more"><button type="button" class="linkbtn" data-mission="${esc(m.id)}" data-set="in-corso">Rigiocala</button> · <button type="button" class="linkbtn" data-mission="${esc(m.id)}" data-set="">Non l'ho finita</button></p>
       </div>` : warnHtml(m) + stampHtml(m)}
     <div class="prose">${summary}</div>
+    ${soffiate.hint(m)}
     ${extrasHtml(m)}
     ${notebook(m)}
-    ${soffiate.block(m)}
     ${state === 'in-corso' ? `<div class="actions mission-actions">
       <button class="btn btn--solid btn--big" type="button" data-mission="${esc(m.id)}" data-set="completata"><svg aria-hidden="true"><use href="#i-check"/></svg>Missione compiuta</button>
     </div>

@@ -21,7 +21,7 @@ export const SECTIONS = [
   { id: 'radio', num: 11, title: 'Radio', path: '/cultura', icon: 'radio', accent: 'orange', hue: 350, tagline: 'Alza il volume, abbassa il finestrino', bg: 'molo-album.jpg' },
   { id: 'mondo', num: 12, title: 'Mondo', path: '/mondo', icon: 'globe', accent: 'teal', hue: 190, tagline: 'Marchi, gang, sbirri e TV spazzatura', bg: 'stripclub.jpg', hidden: true },
   { id: 'news', num: 13, title: 'Novità', path: '/news', icon: 'bolt', accent: 'magenta', hue: 5, tagline: 'Cosa si dice in giro', bg: 'molo.jpg' },
-  { id: 'diario', num: 14, title: 'Appunti', path: '/diario', icon: 'pen', accent: 'magenta', hue: 40, tagline: 'Scrivilo, prima di dimenticarlo', bg: 'palme.jpg', hidden: true },
+  { id: 'diario', num: 14, title: 'Soffiate', path: '/diario', icon: 'pen', accent: 'magenta', hue: 40, tagline: 'Quello che la banda ha scoperto', bg: 'palme.jpg', hidden: true },
 ];
 
 export function sectionOf(id) { return SECTIONS.find((s) => s.id === id); }

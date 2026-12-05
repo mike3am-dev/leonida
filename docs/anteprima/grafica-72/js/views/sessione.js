@@ -15,6 +15,7 @@ import * as avvisi from './avvisi.js';
 import * as promemoria from './promemoria.js';
 import { pctLabel } from './shared.js';
 import * as nuovo from '../nuovo.js';
+import * as soffiate from './soffiate.js';
 
 const section = sectionOf('home');
 const HERO = '../../assets/img/sfondi/keyart.jpg';
@@ -160,13 +161,13 @@ function storyHero(st) {
     </section>`;
 }
 
-/** Taccuino in Home: compatto, con la «i» che spiega */
+/** Soffiate in Home (5/12, al posto del taccuino): le ultime della banda e il pulsante per lasciarne una sulla missione in corso */
 function notesCard(st) {
-  const notes = st.notes || []; const pending = notes.filter((n) => !n.exported);
-  return `<section class="notesbox"><div class="block__head"><span class="kicker">Appunti${notes.length ? ` · ${notes.length}` : ''}</span><button type="button" class="info-btn" data-home-notes-info aria-label="Come funzionano gli appunti">i</button></div>
-    <div class="actions" style="margin:0 0 var(--s-3)"><button class="btn btn--solid" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Nuovo appunto</button>${progress.settings().creatorTools ? `<a class="btn ${pending.length ? 'btn--accent' : 'btn--ghost'}" href="#/diario${notes.length ? '?pacchetto=1' : ''}">Pacchetto per Claude${pending.length ? ` · ${pending.length}` : ''}</a>` : ''}</div>
-    ${notes.slice(0, 3).map((n) => `<div class="note-mini"><span class="note__time">${esc(relTime(n.ts))}</span>${esc(n.text.slice(0, 110))}${n.text.length > 110 ? '…' : ''}</div>`).join('') || `<p class="small muted">${progress.settings().creatorTools ? 'Scrivi mentre giochi: posti, trucchi, domande con «?». Poi il pacchetto li porta a Claude e diventano guida.' : 'Scrivi mentre giochi: posti, trucchi, cose da ricordare. Ogni appunto si aggancia da solo alla missione che stai giocando e alla zona.'}</p>`}
-    ${notes.length > 3 ? `<a class="small" href="#/diario">Tutti gli appunti</a>` : ''}</section>`;
+  soffiate.load();
+  const l = soffiate.all().slice(0, 3), mine = (st.notes || []).length, cur = st.current?.missionId || '';
+  return `<section class="notesbox"><div class="block__head"><span class="kicker">🤫 Soffiate della banda${soffiate.all().length ? ` · ${soffiate.all().length}` : ''}</span><a class="small" href="#/diario">Tutte</a></div>
+    ${l.length ? l.map((x) => `<a class="note-mini" href="${soffiate.targetRoute(x)}"><span class="note__time">${esc(x.nick)} · ${esc(relTime(x.creato))}${soffiate.targetLabel(x) ? ` · ${esc(soffiate.targetLabel(x))}` : ''}</span>${soffiate.coveredText(x) || esc(x.testo.slice(0, 110)) + (x.testo.length > 110 ? '…' : '')}</a>`).join('') : '<p class="small muted">Quando qualcuno della banda scopre qualcosa, lo trovi qui.</p>'}
+    <div class="actions" style="margin:var(--s-3) 0 0"><button class="btn btn--solid" type="button" data-sf-new="${esc(cur)}">🤫 Lascia una soffiata</button>${mine ? `<a class="btn btn--ghost" href="#/diario">I tuoi appunti · ${mine}</a>` : ''}</div></section>`;
 }
 function notesInfoSheet() {
   const body = document.createElement('div');

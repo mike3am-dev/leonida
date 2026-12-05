@@ -113,3 +113,16 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .sf__more summary::-webkit-details-marker { display: none; }
 .sf__tgtline { margin: 0 0 10px; font-size: var(--fs-sm); color: var(--ink-2); }
 .sf__ta { width: 100%; min-height: 120px; resize: vertical; margin-bottom: 8px; font-size: var(--fs-md); line-height: 1.45; }
+
+/* Indizi delle soffiate (5/12): sempre la stessa icona 🤫, sparsa per la guida */
+.sfhint { display: flex; align-items: center; gap: 10px; width: 100%; margin: var(--s-2) 0 var(--s-3); padding: 9px 12px; border-radius: 999px; border: 1px dashed color-mix(in srgb, var(--magenta) 40%, var(--rule)); background: transparent; color: var(--ink-2); font: 400 var(--fs-sm) var(--font-text); text-align: left; cursor: pointer; }
+.sfhint i { font-style: normal; font-size: 1.15rem; line-height: 1; }
+.sfhint b { color: var(--magenta); font-weight: 600; }
+.sfhint.is-on { border-style: solid; border-color: var(--magenta); background: color-mix(in srgb, var(--magenta) 10%, var(--paper)); color: var(--ink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--magenta) 12%, transparent); }
+.sfhint.is-on b { color: var(--ink); }
+.sfhint em { margin-left: auto; font: 700 var(--fs-xs) var(--font-text); font-style: normal; color: #fff; background: var(--magenta); padding: 4px 12px; border-radius: 999px; }
+.sfchip { flex: none; align-self: center; margin-right: 6px; padding: 3px 9px; min-height: 30px; border-radius: 999px; border: 1px solid var(--magenta); background: color-mix(in srgb, var(--magenta) 12%, var(--paper)); color: var(--ink); font: 700 var(--fs-xs) var(--font-text); cursor: pointer; white-space: nowrap; }
+.sitem--sf { grid-template-columns: minmax(0, 1fr) auto auto; }
+.sitem--sf.sitem--n { grid-template-columns: minmax(0, 1fr) auto auto; }
+.sf__pick { display: grid; gap: 4px; margin-bottom: 10px; font-size: var(--fs-sm); color: var(--ink-2); }
+a.note-mini { display: block; color: var(--ink); text-decoration: none; }
