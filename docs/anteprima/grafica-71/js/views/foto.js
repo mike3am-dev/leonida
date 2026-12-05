@@ -8,6 +8,7 @@ import { esc } from '../ui/dom.js';
 import { keys, keysProse } from './comandi.js';
 import { backLink } from './shared.js';
 import * as spoiler from '../spoiler.js';
+import { showSheet } from '../ui/sheet.js';
 
 const S = () => db.scuolaFoto || { lezioni: [] };
 const extra = () => db.foto || {};
@@ -52,15 +53,25 @@ const TABS = { Camera: '📷 Visuale', Effects: '✨ Bilanciamento', Lighting: '
 const it = (v) => IT[v] || v;
 const ok = (x) => !x || !(Number(x.spoilerLevel) > spoiler.reachedAct());
 
+const BG = ['linear-gradient(160deg,#ffb347,#c2410c)', 'linear-gradient(160deg,#0f766e,#111827)', 'linear-gradient(160deg,#ff3d8b,#3d2bd6)', 'linear-gradient(160deg,#334155,#0b0a0f)', 'linear-gradient(160deg,#2ec4b6,#1e3a8a)', 'linear-gradient(160deg,#f2c14e,#b45309)'];
+const ricette = () => [...(S().ricette || []).map((r) => ({ titolo: r.title, quando: r.text, da: r.da, bg: r.bg, gruppo: 'Dalla banda' })), ...(extra().ricette || []).filter(ok)];
+/** Una ricetta si apre sopra tutto, in un foglio che sale dal basso: leggi e chiudi */
+function recipeSheet(i) {
+  const r = ricette()[i]; if (!r) return;
+  const body = document.createElement('div');
+  body.innerHTML = `<div class="frec__top" style="background:${esc(r.bg || BG[i % BG.length])}"><span>${esc(r.gruppo || '')}</span><p>${esc(r.quando || '')}</p>${r.da ? `<small>di ${esc(r.da)}</small>` : ''}</div>
+    ${(r.passi || []).length ? `<ol class="frec__steps">${r.passi.map((p) => `<li>${keysProse(p)}</li>`).join('')}</ol>` : ''}`;
+  showSheet({ title: r.titolo, body });
+}
+
 function index() {
   const s = S(), x = extra(), ls = s.lezioni || [];
   // Il menu: quello completo della Caccia (foto.json) se c'è, altrimenti il glossario della lezione
   const menu = (x.menu || []).filter((v) => ok(v) && v.scheda !== 'Tutte');
   const gl = menu.length ? Object.keys(TABS).filter((k) => menu.some((v) => v.scheda === k)).map((k) => ({ scheda: TABS[k], voci: menu.filter((v) => v.scheda === k).map((v) => [it(v.voce), v.cosaFa + (v.valori ? ` (${v.valori})` : '')]) })) : (s.glossario || []);
   const luci = (x.luci || []).filter(ok), dove = (x.dove || []).filter(ok);
-  const ric = [...(s.ricette || []).map((r) => ({ titolo: r.title, quando: r.text, da: r.da, bg: r.bg })), ...(x.ricette || []).filter(ok)];
+  const ric = ricette();
   const prof = (x.profili || []).filter(ok);
-  const BG = ['linear-gradient(160deg,#ffb347,#c2410c)', 'linear-gradient(160deg,#0f766e,#111827)', 'linear-gradient(160deg,#ff3d8b,#3d2bd6)', 'linear-gradient(160deg,#334155,#0b0a0f)', 'linear-gradient(160deg,#2ec4b6,#1e3a8a)', 'linear-gradient(160deg,#f2c14e,#b45309)'];
   return `${backLink('/meccaniche', 'Come si gioca')}
     <header class="fsch"><span class="kicker kicker--accent">Modalità foto</span><h1>Scuola di foto</h1>
       <p class="lede">Luci, fuoco, colori: le cose che trasformano uno screenshot in un quadro. Si impara una lezione alla volta.</p></header>
@@ -70,7 +81,7 @@ function index() {
     ${(s.comandi || []).length ? `<h2 class="pgroup__h">I comandi</h2><ul class="fkeys">${s.comandi.map(([k, a]) => `<li><span>${keys(k)}</span>${esc(a)}</li>`).join('')}</ul>` : ''}
     ${gl.length ? `<h2 class="pgroup__h">Il menu, voce per voce</h2>${gl.map((g) => `<details class="fgl"><summary>${esc(g.scheda)}<span class="fgl__n">${(g.voci || []).length}</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><dl>${(g.voci || []).map(([a, b]) => `<dt>${esc(a)}</dt><dd>${keysProse(b)}</dd>`).join('')}</dl></details>`).join('')}` : ''}
     ${luci.length ? `<h2 class="pgroup__h">Le sei luci</h2><div class="fluci">${luci.map((l, i) => `<div class="fluce"><b>${i + 1} · ${esc(it(l.nome))}</b><span>${esc(l.forma || '')}</span>${l.quando ? `<small>${esc(l.quando)}</small>` : ''}</div>`).join('')}</div>` : ''}
-    ${ric.length ? `<h2 class="pgroup__h">Ricette veloci</h2><div class="frec">${ric.map((r, i) => `<details class="frec__i" style="background:${esc(r.bg || BG[i % BG.length])}"><summary><b>${esc(r.titolo)}</b><span>${esc(r.quando || '')}</span>${r.da ? `<small>di ${esc(r.da)}</small>` : ''}</summary>${(r.passi || []).length ? `<ol>${r.passi.map((p) => `<li>${keysProse(p)}</li>`).join('')}</ol>` : ''}</details>`).join('')}</div>` : ''}
+    ${ric.length ? `<h2 class="pgroup__h">Ricette veloci</h2><p class="small muted frec__hint">Tocca una ricetta per vedere i passi.</p>${[...new Set(ric.map((r) => r.gruppo || 'Dalla banda'))].map((g) => `<h3 class="frec__g">${esc(g)}</h3><div class="frec">${ric.map((r, i) => [r, i]).filter(([r]) => (r.gruppo || 'Dalla banda') === g).map(([r, i]) => `<button type="button" class="frec__i" style="background:${esc(r.bg || BG[i % BG.length])}" data-ricetta="${i}"><b>${esc(r.titolo)}</b><span>${esc(r.quando || '')}</span>${r.da ? `<small>di ${esc(r.da)}</small>` : ''}</button>`).join('')}</div>`).join('')}` : ''}
     ${prof.length ? `<h2 class="pgroup__h">Chi seguire</h2><ul class="fprof">${prof.map((p) => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener"><b>${esc(p.nome || p.name)}</b><span>${esc([p.piattaforma, p.stile || p.desc].filter(Boolean).join(' · '))}</span></a></li>`).join('')}</ul>` : ''}`;
 }
 
@@ -85,5 +96,5 @@ export function bind(root) {
   // il cursore: solo una variabile CSS, nessun ridisegno della pagina
   root.addEventListener('input', (e) => { const r = e.target.closest('[data-fba]'); if (r) r.closest('.fba')?.style.setProperty('--x', r.value + '%'); });
   // i passi: scorrono dentro la pagina senza cambiare indirizzo (niente ridisegno)
-  root.addEventListener('click', (e) => { const a = e.target.closest('.fnav a'); if (!a) return; e.preventDefault(); document.getElementById('passo-' + a.getAttribute('href').split('passo=')[1])?.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
+  root.addEventListener('click', (e) => { const rc = e.target.closest('[data-ricetta]'); if (rc) { recipeSheet(Number(rc.dataset.ricetta)); return; } const a = e.target.closest('.fnav a'); if (!a) return; e.preventDefault(); document.getElementById('passo-' + a.getAttribute('href').split('passo=')[1])?.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
 }
