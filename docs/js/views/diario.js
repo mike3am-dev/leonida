@@ -22,7 +22,7 @@ export function render(params, query) {
   const left = `${sectionHead(section, `${soffiate.all().length} dalla banda`)}
     <p class="lede">Quello che scopri giocando: per la banda, o solo per te.</p>
     <div class="actions">
-      <button class="btn btn--solid" type="button" data-sf-new="${esc(st.current?.missionId || '')}">🤫 Lascia una soffiata</button>
+      <button class="btn btn--solid" type="button" data-sf-new="${esc(st.current?.missionId || '')}">💬 Lascia una soffiata</button>
  ${creator ? `<button class="btn ${pending.length ? 'btn--accent' : 'btn--ghost'}" type="button" data-action="packet" ${notes.length ? '' : 'disabled'}>Pacchetto per Claude${pending.length ? ` · ${pending.length}` : ''}</button>` : ''}
     </div>
     ${creator && query.pacchetto === '1' && notes.length ? packetPage(notes) : ''}

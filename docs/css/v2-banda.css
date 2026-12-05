@@ -114,7 +114,7 @@ a.info-btn { display: inline-grid; place-items: center; text-decoration: none; }
 .sf__tgtline { margin: 0 0 10px; font-size: var(--fs-sm); color: var(--ink-2); }
 .sf__ta { width: 100%; min-height: 120px; resize: vertical; margin-bottom: 8px; font-size: var(--fs-md); line-height: 1.45; }
 
-/* Indizi delle soffiate (5/12): sempre la stessa icona 🤫, sparsa per la guida */
+/* Indizi delle soffiate (5/12): sempre la stessa icona 💬, sparsa per la guida */
 .sfhint { display: flex; align-items: center; gap: 10px; width: 100%; margin: var(--s-2) 0 var(--s-3); padding: 9px 12px; border-radius: 999px; border: 1px dashed color-mix(in srgb, var(--magenta) 40%, var(--rule)); background: transparent; color: var(--ink-2); font: 400 var(--fs-sm) var(--font-text); text-align: left; cursor: pointer; }
 .sfhint i { font-style: normal; font-size: 1.15rem; line-height: 1; }
 .sfhint b { color: var(--magenta); font-weight: 600; }

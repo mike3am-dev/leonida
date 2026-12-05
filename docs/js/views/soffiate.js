@@ -53,16 +53,16 @@ export function related(id) {
 /** Le soffiate su questa voce o su una gemella */
 export const forIds = (ids) => { const set = new Set(); ids.forEach((id) => related(id).forEach((x) => set.add(x))); return all().filter((s) => set.has(s.oggetto)); };
 export const countFor = (id) => (rows ? forIds([id]).length : 0);
-/** L'indizio sulle righe (Mike, 5/12: «indizi disseminati riconoscibili»): 🤫 2, tocca e le leggi. Senza soffiate non c'è. */
-export const chip = (id) => { const n = countFor(id); return n ? `<button type="button" class="sfchip" data-sf-show="${esc(id)}" aria-label="${n} ${n === 1 ? 'soffiata' : 'soffiate'} della banda">🤫 ${n}</button>` : ''; };
-/** L'indizio nelle schede: se la banda ha lasciato qualcosa si vede (🤫 2 soffiate · Leggi), altrimenti un invito discreto a lasciarne una */
+/** L'indizio sulle righe (Mike, 5/12: «indizi disseminati riconoscibili»): 💬 2, tocca e le leggi. Senza soffiate non c'è. */
+export const chip = (id) => { const n = countFor(id); return n ? `<button type="button" class="sfchip" data-sf-show="${esc(id)}" aria-label="${n} ${n === 1 ? 'soffiata' : 'soffiate'} della banda">💬 ${n}</button>` : ''; };
+/** L'indizio nelle schede: se la banda ha lasciato qualcosa si vede (💬 2 soffiate · Leggi), altrimenti un invito discreto a lasciarne una */
 export function hint(it, { ids = null, choices = null } = {}) {
   if (!it && !ids) return '';
   if (rows === null) load();
   const own = ids || [it.id], n = forIds(own).length, key = it ? it.id : own.join('|');
   const pick = choices && choices.length ? choices.map((c) => c.id).join('|') : '';
-  return n ? `<button type="button" class="sfhint is-on" data-sf-show="${esc(key)}" ${pick ? `data-sf-pick="${esc(pick)}"` : ''}><i aria-hidden="true">🤫</i><span><b>${n} ${n === 1 ? 'soffiata' : 'soffiate'}</b> della banda</span><em>Leggi</em></button>`
-    : `<button type="button" class="sfhint" data-sf-new="${esc(it ? it.id : '')}" ${pick ? `data-sf-pick="${esc(pick)}"` : ''}><i aria-hidden="true">🤫</i><span>Hai scoperto qualcosa qui? <b>Lascia una soffiata</b></span></button>`;
+  return n ? `<button type="button" class="sfhint is-on" data-sf-show="${esc(key)}" ${pick ? `data-sf-pick="${esc(pick)}"` : ''}><i aria-hidden="true">💬</i><span><b>${n} ${n === 1 ? 'soffiata' : 'soffiate'}</b> della banda</span><em>Leggi</em></button>`
+    : `<button type="button" class="sfhint" data-sf-new="${esc(it ? it.id : '')}" ${pick ? `data-sf-pick="${esc(pick)}"` : ''}><i aria-hidden="true">💬</i><span>Hai scoperto qualcosa qui? <b>Lascia una soffiata</b></span></button>`;
 }
 export function load(force = false) {
   if (!cloud.account() || progress.settings().banda === false) return Promise.resolve([]);
@@ -106,7 +106,7 @@ export function block(it, { ids = null, choices = null, title = '' } = {}) {
   const pick = choices && choices.length ? choices.map((c) => c.id).join('|') : '';
   return `<section class="sf" data-sf-block="${esc(it ? it.id : own.join('|'))}" ${pick ? `data-sf-choices="${esc(pick)}"` : ''}><div class="sf__h"><h3>Soffiate della banda${title ? ` · ${esc(title)}` : ''}</h3>${l.length ? `<span>${l.length}</span>` : ''}</div>
     ${l.map((s) => card(s, { here })).join('') || `<p class="small muted sf__empty">${rows === null && cloud.account() ? 'Carico…' : 'Ancora nessuna. Hai scoperto qualcosa? Dillo alla banda.'}</p>`}
-    <button type="button" class="btn btn--accent btn--block sf__new" data-sf-new="${esc(it ? it.id : '')}" ${pick ? `data-sf-pick="${esc(pick)}"` : ''}>🤫 Lascia una soffiata</button></section>`;
+    <button type="button" class="btn btn--accent btn--block sf__new" data-sf-new="${esc(it ? it.id : '')}" ${pick ? `data-sf-pick="${esc(pick)}"` : ''}>💬 Lascia una soffiata</button></section>`;
 }
 
 /** Nella pagina Banda: le ultime soffiate e l'informatore della settimana */
@@ -137,7 +137,7 @@ export function writeSheet(id, pick = []) {
   if (!it && opts.length) it = opts[0];
   const body = document.createElement('div');
   body.innerHTML = `${opts.length > 1 ? `<label class="sf__pick"><span>Su cosa?</span><select class="select" data-sf-target>${opts.map((o) => `<option value="${esc(o.id)}" ${o.id === it?.id ? 'selected' : ''}>${esc(label(o))}</option>`).join('')}</select></label>`
-      : it ? `<p class="sf__tgtline">${EMO[it._type] || '•'} <b>${esc(label(it))}</b></p>` : '<p class="sf__tgtline">🤫 Una soffiata generale, per tutta la banda</p>'}
+      : it ? `<p class="sf__tgtline">${EMO[it._type] || '•'} <b>${esc(label(it))}</b></p>` : '<p class="sf__tgtline">💬 Una soffiata generale, per tutta la banda</p>'}
     <textarea class="input sf__ta" rows="5" maxlength="600" placeholder="Cosa hai scoperto? Un posto, un trucco, una cosa da non perdere…" data-sf-text></textarea>
     <div class="switch-row"><div><div>La vede la banda</div><p>Spento resta un appunto tuo.</p></div><button class="switch" role="switch" aria-checked="${cloud.account() ? 'true' : 'false'}" data-sf-sw="banda"></button></div>
     <div class="switch-row"><div><div>Rivela qualcosa della storia</div><p>La copro: la legge solo chi vuole.</p></div><button class="switch" role="switch" aria-checked="false" data-sf-sw="rivela"></button></div>

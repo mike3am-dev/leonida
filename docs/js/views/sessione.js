@@ -165,9 +165,9 @@ function storyHero(st) {
 function notesCard(st) {
   soffiate.load();
   const l = soffiate.all().slice(0, 3), mine = (st.notes || []).length, cur = st.current?.missionId || '';
-  return `<section class="notesbox"><div class="block__head"><span class="kicker">🤫 Soffiate della banda${soffiate.all().length ? ` · ${soffiate.all().length}` : ''}</span><a class="small" href="#/diario">Tutte</a></div>
+  return `<section class="notesbox"><div class="block__head"><span class="kicker">💬 Soffiate della banda${soffiate.all().length ? ` · ${soffiate.all().length}` : ''}</span><a class="small" href="#/diario">Tutte</a></div>
     ${l.length ? l.map((x) => `<a class="note-mini" href="${soffiate.targetRoute(x)}"><span class="note__time">${esc(x.nick)} · ${esc(relTime(x.creato))}${soffiate.targetLabel(x) ? ` · ${esc(soffiate.targetLabel(x))}` : ''}</span>${soffiate.coveredText(x) || esc(x.testo.slice(0, 110)) + (x.testo.length > 110 ? '…' : '')}</a>`).join('') : '<p class="small muted">Quando qualcuno della banda scopre qualcosa, lo trovi qui.</p>'}
-    <div class="actions" style="margin:var(--s-3) 0 0"><button class="btn btn--solid" type="button" data-sf-new="${esc(cur)}">🤫 Lascia una soffiata</button>${mine ? `<a class="btn btn--ghost" href="#/diario">I tuoi appunti · ${mine}</a>` : ''}</div></section>`;
+    <div class="actions" style="margin:var(--s-3) 0 0"><button class="btn btn--solid" type="button" data-sf-new="${esc(cur)}">💬 Lascia una soffiata</button>${mine ? `<a class="btn btn--ghost" href="#/diario">I tuoi appunti · ${mine}</a>` : ''}</div></section>`;
 }
 function notesInfoSheet() {
   const body = document.createElement('div');
