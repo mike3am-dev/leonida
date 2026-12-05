@@ -16,6 +16,7 @@ import { vehicleCounts } from './veicoli.js';
 import { counts as sfideCounts } from './sfide.js';
 import { quickRows } from './ricerca.js';
 import * as edizione from '../edizione.js';
+import * as soffiate from './soffiate.js';
 
 /** Le pagine che stanno dentro «Progressi» (barra dei telefoni, pulsante «‹ Progressi», fila del Duo) */
 /** Veicoli e Armi stanno dentro Progressi ovunque; `wide`: sui telefoni anche Missioni e Trofei (sul Duo hanno la loro voce nella fila) */
@@ -226,7 +227,8 @@ function sheet(n, c, query = {}) {
   const st = progress.get(), r = catCount(c, st);
   const tick = (on, attr, name, where = '', id = '', extra = '', half = false) => { const it = id ? byId(id) : null, mineEd = edizione.has(it, st);
     if (it?.edition) name += edizione.chip(it) + (mineEd ? '' : edizione.OFF);
-    return `<li class="sitem ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''} ${mineEd ? '' : 'is-ed-off'} ${where && whereOpen.has(id) ? 'is-open' : ''} ${id && id === hit ? 'is-hit' : ''} ${extra ? 'sitem--n' : ''}" data-en="${esc(byId(id)?.nameEn || '')}" ${listQ && !norm(name + ' ' + (byId(id)?.nameEn || '')).includes(norm(listQ)) ? 'hidden' : ''}><button type="button" class="srow sitem__tick ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${extra}${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`; };
+    const sfc = id ? soffiate.chip(id) : '';
+    return `<li class="sitem ${sfc ? 'sitem--sf' : ''} ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''} ${mineEd ? '' : 'is-ed-off'} ${where && whereOpen.has(id) ? 'is-open' : ''} ${id && id === hit ? 'is-hit' : ''} ${extra ? 'sitem--n' : ''}" data-en="${esc(byId(id)?.nameEn || '')}" ${listQ && !norm(name + ' ' + (byId(id)?.nameEn || '')).includes(norm(listQ)) ? 'hidden' : ''}><button type="button" class="srow sitem__tick ${on && !half ? 'is-done' : ''} ${half ? 'is-half' : ''}" role="checkbox" aria-checked="${on}" ${attr}><span class="srow__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="srow__main"><span class="srow__name">${name}</span></span></button>${sfc}${extra}${where ? `<button type="button" class="sitem__pin" data-prog-where="${esc(id)}" aria-label="Dove si trova"><svg aria-hidden="true"><use href="#i-pin"/></svg></button><p class="sitem__where">${where}</p>` : ''}</li>`; };
   let body;
   if (c.single?.met) return contactSheet(n, c, st);
   if (c.single?.counter) { const l = leaf(c.single, st), k = esc(c.single.counter), max = c.single.total || '';
@@ -240,7 +242,7 @@ function sheet(n, c, query = {}) {
         return `<li class="sitem op ${on ? 'is-done' : ''}"><span class="op__name">${esc(i.name)}</span><span class="op__btns"><button type="button" class="cpill ${fo ? 'is-on' : ''}" role="checkbox" aria-checked="${fo}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="found"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button><button type="button" class="cpill ${on ? 'is-on' : ''}" role="checkbox" aria-checked="${on}" data-prog-op="${esc(i.found)}" data-op-done="${esc(i.check)}" data-op="done"><svg aria-hidden="true"><use href="#i-check"/></svg>Smantellata</button></span></li>`; }).join('')}</ul>`; }
   else if (c.items) body = `${c.items.length > 12 ? finder() : ''}<ul class="slist ${c.items.some((i) => i.check && i.counter) ? 'slist--even' : ''}">${c.items.slice().sort((x, y) => az(x.name, y.name)).map((i) => { const l = leaf(i, st); const [k, v] = i.check ? ['check', i.check] : i.collected ? ['coll', i.collected] : i.owned ? ['owned', i.owned] : ['met', i.met];
       const n = i.check && i.counter ? `<span class="sitem__n">${i.where ? `<a class="sitem__list" href="${esc(i.where)}" aria-label="Dove sono"><svg aria-hidden="true"><use href="#i-list"/></svg></a>` : ''}${stepper(i.counter, l.n, i.total, rowTicked(i, st))}</span>` : '';
-      return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name) + (n ? `<span class="srow__what">${esc(i.counterName || '')}</span>` : ''), '', '', n, !!n && l.on && !l.full); }).join('')}</ul>`;
+      return tick(l.on, `data-prog-${k}="${esc(v)}"`, esc(i.name) + (n ? `<span class="srow__what">${esc(i.counterName || '')}</span>` : ''), '', i.check || '', n, !!n && l.on && !l.full); }).join('')}</ul>`;
   else { const cut = c.list.prefix ? c.list.prefix.length + 3 : 0;
     const part = (x) => `<div class="cstat"><span class="cstat__name">${esc(x.name)}</span>${stepper(x.key, Math.min(x.total || Infinity, Number(st.counters?.[x.key]) || 0), x.total, 0)}</div>`;
     body = `${c.parts ? `<div class="cstats cstats--parts" style="--h:${hueOf(n, sections(n).flatMap((x) => x.cats).indexOf(c))}">${c.parts.map(part).join('')}</div><p class="small muted ptally__note">Copia i quattro numeri dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : c.tally ? `<div class="pbig pbig--tally">${stepper(c.tally, r.done, r.total, r.ticked).replace(/^<span class="pstep pstep--tile">|<\/span>$/g, '')}</div><p class="small muted ptally__note">Copia il numero dal gioco. Sotto, l'elenco per chi vuole sapere dove stanno.</p>` : ''}${listOf(c.list).length > 12 ? finder() : ''}<ul class="slist">${listOf(c.list).filter((x) => x.menu !== false).map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>
@@ -248,11 +250,14 @@ function sheet(n, c, query = {}) {
       ${(() => { const off = listOf(c.list).filter((x) => x.menu === false); return off.length ? `<h2 class="pgroup__h">Il gioco non le conta</h2><ul class="slist">${off.map((x) => tick(!!st.collectibles?.[x.id], `data-prog-coll="${esc(x.id)}"`, esc(lower(x.name.slice(cut))), gameInfo(x), x.id)).join('')}</ul>` : ''; })()}`; }
   const all = sections(n).flatMap((x) => x.cats), hue = hueOf(n, all.indexOf(c));
   const face = c.single?.met ? byId(c.single.met) : null;
+  const sfIds = c.items ? c.items.map((i) => i.check).filter(Boolean) : c.list ? listOf(c.list).map((x) => x.id) : c.single?.check ? [c.single.check] : [];
+  const sfHint = sfIds.length ? soffiate.hint(null, { ids: sfIds, choices: c.items || c.single ? sfIds.map((id) => ({ id })) : null }) : '';
   return `<a class="vback" href="#/progressi/${esc(n.id)}">‹ ${esc(n.name)}</a>
     <header class="shead" style="--h:${hue}">${face?.image ? `<img class="ptile3__face" src="${esc(mini(face.image) || face.image)}" data-fallback="${esc([face.image, face.imageUrl].filter(Boolean).join('|'))}" alt="">` : `<span class="scat__emoji" aria-hidden="true">${esc(c.emoji || '⭐')}</span>`}
       <div class="shead__text"><h1>${esc(c.name)}</h1></div>${c.desc && !(c.single?.met && !leaf(c.single, st).on && c.single.chapter > spoiler.reachedAct()) ? `<p class="shead__lore">${esc(c.desc)}</p>` : ''}
       ${r.single || c.items?.some((i) => i.found) ? '' : `<b class="scat__n">${r.done}${r.total ? `<span> / ${r.total}</span>` : ''}</b>${r.total ? `<span class="sbar"><i style="width:${Math.min(100, (r.done / r.total) * 100)}%"></i></span>` : ''}`}</header>
     ${cupLine(c.trophies, st)}
+    ${sfHint}
     ${body}`;
 }
 
@@ -261,6 +266,15 @@ export function routeForItem(id) {
   const it = byId(id); if (!it) return null;
   for (const n of db.progressi || []) for (const c of sections(n).flatMap((s) => s.cats)) if (c.list && [...listOf(c.list), ...(c.rest ? listOf(c.rest) : [])].some((x) => x.id === id)) return `/progressi/${n.id}/${c.id}?apri=${id}`;
   return null;
+}
+/** Le righe di Progressi con una spunta (sport, gare, operazioni…): per le soffiate sono voci come le altre */
+export function rowsIndex() {
+  const out = [];
+  for (const n of db.progressi || []) for (const c of sections(n).flatMap((s) => s.cats)) {
+    for (const i of c.items || []) if (i.check) out.push({ id: i.check, name: i.name, href: `#/progressi/${n.id}/${c.id}` });
+    if (c.single?.check) out.push({ id: c.single.check, name: c.single.name || c.name, href: `#/progressi/${n.id}/${c.id}` });
+  }
+  return out;
 }
 export function render(params, query) {
   const n = params.id ? (db.progressi || []).find((x) => x.id === params.id && (x.groups || x.catsFrom)) : null;

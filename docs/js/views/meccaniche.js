@@ -61,12 +61,12 @@ function detail(m) {
   return `${backLink('/meccaniche', 'Come si gioca')}
     <header class="mhero"><span class="mhero__emoji" aria-hidden="true">${esc(m.emoji || '•')}</span><div><span class="kicker kicker--accent">${esc(m.group || 'Come si gioca')}</span><h1>${esc(m.title)}</h1><div class="chips">${statusChip(m)}</div></div></header>
     ${m.short ? `<p class="lede">${esc(m.short)}</p>` : ''}
+    ${soffiate.hint(m)}
     ${m.steps?.length ? `<section class="msteps"><h3 class="fsec__t">Passo per passo</h3><ol>${m.steps.map((s) => `<li><span>${comandi.keysProse(s)}</span></li>`).join('')}</ol></section>` : ''}
     ${(m.details || []).map((d) => `<section class="fsec"><h3 class="fsec__t">${esc(d.title)}</h3><p>${comandi.keysProse(d.text)}</p></section>`).join('')}
     ${m.tips?.length ? `<section class="mtips"><h3 class="fsec__t">Consigli</h3><ul>${m.tips.map((t) => `<li><span>${comandi.keysProse(t)}</span></li>`).join('')}</ul></section>` : ''}
     ${extrasHtml(m)}
-    ${rel.length ? `<section class="fsec"><h3 class="fsec__t">Ne parla anche</h3><div class="chips">${rel.map(link).join('')}</div></section>` : ''}
-    ${soffiate.block(m)}`;
+    ${rel.length ? `<section class="fsec"><h3 class="fsec__t">Ne parla anche</h3><div class="chips">${rel.map(link).join('')}</div></section>` : ''}`;
 }
 
 export function render(params, query = {}) {
@@ -80,11 +80,11 @@ export function render(params, query = {}) {
 function actSheet(a) {
   const body = document.createElement('div');
   body.innerHTML = `<div class="chips" style="margin-bottom:var(--s-2)">${statusChip(a)}<span class="chip">${esc(a.group || '')}</span>${a.districtId && byId(a.districtId) ? `<a class="chip chip--btn" href="#/mappa?zona=${esc(a.districtId)}">${esc(byId(a.districtId).name)}</a>` : ''}</div><p>${esc(a.description || '')}</p>
+    ${soffiate.hint(a)}
     ${a.steps?.length ? `<section class="fsec"><h3 class="fsec__t">Come si fa</h3><ol class="steps">${a.steps.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></section>` : ''}
     ${a.requirements?.length ? `<section class="fsec"><h3 class="fsec__t">Per il 100% e i trofei</h3><ul class="flist flist--tips">${a.requirements.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
     ${a.rewards?.length ? `<section class="fsec"><h3 class="fsec__t">Ricompense</h3><ul class="flist">${a.rewards.map((x) => `<li>${esc(typeof x === 'string' ? x : x.label || '')}</li>`).join('')}</ul></section>` : ''}
-    ${extrasHtml(a)}
-    ${soffiate.block(a)}`;
+    ${extrasHtml(a)}`;
   body.addEventListener('click', (e) => { if (e.target.closest('a')) setTimeout(() => document.querySelector('.sheet-backdrop')?.click(), 0); });
   showSheet({ title: a.name, body });
 }

@@ -6,21 +6,23 @@ import { showSheet, closeSheet } from '../ui/sheet.js';
 import { sectionHead, acc, vis, sectionOf, currentMission } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { cup } from './trofei.js';
+import * as soffiate from './soffiate.js';
 
 const section = sectionOf('diario');
 
 export function render(params, query) {
   const creator = !!progress.settings().creatorTools;
   const st = progress.get();
+  soffiate.load();
   const notes = st.notes;
   const pending = notes.filter((n) => !n.exported);
   const open = notes.filter((n) => /\?/.test(n.text) && !n.exported);
   const groups = new Map();
   for (const n of notes) { const k = fmtDate(n.ts, { weekday: 'long', day: 'numeric', month: 'long' }); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(n); }
-  const left = `${sectionHead(section, `${notes.length} appunt${notes.length === 1 ? "o" : "i"}`)}
-    <p class="lede">Scrivi mentre giochi. Missione e zona le segno io.</p>
+  const left = `${sectionHead(section, `${soffiate.all().length} dalla banda`)}
+    <p class="lede">Quello che scopri giocando: per la banda, o solo per te.</p>
     <div class="actions">
-      <button class="btn btn--solid" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Nuovo appunto</button>
+      <button class="btn btn--solid" type="button" data-sf-new="${esc(st.current?.missionId || '')}">🤫 Lascia una soffiata</button>
  ${creator ? `<button class="btn ${pending.length ? 'btn--accent' : 'btn--ghost'}" type="button" data-action="packet" ${notes.length ? '' : 'disabled'}>Pacchetto per Claude${pending.length ? ` · ${pending.length}` : ''}</button>` : ''}
     </div>
     ${creator && query.pacchetto === '1' && notes.length ? packetPage(notes) : ''}
@@ -30,6 +32,8 @@ export function render(params, query) {
       <li><b>Copi e incolli in chat con Claude.</b> Claude trasforma gli appunti in schede vere: missioni, luoghi, collezionabili, consigli. Non inventa nulla: solo quello che hai scritto tu, con etichetta «da verificare».</li>
       <li><b>Claude aggiorna la guida e fa il push.</b> Alla riapertura dell’app i tuoi appunti sono diventati contenuto. Poi tocchi «Segna come inviati» e il contatore torna a zero.</li>
     </ol>`, !notes.length)}</div>` : ''}
+    ${soffiate.feed() || '<p class="muted">Ancora nessuna soffiata dalla banda.</p>'}
+    <h2 class="pgroup__h" style="margin-top:var(--s-5)">Solo per te<span>${notes.length}</span></h2>
     <div class="stats">
       <div class="card"><div class="stat"><div class="stat__value tnum">${pending.length}</div><div class="stat__label">${creator ? 'da passare a Claude' : 'da rileggere'}</div></div></div>
       <div class="card"><div class="stat"><div class="stat__value tnum">${open.length}</div><div class="stat__label">domande aperte (con «?»)</div></div></div>
@@ -41,7 +45,7 @@ export function render(params, query) {
         : '<div class="placeholder"><strong>Nessun appunto</strong>Il primo lo scrivi tu, tra una missione e l’altra. Metti un «?» per segnare una cosa da verificare.</div>'}
     </div>
     ${st.sessions.length ? `<div class="block">${acc(`Sessioni (${st.sessions.length})`, st.sessions.slice(0, 20).map((s) => `<div class="note"><div class="note__time">${esc(fmtDate(s.start, { weekday: 'long', day: 'numeric', month: 'long' }))} · ${fmtTime(s.start)}–${fmtTime(s.end)}</div></div>`).join(''))}</div>` : ''}`;
-  return { left, right: '', show: 'left', accent: section.accent, title: 'Appunti' };
+  return { left, right: '', show: 'left', accent: section.accent, title: 'Soffiate' };
 }
 
 function noteHtml(n) {

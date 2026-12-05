@@ -72,7 +72,7 @@ const shots = () => [
 let sfMine = [];
 const sfs = () => { const pro = main().filter((x) => x.actId === 'act-0').length, done = main()[pro + 4], far = main().find((x) => x.actId === 'act-3');
   return [...sfMine,
-    { id: 's1', nick: 'Lollo', oggetto: 'act-minigolf-zoo', testo: 'Il minigolf dei dinosauri si gioca davvero! Non è solo scenografia: entri dal cancello e parte la partita.', spoiler: 0, rivela: false, creato: ago(3), mio: false, utili: 2, utile: false, utili_settimana: 2 },
+    { id: 's1', nick: 'Lollo', oggetto: (db.pois || []).find((p) => /dino golf/i.test(p.name))?.id || 'act-minigolf-zoo', testo: 'Il minigolf dei dinosauri si gioca davvero! Non è solo scenografia: entri dal cancello e parte la partita.', spoiler: 0, rivela: false, creato: ago(3), mio: false, utili: 2, utile: false, utili_settimana: 2 },
     done && { id: 's2', nick: 'Dada', oggetto: done.id, testo: 'Prima di partire passa dal negozio sul molo: dopo questa missione chiude per un bel po’.', spoiler: 1, rivela: false, creato: ago(30), mio: false, utili: 5, utile: true, utili_settimana: 5 },
     done && { id: 's3', nick: 'Salvo', oggetto: done.id, testo: 'Occhio a chi ti aspetta al ritorno: non è chi pensi.', spoiler: 1, rivela: true, creato: ago(20), mio: false, utili: 1, utile: false, utili_settimana: 1 },
     far && { id: 's4', nick: 'Dada', oggetto: far.id, testo: 'Qui conviene arrivare con il fucile di precisione già comprato.', spoiler: 3, rivela: false, creato: ago(50), mio: false, utili: 3, utile: false, utili_settimana: 3 }].filter(Boolean); };

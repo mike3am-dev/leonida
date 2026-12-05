@@ -8,6 +8,7 @@ import * as spoiler from '../spoiler.js';
 import { specSheet, WEAPON_AXES } from './specs.js';
 import { armiFound, variantKey } from './punteggio.js';
 import * as edizione from '../edizione.js';
+import * as soffiate from './soffiate.js';
 
 const section = sectionOf('armi');
 // Ordine della ruota (in senso orario dall'alto): come la ruota delle armi di GTA
@@ -159,6 +160,7 @@ function detail(it) {
   return `
     ${backLink('/armi', 'Armi')}
     ${hero(it, { kicker: `${(SLICES.find(([k]) => k === it.class) || [])[1] || 'Attrezzatura'}${it.manufacturer ? ' · ' + it.manufacturer : ''}`, title: it.name, chips: statusChip(it) })}
+    ${soffiate.hint(it)}
     <div class="actions actions--w">
       <button class="btn btn--ghost wstate wstate--found ${fnd1 ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${fnd1}" data-found="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-eye"/></svg>Scoperta</button>
       <button class="btn btn--ghost wstate wstate--own ${own ? 'is-on' : ''}" type="button" role="checkbox" aria-checked="${own}" data-own="${esc(it.id)}"><svg aria-hidden="true"><use href="#i-check"/></svg>In possesso</button>

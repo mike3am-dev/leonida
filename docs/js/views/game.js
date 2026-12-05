@@ -12,6 +12,7 @@ import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { SECTIONS, stats, vis, isMet, sectionHead } from './shared.js';
 import * as nuovo from '../nuovo.js';
+import * as soffiate from './soffiate.js';
 
 /** Le sezioni che stanno dentro «Game» (tutto tranne Home, La banda e News) */
 /** Missioni, Veicoli e Armi sui telefoni stanno in Progressi, come nel gioco (25/11) */
@@ -32,7 +33,7 @@ function numbers() {
     sfide: (() => { const c = sfideCounts(); return `${c.done} / ${c.total} fatte`; })(),
     radio: `${vis(db.radio || []).length} stazioni`,
     mondo: `${vis(db.brands || []).length} voci`,
-    diario: (st.notes || []).length ? `${st.notes.length} appunti` : 'Il taccuino da gioco',
+    diario: soffiate.all().length ? `${soffiate.all().length} dalla banda` : 'Quello che la banda ha scoperto',
   };
 }
 
