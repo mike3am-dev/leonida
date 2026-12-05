@@ -137,7 +137,7 @@ export function writeSheet(id, pick = []) {
   if (!it && opts.length) it = opts[0];
   const body = document.createElement('div');
   body.innerHTML = `${opts.length > 1 ? `<label class="sf__pick"><span>Su cosa?</span><select class="select" data-sf-target>${opts.map((o) => `<option value="${esc(o.id)}" ${o.id === it?.id ? 'selected' : ''}>${esc(label(o))}</option>`).join('')}</select></label>`
-      : it ? `<p class="sf__tgtline">${EMO[it._type] || '•'} <b>${esc(label(it))}</b></p>` : '<p class="sf__tgtline">💬 Una soffiata generale, per tutta la banda</p>'}
+      : it ? `<p class="sf__tgtline">${EMO[it._type] || '•'} <b>${esc(label(it))}</b></p>` : '<p class="sf__tgtline">🤫 Una soffiata generale, per tutta la banda</p>'}
     <textarea class="input sf__ta" rows="5" maxlength="600" placeholder="Cosa hai scoperto? Un posto, un trucco, una cosa da non perdere…" data-sf-text></textarea>
     <div class="switch-row"><div><div>La vede la banda</div><p>Spento resta un appunto tuo.</p></div><button class="switch" role="switch" aria-checked="${cloud.account() ? 'true' : 'false'}" data-sf-sw="banda"></button></div>
     <div class="switch-row"><div><div>Rivela qualcosa della storia</div><p>La copro: la legge solo chi vuole.</p></div><button class="switch" role="switch" aria-checked="false" data-sf-sw="rivela"></button></div>
