@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04",
+  "note": "«Se l'avessi saputo prima»: le dritte che quasi tutti scoprono tardi (idea di Lollo, 4/12, da una grafica della community). I tasti NON si scrivono qui: ogni dritta rimanda ai comandi di comandi.json (`cmd`) o a una scheda di Come si gioca (`mec`), e prende da lì tasti ed etichetta. `dubbio` = la parte che viene solo dalla community. `status` si mette solo se la dritta non ha né cmd né mec.",
+  "gruppi": [
+    "In auto",
+    "A piedi",
+    "Combattimento",
+    "Mappa"
+  ],
+  "items": [
+    {
+      "id": "dri-01",
+      "gruppo": "In auto",
+      "title": "Giù la testa",
+      "text": "Con la polizia che ti cerca, in auto ti abbassi dietro il volante: le pattuglie che passano non ti riconoscono.",
+      "cmd": [
+        "cmd-088"
+      ]
+    },
+    {
+      "id": "dri-02",
+      "gruppo": "In auto",
+      "title": "Lascia il motore acceso",
+      "text": "Due tocchi e scendi con motore, fari e radio accesi. Quando torni di corsa, la fuga parte un secondo prima.",
+      "cmd": [
+        "cmd-089"
+      ]
+    },
+    {
+      "id": "dri-03",
+      "gruppo": "In auto",
+      "title": "Metti la freccia",
+      "text": "Sembra roba da scuola guida, invece funziona: le auto vicine capiscono dove vai e ti lasciano spazio.",
+      "cmd": [
+        "cmd-090"
+      ]
+    },
+    {
+      "id": "dri-04",
+      "gruppo": "In auto",
+      "title": "Guardati intorno in prima persona",
+      "text": "Da fermo passi alla visuale in prima persona per guardare da vicino.",
+      "cmd": [
+        "cmd-003"
+      ],
+      "dubbio": "Che valga anche al volante, per guardare l'abitacolo, lo dice solo la community."
+    },
+    {
+      "id": "dri-05",
+      "gruppo": "In auto",
+      "title": "Il menu del veicolo",
+      "text": "Finestrini, capote, quattro frecce, motore; in barca anche l'ancora. Sta tutto in un menu che il gioco non ti mostra mai.",
+      "cmd": [
+        "cmd-091"
+      ]
+    },
+    {
+      "id": "dri-06",
+      "gruppo": "Combattimento",
+      "title": "Afferra, poi spingi",
+      "text": "Nel corpo a corpo puoi afferrare l'avversario invece di prenderlo solo a pugni.",
+      "cmd": [
+        "cmd-032"
+      ],
+      "dubbio": "La spinta (presa più una direzione) viene dalla community."
+    },
+    {
+      "id": "dri-07",
+      "gruppo": "In auto",
+      "title": "La portiera è un'arma",
+      "text": "In auto spalanchi la portiera addosso a chi ti sta accanto; in moto o in bici lo stesso tasto tira un calcio.",
+      "cmd": [
+        "cmd-085"
+      ]
+    },
+    {
+      "id": "dri-08",
+      "gruppo": "Mappa",
+      "title": "Leggi i palazzi sulla mappa",
+      "text": "Gli edifici blu scuro hanno un interno dove entrare, quelli blu chiaro no. Da vicino, la minimappa segna la porta con una lineetta bianca.",
+      "mec": "mec-mappa"
+    },
+    {
+      "id": "dri-09",
+      "gruppo": "In auto",
+      "title": "Parla con la gente senza scendere",
+      "text": "Dall'auto agganci una persona e hai le stesse opzioni che a piedi ti dà L2: salutare, provocare, e tutto il resto.",
+      "cmd": [
+        "cmd-086"
+      ]
+    },
+    {
+      "id": "dri-10",
+      "gruppo": "A piedi",
+      "title": "Il dito medio",
+      "text": "A piedi punti la persona e glielo mostri; dall'auto basta un tasto.",
+      "cmd": [
+        "cmd-002",
+        "cmd-087"
+      ]
+    },
+    {
+      "id": "dri-11",
+      "gruppo": "In auto",
+      "title": "Fari e abbaglianti",
+      "text": "Un tocco accende i fari, un altro passa agli abbaglianti, un altro ancora li spegne.",
+      "cmd": [
+        "cmd-081"
+      ]
+    },
+    {
+      "id": "dri-12",
+      "gruppo": "A piedi",
+      "title": "Riposati",
+      "text": "Ti appoggi a un muro o a un'auto, ti siedi sulla sabbia o sul bordo di un molo. Non serve a niente, ed è bellissimo.",
+      "cmd": [
+        "cmd-001",
+        "cmd-004"
+      ]
+    },
+    {
+      "id": "dri-13",
+      "gruppo": "In auto",
+      "title": "Radio spenta in un attimo",
+      "text": "Due tocchi e la radio tace, altri due e riparte. Vale anche a piedi con le cuffie.",
+      "cmd": [
+        "cmd-082"
+      ]
+    },
+    {
+      "id": "dri-14",
+      "gruppo": "Combattimento",
+      "title": "Scorciatoie mentre miri",
+      "text": "Senza smettere di mirare passi all'altra arma, cambi spalla e guardi nel mirino.",
+      "cmd": [
+        "cmd-047",
+        "cmd-049",
+        "cmd-050"
+      ],
+      "dubbio": "«R1 per gli esplosivi» c'è solo nella grafica della community."
+    },
+    {
+      "id": "dri-15",
+      "gruppo": "In auto",
+      "title": "Sali dietro senza fare il giro",
+      "text": "Col partner al volante, tieni premuto vicino alla portiera e sali dietro, invece di correre dall'altra parte dell'auto.",
+      "cmd": [
+        "cmd-083"
+      ]
+    },
+    {
+      "id": "dri-16",
+      "gruppo": "In auto",
+      "title": "Insulta il traffico",
+      "text": "Un tocco e Jason o Lucia urlano qualcosa a chi guida o cammina lì vicino. A volte parte anche il dito.",
+      "cmd": [
+        "cmd-092"
+      ]
+    },
+    {
+      "id": "dri-17",
+      "gruppo": "Mappa",
+      "title": "Da Snapmatic alla mappa",
+      "text": "Vedi un bel posto in un post di Snapmatic? Dalle opzioni del post lo imposti come destinazione.",
+      "cmd": [
+        "cmd-186"
+      ]
+    },
+    {
+      "id": "dri-18",
+      "gruppo": "In auto",
+      "title": "Il limite di velocità sta nel grilletto",
+      "text": "Premi il grilletto fino al primo scatto e l'auto tiene il limite da sola. Servono i grilletti adattivi accesi.",
+      "cmd": [
+        "cmd-093"
+      ]
+    },
+    {
+      "id": "dri-19",
+      "gruppo": "Combattimento",
+      "title": "Le armi dorate restano tue",
+      "text": "Le armi con l'icona dorata sono varianti uniche: raccoglile sempre. Una volta prese le ritrovi nell'armadietto, per tutti e due.",
+      "cmd": [
+        "cmd-052"
+      ]
+    },
+    {
+      "id": "dri-20",
+      "gruppo": "In auto",
+      "title": "Il partner ti segue",
+      "text": "Dal menu del partner lo fai guidare. Se poi prendi un'altra auto, ti viene dietro con la sua.",
+      "cmd": [
+        "cmd-166"
+      ]
+    }
+  ]
+}

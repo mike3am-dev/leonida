@@ -33,3 +33,21 @@ html:not([data-posture="closed"]) .cmd { grid-template-columns: minmax(150px, 34
 .cmd.is-found { background: color-mix(in srgb, var(--teal) 14%, var(--paper)); box-shadow: inset 3px 0 0 var(--teal); }
 .result--cmd .result__title { line-height: 2; }
 .msteps .key, .fsec .key, .mtips .key { transform: scale(.85); margin: 0 -1px; }
+
+/* «Se l'avessi saputo prima» (4/12): schede numerate, i tasti sotto il titolo */
+.cmd__link + .cmd__link--dri { margin-top: calc(-1 * var(--s-2)); }
+.drihead { margin: var(--s-2) 0 var(--s-3); }
+.drihead h1 { font-family: var(--font-gta); font-weight: 400; text-transform: uppercase; letter-spacing: .03em; line-height: .95; font-size: clamp(1.7rem, 7vw, 2.4rem); margin: 4px 0 6px; }
+.drilist { list-style: none; margin: var(--s-3) 0; padding: 0; display: grid; gap: 10px; }
+html:not([data-posture="closed"]) .drilist { grid-template-columns: 1fr 1fr; }
+.dri { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s-3); align-items: start; padding: var(--s-3); border-radius: var(--radius); border: var(--hair) solid var(--rule); background: linear-gradient(180deg, var(--magenta), var(--orange)) left / 4px 100% no-repeat, var(--paper); padding-left: calc(var(--s-3) + 4px); overflow: hidden; }
+.dri[hidden] { display: none; }
+.dri__n { font: italic 800 var(--fs-tl) var(--font-display); line-height: 1; background: linear-gradient(180deg, var(--magenta), var(--orange)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.dri__b h2 { font: 500 var(--fs-lg) var(--font-display); line-height: 1.15; margin: 0 0 6px; }
+.dri__b p { margin: 0; font-size: var(--fs-sm); line-height: 1.45; color: var(--ink-2); }
+.dri__keys { margin: 0 0 6px !important; line-height: 2; color: var(--ink) !important; }
+.dri__keys a { text-decoration: none; color: inherit; }
+.dri__keys i { font-style: normal; margin: 0 6px; color: var(--ink-3); }
+.dri__dub { margin-top: 6px !important; font-size: var(--fs-xs) !important; color: var(--ink-3) !important; }
+.dri__more { display: inline-block; margin-top: 6px; font-size: var(--fs-sm); font-weight: 600; color: var(--teal); text-decoration: none; }
+.dri.is-found { outline: 2px solid var(--orange); outline-offset: 1px; }

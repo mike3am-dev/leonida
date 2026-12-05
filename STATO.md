@@ -629,6 +629,13 @@ Idea di un collega di Mike: non tutti hanno la Ultimate. Deciso con Mike:
 - **COSTRUITA il 2/12** (dopo la Caccia 18): `docs/js/edizione.js` (`has`, `chip`, `picker`, `bandaLine`, `bind`); stato in `state.edition = { ed, pre, plus, at }`. Finché uno non sceglie la guida mostra tutto. Toccata in: benvenuto (passo 2), Impostazioni (blocco «Edizione del gioco», `#/impostazioni?ed` ci scorre), promemoria («Che edizione hai?»), Banda (variante C), elenchi di Progressi (targhetta, riga sbiadita, caselle con `edition` nascoste), Veicoli, Armi, Ricerca (sbiadite, senza «Scoperto»), punteggio (voci con `edition` fuori dal conto), dati finti in `prova.js`.
 - **Da fare da Mike su Supabase** perché la Banda veda l'edizione degli altri: incollare `scripts/supabase/edizione.sql` nel SQL Editor e Run (finché non lo fa, ognuno vede solo la sua).
 
+## 5u. «Se l'avessi saputo prima» (chat Grafica, 4/12) — IN ATTESA DELL'OK DI MIKE, solo sul ramo `claude/great-turing-94rkcc`
+Idea di Lollo (grafica della community con 20 trucchi). Pagina nuova `#/dritte` (`docs/js/views/dritte.js`), raggiungibile da Come si gioca con una casella sotto «Tutti i comandi»; dati in `docs/data/dritte.json`.
+- **Regola dei dati**: una dritta ha `title`, `text`, `gruppo` e rimanda a uno o più comandi (`cmd`: id di `comandi.json`) o a una scheda (`mec`). I tasti e l'etichetta «Da verificare» arrivano da lì: i tasti NON si scrivono nel testo. `dubbio` = la parte che dice solo la community. Controllo in `scripts/validate.mjs`.
+- Le dritte entrano nella ricerca generale (tipo «Dritta»). Filtri: In auto, A piedi, Combattimento, Mappa.
+- 17 delle 20 poggiano su comandi già verificati. Da confermare: la prima persona al volante, la spinta nel corpo a corpo, «R1 per gli esplosivi» mentre miri, il sedile posteriore (cmd-083), il dito dall'auto (cmd-087).
+- Per la Caccia: prompt dato a Mike il 4/12 per arricchirla (altre dritte, sempre legate a un comando o a una scheda).
+
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.
 **Fine di ogni aggiornamento (richiesta di Mike, 18/11):** `node scripts/completezza.mjs --salva "vX.Y.Z"` e poi `node scripts/grafico-completezza.mjs <scratchpad>/completezza.png`, e mandare il PNG a Mike (SendUserFile): barre per sezione, in rosa chiaro la crescita rispetto all'aggiornamento prima. I totali delle categorie dei collezionabili stanno in `collectibles.categories[].total`.

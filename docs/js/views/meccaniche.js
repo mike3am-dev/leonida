@@ -30,6 +30,7 @@ function index(q) {
   return `${sectionHead(section, `${all.length} schede`)}
     <input class="input" type="search" placeholder="Cerca: furto, polizia, palestra…" value="${esc(q || '')}" data-mec-q aria-label="Cerca nelle meccaniche" style="margin-bottom:var(--s-3)">
     ${needle || !db.comandi?.items?.length ? '' : `<a class="cmd__link" href="#/comandi"><span class="cmd__pad" aria-hidden="true">🎮</span><span><b>Tutti i comandi</b><span>${comandi.count()} tasti, situazione per situazione</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`}
+    ${needle || !db.dritte?.items?.length ? '' : `<a class="cmd__link cmd__link--dri" href="#/dritte"><span class="cmd__pad" aria-hidden="true">💡</span><span><b>Se l'avessi saputo prima</b><span>${db.dritte.items.length} dritte che quasi tutti scoprono tardi</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`}
     ${body}
     ${actBlock}`;
 }
