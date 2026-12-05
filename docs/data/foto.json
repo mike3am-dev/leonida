@@ -1193,6 +1193,328 @@
       "nota": "Nessuna fonte parla di caricamenti su Rockstar: è un «non trovato», non una smentita ufficiale."
     }
   ],
-  "ricette": [],
-  "profili": []
+  "ricette": [
+    {
+      "id": "foto-ricetta-tramonto",
+      "titolo": "Tramonto (ora d'oro)",
+      "quando": "Spiagge, Keys e skyline di Vice City quando il sole è basso. Il Photo Studio non cambia ora né meteo: devi esserci al momento giusto.",
+      "passi": [
+        "Vai sul posto prima del tramonto e metti in pausa quando la luce è bassa e calda (Photo Studio: Quadrato su PS5).",
+        "Camera: Grid acceso, orizzonte sulla linea in alto o in basso (regola dei terzi); Depth of Field acceso con Aperture alta (partenza f/11.2) per tenere nitido il paesaggio.",
+        "Inquadra verso il sole: nelle Effects alza un po' Lens Flare (i riflessi compaiono solo se la camera guarda una luce) e Bloom per far sfumare il sole sui bordi del soggetto.",
+        "Effects: Temperature leggermente verso il caldo, Contrast un filo più basso per un'aria morbida, Grain 10-20%, Sharpness 15-25%.",
+        "Overlays: Vignette bassa. Se usi un filtro, intensità sotto il 100% (al massimo è quasi sempre troppo).",
+        "Luci (Lighting) facoltative: una luce debole e calda per illuminare i capelli da dietro."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6",
+        "https://www.gamer.org/gta-6-photo-mode-photo-studio-selfie-camera-guide/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-notte-neon",
+      "titolo": "Notte al neon",
+      "quando": "Ocean Beach e Washington Beach dopo il tramonto: insegne, fari, riflessi sull'acqua.",
+      "passi": [
+        "Metti in pausa di notte in una strada con insegne accese; più luci reali ci sono, meno ne devi aggiungere.",
+        "Lighting: illumina quasi solo lo sfondo e lascia al personaggio una piccola luce da sotto il viso (preimpostazione Bulb o Ring Light a bassa intensità; una Ring Light al 50% su un soggetto al buio fa già molto).",
+        "Effects: Contrast alto per staccare luci e ombre; Temperature verso il freddo (blu) per la notte; Saturation un po' sopra il 50% di partenza se vuoi neon più accesi.",
+        "Camera: Aperture bassa per trasformare le insegne lontane in bolle sfocate (bokeh); Focus Guide acceso per controllare che il viso resti a fuoco.",
+        "Se c'è un'auto, nella scheda Vehicle accendi Headlights e Brake Lights per altre fonti di colore."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gamer.org/gta-6-photo-mode-photo-studio-selfie-camera-guide/",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-ritratto-tele",
+      "titolo": "Ritratto da teleobiettivo",
+      "quando": "Primo piano di Jason o Lucia con lo sfondo sciolto, come con un obiettivo lungo.",
+      "passi": [
+        "Ricorda: L2/R2 non zoomano davvero, spostano la camera avanti e indietro. Lo zoom vero è Field of View (parte da 46,4°): abbassalo per l'effetto tele e allontana la camera con L2.",
+        "Camera: Depth of Field acceso, Aperture molto più bassa del f/11.2 di partenza, Focus Distance sul viso, Focus Guide acceso (la fascia tra le due linee chiare è quella a fuoco). Dopo aver cambiato il Field of View rimetti a fuoco.",
+        "Grid acceso: un occhio vicino a un incrocio in alto; il personaggio guarda dentro l'inquadratura.",
+        "Lighting a tre punti: luce principale (Softbox) a 45° da un lato, una seconda più debole a 45° dall'altro, una terza dietro per staccare il contorno.",
+        "Effects: Sharpness 15-25%, un velo di Grain; Overlays: Vignette leggera.",
+        "Le pose e le espressioni non si cambiano nel Photo Studio: aspetta il momento giusto o usa la fotocamera del telefono (selfie, 6 pose e 7 espressioni)."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-auto-in-corsa",
+      "titolo": "Auto in corsa (effetto movimento)",
+      "quando": "Inseguimenti, salti, sorpassi: la scena si congela nell'istante in cui entri nel Photo Studio.",
+      "passi": [
+        "Guida e metti in pausa nel momento giusto (a metà salto o in curva): il fotogramma che congeli è l'unico, non si torna indietro.",
+        "Il Photo Studio non ha un cursore per la scia di movimento: la sfocatura viene dall'impostazione di gioco Motion Blur (Impostazioni > Schermo > Effetti visivi, di base 3 su 10). Più alta = più scia nello scatto in corsa; a 0 o al minimo = auto nitida. Regolala prima di partire.",
+        "Camera: camera bassa vicino alla ruota, Roll di qualche grado per un'inquadratura inclinata; Field of View ampio per esagerare la velocità.",
+        "Vehicle: Headlights e Brake Lights accesi; di notte anche Fog Lights.",
+        "Effects: Contrast un po' più alto, Chromatic Aberration appena accennata ai bordi.",
+        "Overlays: Gameplay Effects spento, così non restano indicatori del gioco nella foto."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+      "moreSources": [
+        "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-luci-polizia",
+      "titolo": "Scena del crimine con luci della polizia",
+      "quando": "Foto notturne da poliziesco, anche senza volanti vere vicino: le luci le metti tu.",
+      "passi": [
+        "Di notte, in un vicolo o accanto a un'auto, metti in pausa.",
+        "Lighting: Slot 1 luce rossa e Slot 2 luce blu (colore con saturazione 100%), ai due lati del soggetto, fuori inquadratura come lampeggianti.",
+        "Slot 3: una piccola luce bianca dietro il personaggio (saturazione 0%) per staccarne il contorno dallo sfondo scuro.",
+        "Effects: Contrast alto, Exposure un filo sotto lo 0, Grain 10-20% per l'aria da cronaca.",
+        "Se ci sono volanti vere, aspetta il lampeggio rosso o blu prima della pausa. Attenzione: con la fotocamera del telefono puntata su un arresto un agente può mettersi davanti all'obiettivo."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-noir",
+      "titolo": "Noir dall'alto",
+      "quando": "Ritratto cupo e drammatico, da film neo-noir.",
+      "passi": [
+        "Lighting: una sola luce (Stage Light) direttamente sopra la testa, con angoli del fascio stretti e bordi netti: la luce dall'alto lascia il viso in ombra.",
+        "Aggiungi una seconda luce lontana sullo sfondo, che imiti il sole della sera riflesso sull'acqua.",
+        "Camera: Depth of Field acceso, Aperture bassa, fuoco sugli occhi.",
+        "Effects: Contrast alto, Shadows sotto il 50% di partenza, Saturation bassa."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-bianco-nero",
+      "titolo": "Bianco e nero (e seppia)",
+      "quando": "Ritratti e strade dove conta la luce più del colore.",
+      "passi": [
+        "Effects: Saturation a 0% = bianco e nero. Poi alza Contrast e regola Highlights e Shadows.",
+        "Per un viraggio seppia o blu: Temperature funziona anche con la saturazione a 0% (il gioco la applica come tinta): verso il caldo per la seppia, verso il freddo per il blu.",
+        "In alternativa Overlays > filtro in bianco e nero (una prova di Amateur Photographer cita «Silver Classic Gelatin»: nome da controllare nel gioco italiano), intensità sotto il 100%.",
+        "Variante: Overlays > Color Isolation (4 scelte, la prima è Off) lascia un solo colore: rosso tiene la pelle, verde la vegetazione, blu il cielo. Ha un suo cursore di intensità.",
+        "Grain 10-20% per l'aspetto da pellicola."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.youtube.com/shorts/MSKJ5GTafHo",
+        "https://amateurphotographer.com/latest/photo-news/did-you-know-gta-6-has-a-built-in-photo-studio-for-snapping-your-gameplay-i-am-completely-addicted/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-veicolo-fermo",
+      "titolo": "Veicoli fermi",
+      "quando": "La tua auto parcheggiata davanti a un murale, una scultura o lo skyline, meglio dopo il tramonto.",
+      "passi": [
+        "Parcheggia, scendi e resta accanto all'auto: la camera gira solo attorno al personaggio e non va lontano.",
+        "Camera: Character spento; camera bassa all'altezza dei fari; Field of View basso per non deformare la carrozzeria.",
+        "Vehicle: Headlights, Brake Lights, Turn Signals e Fog Lights. Attenzione: se sei a piedi alcune voci (Turn Signals) danno «non disponibile»; se ti servono, scatta da dentro l'auto e nascondi il personaggio.",
+        "Lighting: una Ring Light o una Softbox sulla fiancata (intorno al 50% di intensità) per far brillare la vernice; stesso schema a tre luci dei ritratti.",
+        "Overlays: Color Isolation sul colore dell'auto (es. rosso) per lasciare tutto il resto in grigio.",
+        "Idea dalle guide: un'auto sportiva accanto alla scultura di faccine di Washington Beach (Atlantic Ave) dopo il tramonto."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-sottacqua",
+      "titolo": "Sott'acqua",
+      "quando": "Relitti e foreste di alghe al largo dei Keys: il Photo Studio funziona anche in immersione.",
+      "passi": [
+        "Serve l'attrezzatura da sub (la ottieni nella storia, all'inizio del capitolo 1).",
+        "Immergiti vicino a un relitto o tra le alghe e metti in pausa con il sole sopra di te: inquadra dal basso verso la superficie per una silhouette controluce.",
+        "Più si va a fondo, più lo sfondo è scuro con i raggi di sole che filtrano: buono per foto cupe.",
+        "Lighting: una luce debole sul soggetto se il controluce lo rende troppo nero.",
+        "Effects: Temperature un po' verso il caldo se il blu è eccessivo; Contrast moderato."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+      "moreSources": [
+        "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-ricetta-verticale",
+      "titolo": "Foto verticale a piena risoluzione",
+      "quando": "Per lo sfondo del telefono o le storie, senza perdere qualità.",
+      "passi": [
+        "Invece di scegliere 9:16 in Aspect Ratio (che taglia l'immagine), metti Roll a 90° o -90°.",
+        "Componi la scena di lato (ci vuole un po' di abitudine) e salva: avrai l'immagine intera in verticale, da ruotare poi sul telefono o sul computer.",
+        "Se invece vuoi il taglio pronto: Aspect Ratio 4:5 per il feed, 9:16 per le storie."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    }
+  ],
+  "profili": [
+    {
+      "id": "foto-profilo-instant-pick",
+      "nome": "Edouard Vachon (@instant_pick)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/instant_pick/",
+      "stile": "Leonida e Vice City con luce e solitudine alla Edward Hopper.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da RTBF (30/11/2026); aperto un suo post di GTA VI del 25/11 (instagram.com/p/DgJTTFkFeng): la pagina pubblica lo attribuisce a @instant_pick.",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-photo-in-game",
+      "nome": "Photoingame (@photo.in.game)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/photo.in.game/",
+      "stile": "Artista PlayStation: tramonti con Jason e Lucia, mostra anche come li ritocca nel Photo Studio.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da Freeyork (29/11/2026); il reel incorporato nell'articolo (instagram.com/reel/DgGAS3eouT9, pubblicato il 23/11) apre sulla pagina @photo.in.game.",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://freeyork.org/art/gta-vi-virtual-photography/",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-bynickfabian",
+      "nome": "Nick Fabian (@bynickfabian)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/bynickfabian/",
+      "stile": "Fotografo vero (Germania): attimi fugaci, sole che filtra tra le foglie.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da RTBF (30/11/2026) per le sue foto di GTA VI; profilo pubblico aperto (si presenta come fotografo). I singoli post non visibili senza accesso.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-chrlyg",
+      "nome": "Charly G. (@chrlyg)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/chrlyg/",
+      "stile": "Luce naturale e momenti rubati, stile vicino a Nick Fabian.",
+      "verificatoIl": "2026-12-05",
+      "come": "Solo citazione RTBF (30/11/2026); Instagram ha rifiutato la pagina (troppe richieste), nessun login tentato.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-numasedi-vp",
+      "nome": "Numasedi (@numasedi_vp)",
+      "piattaforma": "X",
+      "url": "https://x.com/numasedi_vp",
+      "stile": "Fotografo virtuale: ritratti curati di Jason e Lucia.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da RTBF (30/11/2026), che incorpora due suoi post del 21/11 e del 27/11 (data letta dall'id dei post). X non si apre senza JavaScript/login.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-photomode-raro",
+      "nome": "Photomode_Raro (@Photomode_Raro)",
+      "piattaforma": "X",
+      "url": "https://x.com/Photomode_Raro",
+      "stile": "Ritratti e auto con le luci del Photo Studio; le sue foto illustrano articoli di Sportskeeda e TechRadar.",
+      "verificatoIl": "2026-12-05",
+      "come": "Accreditato nelle didascalie delle immagini di Sportskeeda (19/11) e TechRadar (19/11). Pagina X non aperta.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-whanowa",
+      "nome": "whanowa",
+      "piattaforma": "YouTube",
+      "url": "https://www.youtube.com/@whanowa",
+      "stile": "Tutorial di Photo Studio (guida completa senza spoiler, luci da professionisti, seppia) e cinematografiche.",
+      "verificatoIl": "2026-12-05",
+      "come": "Feed RSS del canale letto il 5/12: video sul Photo Studio del 24, 28, 29 e 30/11. La guida di gtafits.com si basa sul suo tutorial.",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.youtube.com/watch?v=2kbL1SNn9pE",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-gemzape",
+      "nome": "Gem Zape (@gemzape)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/gemzape/reels/",
+      "stile": "Brevi video poetici (una farfalla davanti a Jason); amatoriale.",
+      "verificatoIl": "2026-12-05",
+      "come": "Solo citazione RTBF (30/11/2026), che lo presenta come non professionista. Pagina non aperta (limite di Instagram).",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
+      "updatedAt": "2026-12-05"
+    }
+  ]
 }
