@@ -75,12 +75,14 @@
         "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
         "https://mp1st.com/news/gta-6-hidden-controls-you-might-not-know-about",
         "https://playday.one/2026/11/24/gta-6-hidden-controls-secret-mechanics/",
-        "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/"
+        "https://www.powerpyx.com/gta-6-how-to-play-in-first-person-view/",
+        "https://www.ign.com/wikis/gta-6/Beginner%27s_Guide_-_67_Tips_and_Tricks",
+        "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "L'infografica dice «dall'interno del veicolo»: sbagliato. Alla guida la prima persona c'è solo col telefono in mano (PowerPyx, IGN)."
+      "updatedAt": "2026-12-05",
+      "nota": "L'infografica dice «dall'interno del veicolo»: sbagliato. Al volante la prima persona c'è solo col telefono in mano, finché lo tieni (IGN Wiki, PowerPyx). Il trucco per restarci anche dopo il telefono l'ha tolto la patch 01.003.000 del 30/11 (nota ufficiale: «bloccato in una visuale in prima persona dopo aver usato il telefono»; Dexerto, Multiplayer.it). games.gg parla già di un nuovo trucco: solo community."
     },
     {
       "id": "cmd-004",
@@ -753,19 +755,21 @@
     {
       "id": "cmd-041",
       "contesto": "Corpo a corpo",
-      "tasto": "In una presa (R2), □ / R2 di nuovo",
-      "azione": "Con □ lo colpisci mentre lo tieni; con R2 di nuovo lo scaraventi via.",
+      "tasto": "In una presa (R2): □ / levetta sinistra verso dove vuoi + R2",
+      "azione": "Con □ lo colpisci mentre lo tieni; con R2 di nuovo lo scaraventi via, nella direzione in cui spingi la levetta.",
       "nascosto": true,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.ign.com/wikis/gta-6/Beginner%27s_Guide_-_67_Tips_and_Tricks",
       "moreSources": [
-        "https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide"
+        "https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide",
+        "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+        "https://beebom.com/all-gta-6-wrestling-moves/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "□ in presa: IGN Wiki e gtabase. R2 di nuovo per lanciarlo: solo IGN Wiki. Attenzione: buttarlo in acqua o giù da un'altezza conta come uccisione (gtabase)."
+      "updatedAt": "2026-12-05",
+      "nota": "Lancio con R2 di nuovo: IGN Wiki e Dexerto (che aggiunge la direzione della levetta). Spinta da davanti (presa, levetta avanti, □): solo Beebom. The Tab dice «L2 e R2 insieme»: nessun'altra fonte. Attenzione: buttarlo in acqua o giù da un'altezza conta come uccisione (GTABase)."
     },
     {
       "id": "cmd-042",
@@ -873,12 +877,13 @@
       "source": "stampa",
       "sourceUrl": "https://insider-gaming.com/gta-6-control-settings/",
       "moreSources": [
-        "https://www.shacknews.com/article/151396/gta6-ps5-controls"
+        "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+        "https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "Va tenuto premuto: R1 premuto e basta è la copertura."
+      "updatedAt": "2026-12-05",
+      "nota": "Va tenuto premuto: R1 premuto e basta è la copertura. Lancia l'ultimo esplosivo scelto nella ruota (GTABase)."
     },
     {
       "id": "cmd-049",
@@ -1480,11 +1485,14 @@
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
-      "moreSources": [],
+      "moreSources": [
+        "https://thetab.com/2026/11/27/37-helpful-gta-6-tips-i-wish-i-knew-from-the-start-and-you-will-too",
+        "https://beebom.com/gta-6-secret-controls/"
+      ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "Una sola fonte (Push Square). In guida mec-relazione dice che tenere premuto △ vicino all'auto apre la portiera al partner: da chiarire con Mike."
+      "updatedAt": "2026-12-05",
+      "nota": "Due versioni. Push Square e The Tab: tenendo premuto △ sali dietro. Beebom e la nostra mec-relazione: tenendo premuto △ vicino alla portiera del passeggero la tieni aperta al partner finché sale (gesto che conta per la relazione). Forse dipende dalla portiera (dietro sali, davanti apri): da far provare a Mike. Dentro l'auto, △ tenuto la ferma del tutto prima di scendere (GTABase)."
     },
     {
       "id": "cmd-084",
@@ -1550,14 +1558,16 @@
       "tasto": "R1",
       "azione": "Dito medio dall'auto.",
       "nascosto": true,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.pushsquare.com/guides/gta-6-secret-controls-the-game-doesnt-tell-you",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips"
+      ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "Solo Push Square (premuto, non tenuto). GameRant e la guida: con R3 a volte parte anche il dito medio."
+      "updatedAt": "2026-12-05",
+      "nota": "R1 per Push Square e GTABase («Press R1 to give the middle finger»). R3 è l'urlo (cmd-092), che a volte finisce col dito. Una guida minore dice di agganciare prima la persona tenendo ↑: non confermato. Senza armi in mano."
     },
     {
       "id": "cmd-088",
@@ -4306,6 +4316,23 @@
       "example": false,
       "updatedAt": "2026-11-26",
       "nota": "Il ripristino con □ è solo di IGN."
+    },
+    {
+      "id": "cmd-248",
+      "contesto": "Armi e mira",
+      "tasto": "Tieni premuto L1, poi R1 e ✕ sul giubbotto",
+      "azione": "Indossi o togli il giubbotto antiproiettile: quando è addosso compare una barra blu sopra la salute.",
+      "nascosto": true,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.powerpyx.com/gta-6-how-to-equip-body-armor/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-tips-tricks/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "Solo PowerPyx. Il giubbotto si compra all'Ammu-Nation (sezione Equipaggiamento) e una volta consumato va ricomprato."
     }
   ]
 }
