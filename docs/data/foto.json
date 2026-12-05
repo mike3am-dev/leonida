@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-05",
-  "note": "Scuola di foto (3.1): completa la lezione di Dada sulla Modalità foto (nel gioco il menu si chiama per ora «Photo Studio»: nome italiano da confermare con una schermata di Mike). Sezioni: menu (voce per voce), luci (le 6 preimpostazioni), sbloccabili, dove (come si entra, dove finiscono le foto, come passarle sul telefono), ricette, profili. I tasti stanno in comandi.json, contesto «Modalità foto». Formato da sistemare dalla chat Grafica.",
+  "note": "Scuola di foto (3.1): completa la lezione di Dada sulla Modalità foto (nel gioco il menu si chiama per ora «Photo Studio»: nome italiano da confermare con una schermata di Mike). Sezioni: menu (voce per voce), luci (le 6 preimpostazioni), sbloccabili, dove (come si entra, dove finiscono le foto, come passarle sul telefono), ricette, profili. I tasti stanno in comandi.json, contesto «Modalità foto». Formato da sistemare dalla chat Grafica. 5/12 (chat Grafica, Mike): solo profili dedicati a GTA VI, cinque; ricette divise per «gruppo».",
   "menu": [
     {
       "id": "foto-menu-schede",
@@ -1215,7 +1215,8 @@
         "https://www.gamer.org/gta-6-photo-mode-photo-studio-selfie-camera-guide/"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Luce e ora del giorno"
     },
     {
       "id": "foto-ricetta-notte-neon",
@@ -1237,7 +1238,8 @@
         "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Luce e ora del giorno"
     },
     {
       "id": "foto-ricetta-ritratto-tele",
@@ -1261,7 +1263,8 @@
         "https://gamerant.com/gta-6-photo-mode-selfie-camera/"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Ritratti"
     },
     {
       "id": "foto-ricetta-auto-in-corsa",
@@ -1284,7 +1287,8 @@
         "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Auto e azione"
     },
     {
       "id": "foto-ricetta-luci-polizia",
@@ -1305,7 +1309,8 @@
         "https://www.youtube.com/watch?v=2kbL1SNn9pE"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Auto e azione"
     },
     {
       "id": "foto-ricetta-noir",
@@ -1325,7 +1330,8 @@
         "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Ritratti"
     },
     {
       "id": "foto-ricetta-bianco-nero",
@@ -1347,7 +1353,8 @@
         "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Ritratti"
     },
     {
       "id": "foto-ricetta-veicolo-fermo",
@@ -1370,7 +1377,8 @@
         "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Auto e azione"
     },
     {
       "id": "foto-ricetta-sottacqua",
@@ -1390,7 +1398,8 @@
         "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Posti e formati speciali"
     },
     {
       "id": "foto-ricetta-verticale",
@@ -1408,23 +1417,11 @@
         "https://www.youtube.com/watch?v=2kbL1SNn9pE"
       ],
       "spoilerLevel": 0,
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "gruppo": "Posti e formati speciali"
     }
   ],
   "profili": [
-    {
-      "id": "foto-profilo-instant-pick",
-      "nome": "Edouard Vachon (@instant_pick)",
-      "piattaforma": "Instagram",
-      "url": "https://www.instagram.com/instant_pick/",
-      "stile": "Leonida e Vice City con luce e solitudine alla Edward Hopper.",
-      "verificatoIl": "2026-12-05",
-      "come": "Citato da RTBF (30/11/2026); aperto un suo post di GTA VI del 25/11 (instagram.com/p/DgJTTFkFeng): la pagina pubblica lo attribuisce a @instant_pick.",
-      "status": "verificato",
-      "source": "stampa",
-      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
-      "updatedAt": "2026-12-05"
-    },
     {
       "id": "foto-profilo-photo-in-game",
       "nome": "Photoingame (@photo.in.game)",
@@ -1436,45 +1433,6 @@
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://freeyork.org/art/gta-vi-virtual-photography/",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "id": "foto-profilo-bynickfabian",
-      "nome": "Nick Fabian (@bynickfabian)",
-      "piattaforma": "Instagram",
-      "url": "https://www.instagram.com/bynickfabian/",
-      "stile": "Fotografo vero (Germania): attimi fugaci, sole che filtra tra le foglie.",
-      "verificatoIl": "2026-12-05",
-      "come": "Citato da RTBF (30/11/2026) per le sue foto di GTA VI; profilo pubblico aperto (si presenta come fotografo). I singoli post non visibili senza accesso.",
-      "status": "da verificare",
-      "source": "stampa",
-      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "id": "foto-profilo-chrlyg",
-      "nome": "Charly G. (@chrlyg)",
-      "piattaforma": "Instagram",
-      "url": "https://www.instagram.com/chrlyg/",
-      "stile": "Luce naturale e momenti rubati, stile vicino a Nick Fabian.",
-      "verificatoIl": "2026-12-05",
-      "come": "Solo citazione RTBF (30/11/2026); Instagram ha rifiutato la pagina (troppe richieste), nessun login tentato.",
-      "status": "da verificare",
-      "source": "stampa",
-      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "id": "foto-profilo-numasedi-vp",
-      "nome": "Numasedi (@numasedi_vp)",
-      "piattaforma": "X",
-      "url": "https://x.com/numasedi_vp",
-      "stile": "Fotografo virtuale: ritratti curati di Jason e Lucia.",
-      "verificatoIl": "2026-12-05",
-      "come": "Citato da RTBF (30/11/2026), che incorpora due suoi post del 21/11 e del 27/11 (data letta dall'id dei post). X non si apre senza JavaScript/login.",
-      "status": "da verificare",
-      "source": "stampa",
-      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
       "updatedAt": "2026-12-05"
     },
     {
@@ -1504,16 +1462,30 @@
       "updatedAt": "2026-12-05"
     },
     {
-      "id": "foto-profilo-gemzape",
-      "nome": "Gem Zape (@gemzape)",
-      "piattaforma": "Instagram",
-      "url": "https://www.instagram.com/gemzape/reels/",
-      "stile": "Brevi video poetici (una farfalla davanti a Jason); amatoriale.",
+      "id": "foto-profilo-numasedi-vp",
+      "nome": "Numasedi (@numasedi_vp)",
+      "piattaforma": "X",
+      "url": "https://x.com/numasedi_vp",
+      "stile": "Fotografo virtuale: ritratti curati di Jason e Lucia.",
       "verificatoIl": "2026-12-05",
-      "come": "Solo citazione RTBF (30/11/2026), che lo presenta come non professionista. Pagina non aperta (limite di Instagram).",
+      "come": "Citato da RTBF (30/11/2026), che incorpora due suoi post del 21/11 e del 27/11 (data letta dall'id dei post). X non si apre senza JavaScript/login.",
       "status": "da verificare",
       "source": "stampa",
       "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-theconestudio",
+      "nome": "The Cone Studio (@theconestudio)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/theconestudio/",
+      "stile": "Ogni giorno scatti di GTA VI, fotografati però dallo schermo con una Sony vera invece che col Photo Studio.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da Creative Bloq (dicembre 2026) tra gli artisti che fanno immagini da GTA VI. Pagina Instagram non aperta.",
+      "source": "stampa",
+      "status": "da verificare",
+      "sourceUrl": "https://www.creativebloq.com/news/people-are-making-their-own-art-from-gta-vi-and-its-really-quite-beautiful",
+      "spoilerLevel": 0,
       "updatedAt": "2026-12-05"
     }
   ]
