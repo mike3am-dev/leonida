@@ -15,6 +15,7 @@
     "Mappa",
     "Attività",
     "Menu e foto",
+    "Modalità foto",
     "Impostazioni utili"
   ],
   "items": [
@@ -3238,8 +3239,8 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "Il tasto per girare l'obiettivo non lo scrive nessuna testata firmata (un sito senza firma dice R3)."
+      "updatedAt": "2026-12-05",
+      "nota": "Il tasto per girare l'obiettivo è R3 (TechWiser e Digital Nexus): vedi cmd-267."
     },
     {
       "id": "cmd-182",
@@ -3886,36 +3887,43 @@
     },
     {
       "id": "cmd-221",
-      "contesto": "Menu e foto",
+      "contesto": "Modalità foto",
       "tasto": "Options, poi □",
-      "azione": "Apri subito il Photo Studio (fotomodo) dal menu di pausa, già nel prologo.",
+      "azione": "Apri il Photo Studio dal menu di pausa (la voce con la macchina fotografica, tra Aiuto e Impostazioni), già nel prologo.",
       "nascosto": true,
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
       "moreSources": [
         "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode",
-        "https://beebom.com/gta-6-photo-mode/"
+        "https://beebom.com/gta-6-photo-mode/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "Fino a cinque luci, profondità di campo, filtri, nascondere il personaggio; ora e meteo no. Nei filmati alcune voci dicono «non disponibile»."
+      "updatedAt": "2026-12-05",
+      "nota": "Funziona anche in missione, in auto e sott'acqua; nei filmati in parte («Currently unavailable»). Cinque luci, 17 filtri; ora e meteo no. La scena resta ferma all'istante della pausa."
     },
     {
       "id": "cmd-222",
-      "contesto": "Menu e foto",
-      "tasto": "Photo Studio › Salva foto",
-      "azione": "Salvi lo scatto; oppure nascondi l'interfaccia e usi il tasto Crea della PS5.",
+      "contesto": "Modalità foto",
+      "tasto": "Tieni premuto ✕ (Save Photo)",
+      "azione": "Salvi la foto: va nella Galleria multimediale della PS5, non nel telefono del gioco. Resti nel Photo Studio per lo scatto dopo.",
       "nascosto": false,
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
-      "sourceUrl": "https://beebom.com/gta-6-photo-mode/",
-      "moreSources": [],
+      "sourceUrl": "https://insider-gaming.com/photo-studio-pictures-gta-6/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-26",
-      "nota": "Da provare."
+      "updatedAt": "2026-12-05",
+      "nota": "Tenere premuto: Insider Gaming, TechWiser e gtafits; due siti scrivono solo «premi ✕». In basso a sinistra compare «Saved to media gallery on PlayStation 5 console»."
     },
     {
       "id": "cmd-223",
@@ -4333,6 +4341,303 @@
       "example": false,
       "updatedAt": "2026-12-05",
       "nota": "Solo PowerPyx. Il giubbotto si compra all'Ammu-Nation (sezione Equipaggiamento) e una volta consumato va ricomprato."
+    },
+    {
+      "id": "cmd-254",
+      "contesto": "Modalità foto",
+      "tasto": "Levetta sinistra",
+      "azione": "Muovi la fotocamera avanti, indietro e di lato (resta sempre vicino al personaggio).",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-255",
+      "contesto": "Modalità foto",
+      "tasto": "Levetta destra",
+      "azione": "Giri l'inquadratura attorno al personaggio.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-256",
+      "contesto": "Modalità foto",
+      "tasto": "L2 / R2",
+      "azione": "Allontani e avvicini la fotocamera. Il gioco lo chiama zoom, ma lo zoom vero è Campo visivo nella scheda Camera.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "gtafits spiega che L2/R2 spostano la fotocamera, non cambiano l'obiettivo."
+    },
+    {
+      "id": "cmd-257",
+      "contesto": "Modalità foto",
+      "tasto": "L1 / R1",
+      "azione": "Cambi scheda: Camera, Effects, Lighting, Vehicle, Overlays.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-258",
+      "contesto": "Modalità foto",
+      "tasto": "△",
+      "azione": "Nascondi menu e tasti per guardare l'inquadratura pulita.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-259",
+      "contesto": "Modalità foto",
+      "tasto": "L3",
+      "azione": "Rimetti la fotocamera dov'era all'apertura.",
+      "nascosto": false,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "Il pulsante c'è nell'elenco a destra dello schermo secondo due siti; da provare."
+    },
+    {
+      "id": "cmd-260",
+      "contesto": "Modalità foto",
+      "tasto": "□ su una voce",
+      "azione": "Riporti al valore di partenza solo quella voce; nella scheda delle luci invece cancelli la luce selezionata.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "Grigio finché non cambi qualcosa."
+    },
+    {
+      "id": "cmd-261",
+      "contesto": "Modalità foto",
+      "tasto": "○",
+      "azione": "Torni indietro; dal pannello esci, dopo la domanda «Exit Photo Studio?»: quello che non hai salvato si perde.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-262",
+      "contesto": "Modalità foto",
+      "tasto": "Luci: con una luce scelta, levette",
+      "azione": "Le levette muovono la luce invece della fotocamera.",
+      "nascosto": false,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "TechRadar: le luci si spostano nella scena; il come è solo di gtafits."
+    },
+    {
+      "id": "cmd-263",
+      "contesto": "Modalità foto",
+      "tasto": "Luci: R1",
+      "azione": "Passi dal muovere la luce al muovere la fotocamera e ritorno, per vedere come cade la luce dall'inquadratura.",
+      "nascosto": false,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "Solo gtafits (dal video di whanowa)."
+    },
+    {
+      "id": "cmd-264",
+      "contesto": "Modalità foto",
+      "tasto": "Luci: R3",
+      "azione": "Metti la luce esattamente dove sta la fotocamera, puntata come lei.",
+      "nascosto": false,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "Solo gtafits."
+    },
+    {
+      "id": "cmd-265",
+      "contesto": "Modalità foto",
+      "tasto": "Luci: ○",
+      "azione": "Finisci di piazzare la luce e torni all'elenco.",
+      "nascosto": false,
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": "Solo gtafits."
+    },
+    {
+      "id": "cmd-266",
+      "contesto": "Modalità foto",
+      "tasto": "△, poi tasto Crea",
+      "azione": "Screenshot o video della PS5 senza menu, anche fuori dal salvataggio del gioco.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://beebom.com/gta-6-photo-mode/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-267",
+      "contesto": "Telefono e WAiNK",
+      "tasto": "Fotocamera del telefono: R3",
+      "azione": "Giri l'obiettivo: frontale per i selfie, posteriore per le foto.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-268",
+      "contesto": "Telefono e WAiNK",
+      "tasto": "Selfie: ↑ / ↓ e ← / →",
+      "azione": "Su e giù cambi la posa, sinistra e destra l'espressione. Con l'obiettivo posteriore sinistra e destra cambiano il filtro.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-269",
+      "contesto": "Telefono e WAiNK",
+      "tasto": "Selfie: L3",
+      "azione": "Cambi la posa del partner se è accanto a te.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
+    },
+    {
+      "id": "cmd-270",
+      "contesto": "Telefono e WAiNK",
+      "tasto": "Fotocamera del telefono: L1 / △",
+      "azione": "L1 accende o spegne il flash; △ apre la Galleria delle foto scattate.",
+      "nascosto": false,
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "spoilerLevel": 0,
+      "example": false,
+      "updatedAt": "2026-12-05",
+      "nota": ""
     }
   ]
 }

@@ -58,3 +58,16 @@
 .shot-school svg { width: 16px; height: 16px; color: var(--ink-3); }
 @media (max-width: 380px) { .flesson { grid-template-columns: 104px minmax(0, 1fr); } .flesson__img { width: 104px; height: 58px; } .fkeys { grid-template-columns: 1fr; } }
 .fsch .kicker { display: block; }
+.fgl__n { margin-left: auto; margin-right: 10px; font: italic 600 var(--fs-sm) var(--font-display); color: var(--ink-3); }
+.fdove { margin: 0 0 var(--s-4); display: grid; gap: 4px; font-size: var(--fs-sm); }
+.fdove dt { font-weight: 700; margin-top: 6px; } .fdove dd { margin: 0; color: var(--ink-2); line-height: 1.5; }
+.fluci { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; margin-bottom: var(--s-4); }
+.fluce { display: grid; gap: 3px; padding: 12px; border-radius: var(--radius); border: var(--hair) solid var(--rule); background: var(--paper); }
+.fluce b { font: 500 var(--fs-md) var(--font-display); } .fluce span { font-size: var(--fs-sm); color: var(--ink-2); } .fluce small { font-size: var(--fs-xs); color: var(--ink-3); }
+.frec { align-items: start; }
+.frec__i { min-height: 0; padding: 0; overflow: hidden; display: block; }
+.frec__i summary { display: grid; gap: 4px; align-content: end; min-height: 120px; padding: 12px; cursor: pointer; list-style: none; }
+.frec__i summary::-webkit-details-marker { display: none; }
+.frec__i[open] { grid-column: 1 / -1; }
+.frec__i ol { margin: 0; padding: 4px 16px 14px 32px; font-size: var(--fs-sm); line-height: 1.5; background: rgba(0, 0, 0, .25); }
+.frec__i li { margin: 6px 0; }

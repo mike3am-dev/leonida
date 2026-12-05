@@ -42,7 +42,7 @@ export async function loadAll() {
   db.dritte = raw.dritte || { gruppi: [], items: [] };
   db.scuolaFoto = raw['scuola-foto'] || { lezioni: [] };
   // foto.json (menu completo, ricette, profili) lo prepara la Caccia: facoltativo, se manca non si rompe niente
-  fetch('data/foto.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) db.foto = j; }).catch(() => {});
+  fetch('data/foto.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) { db.foto = j; if (location.hash.startsWith('#/foto')) document.dispatchEvent(new CustomEvent('leonida:rerender')); } }).catch(() => {});
   (db.dritte.items || []).forEach((d) => { d._type = 'dritta'; d.spoilerLevel = d.spoilerLevel ?? 0; });
   db.characters = raw.characters.items || [];
   db.radio = raw.radio.items || [];
