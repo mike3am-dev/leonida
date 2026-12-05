@@ -9,6 +9,7 @@ import * as cloud from '../store/cloud.js';
 import { esc } from '../ui/dom.js';
 import { summary } from './banda.js';
 import * as progress from '../store/progress.js';
+import * as soffiate from './soffiate.js';
 
 import { key } from '../store/prova.js';
 const KEY = key('leonida:avvisi');
@@ -34,6 +35,10 @@ export function diff(old, now) {
   const who = [...new Set(now.photos.filter((p) => p.at > (old.lastPhoto || '') && !p.mine).map((p) => p.nick))];
   const nPh = now.photos.filter((p) => p.at > (old.lastPhoto || '') && !p.mine).length;
   if (nPh) items.push({ kind: 'foto', text: nPh === 1 ? `<b>${esc(who[0])}</b> ha caricato una foto` : who.length === 1 ? `<b>${esc(who[0])}</b> ha caricato ${nPh} foto` : `${nPh} foto nuove da <b>${who.slice(0, 2).map(esc).join('</b> e <b>')}</b>${who.length > 2 ? ' e altri' : ''}`, href: '#/scatti' });
+  // soffiate nuove degli altri (3.1): una riga per le prime due, poi il conto
+  const sf = (now.soffiate || []).filter((s) => s.at > (old.lastSoffiata || ''));
+  for (const s of sf.slice(0, 2)) items.push({ kind: 'soffiata', text: `<b>${esc(s.nick)}</b> ha lasciato una soffiata${s.on ? ` su <b>${esc(s.on)}</b>` : ''}`, href: s.href });
+  if (sf.length > 2) items.push({ kind: 'soffiata', text: `e altre ${sf.length - 2} soffiate`, href: '#/banda?soffiate' });
   return items;
 }
 
@@ -41,13 +46,15 @@ export function diff(old, now) {
 export async function check(onReady) {
   if (!cloud.account() || progress.settings().banda === false || !on()) return;
   try {
-    const [rows, shots] = await Promise.all([cloud.call('banda'), cloud.call('scatti_lista').catch(() => [])]);
+    const [rows, shots, sfs] = await Promise.all([cloud.call('banda'), cloud.call('scatti_lista').catch(() => []), soffiate.load().catch(() => [])]);
     const list = (rows || []).map((r) => ({ nick: r.nick, me: r.sei_tu, s: summary(r.sei_tu ? progress.get() : r.progressi) })).sort((x, y) => y.s.pct - x.s.pct || y.s.tro - x.s.tro);
     const photos = (shots || []).map((p) => ({ at: p.creato, nick: p.nick, mine: !!p.mio }));
-    const now = { at: new Date().toISOString(), me: list.find((x) => x.me)?.nick || '', rank: Object.fromEntries(list.map((x, i) => [x.nick, i + 1])), photos };
-    const snap = { at: now.at, me: now.me, rank: now.rank, lastPhoto: photos.reduce((a, p) => (p.at > a ? p.at : a), '') };
+    const sfNow = (sfs || []).filter((s) => !s.mio).map((s) => ({ at: s.creato, nick: s.nick, on: soffiate.targetLabel(s), href: soffiate.targetRoute(s) }));
+    const now = { at: new Date().toISOString(), me: list.find((x) => x.me)?.nick || '', rank: Object.fromEntries(list.map((x, i) => [x.nick, i + 1])), photos, soffiate: sfNow };
+    const snap = { at: now.at, me: now.me, rank: now.rank, lastPhoto: photos.reduce((a, p) => (p.at > a ? p.at : a), ''), lastSoffiata: (sfs || []).reduce((a, s) => (s.creato > a ? s.creato : a), '') };
     const old = read();
     if (!old) { write(snap); return; }   // la prima volta si prende solo la fotografia
+    if (old.lastSoffiata === undefined) old.lastSoffiata = snap.lastSoffiata;   // chi aggiorna dalla 3.0: si parte da adesso
     const items = diff(old, now);
     pending = items.length ? { items, snap } : null;
     if (!items.length) write(snap);
@@ -60,7 +67,7 @@ export function seen() { if (!pending) return; write(pending.snap); shown = pend
 /** Uscito dalla Banda (o riquadro chiuso): gli avvisi già visti non si mostrano più */
 export function forget() { shown = null; }
 
-const ICON = { nuovo: 'n-banda', su: 'i-arrow', foto: 'i-photo' };
+const ICON = { nuovo: 'n-banda', su: 'i-arrow', foto: 'i-photo', soffiata: 'i-pen' };
 /** keep: nella pagina Banda si mostrano anche quelli appena segnati come visti */
 export function bannerHtml(keep = false) {
   const items = count() ? pending.items : keep && on() ? shown : null;

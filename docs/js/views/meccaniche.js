@@ -3,7 +3,10 @@ import { db, byId, TYPE_ROUTE } from '../data.js';
 import { esc, statusChip } from '../ui/dom.js';
 import { showSheet } from '../ui/sheet.js';
 import * as comandi from './comandi.js';
+import * as foto from './foto.js';
 import { sectionHead, backLink, vis, sectionOf, extrasHtml } from './shared.js';
+import * as soffiate from './soffiate.js';
+import * as nuovo from '../nuovo.js';
 
 const section = sectionOf('meccaniche');
 const GROUPS = [['Crimine', '🔫', 'Rubare, rapinare, sparare, scappare'], ['Personaggi', '👥', 'Jason, Lucia e come cambiano'], ['Mondo e vita', '🌴', 'Telefono, strade, animali, svaghi']];
@@ -30,7 +33,8 @@ function index(q) {
   return `${sectionHead(section, `${all.length} schede`)}
     <input class="input" type="search" placeholder="Cerca: furto, polizia, palestra…" value="${esc(q || '')}" data-mec-q aria-label="Cerca nelle meccaniche" style="margin-bottom:var(--s-3)">
     ${needle || !db.comandi?.items?.length ? '' : `<a class="cmd__link" href="#/comandi"><span class="cmd__pad" aria-hidden="true">🎮</span><span><b>Tutti i comandi</b><span>${comandi.count()} tasti, situazione per situazione</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`}
-    ${needle || !db.dritte?.items?.length ? '' : `<a class="cmd__link cmd__link--dri" href="#/dritte"><span class="cmd__pad" aria-hidden="true">💡</span><span><b>Se l'avessi saputo prima</b><span>${db.dritte.items.length} dritte che quasi tutti scoprono tardi</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`}
+    ${needle || !foto.count() ? '' : `<a class="cmd__link cmd__link--foto" href="#/foto"><span class="cmd__pad" aria-hidden="true">📸</span><span><b>Scuola di foto${nuovo.badge('scuola-foto')}</b><span>Luci, fuoco e colori della Modalità foto</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`}
+    ${needle || !db.dritte?.items?.length ? '' : `<a class="cmd__link cmd__link--dri" href="#/dritte"><span class="cmd__pad" aria-hidden="true">💡</span><span><b>Se l'avessi saputo prima${nuovo.badge('dritte')}</b><span>${db.dritte.items.length} dritte che quasi tutti scoprono tardi</span></span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`}
     ${body}
     ${actBlock}`;
 }
@@ -62,7 +66,7 @@ function detail(m) {
     ${m.tips?.length ? `<section class="mtips"><h3 class="fsec__t">Consigli</h3><ul>${m.tips.map((t) => `<li><span>${comandi.keysProse(t)}</span></li>`).join('')}</ul></section>` : ''}
     ${extrasHtml(m)}
     ${rel.length ? `<section class="fsec"><h3 class="fsec__t">Ne parla anche</h3><div class="chips">${rel.map(link).join('')}</div></section>` : ''}
-    <div class="actions"><button class="btn btn--ghost" type="button" data-action="note"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto</button></div>`;
+    ${soffiate.block(m)}`;
 }
 
 export function render(params, query = {}) {
@@ -79,7 +83,8 @@ function actSheet(a) {
     ${a.steps?.length ? `<section class="fsec"><h3 class="fsec__t">Come si fa</h3><ol class="steps">${a.steps.map((x) => `<li>${esc(x)}</li>`).join('')}</ol></section>` : ''}
     ${a.requirements?.length ? `<section class="fsec"><h3 class="fsec__t">Per il 100% e i trofei</h3><ul class="flist flist--tips">${a.requirements.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>` : ''}
     ${a.rewards?.length ? `<section class="fsec"><h3 class="fsec__t">Ricompense</h3><ul class="flist">${a.rewards.map((x) => `<li>${esc(typeof x === 'string' ? x : x.label || '')}</li>`).join('')}</ul></section>` : ''}
-    ${extrasHtml(a)}`;
+    ${extrasHtml(a)}
+    ${soffiate.block(a)}`;
   body.addEventListener('click', (e) => { if (e.target.closest('a')) setTimeout(() => document.querySelector('.sheet-backdrop')?.click(), 0); });
   showSheet({ title: a.name, body });
 }

@@ -73,6 +73,7 @@ export function galleryBlock() {
     <div class="shots-head"><svg aria-hidden="true"><use href="#n-scatti"/></svg><div><h2>Scatti</h2><p class="small muted">Le foto migliori della banda${list.length ? ` · ${list.length}` : ''}</p></div></div>
     <label class="btn btn--accent btn--block shot-up"><svg aria-hidden="true"><use href="#i-photo"/></svg>Carica uno scatto<input type="file" accept="image/*" data-shot-file hidden></label>
     <p class="small muted">Dalla PS5: tieni premuto il tasto Create per salvare la foto, poi aprila sul telefono con l'app PlayStation e salvala nelle Foto.</p>
+    <a class="shot-school" href="#/foto"><span aria-hidden="true">📸</span><span><b>Impara a scattare</b> · luci, fuoco e colori della Modalità foto</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     ${error ? `<p class="callout callout--warn small">${esc(error)}</p>` : ''}
     ${!cache && !error ? '<p class="muted">Carico gli scatti…</p>' : ''}
     ${list.length ? `<div class="shots">${list.map(tile).join('')}</div>` : (cache ? '<p class="muted">Ancora nessuno scatto. Il primo è tuo.</p>' : '')}

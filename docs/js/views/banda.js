@@ -14,6 +14,7 @@ import * as spoiler from '../spoiler.js';
 import { galleryBlock } from './scatti.js';
 import * as criminale from './criminale.js';
 import * as edizione from '../edizione.js';
+import * as soffiate from './soffiate.js';
 
 const section = sectionOf('banda');
 let cache = null, loading = false, error = '';
@@ -76,6 +77,7 @@ export function render() {
     ${!cache && !error ? '<p class="muted">Carico la banda…</p>' : ''}
     ${rows.length ? `<div class="banda">${list}</div>` : (cache ? '<p class="muted">Per ora ci sei solo tu. Passa il link della guida agli amici.</p>' : '')}
     <div class="btn-row"><button class="btn btn--ghost" type="button" data-banda-reload>Aggiorna</button></div>
+    ${soffiate.feed()}
     ${galleryBlock()}`;
   return { left, right: '', show: 'left', accent: section.accent, title: 'La banda' };
 }

@@ -14,6 +14,7 @@ import { score } from './punteggio.js';
 import * as avvisi from './avvisi.js';
 import * as promemoria from './promemoria.js';
 import { pctLabel } from './shared.js';
+import * as nuovo from '../nuovo.js';
 
 const section = sectionOf('home');
 const HERO = 'assets/img/sfondi/keyart.jpg';
@@ -62,6 +63,7 @@ export function render() {
 
   const left = `
     ${promemoria.todoHtml()}
+    ${nuovo.bannerHtml()}
     ${avvisi.bannerHtml()}
     ${avvisi.count() || promemoria.todoHtml() ? '' : promemoria.bannerHtml()}
     ${storyHero(st)}

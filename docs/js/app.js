@@ -35,6 +35,9 @@ import * as benvenuto from './views/benvenuto.js';
 import { morph, remember } from './ui/morph.js';
 import * as comandi from './views/comandi.js';
 import * as dritte from './views/dritte.js';
+import * as foto from './views/foto.js';
+import * as soffiate from './views/soffiate.js';
+import * as nuovo from './nuovo.js';
 import * as profilo from './views/profilo.js';
 import * as playlistView from './views/playlist.js';
 import * as radioDeck from './views/radio.js';
@@ -62,10 +65,10 @@ function navHtml(activePath, forRail) {
   const tabs = items.map((s) => {
     // Fila del Duo: «Come si gioca» è la voce «Guida», che apre la pagina a tasselli e resta accesa nelle sezioni senza una voce loro
     const guida = s.id === 'meccaniche';
-    const active = guida ? ['/game', '/meccaniche', '/comandi', '/dritte', '/mondo', '/diario', '/trucchi', '/altro'].some((x) => activePath === x || activePath.startsWith(x + '/')) : s.id === 'progressi' ? progressi.isProgressPath(activePath) : activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
+    const active = guida ? ['/game', '/meccaniche', '/comandi', '/dritte', '/foto', '/mondo', '/diario', '/trucchi', '/altro'].some((x) => activePath === x || activePath.startsWith(x + '/')) : s.id === 'progressi' ? progressi.isProgressPath(activePath) : activePath === s.path || (s.path !== '/' && activePath.startsWith(s.path));
     const label = guida ? 'Guida' : s.title;
     const home = s.path === '/';
-    return `<a class="tab ${home ? 'tab--home' : ''} ${s.disabled ? 'is-disabled' : ''}" href="#${guida ? '/game' : s.path}" ${active ? 'aria-current="page"' : ''} ${s.disabled ? 'aria-disabled="true"' : ''}>
+    return `<a class="tab ${home ? 'tab--home' : ''} ${s.disabled ? 'is-disabled' : ''} ${nuovo.tabHas(guida ? '/game' : s.path) ? 'has-new' : ''}" href="#${guida ? '/game' : s.path}" ${active ? 'aria-current="page"' : ''} ${s.disabled ? 'aria-disabled="true"' : ''}>
       <svg aria-hidden="true"><use href="#n-${s.id}"/></svg><span>${esc(label)}</span></a>`;
   });
   if (!forRail) {
@@ -74,7 +77,7 @@ function navHtml(activePath, forRail) {
     const four = [['/', 'home', 'Gioca', activePath === '/'], ['/game', 'meccaniche', 'Guida', game.isGamePath(activePath) && !progressi.isProgressPath(activePath, true)],
       ['/progressi', 'progressi', 'Progressi', progressi.isProgressPath(activePath, true)],
       ['/banda', 'banda', 'Banda', activePath.startsWith('/banda') || activePath.startsWith('/scatti')], ['/news', 'news', 'Novità', activePath.startsWith('/news')]];
-    return four.map(([path, icon, label, on]) => `<a class="tab tab--four ${path === '/' ? 'tab--home' : ''}" href="#${path}" ${on ? 'aria-current="page"' : ''}><span class="tab__pill"><svg aria-hidden="true"><use href="#n-${icon}"/></svg></span><span>${label}</span></a>`).join('');
+    return four.map(([path, icon, label, on]) => `<a class="tab tab--four ${path === '/' ? 'tab--home' : ''} ${nuovo.tabHas(path) ? 'has-new' : ''}" href="#${path}" ${on ? 'aria-current="page"' : ''}><span class="tab__pill"><svg aria-hidden="true"><use href="#n-${icon}"/></svg></span><span>${label}</span></a>`).join('');
   }
   return tabs.join('');
 }
@@ -98,8 +101,9 @@ const views = {
   '/trucchi': () => meccaniche.renderTrucchi(),
   '/comandi': (p, q) => comandi.render(p, q),
   '/dritte': (p, q) => dritte.render(p, q),
+  '/foto/:id?': (p, q) => foto.render(p, q),
   '/game': () => game.render(),
-  '/banda': () => conAvvisi(banda.render()),
+  '/banda': (p, q = {}) => { if ('soffiate' in q) setTimeout(() => document.getElementById('soffiate')?.scrollIntoView({ block: 'start' }), 400); return conAvvisi(banda.render()); },
   '/scatti': () => { setTimeout(() => document.getElementById('scatti')?.scrollIntoView({ block: 'start' }), 120); return conAvvisi(banda.render()); },
   '/mappa/:id?/:poi?': atlante.render,
   '/veicoli/:id?': veicoli.render,
@@ -178,6 +182,7 @@ function render(match, { dir, refresh } = {}) {
   // Il pallino porta alla Banda: lì si vedono gli avvisi (prima si cancellavano senza mostrarli, Mike 28/11) e diventano «visti»;
   // restano sulla pagina finché non vai altrove o li chiudi
   if (match.path === '/banda' || match.path === '/scatti') avvisi.seen(); else avvisi.forget();
+  nuovo.visit(match.path);
   if (match.path === '/collezionabili') { router.go((match.query?.apri && progressi.routeForItem(match.query.apri)) || progressi.routeForCategory(match.query?.cat), { replace: true }); return; }
   if (!refresh) { trackPos(); closeSheet(); }
   currentRender = () => render(router.parse() || match, { refresh: true });
@@ -314,6 +319,9 @@ function bindGlobal() {
   meccaniche.bind(root, rerender);
   comandi.bind(root);
   dritte.bind(root);
+  foto.bind(root);
+  soffiate.bind();
+  nuovo.bind(root, rerender);
   benvenuto.bind(root);
   playlistView.bind(root, rerender);
   radioDeck.bind(root);
@@ -416,7 +424,7 @@ async function checkUpdate() {
     return;
   }
   if (prova.PROVA) { await progress.importState(prova.state(progress.get())); document.documentElement.dataset.prova = '1'; }   // ?prova: giocatore finto, niente di vero viene toccato
-  progressi.migrate(); veicoli.migrate();
+  progressi.migrate(); veicoli.migrate(); nuovo.init();
   document.addEventListener('leonida:migra', () => { progressi.migrate(); veicoli.migrate(); });   // dopo aver ripristinato una copia vecchia
   buildIndex();
   bindGlobal();

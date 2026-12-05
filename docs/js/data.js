@@ -2,7 +2,7 @@
  * Carica i JSON dei contenuti e li mette in relazione.
  * L'interfaccia legge da qui e basta: nessun contenuto vive nel codice.
  */
-const FILES = ['meta', 'missions', 'districts', 'collectibles', 'activities', 'characters', 'radio', 'brands', 'tips', 'vehicles', 'weapons', 'news', 'trophies', 'luoghi', 'teorie', 'meccaniche', 'progressi', 'promemoria', 'comandi', 'recap', 'dritte'];
+const FILES = ['meta', 'missions', 'districts', 'collectibles', 'activities', 'characters', 'radio', 'brands', 'tips', 'vehicles', 'weapons', 'news', 'trophies', 'luoghi', 'teorie', 'meccaniche', 'progressi', 'promemoria', 'comandi', 'recap', 'dritte', 'scuola-foto'];
 
 export const db = {
   meta: null,
@@ -40,6 +40,9 @@ export async function loadAll() {
   db.comandi = raw.comandi || { contesti: [], items: [] };
   db.recap = raw.recap?.items || {};
   db.dritte = raw.dritte || { gruppi: [], items: [] };
+  db.scuolaFoto = raw['scuola-foto'] || { lezioni: [] };
+  // foto.json (menu completo, ricette, profili) lo prepara la Caccia: facoltativo, se manca non si rompe niente
+  fetch('data/foto.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j) db.foto = j; }).catch(() => {});
   (db.dritte.items || []).forEach((d) => { d._type = 'dritta'; d.spoilerLevel = d.spoilerLevel ?? 0; });
   db.characters = raw.characters.items || [];
   db.radio = raw.radio.items || [];

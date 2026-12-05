@@ -18,8 +18,8 @@ export const photo = (path) => `assets/img/sfondi/${FOTO[(Number(String(path).ma
 
 if (PROVA) { try {   // prima di tutto: si entra come utente finto, e avvisi e promemoria ripartono da capo
   localStorage.setItem(key('leonida:account'), JSON.stringify({ email: 'prova@leonida.test', localAt: ago(0), pushedAt: ago(0) }));
-  localStorage.removeItem(key('leonida:progress:v1')); localStorage.removeItem(key('leonida:promemoria')); localStorage.removeItem(key('leonida:admin'));
-  localStorage.setItem(key('leonida:avvisi'), JSON.stringify({ at: ago(72), me: 'Mike', rank: { Mike: 1, Dada: 2, Lollo: 3, Salvo: 4 }, lastPhoto: ago(72) }));
+  localStorage.removeItem(key('leonida:progress:v1')); localStorage.removeItem(key('leonida:promemoria')); localStorage.removeItem(key('leonida:admin')); localStorage.removeItem(key('leonida:nuovo:visti')); localStorage.removeItem(key('leonida:nuovo:chiuso'));
+  localStorage.setItem(key('leonida:avvisi'), JSON.stringify({ at: ago(72), me: 'Mike', rank: { Mike: 1, Dada: 2, Lollo: 3, Salvo: 4 }, lastPhoto: ago(72), lastSoffiata: ago(72) }));
 } catch {} }
 
 const main = () => (db.missions || []), side = () => (db.sideMissions || []);
@@ -68,6 +68,15 @@ const shots = () => [
   { id: 'p3', nick: 'Salvo', percorso: 'prova/3.jpg', didascalia: 'Non guardare se non ci sei arrivato', zona: 'Vice City', spoiler: 9, creato: ago(26), mio: false, likes: 0, piace: false, commenti: 1 },
   { id: 'p4', nick: 'Mike', percorso: 'prova/4.jpg', didascalia: 'La mia prima notte a Vice Beach', zona: 'Vice Beach', spoiler: 2, creato: ago(90), mio: true, likes: 2, piace: false, commenti: 0 }];
 
+/** Soffiate finte (3.1): una su una missione già fatta, una che «rivela», una di un capitolo avanti, una su un'attività */
+let sfMine = [];
+const sfs = () => { const pro = main().filter((x) => x.actId === 'act-0').length, done = main()[pro + 4], far = main().find((x) => x.actId === 'act-3');
+  return [...sfMine,
+    { id: 's1', nick: 'Lollo', oggetto: 'act-minigolf-zoo', testo: 'Il minigolf dei dinosauri si gioca davvero! Non è solo scenografia: entri dal cancello e parte la partita.', spoiler: 0, rivela: false, creato: ago(3), mio: false, utili: 2, utile: false, utili_settimana: 2 },
+    done && { id: 's2', nick: 'Dada', oggetto: done.id, testo: 'Prima di partire passa dal negozio sul molo: dopo questa missione chiude per un bel po’.', spoiler: 1, rivela: false, creato: ago(30), mio: false, utili: 5, utile: true, utili_settimana: 5 },
+    done && { id: 's3', nick: 'Salvo', oggetto: done.id, testo: 'Occhio a chi ti aspetta al ritorno: non è chi pensi.', spoiler: 1, rivela: true, creato: ago(20), mio: false, utili: 1, utile: false, utili_settimana: 1 },
+    far && { id: 's4', nick: 'Dada', oggetto: far.id, testo: 'Qui conviene arrivare con il fucile di precisione già comprato.', spoiler: 3, rivela: false, creato: ago(50), mio: false, utili: 3, utile: false, utili_settimana: 3 }].filter(Boolean); };
+
 /** Le risposte finte al posto di Supabase */
 export async function rpc(fn, args) {
   await new Promise((r) => setTimeout(r, 150));
@@ -76,6 +85,8 @@ export async function rpc(fn, args) {
   if (fn === 'scatto_commenti') return [{ id: 'c1', nick: 'Lollo', testo: 'Che luce!', creato: ago(4), mio: false }, { id: 'c2', nick: 'Mike', testo: 'Dove l’hai fatta?', creato: ago(3), mio: true }];
   if (fn === 'scatto_piace') return true;
   if (fn === 'scatto_nuovo') return 'p-nuova';
+  if (fn === 'soffiate_lista') return sfs();
+  if (fn === 'soffiata_nuova') { sfMine = [{ id: 'm' + Date.now(), nick: 'Mike', oggetto: args.p_oggetto, testo: args.p_testo, spoiler: args.p_spoiler, rivela: args.p_rivela, creato: new Date().toISOString(), mio: true, utili: 0, utile: false, utili_settimana: 0 }, ...sfMine]; return 'nuova'; }
   if (fn === 'leonida_admin_ok') return args?.p_codice === 'provaprova';   // nel link di prova il codice admin è «provaprova»
   return null;   // salvataggi, modifiche, cancellazioni: in prova non succede niente
 }

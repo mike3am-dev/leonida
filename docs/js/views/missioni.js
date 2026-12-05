@@ -9,6 +9,7 @@ import { esc, statusChip, protagonistChip, pad2 } from '../ui/dom.js';
 import { sectionHead, backLink, row, acc, hero, vis, sectionOf, missionActLabel, extrasHtml, face } from './shared.js';
 import * as spoiler from '../spoiler.js';
 import { openMissionDone } from './diario.js';
+import * as soffiate from './soffiate.js';
 
 const section = sectionOf('missioni');
 
@@ -288,11 +289,11 @@ function detail(m) {
     <div class="prose">${summary}</div>
     ${extrasHtml(m)}
     ${notebook(m)}
+    ${soffiate.block(m)}
     ${state === 'in-corso' ? `<div class="actions mission-actions">
       <button class="btn btn--solid btn--big" type="button" data-mission="${esc(m.id)}" data-set="completata"><svg aria-hidden="true"><use href="#i-check"/></svg>Missione compiuta</button>
-      <button class="btn btn--ghost" type="button" data-action="note" data-mission-ctx="${esc(m.id)}"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto</button>
     </div>
-    <p class="small muted"><button type="button" class="linkbtn" data-mission="${esc(m.id)}" data-set="">Non la sto giocando</button></p>` : state === 'completata' ? `<div class="actions"><button class="btn btn--ghost" type="button" data-action="note" data-mission-ctx="${esc(m.id)}"><svg aria-hidden="true"><use href="#i-pen"/></svg>Appunto</button></div>` : ''}
+    <p class="small muted"><button type="button" class="linkbtn" data-mission="${esc(m.id)}" data-set="">Non la sto giocando</button></p>` : ''}
     ${(() => { const a = db.acts.find((x) => x.id === m.actId); return a ? chapterMissables(a, st, progress.settings().spoilerShield, false, { title: a.number === 0 ? 'Da non perdere nel Prologo' : `Da non perdere nel capitolo ${a.number}`, skipMission: m.id }) : ''; })()}
     ${m.secrets?.length ? `<div class="block"><span class="kicker">Segreti</span><div class="prose">${state === 'completata' ? list(m.secrets) : spoiler.ink(list(m.secrets))}</div></div>` : ''}
     ${reqs.length || unlNames.length ? `<p class="small muted mission-links">${reqs.length ? `Dopo: ${reqs.map((p) => `<a href="#/missioni/${esc(p.id)}">${esc(spoiler.missionName(p, 'una missione precedente'))}</a>`).join(', ')}.` : ''} ${unlNames.length ? `Sblocca: ${unlNames.map(esc).join(', ')}.` : ''}</p>` : ''}

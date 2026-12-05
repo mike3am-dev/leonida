@@ -11,6 +11,7 @@ import { db } from '../data.js';
 import * as progress from '../store/progress.js';
 import { esc } from '../ui/dom.js';
 import { SECTIONS, stats, vis, isMet, sectionHead } from './shared.js';
+import * as nuovo from '../nuovo.js';
 
 /** Le sezioni che stanno dentro «Game» (tutto tranne Home, La banda e News) */
 /** Missioni, Veicoli e Armi sui telefoni stanno in Progressi, come nel gioco (25/11) */
@@ -40,7 +41,7 @@ export function render() {
   const secs = GAME_IDS.map((id) => SECTIONS.find((s) => s.id === id)).filter(Boolean);
   const tile = (s) => `<a class="gtile" href="#${s.path}" style="--h:${s.hue}">
       <span class="gtile__icon" aria-hidden="true"><svg><use href="#n-${s.id}"/></svg></span>
-      <span class="gtile__text"><span class="gtile__name">${esc(s.title)}</span><span class="gtile__num">${esc(n[s.id] || s.tagline || '')}</span></span></a>`;
+      <span class="gtile__text"><span class="gtile__name">${esc(s.title)}${nuovo.tabHas(s.path) ? nuovo.badge(nuovo.unseen().find((n) => (n.tabs || []).includes(s.path))?.id) : ''}</span><span class="gtile__num">${esc(n[s.id] || s.tagline || '')}</span></span></a>`;
   const left = `${sectionHead({ id: 'meccaniche', title: 'Guida', tagline: 'Quello che il gioco non ti spiega', hue: 172, bg: 'oceandrive.jpg' }, `${secs.length} sezioni`)}
     <div class="ggrid">${secs.map(tile).join('')}</div>
     <div class="glinks"><a class="btn btn--ghost" href="#/trucchi">Trucchi</a><a class="btn btn--ghost" href="#/ricerca"><svg aria-hidden="true"><use href="#i-search"/></svg>Cerca nella guida</a></div>`;

@@ -950,5 +950,46 @@
         "Dati ESEMPIO chiaramente marcati per vedere il design popolato."
       ]
     }
+  ],
+  "nuovoVersione": "3.1",
+  "nuovo": [
+    {
+      "id": "soffiate",
+      "title": "Soffiate della banda",
+      "text": "Lascia un consiglio alla banda su una missione o un'attività",
+      "href": "#/banda?soffiate",
+      "tabs": [
+        "/banda"
+      ],
+      "paths": [
+        "/banda"
+      ]
+    },
+    {
+      "id": "scuola-foto",
+      "title": "Scuola di foto",
+      "text": "Luci, fuoco e colori della Modalità foto",
+      "href": "#/foto",
+      "tabs": [
+        "/game",
+        "/meccaniche"
+      ],
+      "paths": [
+        "/foto"
+      ]
+    },
+    {
+      "id": "dritte",
+      "title": "Se l'avessi saputo prima",
+      "text": "Le dritte che quasi tutti scoprono tardi",
+      "href": "#/dritte",
+      "tabs": [
+        "/game",
+        "/meccaniche"
+      ],
+      "paths": [
+        "/dritte"
+      ]
+    }
   ]
 }
