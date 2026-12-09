@@ -1,0 +1,1492 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-05",
+  "note": "Scuola di foto (3.1): completa la lezione di Dada sulla Modalità foto (nel gioco il menu si chiama per ora «Photo Studio»: nome italiano da confermare con una schermata di Mike). Sezioni: menu (voce per voce), luci (le 6 preimpostazioni), sbloccabili, dove (come si entra, dove finiscono le foto, come passarle sul telefono), ricette, profili. I tasti stanno in comandi.json, contesto «Modalità foto». Formato da sistemare dalla chat Grafica. 5/12 (chat Grafica, Mike): solo profili dedicati a GTA VI, cinque; ricette divise per «gruppo».",
+  "menu": [
+    {
+      "id": "foto-menu-schede",
+      "scheda": "Tutte",
+      "voce": "Le cinque schede",
+      "nameEn": "Camera · Effects · Lighting · Vehicle · Overlays",
+      "cosaFa": "Il pannello a sinistra ha cinque schede, che si scorrono con L1 e R1: fotocamera, ritocco dell'immagine, luci, veicolo e rifiniture (filtri). Non c'è una scheda per pose o espressioni.",
+      "valori": "5 schede, in quest'ordine",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Le icone in alto: fotocamera (Camera), regolazioni (Effects), luce (Lighting), auto (Vehicle), filtri e cornice scura (Overlays). La «scheda personaggi/pose» non esiste: l'unica voce sul personaggio è Character (mostra/nascondi) nella scheda Camera. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-velocita",
+      "scheda": "Camera",
+      "voce": "Speed",
+      "nameEn": "Speed",
+      "cosaFa": "Quanto veloce si muove la fotocamera.",
+      "valori": "in percentuale; si parte da 100% (anche al massimo resta lenta)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://xboxplay.games/gta-6/gta-6-how-to-use-photo-mode-camera-take-selfies-77400"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-griglia",
+      "scheda": "Camera",
+      "voce": "Grid",
+      "nameEn": "Grid",
+      "cosaFa": "Mostra le linee della regola dei terzi per comporre lo scatto.",
+      "valori": "acceso / spento (si parte spento)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://xboxplay.games/gta-6/gta-6-how-to-use-photo-mode-camera-take-selfies-77400",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-rotazione",
+      "scheda": "Camera",
+      "voce": "Roll",
+      "nameEn": "Roll",
+      "cosaFa": "Inclina l'inquadratura (taglio storto, «olandese»).",
+      "valori": "in gradi; si parte da 0°, fino a 90° da una parte e dall'altra",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Il limite di 90° lo scrive solo gtafits (da un video). Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-formato",
+      "scheda": "Camera",
+      "voce": "Aspect Ratio",
+      "nameEn": "Aspect Ratio",
+      "cosaFa": "Forma della foto.",
+      "valori": "8 formati: 16:9 (di partenza), 1.85:1, 2:1, 2.35:1 (cinema), 4:3, 1:1 (quadrata), 4:5 (Instagram), 9:16 (storie e reel)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Che siano 8 lo dicono in cinque; l'elenco dei formati è solo di gtafits. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-campo-visivo",
+      "scheda": "Camera",
+      "voce": "Campo visivo",
+      "nameEn": "Field of View",
+      "cosaFa": "Lo zoom vero dell'obiettivo: più basso stringe, più alto allarga. Dopo averlo cambiato spesso va ritoccata la messa a fuoco.",
+      "valori": "in gradi; all'apertura si leggono valori tra 46,4° e 52,4°; il massimo dichiarato varia (48,5° per Sportskeeda e GameRant, 49,6° per un elenco su Reddit)",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1»). Le fonti non concordano sull'intervallo: va letto nel gioco."
+    },
+    {
+      "id": "foto-menu-profondita",
+      "scheda": "Camera",
+      "voce": "Depth of Field",
+      "nameEn": "Depth of Field",
+      "cosaFa": "Sfoca quello che è fuori dalla zona a fuoco (effetto bokeh). Se lo spegni spariscono anche Apertura e Distanza di messa a fuoco.",
+      "valori": "acceso / spento (si parte acceso)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Il nome italiano non compare nella lezione di Dada. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-apertura",
+      "scheda": "Camera",
+      "voce": "Apertura",
+      "nameEn": "Aperture",
+      "cosaFa": "Quanto sfocato è lo sfondo: numero f più basso = sfondo più sfocato.",
+      "valori": "numero f; all'apertura f/11,2 o f/19,1; un elenco su Reddit dà da f/1,3 a f/18 (non torna con f/19,1 visto da due siti)",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1»). Intervallo da leggere nel gioco."
+    },
+    {
+      "id": "foto-menu-distanza-fuoco",
+      "scheda": "Camera",
+      "voce": "Distanza di messa a fuoco",
+      "nameEn": "Focus Distance",
+      "cosaFa": "A che distanza dalla fotocamera sta il punto più nitido.",
+      "valori": "in metri; all'apertura circa 1,1 m; un elenco su Reddit dà da 0,44 a 19,78 m",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1»)."
+    },
+    {
+      "id": "foto-menu-guida-fuoco",
+      "scheda": "Camera",
+      "voce": "Guida messa a fuoco",
+      "nameEn": "Focus Guide",
+      "cosaFa": "Colora la scena (una specie di ologramma) per mostrare cosa è a fuoco e cosa no mentre regoli Apertura e Distanza.",
+      "valori": "acceso / spento (si parte spento)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1») (forma esatta da controllare sulla schermata)."
+    },
+    {
+      "id": "foto-menu-personaggio",
+      "scheda": "Camera",
+      "voce": "Character",
+      "nameEn": "Character",
+      "cosaFa": "Mostra o nasconde Jason o Lucia, per foto di soli luoghi o oggetti.",
+      "valori": "acceso / spento (si parte acceso)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://beebom.com/gta-6-photo-mode/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-esposizione",
+      "scheda": "Effects",
+      "voce": "Exposure",
+      "nameEn": "Exposure",
+      "cosaFa": "Luminosità generale.",
+      "valori": "si parte da 0, verso il meno o il più (es. +22)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-contrasto",
+      "scheda": "Effects",
+      "voce": "Contrast",
+      "nameEn": "Contrast",
+      "cosaFa": "Differenza tra chiari e scuri.",
+      "valori": "si parte da 0, meno o più",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-alteluci",
+      "scheda": "Effects",
+      "voce": "Highlights",
+      "nameEn": "Highlights",
+      "cosaFa": "Luminosità delle parti più chiare (abbassale col cielo bruciato).",
+      "valori": "si parte da 0, meno o più (es. −32)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-ombre",
+      "scheda": "Effects",
+      "voce": "Shadows",
+      "nameEn": "Shadows",
+      "cosaFa": "Luminosità delle parti più scure.",
+      "valori": "in percentuale, si parte da 50%",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-saturazione",
+      "scheda": "Effects",
+      "voce": "Saturation",
+      "nameEn": "Saturation",
+      "cosaFa": "Intensità dei colori: a 0% la foto è in bianco e nero.",
+      "valori": "in percentuale, si parte da 50%",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-nitidezza",
+      "scheda": "Effects",
+      "voce": "Sharpness",
+      "nameEn": "Sharpness",
+      "cosaFa": "Definizione dei contorni; troppa dà bordi duri e texture che sfarfallano.",
+      "valori": "in percentuale, si parte da 0% (consigliato 15–25%)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-grana",
+      "scheda": "Effects",
+      "voce": "Grain",
+      "nameEn": "Grain",
+      "cosaFa": "Grana da pellicola.",
+      "valori": "in percentuale, si parte da 0% (consigliato 10–20%)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-temperatura",
+      "scheda": "Effects",
+      "voce": "Temperature",
+      "nameEn": "Temperature",
+      "cosaFa": "Toni caldi (arancio) o freddi (blu).",
+      "valori": "si parte da 0, verso il freddo o il caldo",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-tinta",
+      "scheda": "Effects",
+      "voce": "Tint",
+      "nameEn": "Tint",
+      "cosaFa": "Bilanciamento dei colori: a sinistra verde, a destra magenta.",
+      "valori": "si parte da 0",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://xboxplay.games/gta-6/gta-6-how-to-use-photo-mode-camera-take-selfies-77400",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Forse è il «bilanciamento» della lezione di Dada: da controllare. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-gamma",
+      "scheda": "Effects",
+      "voce": "Gamma",
+      "nameEn": "Gamma",
+      "cosaFa": "Luminosità dei mezzitoni; se la cambi dopo, ritocca Highlights e Shadows.",
+      "valori": "in percentuale, si parte da 50%",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-riflessi",
+      "scheda": "Effects",
+      "voce": "Lens Flare",
+      "nameEn": "Lens Flare",
+      "cosaFa": "Quanto si vedono i riflessi dell'obiettivo (solo puntando verso il sole o una luce).",
+      "valori": "intensità (cursore)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://xboxplay.games/gta-6/gta-6-how-to-use-photo-mode-camera-take-selfies-77400",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-bagliore",
+      "scheda": "Effects",
+      "voce": "Bloom",
+      "nameEn": "Bloom",
+      "cosaFa": "Quanto le zone chiare «sbavano» luce sul resto.",
+      "valori": "intensità (cursore)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://xboxplay.games/gta-6/gta-6-how-to-use-photo-mode-camera-take-selfies-77400",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-aberrazione",
+      "scheda": "Effects",
+      "voce": "Chromatic Aberration",
+      "nameEn": "Chromatic Aberration",
+      "cosaFa": "Separa i colori verso i bordi dell'immagine: va usata poco.",
+      "valori": "intensità (cursore)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://xboxplay.games/gta-6/gta-6-how-to-use-photo-mode-camera-take-selfies-77400",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-luci-slot",
+      "scheda": "Lighting",
+      "voce": "Slot delle luci",
+      "nameEn": "Empty Slot",
+      "cosaFa": "La scheda è una colonna di caselle «Empty Slot»: sceglierne una aggiunge una luce alla scena, poi scegli la preimpostazione e la regoli. Le modifiche si vedono subito.",
+      "valori": "5 caselle per le fonti (TechRadar, Beebom, Sportskeeda, GameRant, TechWiser); la lezione di Dada parla di 6: forse le 6 preimpostazioni",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://beebom.com/gta-6-photo-mode/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Conflitto: tutte le guide dicono 5 luci, Dada 6. Le preimpostazioni sono 6: è probabile che il 6 venga da lì, ma va guardato nel gioco (una schermata della colonna basta). Nella scheda luci □ diventa «Delete Light» (cancella la luce)."
+    },
+    {
+      "id": "foto-menu-luce-preset",
+      "scheda": "Lighting",
+      "voce": "Preimpostazione",
+      "nameEn": "Preset",
+      "cosaFa": "Dà forma e valori di partenza alla luce; poi si ritocca.",
+      "valori": "6: Stage Light, Reflector, Camera Flash, Ring Light, Softbox, Bulb (vedi «luci»)",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Elenco completo solo da gtafits (da un video tutorial su PS5 Pro) e ripreso da altre guide; Gfinity nomina riflettori, luci da palco e ring light, Outputlag la Ring Light. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-luce-accesa",
+      "scheda": "Lighting",
+      "voce": "On / Off",
+      "nameEn": "On / Off",
+      "cosaFa": "Accende o spegne la luce per confrontare lo scatto con e senza.",
+      "valori": "acceso / spento",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Solo gtafits. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-luce-intensita",
+      "scheda": "Lighting",
+      "voce": "Intensity",
+      "nameEn": "Intensity",
+      "cosaFa": "Quanto è forte la luce.",
+      "valori": "cursore",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world",
+      "moreSources": [
+        "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+        "https://beebom.com/gta-6-photo-mode/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-luce-fascio-interno",
+      "scheda": "Lighting",
+      "voce": "Inner Beam Angle",
+      "nameEn": "Inner Beam Angle",
+      "cosaFa": "Allarga o stringe il cuore luminoso del fascio (sullo schermo: cerchio a puntini).",
+      "valori": "angolo",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "TechRadar parla di «beam angle», il doppio angolo interno/esterno è solo di gtafits. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-luce-fascio-esterno",
+      "scheda": "Lighting",
+      "voce": "Outer Beam Angle",
+      "nameEn": "Outer Beam Angle",
+      "cosaFa": "Il bordo del fascio (sullo schermo: cerchio pieno). Vicino all'angolo interno = faro dal bordo netto; se lo stringi si stringe anche l'interno.",
+      "valori": "angolo",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-luce-modalita",
+      "scheda": "Lighting",
+      "voce": "Modalità",
+      "nameEn": "Mode",
+      "cosaFa": "Cosa illumina la luce.",
+      "valori": "Mondo (tutto) · Personaggi (solo le persone) · Scenario (solo l'ambiente)",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nomi italiani dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1»); la spiegazione (tutto / solo personaggi / solo ambiente) è di gtafits."
+    },
+    {
+      "id": "foto-menu-luce-distanza",
+      "scheda": "Lighting",
+      "voce": "Distanza",
+      "nameEn": "Range",
+      "cosaFa": "Fin dove arriva la luce.",
+      "valori": "cursore",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1»)."
+    },
+    {
+      "id": "foto-menu-luce-tonalita",
+      "scheda": "Lighting",
+      "voce": "Tonalità",
+      "nameEn": "Hue",
+      "cosaFa": "Il colore della luce.",
+      "valori": "giro dei colori",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+      "moreSources": [
+        "https://beebom.com/gta-6-photo-mode/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1»). Insider Gaming e Beebom: colore e intensità di ogni luce."
+    },
+    {
+      "id": "foto-menu-luce-saturazione",
+      "scheda": "Lighting",
+      "voce": "Saturazione",
+      "nameEn": "Saturation",
+      "cosaFa": "Quanto è colorata la luce: 100% colore pieno, 0% luce bianca pulita.",
+      "valori": "0–100%",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano dalla lezione di Dada (schermate del suo gioco in italiano, PDF «Lezione di foto 1»)."
+    },
+    {
+      "id": "foto-menu-luce-dimensione",
+      "scheda": "Lighting",
+      "voce": "Size",
+      "nameEn": "Size",
+      "cosaFa": "Grandezza della sorgente (più grande = ombre più morbide).",
+      "valori": "cursore",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "La citano TechRadar e Digital Nexus, non gtafits: forse c'è solo in alcune preimpostazioni. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-veicolo",
+      "scheda": "Vehicle",
+      "voce": "Vehicle",
+      "nameEn": "Vehicle",
+      "cosaFa": "Mostra o nasconde il veicolo del personaggio. Se il personaggio è al volante sparisce insieme all'auto.",
+      "valori": "acceso / spento (si parte acceso)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-fari",
+      "scheda": "Vehicle",
+      "voce": "Headlights",
+      "nameEn": "Headlights",
+      "cosaFa": "Accende i fari.",
+      "valori": "spento di partenza; altre scelte non descritte",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-stop",
+      "scheda": "Vehicle",
+      "voce": "Brake Lights",
+      "nameEn": "Brake Lights",
+      "cosaFa": "Accende le luci dei freni.",
+      "valori": "acceso / spento",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-frecce",
+      "scheda": "Vehicle",
+      "voce": "Turn Signals",
+      "nameEn": "Turn Signals",
+      "cosaFa": "Accende le frecce.",
+      "valori": "4 scelte: spento, sinistra, destra e una quarta (probabilmente le quattro frecce)",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "La quarta scelta non la nomina nessuno. A piedi accanto a un'auto parcheggiata dice «Currently unavailable». Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-fendinebbia",
+      "scheda": "Vehicle",
+      "voce": "Fog Lights",
+      "nameEn": "Fog Lights",
+      "cosaFa": "Accende i fendinebbia.",
+      "valori": "acceso / spento",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-effetti-gioco",
+      "scheda": "Overlays",
+      "voce": "Gameplay Effects",
+      "nameEn": "Gameplay Effects",
+      "cosaFa": "Tiene o toglie gli effetti a schermo che c'erano quando hai messo in pausa (es. l'avviso di salute bassa).",
+      "valori": "acceso / spento (si parte acceso)",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-filtro",
+      "scheda": "Overlays",
+      "voce": "Filter",
+      "nameEn": "Filter",
+      "cosaFa": "Filtri già pronti, gli stessi 17 della fotocamera del telefono.",
+      "valori": "Nessuno + 17. Nomi noti (16): Silver Classic Gelatin, Selene, Ocean Beach, Key Lento, Capri, Coral Avenue, Harmony Drive, Euphoria, I Have It On Vinyl, Washed Up, Rewind, Found Footage, Nostalgia, Next-Gen, Pixel Art, Cartoon Universe",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world",
+        "https://beebom.com/gta-6-photo-mode/",
+        "https://gta6.house/library/activities/photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Il numero è certo; l'elenco dei nomi è di gta6.house (sito di fan), Pixel Art e Cartoon Universe anche di GameSpot. Il 17° nome manca. I nomi dei filtri sono nomi propri: restano così."
+    },
+    {
+      "id": "foto-menu-intensita-filtro",
+      "scheda": "Overlays",
+      "voce": "Filter Intensity",
+      "nameEn": "Filter Intensity",
+      "cosaFa": "Forza del filtro: compare solo dopo averne scelto uno. Al 100% di solito è troppo.",
+      "valori": "0–100%",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+      "moreSources": [
+        "https://gta6.house/library/activities/photo-mode",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-vignetta",
+      "scheda": "Overlays",
+      "voce": "Vignette",
+      "nameEn": "Vignette",
+      "cosaFa": "Scurisce i bordi e porta l'occhio al centro.",
+      "valori": "in percentuale, si parte da 0%",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+      "moreSources": [
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world",
+        "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    },
+    {
+      "id": "foto-menu-isolamento",
+      "scheda": "Overlays",
+      "voce": "Color Isolation",
+      "nameEn": "Color Isolation",
+      "cosaFa": "Foto in bianco e nero tranne un colore: rosso (tiene la pelle), verde (alberi e piante), blu (cielo). Ha la sua intensità.",
+      "valori": "4 scelte: spento, rosso, verde, blu",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Le 4 scelte le contano in tre; quali colori lo dice solo gtafits. Nome italiano non trovato in nessuna fonte: nel gioco in italiano può essere diverso."
+    }
+  ],
+  "luci": [
+    {
+      "id": "foto-luce-1",
+      "nome": "Stage Light",
+      "nameEn": "Stage Light",
+      "forma": "Faro da palco: cono di luce preciso, con bordi regolabili.",
+      "quando": "Per una luce principale decisa su un volto o un'auto, o un taglio di luce da teatro. Avvicinando angolo interno ed esterno fa un occhio di bue netto.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Ordine dell'elenco di gtafits; un'altra guida mette Ring Light prima di Camera Flash. Nome italiano non trovato."
+    },
+    {
+      "id": "foto-luce-2",
+      "nome": "Reflector",
+      "nameEn": "Reflector",
+      "forma": "Pannello che rimanda luce: ampia e morbida.",
+      "quando": "Per schiarire le ombre dal lato opposto alla luce principale (luce di riempimento).",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Forma dedotta dall'oggetto reale: nessuna guida la descrive. Ordine dell'elenco di gtafits; un'altra guida mette Ring Light prima di Camera Flash. Nome italiano non trovato."
+    },
+    {
+      "id": "foto-luce-3",
+      "nome": "Camera Flash",
+      "nameEn": "Camera Flash",
+      "forma": "Lampo frontale, duro, dalla direzione della fotocamera.",
+      "quando": "Per l'effetto «foto col flash» di notte o da paparazzo; con R3 lo allinei alla fotocamera.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Forma dedotta dall'oggetto reale: nessuna guida la descrive. Ordine dell'elenco di gtafits; un'altra guida mette Ring Light prima di Camera Flash. Nome italiano non trovato."
+    },
+    {
+      "id": "foto-luce-4",
+      "nome": "Ring Light",
+      "nameEn": "Ring Light",
+      "forma": "Anello di luce frontale, uniforme; lascia il riflesso ad anello negli occhi.",
+      "quando": "Ritratti e selfie: volto pulito, poche ombre (Outputlag la mostra di notte su un primo piano).",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Forma dedotta dall'oggetto reale. Ordine dell'elenco di gtafits; un'altra guida mette Ring Light prima di Camera Flash. Nome italiano non trovato."
+    },
+    {
+      "id": "foto-luce-5",
+      "nome": "Softbox",
+      "nameEn": "Softbox",
+      "forma": "Luce molto diffusa e morbida.",
+      "quando": "Per ammorbidire le ombre dure e avere l'aria da studio fotografico; gtafits la usa azzurrina davanti al personaggio.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Ordine dell'elenco di gtafits; un'altra guida mette Ring Light prima di Camera Flash. Nome italiano non trovato."
+    },
+    {
+      "id": "foto-luce-6",
+      "nome": "Bulb",
+      "nameEn": "Bulb",
+      "forma": "Lampadina: luce in tutte le direzioni (360°). È il «rombo» della lezione di Dada.",
+      "quando": "Per illuminare l'ambiente intorno senza un fascio: lampione, lampada da tavolo, bagliore dietro il soggetto di notte.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Il «rombo a 360°» di Dada torna con una lampadina (l'unica delle sei senza fascio): da confermare con la schermata. Ordine dell'elenco di gtafits; un'altra guida mette Ring Light prima di Camera Flash. Nome italiano non trovato."
+    }
+  ],
+  "sbloccabili": [
+    {
+      "id": "foto-sbl-photo-studio",
+      "scheda": "Tutte",
+      "voce": "Photo Studio completo",
+      "nameEn": "Photo Studio",
+      "cosaFa": "Tutte le schede e i 17 filtri ci sono da subito: non si sblocca niente.",
+      "valori": "",
+      "come": "Disponibile dal prologo, appena prendi il controllo di Lucia.",
+      "sourceUrl": "https://beebom.com/gta-6-photo-mode/",
+      "moreSources": [
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-sbl-fotocamera",
+      "scheda": "Telefono",
+      "voce": "Fotocamera del telefono",
+      "nameEn": "Camera",
+      "cosaFa": "Foto, selfie con 6 pose e 7 espressioni, posa del partner, flash, griglia, zoom 5x, 17 filtri.",
+      "valori": "",
+      "come": "Si usa dopo il prologo, quando giochi con Jason.",
+      "sourceUrl": "https://beebom.com/gta-6-photo-mode/",
+      "moreSources": [
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-sbl-pose",
+      "scheda": "Telefono",
+      "voce": "Pose ed espressioni",
+      "nameEn": "Pose / Expression",
+      "cosaFa": "Ci sono solo nei selfie del telefono (Jason: 6 pose, 7 espressioni). Nel Photo Studio non si cambiano pose né facce: si mette in pausa al momento giusto.",
+      "valori": "",
+      "come": "Nessuna posa o espressione da sbloccare segnalata. Per Lucia le guide non danno numeri.",
+      "sourceUrl": "https://gamerant.com/gta-6-photo-mode-selfie-camera/",
+      "moreSources": [
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+        "https://beebom.com/gta-6-photo-mode/",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-sbl-cornici",
+      "scheda": "Overlays",
+      "voce": "Cornici, adesivi, scritte",
+      "nameEn": "Frames / Stickers",
+      "cosaFa": "Non esistono: nessuna guida le cita e le cinque schede non le hanno.",
+      "valori": "",
+      "come": "Niente da sbloccare: né missioni, né trofei, né edizioni o GTA+ aggiungono filtri o cornici (nessuna fonte ne parla).",
+      "sourceUrl": "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-sbl-trofei",
+      "scheda": "Tutte",
+      "voce": "Trofei e sfide",
+      "nameEn": "",
+      "cosaFa": "Nessuno dei 55 trofei e nessuna delle 80 sfide riguarda il Photo Studio o i selfie (controllato anche in trophies.json e activities.json).",
+      "valori": "",
+      "come": "Le foto contano solo in giro: la foto del pesce per Cal (capitolo 1, X dopo averlo preso), gli animali Snapmatic da fotografare e mandare a Bret (Jason, dal capitolo 2), le auto di Wyman (Ultimate, dal capitolo 2) e la sfida «Luoghi di WAiNK», che però sono scansioni con WAiNK, non foto.",
+      "sourceUrl": "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+      "moreSources": [
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 2,
+      "updatedAt": "2026-12-05",
+      "nota": "spoilerLevel 2 per Bret e Wyman (capitolo 2), come le loro schede in activities.json."
+    },
+    {
+      "id": "foto-sbl-snapmatic",
+      "scheda": "Telefono",
+      "voce": "Pubblicare su Snapmatic",
+      "nameEn": "Snapmatic",
+      "cosaFa": "Non si può: Snapmatic si guarda (mi piace, commenti, posto sulla mappa) ma Jason e Lucia non pubblicano.",
+      "valori": "",
+      "come": "Non si sblocca.",
+      "sourceUrl": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-sbl-editor",
+      "scheda": "Tutte",
+      "voce": "Rockstar Editor / modalità regista",
+      "nameEn": "Rockstar Editor",
+      "cosaFa": "Non c'è al lancio: per i video si usa il tasto Crea della PS5.",
+      "valori": "",
+      "come": "Nessun annuncio di Rockstar.",
+      "sourceUrl": "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+      "moreSources": [
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-sbl-patch-1003",
+      "scheda": "Camera",
+      "voce": "Fotocamera più vicina (patch 1.003)",
+      "nameEn": "",
+      "cosaFa": "Dopo la patch 1.003 la fotocamera si avvicina molto di più agli oggetti, al punto che il personaggio esce dall'inquadratura. Non è nelle note della patch.",
+      "valori": "",
+      "come": "Arriva con l'aggiornamento.",
+      "sourceUrl": "https://gta6.house/library/activities/photo-mode",
+      "moreSources": [],
+      "status": "da verificare",
+      "source": "community",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Lo ha notato un utente di Reddit, riportato da un sito di fan."
+    }
+  ],
+  "dove": [
+    {
+      "id": "foto-dove-entrare",
+      "voce": "Come si entra",
+      "testo": "Options, poi □ (la scorciatoia è scritta in basso a destra nel menu di pausa), oppure la voce con la macchina fotografica tra Aiuto e Impostazioni e ✕. La scena si ferma all'istante in cui metti in pausa: non si torna indietro.",
+      "sourceUrl": "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+      "moreSources": [
+        "https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode",
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-dove-quando",
+      "voce": "Quando funziona",
+      "testo": "Ovunque: a piedi, in auto, durante le missioni, anche sott'acqua. Nei filmati e nella guida automatica funziona in parte: le voci bloccate dicono «Currently unavailable». La fotocamera resta a breve distanza dal personaggio. Ora del giorno e meteo non si cambiano.",
+      "sourceUrl": "https://beebom.com/gta-6-photo-mode/",
+      "moreSources": [
+        "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-dove-salvataggio",
+      "voce": "Dove finiscono le foto del Photo Studio",
+      "testo": "Nella Galleria multimediale della PS5, non nel telefono del gioco: salvando compare in basso a sinistra «Saved to media gallery on PlayStation 5 console». Resti nel Photo Studio e puoi fare subito un'altra foto. Su PS5 Pro escono a 3840×2160.",
+      "sourceUrl": "https://insider-gaming.com/photo-studio-pictures-gta-6/",
+      "moreSources": [
+        "https://howtovideogame.com/gta-6-photo-mode/",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Sportskeeda (19/11) scrive che finiscono nella Galleria del telefono: smentita da quattro guide, tra cui due che riportano il messaggio a schermo. Anche la scheda «Fotocamera e Photo Studio» di meccaniche.json va corretta. La risoluzione 4K è solo di gtafits."
+    },
+    {
+      "id": "foto-dove-telefono-gioco",
+      "voce": "Foto e selfie del telefono del gioco",
+      "testo": "Restano nell'app Galleria del telefono di Jason e Lucia (dalla Fotocamera la apri con △). Non escono dal gioco: per tenerle fai uno screenshot col tasto Crea.",
+      "sourceUrl": "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+      "moreSources": [
+        "https://beebom.com/gta-6-photo-mode/",
+        "https://techwiser.com/gta-6-phone-camera-photos-selfies/"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-dove-crea",
+      "voce": "Screenshot della console",
+      "testo": "Nascondi l'interfaccia con △ e premi Crea: screenshot o video della PS5, anch'essi nella Galleria multimediale. Funziona sempre.",
+      "sourceUrl": "https://beebom.com/gta-6-photo-mode/",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide"
+      ],
+      "status": "verificato",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-dove-iphone",
+      "voce": "Come passarle sull'iPhone",
+      "testo": "Con l'app PlayStation. Le foto del Photo Studio vanno caricate a mano: nella Galleria multimediale selezionala, Options, «Carica sull'app PlayStation»; nell'app restano 14 giorni e da lì le salvi nel rullino. Il caricamento automatico (Impostazioni › Acquisizioni e trasmissioni › Acquisizioni) vale solo per gli scatti fatti col tasto Crea.",
+      "sourceUrl": "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Fonte principale Digital Nexus; Outputlag conferma il caricamento automatico. I nomi italiani dei menu della PS5 sono scritti a memoria: da controllare sulla console."
+    },
+    {
+      "id": "foto-dove-social",
+      "voce": "Social Club, Snapmatic, Newswire",
+      "testo": "Nessuna di queste strade: il gioco non carica foto sul Rockstar Games Social Club e Snapmatic non permette di pubblicare. Per condividerle si passa dalla PS5 o dall'app PlayStation.",
+      "sourceUrl": "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+      "moreSources": [
+        "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/"
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "nota": "Nessuna fonte parla di caricamenti su Rockstar: è un «non trovato», non una smentita ufficiale."
+    }
+  ],
+  "ricette": [
+    {
+      "id": "foto-ricetta-tramonto",
+      "titolo": "Tramonto (ora d'oro)",
+      "quando": "Spiagge, Keys e skyline di Vice City quando il sole è basso. Il Photo Studio non cambia ora né meteo: devi esserci al momento giusto.",
+      "passi": [
+        "Vai sul posto prima del tramonto e metti in pausa quando la luce è bassa e calda (Photo Studio: Quadrato su PS5).",
+        "Camera: Grid acceso, orizzonte sulla linea in alto o in basso (regola dei terzi); Depth of Field acceso con Aperture alta (partenza f/11.2) per tenere nitido il paesaggio.",
+        "Inquadra verso il sole: nelle Effects alza un po' Lens Flare (i riflessi compaiono solo se la camera guarda una luce) e Bloom per far sfumare il sole sui bordi del soggetto.",
+        "Effects: Temperature leggermente verso il caldo, Contrast un filo più basso per un'aria morbida, Grain 10-20%, Sharpness 15-25%.",
+        "Overlays: Vignette bassa. Se usi un filtro, intensità sotto il 100% (al massimo è quasi sempre troppo).",
+        "Luci (Lighting) facoltative: una luce debole e calda per illuminare i capelli da dietro."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6",
+        "https://www.gamer.org/gta-6-photo-mode-photo-studio-selfie-camera-guide/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Luce e ora del giorno"
+    },
+    {
+      "id": "foto-ricetta-notte-neon",
+      "titolo": "Notte al neon",
+      "quando": "Ocean Beach e Washington Beach dopo il tramonto: insegne, fari, riflessi sull'acqua.",
+      "passi": [
+        "Metti in pausa di notte in una strada con insegne accese; più luci reali ci sono, meno ne devi aggiungere.",
+        "Lighting: illumina quasi solo lo sfondo e lascia al personaggio una piccola luce da sotto il viso (preimpostazione Bulb o Ring Light a bassa intensità; una Ring Light al 50% su un soggetto al buio fa già molto).",
+        "Effects: Contrast alto per staccare luci e ombre; Temperature verso il freddo (blu) per la notte; Saturation un po' sopra il 50% di partenza se vuoi neon più accesi.",
+        "Camera: Aperture bassa per trasformare le insegne lontane in bolle sfocate (bokeh); Focus Guide acceso per controllare che il viso resti a fuoco.",
+        "Se c'è un'auto, nella scheda Vehicle accendi Headlights e Brake Lights per altre fonti di colore."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.gamer.org/gta-6-photo-mode-photo-studio-selfie-camera-guide/",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Luce e ora del giorno"
+    },
+    {
+      "id": "foto-ricetta-ritratto-tele",
+      "titolo": "Ritratto da teleobiettivo",
+      "quando": "Primo piano di Jason o Lucia con lo sfondo sciolto, come con un obiettivo lungo.",
+      "passi": [
+        "Ricorda: L2/R2 non zoomano davvero, spostano la camera avanti e indietro. Lo zoom vero è Field of View (parte da 46,4°): abbassalo per l'effetto tele e allontana la camera con L2.",
+        "Camera: Depth of Field acceso, Aperture molto più bassa del f/11.2 di partenza, Focus Distance sul viso, Focus Guide acceso (la fascia tra le due linee chiare è quella a fuoco). Dopo aver cambiato il Field of View rimetti a fuoco.",
+        "Grid acceso: un occhio vicino a un incrocio in alto; il personaggio guarda dentro l'inquadratura.",
+        "Lighting a tre punti: luce principale (Softbox) a 45° da un lato, una seconda più debole a 45° dall'altro, una terza dietro per staccare il contorno.",
+        "Effects: Sharpness 15-25%, un velo di Grain; Overlays: Vignette leggera.",
+        "Le pose e le espressioni non si cambiano nel Photo Studio: aspetta il momento giusto o usa la fotocamera del telefono (selfie, 6 pose e 7 espressioni)."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE",
+        "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+        "https://gamerant.com/gta-6-photo-mode-selfie-camera/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Ritratti"
+    },
+    {
+      "id": "foto-ricetta-auto-in-corsa",
+      "titolo": "Auto in corsa (effetto movimento)",
+      "quando": "Inseguimenti, salti, sorpassi: la scena si congela nell'istante in cui entri nel Photo Studio.",
+      "passi": [
+        "Guida e metti in pausa nel momento giusto (a metà salto o in curva): il fotogramma che congeli è l'unico, non si torna indietro.",
+        "Il Photo Studio non ha un cursore per la scia di movimento: la sfocatura viene dall'impostazione di gioco Motion Blur (Impostazioni > Schermo > Effetti visivi, di base 3 su 10). Più alta = più scia nello scatto in corsa; a 0 o al minimo = auto nitida. Regolala prima di partire.",
+        "Camera: camera bassa vicino alla ruota, Roll di qualche grado per un'inquadratura inclinata; Field of View ampio per esagerare la velocità.",
+        "Vehicle: Headlights e Brake Lights accesi; di notte anche Fog Lights.",
+        "Effects: Contrast un po' più alto, Chromatic Aberration appena accennata ai bordi.",
+        "Overlays: Gameplay Effects spento, così non restano indicatori del gioco nella foto."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://digitalnexus.pl/en/gta-6/photo-mode-photo-studio/",
+      "moreSources": [
+        "https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/",
+        "https://gtafits.com/guides/gta-6-photo-mode-guide",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Auto e azione"
+    },
+    {
+      "id": "foto-ricetta-luci-polizia",
+      "titolo": "Scena del crimine con luci della polizia",
+      "quando": "Foto notturne da poliziesco, anche senza volanti vere vicino: le luci le metti tu.",
+      "passi": [
+        "Di notte, in un vicolo o accanto a un'auto, metti in pausa.",
+        "Lighting: Slot 1 luce rossa e Slot 2 luce blu (colore con saturazione 100%), ai due lati del soggetto, fuori inquadratura come lampeggianti.",
+        "Slot 3: una piccola luce bianca dietro il personaggio (saturazione 0%) per staccarne il contorno dallo sfondo scuro.",
+        "Effects: Contrast alto, Exposure un filo sotto lo 0, Grain 10-20% per l'aria da cronaca.",
+        "Se ci sono volanti vere, aspetta il lampeggio rosso o blu prima della pausa. Attenzione: con la fotocamera del telefono puntata su un arresto un agente può mettersi davanti all'obiettivo."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Auto e azione"
+    },
+    {
+      "id": "foto-ricetta-noir",
+      "titolo": "Noir dall'alto",
+      "quando": "Ritratto cupo e drammatico, da film neo-noir.",
+      "passi": [
+        "Lighting: una sola luce (Stage Light) direttamente sopra la testa, con angoli del fascio stretti e bordi netti: la luce dall'alto lascia il viso in ombra.",
+        "Aggiungi una seconda luce lontana sullo sfondo, che imiti il sole della sera riflesso sull'acqua.",
+        "Camera: Depth of Field acceso, Aperture bassa, fuoco sugli occhi.",
+        "Effects: Contrast alto, Shadows sotto il 50% di partenza, Saturation bassa."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE",
+        "https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Ritratti"
+    },
+    {
+      "id": "foto-ricetta-bianco-nero",
+      "titolo": "Bianco e nero (e seppia)",
+      "quando": "Ritratti e strade dove conta la luce più del colore.",
+      "passi": [
+        "Effects: Saturation a 0% = bianco e nero. Poi alza Contrast e regola Highlights e Shadows.",
+        "Per un viraggio seppia o blu: Temperature funziona anche con la saturazione a 0% (il gioco la applica come tinta): verso il caldo per la seppia, verso il freddo per il blu.",
+        "In alternativa Overlays > filtro in bianco e nero (una prova di Amateur Photographer cita «Silver Classic Gelatin»: nome da controllare nel gioco italiano), intensità sotto il 100%.",
+        "Variante: Overlays > Color Isolation (4 scelte, la prima è Off) lascia un solo colore: rosso tiene la pelle, verde la vegetazione, blu il cielo. Ha un suo cursore di intensità.",
+        "Grain 10-20% per l'aspetto da pellicola."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.youtube.com/shorts/MSKJ5GTafHo",
+        "https://amateurphotographer.com/latest/photo-news/did-you-know-gta-6-has-a-built-in-photo-studio-for-snapping-your-gameplay-i-am-completely-addicted/",
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Ritratti"
+    },
+    {
+      "id": "foto-ricetta-veicolo-fermo",
+      "titolo": "Veicoli fermi",
+      "quando": "La tua auto parcheggiata davanti a un murale, una scultura o lo skyline, meglio dopo il tramonto.",
+      "passi": [
+        "Parcheggia, scendi e resta accanto all'auto: la camera gira solo attorno al personaggio e non va lontano.",
+        "Camera: Character spento; camera bassa all'altezza dei fari; Field of View basso per non deformare la carrozzeria.",
+        "Vehicle: Headlights, Brake Lights, Turn Signals e Fog Lights. Attenzione: se sei a piedi alcune voci (Turn Signals) danno «non disponibile»; se ti servono, scatta da dentro l'auto e nascondi il personaggio.",
+        "Lighting: una Ring Light o una Softbox sulla fiancata (intorno al 50% di intensità) per far brillare la vernice; stesso schema a tre luci dei ritratti.",
+        "Overlays: Color Isolation sul colore dell'auto (es. rosso) per lasciare tutto il resto in grigio.",
+        "Idea dalle guide: un'auto sportiva accanto alla scultura di faccine di Washington Beach (Atlantic Ave) dopo il tramonto."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://allthings.how/gta-6-photo-mode-photo-studio-controls/",
+        "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+        "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Auto e azione"
+    },
+    {
+      "id": "foto-ricetta-sottacqua",
+      "titolo": "Sott'acqua",
+      "quando": "Relitti e foreste di alghe al largo dei Keys: il Photo Studio funziona anche in immersione.",
+      "passi": [
+        "Serve l'attrezzatura da sub (la ottieni nella storia, all'inizio del capitolo 1).",
+        "Immergiti vicino a un relitto o tra le alghe e metti in pausa con il sole sopra di te: inquadra dal basso verso la superficie per una silhouette controluce.",
+        "Più si va a fondo, più lo sfondo è scuro con i raggi di sole che filtrano: buono per foto cupe.",
+        "Lighting: una luce debole sul soggetto se il controluce lo rende troppo nero.",
+        "Effects: Temperature un po' verso il caldo se il blu è eccessivo; Contrast moderato."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://outputlag.com/guides/gta-6-photo-mode-snapmatic/",
+      "moreSources": [
+        "https://www.sportskeeda.com/esports/best-locations-take-photos-gta-6"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Posti e formati speciali"
+    },
+    {
+      "id": "foto-ricetta-verticale",
+      "titolo": "Foto verticale a piena risoluzione",
+      "quando": "Per lo sfondo del telefono o le storie, senza perdere qualità.",
+      "passi": [
+        "Invece di scegliere 9:16 in Aspect Ratio (che taglia l'immagine), metti Roll a 90° o -90°.",
+        "Componi la scena di lato (ci vuole un po' di abitudine) e salva: avrai l'immagine intera in verticale, da ruotare poi sul telefono o sul computer.",
+        "Se invece vuoi il taglio pronto: Aspect Ratio 4:5 per il feed, 9:16 per le storie."
+      ],
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://gtafits.com/guides/gta-6-photo-mode-guide",
+      "moreSources": [
+        "https://www.youtube.com/watch?v=2kbL1SNn9pE"
+      ],
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05",
+      "gruppo": "Posti e formati speciali"
+    }
+  ],
+  "profili": [
+    {
+      "id": "foto-profilo-photo-in-game",
+      "nome": "Photoingame (@photo.in.game)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/photo.in.game/",
+      "stile": "Artista PlayStation: tramonti con Jason e Lucia, mostra anche come li ritocca nel Photo Studio.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da Freeyork (29/11/2026); il reel incorporato nell'articolo (instagram.com/reel/DgGAS3eouT9, pubblicato il 23/11) apre sulla pagina @photo.in.game.",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://freeyork.org/art/gta-vi-virtual-photography/",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-photomode-raro",
+      "nome": "Photomode_Raro (@Photomode_Raro)",
+      "piattaforma": "X",
+      "url": "https://x.com/Photomode_Raro",
+      "stile": "Ritratti e auto con le luci del Photo Studio; le sue foto illustrano articoli di Sportskeeda e TechRadar.",
+      "verificatoIl": "2026-12-05",
+      "come": "Accreditato nelle didascalie delle immagini di Sportskeeda (19/11) e TechRadar (19/11). Pagina X non aperta.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-whanowa",
+      "nome": "whanowa",
+      "piattaforma": "YouTube",
+      "url": "https://www.youtube.com/@whanowa",
+      "stile": "Tutorial di Photo Studio (guida completa senza spoiler, luci da professionisti, seppia) e cinematografiche.",
+      "verificatoIl": "2026-12-05",
+      "come": "Feed RSS del canale letto il 5/12: video sul Photo Studio del 24, 28, 29 e 30/11. La guida di gtafits.com si basa sul suo tutorial.",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://www.youtube.com/watch?v=2kbL1SNn9pE",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-numasedi-vp",
+      "nome": "Numasedi (@numasedi_vp)",
+      "piattaforma": "X",
+      "url": "https://x.com/numasedi_vp",
+      "stile": "Fotografo virtuale: ritratti curati di Jason e Lucia.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da RTBF (30/11/2026), che incorpora due suoi post del 21/11 e del 27/11 (data letta dall'id dei post). X non si apre senza JavaScript/login.",
+      "status": "da verificare",
+      "source": "stampa",
+      "sourceUrl": "https://www.rtbf.be/article/les-plus-belles-photos-prises-par-des-photographes-professionnels-dans-gta-6-11823249",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "id": "foto-profilo-theconestudio",
+      "nome": "The Cone Studio (@theconestudio)",
+      "piattaforma": "Instagram",
+      "url": "https://www.instagram.com/theconestudio/",
+      "stile": "Ogni giorno scatti di GTA VI, fotografati però dallo schermo con una Sony vera invece che col Photo Studio.",
+      "verificatoIl": "2026-12-05",
+      "come": "Citato da Creative Bloq (dicembre 2026) tra gli artisti che fanno immagini da GTA VI. Pagina Instagram non aperta.",
+      "source": "stampa",
+      "status": "da verificare",
+      "sourceUrl": "https://www.creativebloq.com/news/people-are-making-their-own-art-from-gta-vi-and-its-really-quite-beautiful",
+      "spoilerLevel": 0,
+      "updatedAt": "2026-12-05"
+    }
+  ]
+}
