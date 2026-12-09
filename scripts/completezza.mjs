@@ -38,11 +38,12 @@ for (const c of coll.categories) {
 const kind = (re) => pois.filter((p) => re.test(p.kind || '')).length;
 add('Mappa', 'Operazioni delle bande', kind(/gang|band/i), 39);
 add('Mappa', 'Garage', kind(/^garage/i), 12);
-add('Mappa', 'Punti con coordinate', pois.filter((p) => Array.isArray(p.xy)).length, pois.length);
+const conPunto = pois.filter((p) => !p.noPoint); // catene, strade, reti: niente punto unico (caccia 21)
+add('Mappa', 'Punti con coordinate', conPunto.filter((p) => Array.isArray(p.xy)).length, conPunto.length, 'escluse le voci senza un punto unico (catene, strade, reti)');
 
 // Arsenale e garage
 const arms = weapons.items.filter((w) => w.class !== 'equipaggiamento');
-const armsBarre = arms.filter((w) => !['corpo-a-corpo', 'lancio'].includes(w.class)); // armi bianche ed esplosivi nel gioco non hanno barre
+const armsBarre = arms.filter((w) => !['corpo-a-corpo', 'lancio'].includes(w.class) && !(w.noData || []).includes('stats')); // armi bianche ed esplosivi nel gioco non hanno barre
 add('Arsenale', 'Armi con dati veri', armsBarre.filter((w) => w.stats && Object.keys(w.stats).length).length, armsBarre.length);
 const ndv = (x, f) => (x.noData || []).includes(f);
 for (const [nome, f] of [['Veicoli con «dove trovarlo»', 'whereToFind'], ['Veicoli con il prezzo', 'price'], ['Veicoli con le barre', 'stats']]) {
@@ -81,7 +82,7 @@ addX('Prove a tempo: nome italiano', prove.filter((x) => x.source === 'gioco-mik
 addX('Droni Top Fun: ordine nel menu', 0, 14, 'nel gioco di Mike sono ancora bloccati');
 add('Progressi', 'Bande con emblema e testo del gioco', D('brands').items.filter((b) => b.emblem && b.gameText).length, 9, 'testi in inglese; nomi italiani: foto di Mike');
 add('Progressi', 'Capitoli con «Prima che finisca»', missions.acts.filter((a) => (a.missables || []).length).length, missions.acts.filter((a) => a.id !== 'act-0').length);
-const senzaVolto = (c) => /conduttor|\\bdj\\b|podcast|radio|solo nominat|citato|elenco/i.test(`${c.role || ''} ${c.name}`);
+const senzaVolto = (c) => c.noFace || /condutt(?:or|ric)|\bdj\b|podcast|radio|solo nominat|citato|elenco/i.test(`${c.role || ''} ${c.name}`);
 const conVolto = chars.items.filter((c) => !senzaVolto(c));
 add('Mondo', 'Personaggi con foto', conVolto.filter((c) => c.image || c.imageUrl).length, conVolto.length, 'escluse le voci della radio e chi è solo nominato');
 

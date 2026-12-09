@@ -289,7 +289,9 @@
           "sourceUrl": "https://www.powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations/",
           "image": "assets/img/poi/poi-ammu-nation.jpg",
           "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L1074,ig.jpg",
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "È la catena: in Leonida ci sono 24 Ammu-Nation, ognuno con la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-vc-arts-center",
@@ -672,7 +674,10 @@
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-catalan-blvd.png",
           "imageUrl": "https://gta.wiki/images/thumb/USRoute3-GTAVI-Trailer1Screenshot.png/600px-USRoute3-GTAVI-Trailer1Screenshot.png?3632d",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "noPoint": true,
+          "noPointNote": "È una strada intera: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-venture-apartments",
@@ -795,7 +800,10 @@
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-vc-metro.jpg",
-          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L441,ig.jpg"
+          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L441,ig.jpg",
+          "noPoint": true,
+          "noPointNote": "È una rete con più stazioni: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-vc-transit",
@@ -807,7 +815,10 @@
           "source": "trailer",
           "sourceUrl": "https://www.gtabase.com/gta-6/map/",
           "image": "assets/img/poi/poi-vc-transit.webp",
-          "imageUrl": "https://gta.wiki/images/Buster-GTAVI-AnExtendedLook.png?02839"
+          "imageUrl": "https://gta.wiki/images/Buster-GTAVI-AnExtendedLook.png?02839",
+          "noPoint": true,
+          "noPointNote": "Sono linee di autobus in tutta la città: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-i97",
@@ -820,7 +831,10 @@
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-i97.png",
           "imageUrl": "https://gta.wiki/images/thumb/Interstate97-GTAVI-Trailer2.png/600px-Interstate97-GTAVI-Trailer2.png?661a9",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "noPoint": true,
+          "noPointNote": "È un'autostrada intera: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-portvicecity",
@@ -895,7 +909,10 @@
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-oceanarium-x.webp",
-          "imageUrl": "https://gta.wiki/images/Makenzi-GTAVI-AnExtendedLook.png?6467b"
+          "imageUrl": "https://gta.wiki/images/Makenzi-GTAVI-AnExtendedLook.png?6467b",
+          "noPoint": true,
+          "noPointNote": "Il cartellone di Makenzi sta su un camion Mule che gira per la città (gta.wiki): non ha un posto fisso. L'Oceanarium è già sulla mappa.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-rialto-causeway",
@@ -922,7 +939,10 @@
           "status": "da verificare",
           "source": "rumor",
           "sourceUrl": "https://www.gtabase.com/gta-6/map/",
-          "image": null
+          "image": null,
+          "noPoint": true,
+          "noPointNote": "Sono due posti diversi: nessuna fonte dà la posizione del Malibu Club; gtadb segna una «Vercetti Estate» a Starfish Island.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-gsm-rockrige-store",
@@ -4180,10 +4200,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cloth-suburban",
@@ -4339,10 +4361,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cloth-ferruccio-tucci-decor-district",
@@ -4417,7 +4441,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shoes-podium-sports-vice-city",
@@ -4430,7 +4456,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shoes-whs-vice-city",
@@ -4443,7 +4471,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shoes-callus-decor-district",
@@ -4473,10 +4503,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-vice-city",
@@ -4489,10 +4521,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-bar-vice-city",
@@ -4505,7 +4539,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più bar della zona: non c'è un punto unico."
         },
         {
           "id": "poi-cafe-vice-city",
@@ -4518,7 +4554,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più caffè e locali da asporto della zona: non c'è un punto unico."
         },
         {
           "id": "poi-street-vice-city",
@@ -4531,7 +4569,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più chioschi della zona: non c'è un punto unico."
         },
         {
           "id": "poi-zoticos",
@@ -5750,10 +5790,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-waning-sands",
@@ -5766,10 +5808,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cafe-waning-sands",
@@ -5782,7 +5826,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più caffè e locali da asporto della zona: non c'è un punto unico."
         },
         {
           "id": "poi-street-waning-sands",
@@ -5795,7 +5841,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più chioschi della zona: non c'è un punto unico."
         },
         {
           "id": "poi-richard-barebone-park",
@@ -5823,18 +5871,24 @@
           "id": "poi-sabal-palms",
           "name": "Sabal Palms",
           "kind": "Residenziale",
-          "description": "Contea di Leonard: sulla mappa ufficiale «The Great State of Leonida» è il quartiere subito a ovest di Waning Sands, tra il Lake Leonida e la I-97 (riquadro E7).",
+          "description": "Contea di Leonard, a Waning Sands: il quartiere residenziale nuovo e ricco a nord dell'Evergreen Mall, lungo la State Route 120 e Fairview Drive, di fronte al Thundergolf ancora in costruzione. Sulla mappa ufficiale «The Great State of Leonida» è nel riquadro E7.",
           "status": "verificato",
           "source": "trailer",
           "sourceUrl": "https://www.rockstargames.com/VI/media",
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-19",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
-            "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+            "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/",
+            "https://gta.wiki/w/Sabal_Palms",
+            "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/data/6/landmarks.json"
+          ],
+          "xy": [
+            3447,
+            1932
           ]
         },
         {
@@ -5973,7 +6027,9 @@
           "source": "community",
           "sourceUrl": "https://mypandaplay.com/gta-6/guides/launch-trailer-breakdown/",
           "image": null,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Nel trailer la Globe Oil è un'autocisterna, non un distributore; i distributori Globe Oil del gioco sono 4 (Crosstown, Hamlet, Watson Bay, Grayson) e stanno nelle voci dei distributori della loro zona."
         },
         {
           "id": "poi-rent-a-rack",
@@ -6045,7 +6101,10 @@
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-keys-causeway.webp",
-          "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3b/GTAVITrailer-GTAVI-SS20.png"
+          "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3b/GTAVITrailer-GTAVI-SS20.png",
+          "noPoint": true,
+          "noPointNote": "È un'autostrada intera: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-key-lento-marina-club",
@@ -6465,7 +6524,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shoes-flip-flop-house",
@@ -6495,10 +6556,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-keys",
@@ -6511,10 +6574,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-bar-keys",
@@ -6527,7 +6592,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più bar della zona: non c'è un punto unico."
         },
         {
           "id": "poi-cafe-keys",
@@ -6540,7 +6607,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più caffè e locali da asporto della zona: non c'è un punto unico."
         },
         {
           "id": "poi-street-keys",
@@ -6553,7 +6622,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più chioschi della zona: non c'è un punto unico."
         },
         {
           "id": "poi-corsair-key-stilt-houses",
@@ -6567,9 +6638,16 @@
           "image": "assets/img/poi/poi-corsair-key-stilt-houses.jpg",
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-23",
+          "updatedAt": "2026-12-09",
           "imageUrl": "https://gta.wiki/images/thumb/CorsairKeyStiltHouses-GTAVI.jpg/600px-CorsairKeyStiltHouses-GTAVI.jpg?d7e13",
-          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA"
+          "imageCredit": "GTA Wiki (gta.wiki), CC BY-SA",
+          "xy": [
+            3619,
+            -2432
+          ],
+          "moreSources": [
+            "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/data/6/landmarks.json"
+          ]
         },
         {
           "id": "poi-rays-watersports",
@@ -6743,7 +6821,10 @@
           "source": "trailer",
           "sourceUrl": "https://www.gtabase.com/gta-6/map/",
           "image": "assets/img/poi/poi-poach.png",
-          "imageUrl": "https://gta.wiki/images/POACH-GTAVI-Logo.png"
+          "imageUrl": "https://gta.wiki/images/POACH-GTAVI-Logo.png",
+          "noPoint": true,
+          "noPointNote": "È un ente, non un posto: nessuna fonte gli dà una sede sulla mappa.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-gsm-cedar-key-airport",
@@ -7086,10 +7167,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-grassrivers",
@@ -7102,10 +7185,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-kowaachobee-cafe",
@@ -7248,11 +7333,16 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-19",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://www.pcgamer.com/games/grand-theft-auto/rockstar-has-finally-posted-gta-6s-full-map-online-thank-goodness-because-clearing-the-entire-thing-in-game-takes-ages/",
             "https://insider-gaming.com/gta-6-map-location-poi/",
-            "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/"
+            "https://vice-central.com/gta-vi-carte-officielle-leonida-analyse/",
+            "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/data/6/landmarks.json"
+          ],
+          "xy": [
+            1269,
+            -1605
           ]
         },
         {
@@ -8441,11 +8531,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-25",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
             "https://github.com/fbritoferreira/gta6"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-port-gellhorn",
@@ -8458,10 +8550,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cafe-port-gellhorn",
@@ -8474,7 +8568,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più caffè e locali da asporto della zona: non c'è un punto unico."
         },
         {
           "id": "poi-prestiti-cash-flow",
@@ -8623,25 +8719,6 @@
           "xy": [
             -18,
             1278
-          ]
-        },
-        {
-          "status": "da verificare",
-          "source": "stampa",
-          "spoilerLevel": 2,
-          "example": false,
-          "updatedAt": "2026-11-25",
-          "image": "assets/img/luoghi/ambrosia/landmark-l1494.webp",
-          "characterIds": [
-            "chr-wyman"
-          ],
-          "id": "poi-wymans-world",
-          "name": "Wyman's World Auto Salvage Co.",
-          "kind": "Sfasciacarrozze",
-          "description": "Port Gellhorn: lo sfasciacarrozze di Wyman, sulla mappa con la «W». Solo Ultimate Edition: nel capitolo 2 Wyman ti scrive e ti chiede di cercare relitti di auto classiche; li scansioni con WAiNK (50 $ a scansione) e, quando hai tutti i pezzi di un modello, paghi 1.500 $ di manodopera e ritiri qui l'auto restaurata. Le auto che non registri restano sempre qui.",
-          "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
-          "moreSources": [
-            "https://gta.wiki/w/Wyman%27s_World"
           ]
         },
         {
@@ -8860,7 +8937,10 @@
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-henshaw.png",
-          "imageUrl": "https://gta.wiki/images/ErinHenshaw-GTAVI-OfficialScreenshot-Ambrosia01.png"
+          "imageUrl": "https://gta.wiki/images/ErinHenshaw-GTAVI-OfficialScreenshot-Ambrosia01.png",
+          "noPoint": true,
+          "noPointNote": "I cartelli elettorali sono sparsi per Ambrosia: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-ambrosia-pd",
@@ -9158,11 +9238,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-25",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016",
             "https://github.com/fbritoferreira/gta6"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-bar-ambrosia",
@@ -9175,7 +9257,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più bar della zona: non c'è un punto unico."
         },
         {
           "id": "poi-street-ambrosia",
@@ -9188,7 +9272,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più chioschi della zona: non c'è un punto unico."
         },
         {
           "id": "poi-captain-omalley-marina",
@@ -9641,7 +9727,7 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-27",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://www.gtasixmap.com/guides/gang-hideouts",
             "https://www.ign.com/wikis/gta-6/Unique_Weapon_Variants",
@@ -9651,7 +9737,9 @@
             "https://gamerant.com/gta-6-weed-grow-key-valuable-locations/",
             "https://skycoach.gg/blog/gta-6/articles/gang-operations-locations-guide",
             "https://gta6ops.com/money/weed-grow-m7/",
-            "https://criticalhits.com.br/dicas/gta-6-como-roubar-o-esconderijo-weed-grow-e-encontrar-os-itens-valiosos"
+            "https://criticalhits.com.br/dicas/gta-6-como-roubar-o-esconderijo-weed-grow-e-encontrar-os-itens-valiosos",
+            "https://game8.jp/gta6/845646",
+            "https://www.magicgameworld.com/gta-6-m7-weed-grow-guide-both-safes-type-9-and-verdant-buccaneer/"
           ],
           "gang": "brd-m7",
           "valuablesList": [
@@ -9661,7 +9749,7 @@
             "Albany Verdant Buccaneer verde (veicolo di spicco, lowrider): parcheggiata davanti alle serre; conta quando ci sali"
           ],
           "valuables": 4,
-          "valuablesNote": "4 secondo Game Rant e altre due guide; se nel gioco sono 3, quella che non conta è probabilmente la cassaforte della roulotte",
+          "valuablesNote": null,
           "xy": [
             2937,
             3489
@@ -9779,10 +9867,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-mount-kalaga",
@@ -9795,10 +9885,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-street-mount-kalaga",
@@ -9811,7 +9903,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più chioschi della zona: non c'è un punto unico."
         },
         {
           "id": "poi-jacobs-tavern",
@@ -10068,7 +10162,10 @@
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-shore-drive.jpg",
-          "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a9/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS6.jpg"
+          "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a9/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS6.jpg",
+          "noPoint": true,
+          "noPointNote": "È una strada intera: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-fleeca-4th",
@@ -10115,7 +10212,10 @@
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-hotels-vb.jpg",
-          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L32,ig.jpg"
+          "imageUrl": "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/photos/6/L32,ig.jpg",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie gli hotel del lungomare: non c'è un punto unico.",
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-washington-marina",
@@ -11049,10 +11149,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cloth-this-that-ocean-beach",
@@ -11065,10 +11167,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cloth-alpha-sports-ocean-beach",
@@ -11081,10 +11185,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cloth-endzone-vice-beach",
@@ -11097,10 +11203,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cloth-nola-ocean-beach",
@@ -11113,10 +11221,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cloth-ferruccio-tucci-ocean-beach",
@@ -11129,10 +11239,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shoes-callus-ocean-beach",
@@ -11145,7 +11257,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shoes-podium-sports-ocean-beach",
@@ -11158,7 +11272,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Più negozi della stessa catena: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shoes-whs-ocean-beach",
@@ -11188,10 +11304,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-vice-beach",
@@ -11204,10 +11322,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-bar-vice-beach",
@@ -11220,7 +11340,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più bar della zona: non c'è un punto unico."
         },
         {
           "id": "poi-cafe-vice-beach",
@@ -11233,7 +11355,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più caffè e locali da asporto della zona: non c'è un punto unico."
         },
         {
           "id": "poi-street-vice-beach",
@@ -11246,7 +11370,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più chioschi della zona: non c'è un punto unico."
         },
         {
           "id": "poi-sixth-harper",
@@ -11657,13 +11783,22 @@
           "id": "poi-american-mania",
           "name": "American Mania",
           "kind": "Wrestling da cortile",
-          "description": "Il wrestling da cortile.",
+          "description": "Il ring di wrestling da cortile di Hamlet, dietro una casa bianca e verde su Grisette Ave, con le gradinate di legno e una roulotte accanto.",
           "characterIds": [],
           "status": "da verificare",
           "source": "community",
           "sourceUrl": "https://gta.wiki/w/State_of_Leonida",
           "image": "assets/img/poi/poi-american-mania.webp",
-          "imageUrl": "https://gta.wiki/images/AmericanMania-GTAVI-AnExtendedLook.png"
+          "imageUrl": "https://gta.wiki/images/AmericanMania-GTAVI-AnExtendedLook.png",
+          "xy": [
+            2107,
+            -2475
+          ],
+          "moreSources": [
+            "https://gta.wiki/w/American_Mania",
+            "https://www.ign.com/wikis/gta-6/Collectible_Cards"
+          ],
+          "updatedAt": "2026-12-09"
         },
         {
           "id": "poi-hamlet-shops",
@@ -12117,10 +12252,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-hamlet",
@@ -12133,10 +12270,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-skeeters",
@@ -12219,9 +12358,13 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-20",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/"
+          ],
+          "xy": [
+            2175,
+            -2533
           ]
         },
         {
@@ -12525,10 +12668,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più distributori della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-shop-capri",
@@ -12541,10 +12686,12 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18",
+          "updatedAt": "2026-12-09",
           "moreSources": [
             "https://kotaku.com/32-spoiler-free-tips-as-you-hop-into-grand-theft-auto-6-2000758016"
-          ]
+          ],
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più minimarket della zona: ognuno ha la sua icona sulla mappa del gioco."
         },
         {
           "id": "poi-cafe-capri",
@@ -12557,7 +12704,9 @@
           "image": null,
           "spoilerLevel": 0,
           "example": false,
-          "updatedAt": "2026-11-18"
+          "updatedAt": "2026-12-09",
+          "noPoint": true,
+          "noPointNote": "Voce che raccoglie più caffè e locali da asporto della zona: non c'è un punto unico."
         },
         {
           "id": "poi-banca-gibson-brothers-bank",
@@ -12697,6 +12846,31 @@
           "xy": [
             25,
             -444
+          ]
+        },
+        {
+          "status": "da verificare",
+          "source": "stampa",
+          "spoilerLevel": 2,
+          "example": false,
+          "updatedAt": "2026-12-09",
+          "image": "assets/img/luoghi/ambrosia/landmark-l1494.webp",
+          "characterIds": [
+            "chr-wyman"
+          ],
+          "id": "poi-wymans-world",
+          "name": "Wyman's World Auto Salvage Co.",
+          "kind": "Sfasciacarrozze",
+          "description": "A est di Capri, nella contea di Mariana: lo sfasciacarrozze di Wyman, sulla mappa con la «W». Solo Ultimate Edition: nel capitolo 2 Wyman ti scrive e ti chiede di cercare relitti di auto classiche; li scansioni con WAiNK (50 $ a scansione) e, quando hai tutti i pezzi di un modello, paghi 1.500 $ di manodopera e ritiri qui l'auto restaurata. Le auto che non registri restano sempre qui.",
+          "sourceUrl": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+          "moreSources": [
+            "https://gta.wiki/w/Wyman%27s_World",
+            "https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/",
+            "https://raw.githubusercontent.com/rolux/gtadb.org/main/map/data/6/landmarks.json"
+          ],
+          "xy": [
+            299,
+            -666
           ]
         }
       ],

@@ -12,7 +12,7 @@ const out = [];
 const hole = (sezione, cosa, ids, totale) => out.push({ sezione, cosa, n: ids.length, totale, ids });
 
 const ch = D('characters').items;
-hole('Personaggi', 'senza foto', ch.filter((c) => !c.image && !c.imageUrl).map((c) => c.id), ch.length);
+hole('Personaggi', 'senza foto', ch.filter((c) => !c.image && !c.imageUrl && !c.noFace).map((c) => c.id), ch.length);
 // non si incontrano in una missione: voci radio/TV, band, poster, trailer, incontri casuali, solo nominati (seconda passata del 25/11)
 const FUORI = new Set(["chr-alex-consani", "chr-apex", "chr-big-fan-brian", "chr-bodega", "chr-bud", "chr-burna", "chr-camillo", "chr-celine", "chr-chase", "chr-chunkee-the-manatee", "chr-danny", "chr-delta-dawne", "chr-dj-al", "chr-dj-kerry", "chr-dj-pretzel", "chr-dj-tom", "chr-dolls-of-destruction", "chr-dolores", "chr-donnie-profanaldi", "chr-dr-nita", "chr-dumpster-man", "chr-el-enigma", "chr-el-martillo", "chr-erin-henshaw", "chr-fede-the-flamingo", "chr-gutless-wonders", "chr-hammer-lady", "chr-jackson-poligono", "chr-kenny-brewster", "chr-kent-paul", "chr-kodak-black", "chr-krever", "chr-la-gata", "chr-leak-names", "chr-leonida-joker", "chr-lexy-campbell", "chr-lil-ricky-sawdust", "chr-macca", "chr-madame-brigitte", "chr-monalisa", "chr-ms-sharleen", "chr-mud-dog-mike", "chr-mw", "chr-officer-buttski", "chr-pablo", "chr-palmsy", "chr-phil", "chr-pinche-the-crab", "chr-priscilla-pace", "chr-ray-de-angelo-harris", "chr-reagan-carter", "chr-ri-ri", "chr-richard-bastion", "chr-robyn", "chr-rudi", "chr-shanese", "chr-sunny", "chr-the-brick", "chr-the-hummers-the-strummers", "chr-tish", "chr-trick-daddy", "chr-trina", "chr-wade-hebert"]);
 hole('Personaggi', 'senza primo incontro (firstMissionId)', ch.filter((c) => !c.firstMissionId && !c.isProtagonist && !FUORI.has(c.id)).map((c) => c.id), ch.length);
@@ -25,7 +25,7 @@ hole('Missioni', 'senza contatto', ms.items.filter((m) => !m.contact).map((m) =>
 
 const w = D('weapons').items.filter((x) => x.class !== 'equipaggiamento');
 // armi bianche ed esplosivi nel gioco non hanno barre (caccia del 25/11 sera, RPS/Game8/IGN/DayOne)
-hole('Armi', 'senza statistiche', w.filter((x) => !['corpo-a-corpo', 'lancio'].includes(x.class) && (!x.stats || !Object.keys(x.stats).length)).map((x) => x.id), w.length);
+hole('Armi', 'senza statistiche', w.filter((x) => !['corpo-a-corpo', 'lancio'].includes(x.class) && !(x.noData || []).includes('stats') && (!x.stats || !Object.keys(x.stats).length)).map((x) => x.id), w.length);
 hole('Armi', 'senza prezzo', w.filter((x) => x.price == null).map((x) => x.id), w.length);
 const v = D('vehicles').items;
 const nd = (x, f) => (x.noData || []).includes(f);
@@ -51,7 +51,7 @@ hole('Trofei', 'senza consiglio verificato', tr.filter((t) => !(t.guide && t.sta
 const ra = D('radio').items;
 hole('Radio', 'senza scaletta', ra.filter((r) => r.genre !== 'Talk radio' && !(r.highlights || r.tracks || []).length).map((r) => r.id), ra.length);
 const pois = D('districts').items.flatMap((d) => d.pois || []);
-hole('Mappa', 'punti senza coordinate', pois.filter((p) => !Array.isArray(p.xy)).map((p) => p.id), pois.length);
+hole('Mappa', 'punti senza coordinate', pois.filter((p) => !Array.isArray(p.xy) && !p.noPoint).map((p) => p.id), pois.length);
 
 for (const h of out.filter((h) => h.n)) {
   console.log(`${h.sezione.padEnd(15)} ${String(h.n).padStart(4)}  ${h.cosa}${h.totale ? ` (su ${h.totale})` : ''}`);

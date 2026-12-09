@@ -3021,12 +3021,12 @@
       ],
       "image": null,
       "gallery": [],
-      "status": "da verificare",
-      "source": "leak",
-      "sourceUrl": "https://gta.wiki/w/Sparky_Malarky",
+      "status": "verificato",
+      "source": "trailer",
+      "sourceUrl": "https://www.rockstargames.com/VI/credits",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-09",
       "isProtagonist": false,
       "insight": "",
       "extras": [
@@ -3037,7 +3037,7 @@
         }
       ],
       "moreSources": [
-        "https://www.rockstargames.com/VI/credits",
+        "https://gta.wiki/w/Sparky_Malarky",
         "https://insider-gaming.com/gta-6-voice-actors/"
       ]
     },
@@ -3059,12 +3059,14 @@
       "sourceUrl": "https://gta.wiki/w/Buddy_Krever",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-09",
       "isProtagonist": false,
       "insight": "",
       "moreSources": [
         "https://gta.wiki/w/Erin_Henshaw"
-      ]
+      ],
+      "noFace": true,
+      "noFaceNote": "Non ha un volto: compare solo il cognome sui cartelli elettorali (gta.wiki lo dà come «nominato»)."
     },
     {
       "id": "chr-monalisa",
@@ -4859,7 +4861,7 @@
       "sourceUrl": "https://www.rockstargames.com/VI/music",
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "moreSources": [
         "https://www.ign.com/articles/gta-6-reveals-a-handful-of-radio-stations-djs-and-songs-ahead-of-release",
@@ -4873,7 +4875,9 @@
           "text": "La interpreta la cantante portoricana RaiNao (annuncio delle radio di Rockstar, ripreso da IGN).",
           "status": "verificato"
         }
-      ]
+      ],
+      "noFace": true,
+      "noFaceNote": "Conduttrice radio: solo voce."
     },
     {
       "isProtagonist": false,
@@ -5897,17 +5901,20 @@
         "chr-apex"
       ],
       "image": "assets/img/vice/personaggi/chr-chase.webp",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Chase",
       "moreSources": [
         "https://gta.wiki/w/Apex",
         "https://www.gamesradar.com/games/grand-theft-auto/furries-are-outlawed-in-gta-6-and-form-an-underground-furverts-group-but-you-can-still-help-them-escape-the-cops/",
-        "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
+        "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/",
+        "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/no-paws-clause/",
+        "https://www.svg.com/2333099/gta-6-furries-furry-dw-9-location-explained/",
+        "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "extras": [],
       "imageUrl": "https://gta.wiki/images/thumb/Chase-GTAVI-Portrait.png/600px-Chase-GTAVI-Portrait.png?24029",
@@ -5926,16 +5933,18 @@
         "chr-chase"
       ],
       "image": "assets/img/vice/personaggi/chr-apex.png",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Apex",
       "moreSources": [
         "https://gta.wiki/w/Chase",
-        "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/"
+        "https://www.dexerto.com/gta/gta-6-outlaws-furries-and-lets-you-help-them-escape-the-cops-3429724/",
+        "https://www.svg.com/2333099/gta-6-furries-furry-dw-9-location-explained/",
+        "https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/"
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "extras": [],
       "imageUrl": "https://gta.wiki/images/thumb/Apex-GTAVI-Portrait.png/600px-Apex-GTAVI-Portrait.png?24029",
@@ -5990,14 +5999,16 @@
       "moreSources": [],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-20",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "extras": [
         {
           "source": "stampa",
           "text": "Secondo gta.wiki gli dà la voce Mason Hensley, che nel gioco è anche tra le voci degli spot radio."
         }
-      ]
+      ],
+      "noFace": true,
+      "noFaceNote": "Non si vede: è solo una voce nei notiziari di Weazel News alla radio."
     },
     {
       "id": "chr-papa-audacity",
@@ -7439,13 +7450,15 @@
       "firstMissionId": null,
       "relations": [],
       "image": null,
-      "status": "da verificare",
-      "source": "community",
+      "status": "verificato",
+      "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Bud",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/bud-the-ufo-believer/"
+      ],
       "spoilerLevel": 2,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "extras": [
         {
@@ -7635,7 +7648,7 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "extras": [
         {
@@ -7643,7 +7656,9 @@
           "text": "La interpreta l'attrice Brigitte Nielsen.",
           "status": "verificato"
         }
-      ]
+      ],
+      "noFace": true,
+      "noFaceNote": "Conduttrice radio: solo voce."
     },
     {
       "id": "chr-robyn",
@@ -7873,7 +7888,7 @@
       ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "extras": [
         {
@@ -7881,7 +7896,9 @@
           "text": "Lo interpreta il comico Brian Posehn.",
           "status": "verificato"
         }
-      ]
+      ],
+      "noFace": true,
+      "noFaceNote": "È una voce della radio (ospite di The Chamber 106.6): non ha un volto."
     },
     {
       "id": "chr-trick-daddy",
@@ -7965,7 +7982,7 @@
         "chr-dook",
         "chr-jason"
       ],
-      "image": null,
+      "image": "assets/img/vice/personaggi/chr-rocky-chavez.png",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://gta.wiki/w/Rocky_Chavez",
@@ -7982,7 +7999,9 @@
           "text": "Lo interpreta Alain Uy.",
           "status": "verificato"
         }
-      ]
+      ],
+      "imageUrl": "https://gta.wiki/images/thumb/RockyChavez-GTAVI-Portrait.png/600px-RockyChavez-GTAVI-Portrait.png?07411",
+      "imageCredit": "gta.wiki (CC BY-SA), ritratto di Rocky Chavez"
     },
     {
       "id": "chr-cygnus",
@@ -8786,13 +8805,15 @@
       "firstMissionId": null,
       "relations": [],
       "image": "assets/img/vice/personaggi/chr-jackson-poligono.jpg",
-      "status": "da verificare",
+      "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-jackson-character/",
-      "moreSources": [],
+      "moreSources": [
+        "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/jackson-s-bulletproof-underwear/"
+      ],
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-09",
       "insight": "",
       "extras": [],
       "imageUrl": "https://www.powerpyx.com/wp-content/uploads/gta-6-jackson-3.jpg",
@@ -8923,7 +8944,7 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-09",
       "extras": [
         {
           "source": "trailer",
@@ -8942,7 +8963,9 @@
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/credits",
-      "spoilerLevel": 0
+      "spoilerLevel": 0,
+      "noFace": true,
+      "noFaceNote": "Conduttrice radio: solo voce."
     },
     {
       "isProtagonist": false,
@@ -8987,7 +9010,7 @@
       "image": null,
       "insight": "",
       "example": false,
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-09",
       "extras": [
         {
           "source": "trailer",
@@ -9006,7 +9029,9 @@
       "status": "verificato",
       "source": "trailer",
       "sourceUrl": "https://www.rockstargames.com/VI/credits",
-      "spoilerLevel": 0
+      "spoilerLevel": 0,
+      "noFace": true,
+      "noFaceNote": "Conduttrice radio: solo voce."
     },
     {
       "isProtagonist": false,
@@ -9246,8 +9271,8 @@
         "chr-rosebud",
         "chr-yvonne"
       ],
-      "image": null,
-      "imageUrl": null,
+      "image": "assets/img/vice/personaggi/chr-cullen.png",
+      "imageUrl": "https://gta.wiki/images/thumb/Cullen-GTAVI-Portrait.png/600px-Cullen-GTAVI-Portrait.png?e234c",
       "example": false,
       "updatedAt": "2026-11-27",
       "insight": "",
@@ -9270,7 +9295,8 @@
         "https://www.rockstargames.com/VI/credits",
         "https://www.ign.com/wikis/gta-6/Sisters_of_the_Sea"
       ],
-      "spoilerLevel": 3
+      "spoilerLevel": 3,
+      "imageCredit": "gta.wiki (CC BY-SA), ritratto di Cullen"
     },
     {
       "id": "chr-wax",
@@ -9582,8 +9608,8 @@
         "chr-tyler",
         "chr-yvonne"
       ],
-      "image": null,
-      "imageUrl": null,
+      "image": "assets/img/vice/personaggi/chr-steve-dodo.png",
+      "imageUrl": "https://gta.wiki/images/thumb/SteveDodo-GTAVI-Portrait.png/600px-SteveDodo-GTAVI-Portrait.png?28c2b",
       "status": "verificato",
       "source": "stampa",
       "sourceUrl": "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
@@ -9601,7 +9627,8 @@
           "text": "Lo interpreta Gunnar Manchester. Nel gioco è «Dodo Steve».",
           "status": "verificato"
         }
-      ]
+      ],
+      "imageCredit": "gta.wiki (CC BY-SA), ritratto di Steve (Dodos Rising)"
     },
     {
       "id": "chr-pablo",
