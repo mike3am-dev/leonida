@@ -656,6 +656,9 @@ Mike ha chiesto il giro sulle dritte e il push su `sviluppo`: la Caccia ha porta
 ### Caccia 20 (6/12, chat Caccia): italiano e 100%
 Lista del 100% riscritta coi nomi del gioco (35 voci, soglie verificate); scoperte subacquee corrette; banche 22/22 e banchi dei pegni 15/15 sulla mappa; «Contanti ricavati» (Brian); 3 titoli italiani di opzionali. Cosa resta in inglese e proposte per la Grafica (lista del 100% da spuntare, biliardo, gare una per una): `scripts/caccia/README.md`, «giro 20».
 
+### Caccia 21 (9/12, chat Caccia): news e barre
+News 4-9/12 (26); barre 96,5% → 97,6%: mappa 99% (campo `noPoint` per le voci generiche), armi e operazioni 100%, veicoli confermati 100%, veicoli col prezzo 64% (GTABase: i mezzi non registrabili ora hanno `noData: price`), personaggi `noFace`. Cosa resta (veicoli speciali solo con WAiNK, titoli delle opzionali solo da Mike/Wikily): `scripts/caccia/README.md`, «giro 21».
+
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.
 **Fine di ogni aggiornamento (richiesta di Mike, 18/11):** `node scripts/completezza.mjs --salva "vX.Y.Z"` e poi `node scripts/grafico-completezza.mjs <scratchpad>/completezza.png`, e mandare il PNG a Mike (SendUserFile): barre per sezione, in rosa chiaro la crescita rispetto all'aggiornamento prima. I totali delle categorie dei collezionabili stanno in `collectibles.categories[].total`.
