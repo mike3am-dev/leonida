@@ -2551,20 +2551,24 @@
       "id": "tip-soldi-borsa-refurtiva",
       "category": "soldi",
       "priority": 23,
-      "title": "La borsa della refurtiva che cresce di valore",
-      "body": "Un difetto scoperto dai giocatori e ancora attivo dopo la patch del 30 novembre: quando hai una borsa della refurtiva piena, accovacciati, lasciala cadere e riprendila senza muoverti. Ogni volta il suo valore sale un po', fino a un tetto dopo circa 8-12 giri. I soldi vanno comunque portati a un ricettatore e passano dal conto BuckMe. È uno sfruttamento di un errore: fai prima un salvataggio a parte, perché Rockstar può chiuderlo con una patch.",
-      "status": "da verificare",
+      "title": "La borsa della refurtiva che cresceva di valore (chiuso dalla patch dell'8 dicembre)",
+      "body": "Fino all'8 dicembre c'era un difetto molto usato: con una borsa della refurtiva piena, accovacciato, la lasciavi cadere e la riprendevi senza muoverti, e ogni volta il suo valore saliva un po', fino a un tetto dopo circa 8-12 giri. Dopo l'aggiornamento 01.003.001 non funziona più: Insider Gaming, GTA BOOM e GamesRadar l'hanno riprovato senza riuscirci, anche se le note ufficiali non lo dicono. I soldi fatti prima restano. Per fare soldi oggi conviene seguire i ricettatori e i colpi veri (vedi la scheda Soldi).",
+      "status": "verificato",
       "source": "community",
       "sourceUrl": "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
-      "moreSources": [],
+      "moreSources": [
+        "https://vice-central.com/gta-vi-glitch-argent-sacs-butin-corrige/",
+        "https://www.gtaboom.com/update-1003001-rockstar-finally-fixed-the-gta-6-stash-bag-money-glitch-2640"
+      ],
       "relatedIds": [
         "tip-soldi-magazzino-hamlet",
-        "mec-soldi"
+        "mec-soldi",
+        "new-20261208-trucco-borsa-refurtiva-chiuso"
       ],
       "image": null,
       "spoilerLevel": 0,
       "example": false,
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "tip-patch-01-003-000",
@@ -2590,6 +2594,30 @@
       "spoilerLevel": 0,
       "image": null,
       "updatedAt": "2026-12-02",
+      "example": false
+    },
+    {
+      "id": "tip-patch-01-003-001",
+      "category": "tecnica",
+      "priority": 4,
+      "title": "Aggiorna il gioco: la patch dell'8 dicembre",
+      "body": "L'8 dicembre è uscita la 01.003.001 (circa 600 MB su PS5, distribuita a scaglioni; 1.0.3.1 e 1,77 GB su Xbox). Le correzioni più utili: tre missioni della storia che potevano bloccarsi (una del capitolo 3 e due del capitolo 4: una compariva due volte nell'elenco e faceva chiudere il gioco alla fine, in un'altra non si riuscivano a fotografare gli oggetti richiesti); salvataggi automatici più affidabili; livello di sospetto che non si applicava bene; personaggio bloccato nell'officina di Joey; cadute attraverso la mappa usando il telefono; personaggi invisibili o fusi tra loro; aria tremolante per il caldo; oggetti lontani che comparivano all'improvviso; testi sbagliati nelle varie lingue.\n\nSe eri fermo in una missione, aggiorna e riprova. La patch chiude anche, senza dirlo, il trucco della borsa della refurtiva che cresceva di valore.",
+      "status": "verificato",
+      "source": "stampa",
+      "sourceUrl": "https://rockstarintel.com/new-gta-vi-update-released-full-1-0-3-1-patch-notes-revealed/",
+      "moreSources": [
+        "https://www.gtaboom.com/update-1003001-rockstar-finally-fixed-the-gta-6-stash-bag-money-glitch-2640",
+        "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
+      ],
+      "relatedIds": [
+        "tip-patch-01-003-000",
+        "tip-soldi-borsa-refurtiva",
+        "mec-salvataggi",
+        "mec-impostazioni"
+      ],
+      "spoilerLevel": 0,
+      "image": null,
+      "updatedAt": "2026-12-09",
       "example": false
     }
   ]
