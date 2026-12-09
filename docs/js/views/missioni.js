@@ -143,7 +143,7 @@ function missionRow(m, { n, state, next = false, side = false }) {
   const meta = named ? [kind, byId(m.districtId)?.name, WHO[m.protagonist], m.missable ? 'si può perdere' : ''].filter(Boolean).join(' · ') : (side ? 'Si scopre giocando' : 'Capitolo non ancora raggiunto');
   return `<li><a class="mrow ${cls}" href="#/missioni/${esc(m.id)}" ${state === 'in-corso' ? 'aria-current="true"' : ''}>
       <span class="mrow__n" aria-hidden="true">${side ? '·' : n}</span>
-      <span class="mrow__text"><span class="mrow__title">${named ? titleHtml(m) : `<span class="muted">${side ? `${kind} ${n}` : `Missione ${n}`}</span>`}</span>${meta ? `<span class="mrow__meta">${esc(meta)}</span>` : ''}</span>
+      <span class="mrow__text"><span class="mrow__title">${named ? titleHtml(m) : `<span class="muted">${side ? `${kind} ${n}` : `Missione ${n}`}</span>`}</span>${named && m.anteprima ? `<span class="mrow__ante">${esc(m.anteprima)}</span>` : ''}${meta ? `<span class="mrow__meta">${esc(meta)}</span>` : ''}</span>
       ${tag}<svg class="mrow__go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>`;
 }
 
