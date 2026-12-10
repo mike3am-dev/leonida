@@ -668,7 +668,7 @@ Il campo `anteprima` (Caccia, 113 opzionali, una riga senza spoiler) compare sot
 ## 5y. Lollo, 10/12 (chat Grafica)
 - **Scorrimento** (su `sviluppo`): `app.js` ricorda lo scorrimento di ogni voce della cronologia (`scrollMem`, `restoreTo`) e tornando indietro lo rimette, anche fuori dai fascicoli; `holdScroll()` lo riapplica al fotogramma dopo e dopo 250 ms (Safari); chiudendo un fascicolo l'indice sotto si aggiorna con `morph` invece di essere ricostruito.
 - **Anteprime delle opzionali** (su `sviluppo`): rilette tutte e 113, riscritte 9 che anticipavano qualcosa della storia o la soluzione di una missione segreta.
-- **Elenco delle missioni** (IN ATTESA DELL'OK DI MIKE, solo sul ramo di sessione, anteprima grafica-76): in ogni capitolo le fatte (storia e opzionali) stanno in una riga «✓ N fatte · Mostra» che si apre (`splitList`, `openDone`), sotto restano quelle che mancano; campo «Cerca una missione» che filtra solo tra i titoli già visibili e apre i capitoli che hanno risultati.
+- **Elenco delle missioni** (approvato da Mike il 10/12, su `sviluppo`): in ogni capitolo le fatte (storia e opzionali) stanno in una riga «✓ N fatte · Mostra» che si apre (`splitList`, `openDone`), sotto restano quelle che mancano; campo «Cerca una missione» che filtra solo tra i titoli già visibili e apre i capitoli che hanno risultati.
 
 ## 6. Strumenti e verifiche prima di ogni push
 - **Lezione del 18/11 (v0.44.0):** il rilascio (alzare VERSION/`__LEONIDA_VERSION__`, meta.json) NON va mai incatenato con `&&` dietro la prova nel browser: se il server locale si è spento la catena si ferma in silenzio e si pubblicano i dati senza il numero nuovo. Prima del commit controllare sempre `grep -o "__LEONIDA_VERSION__ = '[^']*'" docs/js/app.js`.
