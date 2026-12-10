@@ -1,10 +1,20 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "3.1.0",
-  "updatedAt": "2026-12-05",
+  "dataVersion": "3.1.1",
+  "updatedAt": "2026-12-10",
   "releaseDate": "2026-11-19",
   "mapImage": null,
   "changelog": [
+    {
+      "version": "3.1.1",
+      "date": "2026-12-10",
+      "changes": [
+        "Elenco delle missioni: in ogni capitolo le fatte sono raccolte in «✓ N fatte» da aprire, e sopra restano quelle che mancano. C'è anche «Cerca una missione», che cerca solo tra i titoli che puoi già vedere.",
+        "Sotto il titolo delle missioni opzionali c'è una riga che dice di cosa si tratta, senza anticipare niente della storia.",
+        "Tornando indietro, ogni pagina riprende esattamente dove l'avevi lasciata, anche su Safari.",
+        "Dati: 13 titoli italiani di missioni opzionali in più, lista del 100% coi nomi del gioco, banche e banchi dei pegni completi sulla mappa (ora al 99%), prezzi dei veicoli aggiornati, nuovi ritratti dei personaggi e le notizie dal 4 al 9 dicembre (patch 01.003.001, Game Awards)."
+      ]
+    },
     {
       "version": "3.1.0",
       "date": "2026-12-05",
