@@ -1,0 +1,77 @@
+/* Missioni: «Prima che finisca il capitolo». Strato della 2.0, diviso per funzione il 26/11 (prima era tutto in fondo a components.css).
+   Dentro il file le regole sono nell'ordine in cui sono nate: le ultime vincono. */
+/* ---------- «Prima che finisca il capitolo» (pagina Missioni, chat Grafica, 24/11) ---------- */
+.pcf { margin: var(--s-4) 0; border-radius: var(--radius); background: var(--paper); border: 1px solid color-mix(in srgb, var(--orange) 55%, var(--rule)); box-shadow: var(--shadow), 0 0 22px color-mix(in srgb, var(--orange) 14%, transparent); overflow: hidden; }
+.pcf--done { border-color: color-mix(in srgb, var(--teal) 55%, var(--rule)); box-shadow: var(--shadow); }
+.pcf__head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 6px var(--s-3); align-items: center; padding: var(--s-3) var(--s-4); list-style: none; cursor: pointer; }
+.pcf__head::-webkit-details-marker { display: none; }
+.pcf__mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius); background: color-mix(in srgb, var(--orange) 20%, transparent); color: var(--orange); }
+.pcf--done .pcf__mark { background: color-mix(in srgb, var(--teal) 20%, transparent); color: var(--teal); }
+.pcf__mark svg { width: 22px; height: 22px; }
+.pcf__headtext { display: grid; gap: 2px; min-width: 0; }
+.pcf__h { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: var(--fs-tl); line-height: 1.15; }
+.pcf__lede { font-size: var(--fs-sm); color: var(--ink-3); }
+.pcf__num { font-family: var(--font-display); font-style: italic; white-space: nowrap; }
+.pcf__num b { font-size: 1.9rem; font-weight: 600; color: var(--orange); }
+.pcf--done .pcf__num b { color: var(--teal); }
+.pcf__num span { margin-left: 4px; font-size: var(--fs-md); color: var(--ink-3); }
+.pcf__chev { width: 18px; height: 18px; color: var(--ink-3); transition: transform .2s; }
+.pcf[open] .pcf__chev { transform: rotate(90deg); }
+.pcf__meter { grid-column: 1 / -1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; }
+.pcf__meter i { display: block; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--orange), var(--magenta)); }
+.pcf--done .pcf__meter i { background: var(--teal); }
+.pcf__body { border-top: var(--hair) solid var(--rule); }
+.pcf__sec ul { list-style: none; margin: 0; padding: 0; }
+.pcf__sech { margin: 0; padding: var(--s-3) var(--s-4) 6px; font: 700 var(--fs-xs) var(--font-ui, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--orange); }
+.pcf__sech span { display: block; margin-top: 2px; font-weight: 400; letter-spacing: 0; text-transform: none; font-size: var(--fs-sm); color: var(--ink-3); }
+.pcf__sec + .pcf__sec { border-top: var(--hair) solid var(--rule); }
+.pcf__row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--s-3); align-items: start; padding: 10px var(--s-4); --tone: var(--ink-3); }
+.pcf__row[data-tone="magenta"] { --tone: var(--magenta); }
+.pcf__row[data-tone="teal"] { --tone: var(--teal); }
+.pcf__row[data-tone="orange"] { --tone: var(--orange); }
+.pcf__row[data-tone="gold"] { --tone: #e2a93b; }
+.pcf__row[data-tone="red"] { --tone: #ff5a5a; }
+.pcf__tick { position: relative; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; border-radius: 50%; border: 2px solid var(--tone); background: transparent; color: #0b0a0f; cursor: pointer; }
+.pcf__tick::after { content: ""; position: absolute; inset: -9px; }
+.pcf__tick svg { width: 16px; height: 16px; opacity: 0; }
+.pcf__tick[aria-checked="true"] { background: var(--teal); border-color: var(--teal); }
+.pcf__tick[aria-checked="true"] svg { opacity: 1; }
+.pcf__count { min-width: 28px; padding: 3px 7px; border-radius: 999px; border: 2px solid var(--tone); font-size: var(--fs-xs); font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+.pcf__count.is-done { background: var(--teal); border-color: var(--teal); color: #0b0a0f; }
+.pcf__main { display: grid; gap: 3px; min-width: 0; padding-top: 3px; }
+.pcf__title { font-weight: 600; line-height: 1.25; }
+.pcf__title .title-en { font-weight: 400; color: var(--ink-3); }
+.pcf__ico { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; color: var(--tone); }
+.pcf__sub { font-size: var(--fs-sm); line-height: 1.4; color: var(--ink-2); }
+.pcf__row.is-done .pcf__title { color: var(--ink-3); text-decoration: line-through; }
+.pcf__row.is-done .pcf__sub { display: none; }
+.pcf__main button.dnp__chip { background: transparent; cursor: pointer; font: inherit; font-size: var(--fs-sm); }
+.pcf__go { display: grid; place-items: center; width: 32px; height: 32px; color: var(--ink-3); }
+.pcf__go svg { width: 16px; height: 16px; }
+.pcf__foot { margin: 0; padding: var(--s-3) var(--s-4); border-top: var(--hair) solid var(--rule); font-size: var(--fs-sm); color: var(--ink-3); }
+html[data-posture="closed"] .pcf__h { font-size: var(--fs-lg); }
+html[data-posture="closed"] .pcf__num b { font-size: 1.6rem; }
+
+/* Anteprima senza spoiler delle opzionali (9/12): una riga per riconoscere la missione prima di aprirla */
+.mrow__ante { display: block; margin: 2px 0 3px; font: italic 400 var(--fs-sm) var(--font-display); line-height: 1.35; color: var(--ink-2); }
+
+/* Le fatte raccolte (10/12): «✓ 8 missioni fatte · Mostra», sotto quelle che mancano */
+.mdone { margin: 0 0 8px; }
+.mdone > summary { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius); border: var(--hair) solid color-mix(in srgb, var(--teal) 35%, var(--rule)); background: color-mix(in srgb, var(--teal) 8%, var(--paper)); color: var(--ink-2); font-size: var(--fs-sm); cursor: pointer; list-style: none; }
+.mdone > summary::-webkit-details-marker { display: none; }
+.mdone > summary b { color: var(--ink); font: italic 600 var(--fs-md) var(--font-display); margin-right: 2px; }
+.mdone__tick { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--teal); color: #0b0a0f; }
+.mdone__tick svg { width: 14px; height: 14px; }
+.mdone__more { margin-left: auto; font: 600 var(--fs-xs) var(--font-text); color: var(--teal); }
+.mdone[open] .mdone__more { font-size: 0; }
+.mdone[open] .mdone__more::after { content: "Nascondi"; font-size: var(--fs-xs); }
+.mdone .mlist--done { margin-top: 8px; opacity: .85; }
+.mfind { margin: var(--s-3) 0; }
+.mfind__none { margin: -4px 0 var(--s-3); }
+.mlist > li[hidden] { display: none; }
+/* mentre cerchi: si aprono i capitoli e le fatte che hanno risultati, gli altri si nascondono */
+.chapters.is-searching .chapter:not(.has-hit) { display: none; }
+.chapters.is-searching .chapter.has-hit .acc__body { display: block !important; max-height: none !important; }
+.chapters.is-searching .mdone > summary { display: none; }
+.chapters.is-searching .mdone > .mlist { display: block; }
+.chapters.is-searching .side-head { display: none; }
