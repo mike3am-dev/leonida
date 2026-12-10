@@ -45,7 +45,7 @@ import * as banda from './views/banda.js';
 import * as scatti from './views/scatti.js';
 import * as cloud from './store/cloud.js';
 
-window.__LEONIDA_VERSION__ = 'prova grafica-75';
+window.__LEONIDA_VERSION__ = 'prova grafica-76';
 
 const $ = (id) => document.getElementById(id);
 // iPhone/iPad: classe «ios» sulla pagina, per togliere gli effetti che su Safari costano centinaia di MB (29/11)
@@ -142,10 +142,16 @@ let lastMatch = null, dossierPath = null, lastLeftHtml = '';
 /* Posizione di ogni voce nella cronologia: serve a chiudere TUTTO il fascicolo con un tocco fuori,
    anche dopo aver navigato dentro (si torna all'indice da cui l'avevi aperto, non alla scheda prima). */
 let curPos = 0, dossierStart = 0;
+/* Scorrimento di ogni pagina della cronologia (Lollo, 10/12: su iPhone tornando indietro a volte si ripartiva dall'inizio).
+   Lasciando una pagina se ne ricorda la posizione; tornandoci con «indietro» la si rimette dov'era. */
+const scrollMem = new Map(); let restoreTo = null;
 function trackPos() {
-  if (history.state && typeof history.state.pos === 'number') curPos = history.state.pos;
-  else { curPos += 1; history.replaceState({ ...(history.state || {}), pos: curPos }, '', location.href); }
+  const m = $('main'); if (m && !document.body.classList.contains('has-dossier')) scrollMem.set(curPos, m.scrollTop);
+  if (history.state && typeof history.state.pos === 'number') { curPos = history.state.pos; restoreTo = scrollMem.has(curPos) ? scrollMem.get(curPos) : null; }
+  else { curPos += 1; restoreTo = null; history.replaceState({ ...(history.state || {}), pos: curPos }, '', location.href); }
 }
+/** Safari a volte ignora lo scorrimento messo subito dopo aver cambiato la pagina: lo si rimette anche al fotogramma dopo e quando le foto hanno preso il loro spazio */
+function holdScroll(el, y) { el.scrollTop = y; requestAnimationFrame(() => { if (Math.abs(el.scrollTop - y) > 2) el.scrollTop = y; }); setTimeout(() => { if (Math.abs(el.scrollTop - y) > 2 && el.scrollHeight - el.clientHeight >= y) el.scrollTop = y; }, 250); }
 function closeAllDossier() { const n = curPos - dossierStart + 1; if (n >= 1) history.go(-n); else history.back(); }
 const sectionOfPath = (p) => SECTIONS.find((s) => p === s.path || (s.path !== '/' && p.startsWith(s.path)));
 
@@ -207,7 +213,7 @@ function render(match, { dir, refresh } = {}) {
   const closing = !detail && dossierPath;
   if (closing) { closeDossier(); dossierPath = null; }
   const samePage = lastMatch && lastMatch.path === match.path && !detail;
-  const keepScroll = (refresh || closing || (samePage && !out.fromTop)) ? spread.scrollTop : null;
+  const keepScroll = (refresh || closing || (samePage && !out.fromTop)) ? spread.scrollTop : (!refresh && restoreTo !== null ? restoreTo : null);
 
   const isOpener = (h) => !h || /class="opener"/.test(h);
   $('page-top').innerHTML = !detail && out.top ? `<div class="page__inner">${out.top}</div>` : '';
@@ -216,12 +222,12 @@ function render(match, { dir, refresh } = {}) {
   const leftChanged = newLeft !== lastLeftHtml || !left.innerHTML;
   // Ridisegno della stessa pagina (una spunta, un contatore): si cambia solo ciò che è diverso, così le foto non lampeggiano.
   // La mappa no: monta i suoi pezzi a mano dopo ogni disegno.
-  const soft = refresh && lastMatch && lastMatch.path === match.path && !match.path.startsWith('/mappa');
+  const soft = (refresh || closing) && lastMatch && (lastMatch.path === match.path || closing) && !match.path.startsWith('/mappa');   // chiudendo una scheda l'indice sotto si aggiorna senza ricostruirlo
   const put = (el, html) => { if (soft && el.firstChild && html) morph(el, html); else { el.innerHTML = html; remember(el); } };
   if (leftChanged) { put(left, newLeft); lastLeftHtml = newLeft; }
   put(right, detail ? `<div class="page__inner">${out.right || ''}</div>` : (isOpener(out.right) ? '' : `<div class="page__inner">${out.right}</div>`));
   spread.dataset.show = out.show || 'left';
-  spread.scrollTop = keepScroll !== null ? keepScroll : 0;
+  if (keepScroll !== null) holdScroll(spread, keepScroll); else spread.scrollTop = 0;
 
   const key = match.path;
   if (key !== lastKey && !closing) {

@@ -86,6 +86,8 @@ function index() {
     ${chapterCard(cur, cs, chapterPct, curMission, nx, missions, st)}
     ${beforeChapterEnds(cur, st, shield, curMission, nx)}
     ${shield ? '' : '<p class="callout callout--warn small">Scudo spoiler spento: vedi tutti i nomi. Riaccendilo in Impostazioni.</p>'}
+    <label class="pfind mfind"><svg aria-hidden="true"><use href="#i-search"/></svg><input class="input" type="search" data-mis-q placeholder="Cerca una missione" autocomplete="off" autocorrect="off" aria-label="Cerca una missione"></label>
+    <p class="small muted mfind__none" data-mis-none hidden>Nessuna missione con questo nome tra quelle che hai già raggiunto.</p>
     <div class="chapters">${acts.map((a) => {
       const c = chapterState(a, missions);
       const isCur = a === cur;
@@ -97,12 +99,22 @@ function index() {
         <button class="acc__btn chapter__btn" type="button" aria-expanded="${isCur}">
           <span class="chapter__num" aria-hidden="true">${pad2(a.number)}</span><span class="chapter__text"><span class="chapter__title">${esc(title)}</span><span class="chapter__meta">${off ? 'in arrivo' : `${c.done} di ${c.list.length}${c.complete ? ' · completato' : ''}`}</span>${off || !c.started ? '' : `<span class="progress"><i style="--p:${p}%"></i></span>`}</span>
           <span class="chapter__pct">${off || !c.started ? '' : p + '%'}</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
-        <div class="acc__body">${off ? `<p class="small muted" style="padding:var(--s-2) 0 var(--s-3)">${esc(db.actsNote || 'Capitolo segnaposto.')}</p>` : ''}${c.list.length ? `<ol class="mlist">${c.list.map((m, i) => missionRow(m, { n: i + 1, state: st.missions[m.id]?.state, next: nx && nx.id === m.id })).join('')}</ol>` : ''}${(() => {
+        <div class="acc__body">${off ? `<p class="small muted" style="padding:var(--s-2) 0 var(--s-3)">${esc(db.actsNote || 'Capitolo segnaposto.')}</p>` : ''}${c.list.length ? splitList(c.list.map((m, i) => ({ m, html: missionRow(m, { n: i + 1, state: st.missions[m.id]?.state, next: nx && nx.id === m.id }) })), st, `${a.id}-storia`, 'mlist', 'missioni fatte') : ''}${(() => {
           const side = vis(db.sideMissions || []).filter((m) => m.actId === a.id);
           if (!side.length || (!c.started && !isCur && shield)) return '';
-          return `<p class="kicker side-head">Opzionali · ${side.filter((m) => st.missions[m.id]?.state === 'completata').length} di ${side.length}</p><ol class="mlist mlist--side">${side.map((m, i) => missionRow(m, { n: i + 1, state: st.missions[m.id]?.state, side: true })).join('')}</ol>`;
+          return `<p class="kicker side-head">Opzionali · ${side.filter((m) => st.missions[m.id]?.state === 'completata').length} di ${side.length}</p>${splitList(side.map((m, i) => ({ m, html: missionRow(m, { n: i + 1, state: st.missions[m.id]?.state, side: true }) })), st, `${a.id}-opz`, 'mlist mlist--side', 'opzionali fatte')}`;
         })()}</div></div>`; }).join('')}</div>
     ${db.actsExtras?.length ? `<div class="block"><span class="kicker">Indiscrezioni sulla struttura</span>${spoiler.wrap({ spoilerLevel: 9 }, extrasHtml({ extras: db.actsExtras }))}</div>` : ''}`;
+}
+
+/** Le fatte non spariscono ma si fanno piccole (Lollo, 10/12): una riga «✓ 8 missioni fatte» da aprire, sotto quelle che mancano.
+ *  Se sono tutte fatte la riga resta l'unica cosa del capitolo. Aperta resta aperta (anche ridisegnando). */
+const openDone = new Set();
+function splitList(rows, st, key, cls, label) {
+  const done = rows.filter((r) => st.missions[r.m.id]?.state === 'completata'), todo = rows.filter((r) => !done.includes(r));
+  if (!done.length) return `<ol class="${cls}">${todo.map((r) => r.html).join('')}</ol>`;
+  return `<details class="mdone" data-mdone="${esc(key)}" ${openDone.has(key) ? 'open' : ''}><summary><span class="mdone__tick" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span><b>${done.length}</b> ${esc(label)}${todo.length ? '' : ' · tutte'}</span><span class="mdone__more">Mostra</span></summary><ol class="${cls} mlist--done">${done.map((r) => r.html).join('')}</ol></details>
+    ${todo.length ? `<ol class="${cls}">${todo.map((r) => r.html).join('')}</ol>` : ''}`;
 }
 
 /** Il riquadro del capitolo in cima alla pagina Missioni (ridisegnato il 19/11: era troppo vuoto) */
@@ -141,7 +153,7 @@ function missionRow(m, { n, state, next = false, side = false }) {
     : state === 'completata' ? '<span class="mrow__tag mrow__tag--done"><svg aria-hidden="true"><use href="#i-check"/></svg>Fatta</span>' : '';
   const kind = side ? (m.kind === 'compito' ? 'Compito' : 'Opzionale') : '';
   const meta = named ? [kind, byId(m.districtId)?.name, WHO[m.protagonist], m.missable ? 'si può perdere' : ''].filter(Boolean).join(' · ') : (side ? 'Si scopre giocando' : 'Capitolo non ancora raggiunto');
-  return `<li><a class="mrow ${cls}" href="#/missioni/${esc(m.id)}" ${state === 'in-corso' ? 'aria-current="true"' : ''}>
+  return `<li ${named ? `data-mt="${esc(`${m.title} ${m.titleEn || ''} ${m.anteprima || ''}`.toLowerCase())}"` : ''}><a class="mrow ${cls}" href="#/missioni/${esc(m.id)}" ${state === 'in-corso' ? 'aria-current="true"' : ''}>
       <span class="mrow__n" aria-hidden="true">${side ? '·' : n}</span>
       <span class="mrow__text"><span class="mrow__title">${named ? titleHtml(m) : `<span class="muted">${side ? `${kind} ${n}` : `Missione ${n}`}</span>`}</span>${named && m.anteprima ? `<span class="mrow__ante">${esc(m.anteprima)}</span>` : ''}${meta ? `<span class="mrow__meta">${esc(meta)}</span>` : ''}</span>
       ${tag}<svg class="mrow__go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>`;
@@ -438,6 +450,18 @@ export function render(params) {
 }
 
 export function bind(root, rerender) {
+  // «Fatte · N»: ricordo se l'hai aperta
+  root.addEventListener('toggle', (e) => { const d = e.target.closest?.('[data-mdone]'); if (!d) return; if (d.open) openDone.add(d.dataset.mdone); else openDone.delete(d.dataset.mdone); }, true);
+  // Cerca una missione: filtra le righe senza ridisegnare; mentre cerchi si vedono anche i capitoli chiusi e le fatte
+  root.addEventListener('input', (e) => {
+    const q = e.target.closest('[data-mis-q]'); if (!q) return;
+    const k = q.value.trim().toLowerCase(), box = root.querySelector('.chapters'); if (!box) return;
+    box.classList.toggle('is-searching', !!k); let hits = 0;
+    box.querySelectorAll('.mdone').forEach((d) => { if (k) { if (d.dataset.was === undefined) d.dataset.was = d.open ? '1' : ''; d.open = true; } else if (d.dataset.was !== undefined) { d.open = d.dataset.was === '1'; delete d.dataset.was; } });
+    box.querySelectorAll('.mlist > li').forEach((li) => { const ok = !k || (li.dataset.mt || '').includes(k); li.hidden = !ok; if (ok && k) hits++; });
+    box.querySelectorAll('.chapter').forEach((c) => { c.classList.toggle('has-hit', !!k && !!c.querySelector('.mlist > li[data-mt]:not([hidden])')); });
+    const none = root.querySelector('[data-mis-none]'); if (none) none.hidden = !k || hits > 0;
+  });
   const start = (id) => {
     progress.setMissionState(id, 'in-corso');
     const target = `#/missioni/${id}`;
