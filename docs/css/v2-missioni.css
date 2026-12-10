@@ -54,3 +54,24 @@ html[data-posture="closed"] .pcf__num b { font-size: 1.6rem; }
 
 /* Anteprima senza spoiler delle opzionali (9/12): una riga per riconoscere la missione prima di aprirla */
 .mrow__ante { display: block; margin: 2px 0 3px; font: italic 400 var(--fs-sm) var(--font-display); line-height: 1.35; color: var(--ink-2); }
+
+/* Le fatte raccolte (10/12): «✓ 8 missioni fatte · Mostra», sotto quelle che mancano */
+.mdone { margin: 0 0 8px; }
+.mdone > summary { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius); border: var(--hair) solid color-mix(in srgb, var(--teal) 35%, var(--rule)); background: color-mix(in srgb, var(--teal) 8%, var(--paper)); color: var(--ink-2); font-size: var(--fs-sm); cursor: pointer; list-style: none; }
+.mdone > summary::-webkit-details-marker { display: none; }
+.mdone > summary b { color: var(--ink); font: italic 600 var(--fs-md) var(--font-display); margin-right: 2px; }
+.mdone__tick { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--teal); color: #0b0a0f; }
+.mdone__tick svg { width: 14px; height: 14px; }
+.mdone__more { margin-left: auto; font: 600 var(--fs-xs) var(--font-text); color: var(--teal); }
+.mdone[open] .mdone__more { font-size: 0; }
+.mdone[open] .mdone__more::after { content: "Nascondi"; font-size: var(--fs-xs); }
+.mdone .mlist--done { margin-top: 8px; opacity: .85; }
+.mfind { margin: var(--s-3) 0; }
+.mfind__none { margin: -4px 0 var(--s-3); }
+.mlist > li[hidden] { display: none; }
+/* mentre cerchi: si aprono i capitoli e le fatte che hanno risultati, gli altri si nascondono */
+.chapters.is-searching .chapter:not(.has-hit) { display: none; }
+.chapters.is-searching .chapter.has-hit .acc__body { display: block !important; max-height: none !important; }
+.chapters.is-searching .mdone > summary { display: none; }
+.chapters.is-searching .mdone > .mlist { display: block; }
+.chapters.is-searching .side-head { display: none; }
